@@ -1,0 +1,281 @@
+"""Presidential instruments in force: executive orders, proclamations, memoranda, notices and determinations published in
+the Federal Register from 1994, and the executive orders the US Code sets out in its notes (the orders before 1994).
+
+    python3 ext_pres.py select <fr dir> <build dir>     which documents are in force (and whose text to fetch)
+    python3 ext_pres.py build <fr dir> <build dir>      structure, references and words of the documents in force
+
+In force, decided from the record (no reading): an executive order is out of force when the Federal Register's notes
+say it was revoked or superseded (in whole), when a later order's notes list it as revoked or superseded, when the Code's
+note says so, or when the words of a later order in force revoke it; a proclamation is spent when its title is
+ceremonial (a day, week or month of observance, an anniversary, a death or a day of mourning) unless the title shows a
+lasting effect (tariffs, trade, monuments, entry of aliens, emergencies, boundaries); a notice continuing a national
+emergency is superseded by the next one for the same emergency, and the latest lapses when it is more than 13 months old
+(50 U.S.C. 1622(d): an emergency not continued within a year ends); a determination for a fiscal year that has ended is
+spent. Memoranda, determinations and other notices are kept here and judged in reading ("S" line: spent or in force).
+
+Writes build/ext/pres_select.jsonl (every document with its decision and reason), <fr dir>/pres_ids.txt (the documents
+whose text is fetched), and in build mode build/ext/pres.units.jsonl, build/sections/pres.jsonl, build/ext/pres_stats.json.
+"""
+import json, re, sys, subprocess, collections, html
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from extref import cites, designate
+
+MODE, FR, B = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
+TODAY = "2026-12-05"
+stats = collections.Counter()
+KIND = {"executive_order": "eo", "proclamation": "proc", "memorandum": "memo", "notice": "notice", "determination": "det"}
+
+LASTING = re.compile(r"tariff|\bimport|\bdut(?:y|ies)\b|harmonized|trade|preference|\bquota|safeguard|section (?:201|203|232|301|604)|"
+                     r"monument|national forest|wilderness|boundar|reservation|\bentry\b|immigrant|suspension|"
+                     r"national emergency(?! medical)|declaring|modif|amend|implement|free trade|adjust|terminat|revok|"
+                     r"extend|restrict|prohibit|establish|withdraw|sanctuar|seashore|lakeshore|recreation area|historic site|"
+                     r"copyright|patent|sugar|steel|aluminum|lumber|copper|semiconductor|automobile|truck|pharmaceut|solar|"
+                     r"washer|softwood|textile|apparel|wool|beef|tomato|agreement|treaty|customs|exclusive economic zone|"
+                     r"territorial sea|contiguous zone|antiquities|delegat|marine|reef|ocean|waters", re.I)
+CEREMONIAL = re.compile(r"\bday\b|\bweek\b|\bmonth\b|anniversary|honoring|death of|mourning|remembrance|observance|"
+                        r"commemorat|recognition|appreciation|awareness|heritage|thanksgiving|mother|father|flag|prayer|"
+                        r"loyalty|pan american|columbus|veterans|memorial|gold star|victims|patriot|wright brothers|"
+                        r"leif erikson|christmas|hanukkah|easter|tribute|celebrat|centennial|bicentennial|semiquincentennial|"
+                        r"\byear of\b|national .* (?:day|week|month)", re.I)
+
+
+ACTION = re.compile(r"^(?:To |Adjust|Declar|Establish|Modif|Amend|Suspen|Terminat|Continu|Extend|Implement|Restrict|Prohibit|"
+                    r"Revok|Withdraw|Boundary|Enlarg|Increas|Reduc|Impos|Taking|Address|Ending|Securing|Clarif|Protect|"
+                    r"Reorganiz|Designat|Transfer)", re.I)
+
+
+def load_meta():
+    out = []
+    for ln in open(FR / "meta_pres.jsonl", encoding="utf-8"):
+        out.append(json.loads(ln))
+    return out
+
+
+def eo_lists(notes):
+    """{'revoked by': [...], 'revokes': [(num, partial)], ...} from the Federal Register's executive order notes."""
+    d = collections.defaultdict(list)
+    for line in re.split(r"[\r\n]+", notes or ""):
+        m = re.match(r"\s*([A-Za-z ]+?):\s*(.*)$", line)
+        if not m:
+            continue
+        key = m.group(1).strip().lower()
+        for item in m.group(2).split(";"):
+            n = re.search(r"\bEO\s*(\d{4,5})", item)
+            if n:
+                d[key].append((n.group(1), "in part" in item.lower()))
+            elif key in ("revoked by", "superseded by"):
+                d[key].append((None, "in part" in item.lower()))
+    return d
+
+
+def select():
+    meta = load_meta()
+    code = [json.loads(l) for l in open(B / "ext/pres_code.jsonl", encoding="utf-8")]
+    eos = {r["executive_order_number"]: r for r in meta if r["_q"] == "executive_order" and r.get("executive_order_number")}
+    revoked = {}                       # eo number -> reason
+    for n, r in eos.items():
+        d = eo_lists(r.get("executive_order_notes"))
+        for key in ("revoked by", "superseded by"):
+            for by, part in d.get(key, []):
+                if not part and key in d:
+                    revoked.setdefault(n, f"Federal Register notes: {key} EO {by}" if by else f"Federal Register notes: {key}")
+        for key in ("revokes", "supersedes"):
+            for tgt, part in d.get(key, []):
+                if not part:
+                    revoked.setdefault(tgt, f"Federal Register notes of EO {n}: {key} EO {tgt}")
+    code_eo = {}
+    for c in code:
+        if c["kind"] == "eo" and c.get("num"):
+            num = re.sub(r"\D", "", c["num"].split("-")[0])
+            code_eo.setdefault(num, c)
+            if c["status"] != "in-force":
+                revoked.setdefault(num, "US Code note: " + c.get("by", "revoked"))
+    rows = []
+    for r in meta:
+        k = KIND[r["_q"]]
+        title = re.sub(r"\s+", " ", r.get("title") or "").strip()
+        dec, why = "in-force", ""
+        if k == "eo":
+            n = r.get("executive_order_number")
+            if not n:
+                dec, why = "skip", "no order number"
+            elif n in revoked:
+                dec, why = "revoked", revoked[n]
+        elif k == "proc":
+            if ACTION.match(title):
+                pass
+            elif CEREMONIAL.search(title) or re.search(r",\s*(?:19|20)\d\d\.?$", title):
+                dec, why = "spent", "ceremonial proclamation"
+        elif k == "notice":
+            if re.match(r"continuation of", title, re.I):
+                key = re.sub(r"[^a-z]", "", re.sub(r"^continuation of (the )?(national )?emergenc(y|ies)\s*(with respect to|concerning|with regard to|regarding|blocking)?", "",
+                                                     title.lower()))
+                r["_ekey"] = key
+        elif k == "det":
+            m = re.search(r"fiscal years? (\d{4})", title, re.I)
+            if m and int(m.group(1)) < 2027:
+                dec, why = "spent", f"determination for fiscal year {m.group(1)}, which has ended"
+        rows.append([r, k, title, dec, why])
+    # continuations of national emergencies: only the latest of each, and only if continued within 13 months
+    latest = {}
+    for r, k, title, dec, why in rows:
+        if r.get("_ekey"):
+            if r["_ekey"] not in latest or r["publication_date"] > latest[r["_ekey"]]["publication_date"]:
+                latest[r["_ekey"]] = r
+    for row in rows:
+        r = row[0]
+        if r.get("_ekey"):
+            if latest[r["_ekey"]] is not r:
+                row[3], row[4] = "superseded", "a later notice continues the same emergency"
+            elif r["publication_date"] < "2025-11-05":
+                row[3], row[4] = "lapsed", "not continued within a year (50 U.S.C. 1622(d))"
+    with open(B / "ext/pres_select.jsonl", "w", encoding="utf-8") as fo, open(FR / "pres_ids.txt", "w") as fi:
+        for r, k, title, dec, why in rows:
+            fo.write(json.dumps({"doc": r["document_number"], "kind": k, "num": r.get("executive_order_number") or r.get("proclamation_number") or "",
+                                 "title": title, "date": r.get("signing_date") or r.get("publication_date"), "pub": r.get("publication_date"),
+                                 "citation": r.get("citation"), "decision": dec, "why": why}, ensure_ascii=False) + "\n")
+            stats[f"{k} {dec}"] += 1
+            if dec == "in-force":
+                fi.write(r["document_number"] + "\n")
+        # pre-1994 orders from the Code's notes
+        for num, c in sorted(code_eo.items()):
+            if num in eos:
+                continue
+            dec = "in-force" if num not in revoked else "revoked"
+            fo.write(json.dumps({"doc": "", "kind": "eo", "num": num, "title": c["heading"], "date": "", "pub": "", "citation": "",
+                                 "decision": dec, "why": revoked.get(num, ""), "code": True}, ensure_ascii=False) + "\n")
+            stats[f"eo (Code note) {dec}"] += 1
+    print(json.dumps(dict(stats), indent=0))
+
+
+def body_of(raw):
+    """The paragraphs of a document's own words from its Federal Register plain text: after the heading block, before
+    the signature (an annex after the signature is left out, and its length counted)."""
+    t = html.unescape(re.sub(r"<[^>]+>", "", raw))
+    t = re.sub(r"\[\[Page [^\]]*\]\]", "", t)
+    lines = t.split("\n")
+    start = 0
+    for i, ln in enumerate(lines[:80]):
+        if re.match(r"\s*(Executive Order \d+|Proclamation \d+|Memorandum of|Notice of|Presidential Determination|Determination|"
+                    r"Memorandum for|Order of)\b", ln):
+            start = i
+            break
+    else:
+        for i, ln in enumerate(lines[:80]):
+            if ln.strip().startswith("[Federal Register:") or ln.strip() == "The President":
+                start = i + 1
+    end = len(lines)
+    for i in range(start, len(lines)):
+        s = lines[i].strip()
+        if s.startswith("(Presidential Sig.)") or s.startswith("THE WHITE HOUSE") or s.startswith("[FR Doc."):
+            end = i
+            break
+    paras, cur = [], []
+    for ln in lines[start:end] + [""]:
+        if ln.strip():
+            cur.append(ln.strip())
+        elif cur:
+            paras.append(re.sub(r"\s+", " ", " ".join(cur)).strip())
+            cur = []
+    return paras, len("\n".join(lines[end:]))
+
+
+REVOKES = re.compile(r"\b(?:Executive Orders?|Proclamations?)\s+(?:No\.\s*)?\d{3,5}[^.;]{0,200}?\b(?:is|are)\s+(?:hereby\s+)?(?:revoked|superseded)",
+                     re.I)
+
+
+def build():
+    sel = [json.loads(l) for l in open(B / "ext/pres_select.jsonl", encoding="utf-8")]
+    texts = {}
+    p = subprocess.run(["zstd", "-dc", str(FR / "pres_text.jsonl.zst")], stdout=subprocess.PIPE, check=True)
+    for ln in p.stdout.decode("utf-8").splitlines():
+        r = json.loads(ln)
+        texts[r["doc"]] = r["text"]
+    code = {}
+    for ln in open(B / "ext/pres_code.jsonl", encoding="utf-8"):
+        c = json.loads(ln)
+        if c["kind"] == "eo" and c.get("num"):
+            code.setdefault(re.sub(r"\D", "", c["num"].split("-")[0]), c)
+    units, revoked_by_text = {}, {}
+    for s in sel:
+        k, num = s["kind"], s["num"]
+        key = num if k in ("eo", "proc") and num else s["doc"]
+        sid = f"/us/pres/{k}/{key}"
+        if s["decision"] == "revoked":
+            units[sid] = {"sid": sid, "status": "repealed", "heading": s["title"], "subs": [], "refs": [],
+                          "meta": {"kind": k, "num": num, "doc": s["doc"], "why": s["why"], "date": s["date"]}}
+            stats[f"{k} revoked (structure only)"] += 1
+            continue
+        if s["decision"] != "in-force":
+            continue
+        if s.get("code"):
+            paras = [x for x in code[num]["paras"][1:] if x] if num in code else []
+            annex = 0
+        else:
+            raw = texts.get(s["doc"])
+            if not raw:
+                stats[f"{k} no text"] += 1
+                continue
+            paras, annex = body_of(raw)
+            # the heading block: the instrument's line and its title, up to the first paragraph of words
+            while paras and (re.match(r"(Executive Order \d+|Proclamation \d+|Memorandum of|Notice of|Presidential Determination|"
+                                      r"Determination|Memorandum for|Order of)", paras[0]) or paras[0].strip() == s["title"].strip()
+                             or len(paras[0]) < 120 and not re.search(r"\.\s*$", paras[0]) and not paras[0].startswith("By ")):
+                paras = paras[1:]
+            if annex > 2000:
+                stats[f"{k} with an annex after the signature (left out)"] += 1
+        items = designate(paras)
+        if not items:
+            stats[f"{k} no words"] += 1
+            continue
+        refs = []
+        for path, w in items:
+            for sent in re.split(r"(?<=[.;])\s+", w):
+                skip = re.search(r"revok|supersed|rescind|replac", sent, re.I)
+                for tgt, words in cites(sent):
+                    if tgt == sid:
+                        continue
+                    if skip and tgt.startswith("/us/pres/"):
+                        stats["citation of an order in a revoking clause (not checked)"] += 1
+                        continue
+                    refs.append([path, tgt, words])
+            for m in REVOKES.finditer(w):
+                if re.search(r"\b[Ss]ections?\s+\S+\s+of\s+(?:Executive Order|Proclamation)", m.group(0)) or "in part" in m.group(0):
+                    continue
+                for n in re.findall(r"(?:Executive Orders?|Proclamations?|,|and)\s+(?:No\.\s*)?(\d{4,5})\b", m.group(0)):
+                    kk = "proc" if "Proclamation" in m.group(0) else "eo"
+                    revoked_by_text.setdefault((kk, n), f"revoked by the words of {k.upper()} {key}")
+        units[sid] = {"sid": sid, "status": "in-force", "heading": s["title"], "subs": [[p, "in-force"] for p, _ in items if p],
+                      "refs": refs, "meta": {"kind": k, "num": num, "doc": s["doc"], "date": s["date"], "citation": s["citation"]},
+                      "_items": items}
+        stats[f"{k} in force"] += 1
+    # orders the words of a later order in force revoke
+    for (kk, n), why in revoked_by_text.items():
+        sid = f"/us/pres/{kk}/{n}"
+        u = units.get(sid)
+        if u and u["status"] == "in-force":
+            u["status"] = "repealed"
+            u["meta"]["why"] = why
+            stats[f"{kk} revoked by the words of a later order"] += 1
+    with open(B / "ext/pres.units.jsonl", "w", encoding="utf-8") as fu, open(B / "sections/pres.jsonl", "w", encoding="utf-8") as fs:
+        for sid, u in units.items():
+            items = u.pop("_items", None)
+            fu.write(json.dumps(u, ensure_ascii=False) + "\n")
+            if u["status"] != "in-force" or not items:
+                continue
+            text = "\n".join(f"{p or '§'}: {w}" for p, w in items if w.strip())
+            kind = {"eo": "Executive Order", "proc": "Proclamation", "memo": "Memorandum", "notice": "Notice", "det": "Determination"}[u["meta"]["kind"]]
+            fs.write(json.dumps({"sid": sid, "corpus": "pres", "title": u["meta"]["kind"], "heading": f"{kind} {u['meta']['num'] or ''} ({u['meta']['date']}): {u['heading']}",
+                                 "text": text, "paths": [p for p, _ in items], "chars": len(text)}, ensure_ascii=False) + "\n")
+            stats["characters"] += len(text)
+    (B / "ext/pres_stats.json").write_text(json.dumps(dict(stats), indent=1), encoding="utf-8")
+    print(json.dumps(dict(stats)))
+
+
+if __name__ == "__main__":
+    if MODE == "select":
+        select()
+    else:
+        build()
