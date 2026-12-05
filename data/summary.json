@@ -1,0 +1,91 @@
+{
+ "structure": {
+  "usc sections": 71546,
+  "usc sections in force": 51730,
+  "usc subdivisions": 709105,
+  "usc subdivisions in force": 708248,
+  "cfr sections": 231362,
+  "cfr sections in force": 224072,
+  "cfr subdivisions": 1619933,
+  "cfr subdivisions in force": 1619933
+ },
+ "constitution_units": 74,
+ "references": {
+  "exact": 1020358,
+  "section_level": 71572,
+  "unchecked": 0
+ },
+ "rules": {
+  "norms read": 483232,
+  "norms kept": 482282,
+  "kind prohibition": 29298,
+  "subdivisions with words, not in the structure (left out)": 0,
+  "subdivisions with words": 714170,
+  "subdivisions not yet read (todo)": 15498,
+  "sections": 50957,
+  "kind effect": 80068,
+  "kind exemption": 15522,
+  "kind procedure": 11967,
+  "kind power": 50792,
+  "kind penalty": 5458,
+  "kind establishment": 5045,
+  "kind duty": 161157,
+  "kind permission": 25271,
+  "reference dropped (not in structure)": 11484,
+  "kind right": 11360,
+  "kind definition": 57834,
+  "kind purpose": 12845,
+  "section parts with no usable reading": 27,
+  "quote not found word for word (left empty)": 15097,
+  "kind appropriation": 7197,
+  "kind other": 8468,
+  "dropped: place not in section": 950
+ },
+ "faults": {
+  "total": 33676,
+  "proved": 23085,
+  "by_kind": {
+   "currency/expired": 941,
+   "currency/staleName": 197,
+   "logic/circular": 4,
+   "logic/conflictingDefinition": 47,
+   "logic/contradiction": 2,
+   "logic/impossibleCondition": 1,
+   "logic/numericInconsistency": 4,
+   "logic/undefinedTerm": 3,
+   "reference/authorityInactive": 838,
+   "reference/authorityMissing": 1722,
+   "reference/danglingRef": 14169,
+   "reference/definitionRefMissing": 1,
+   "reference/refToInactive": 3728,
+   "reference/refToReserved": 849,
+   "reference/wrongLevelWord": 269,
+   "reference/wrongReference": 1885,
+   "structure/designationGap": 260,
+   "structure/duplicateDesignation": 195,
+   "structure/unbalancedParens": 2262,
+   "text/compilerFlagged": 1003,
+   "text/missingWord": 343,
+   "text/punctuation": 249,
+   "text/typo": 4704
+  }
+ },
+ "lean": {
+  "files": {
+   "Faults": 389,
+   "Structure.lean": 1,
+   "Rules": 508,
+   "Constitution": 1,
+   "Structure and references": 2263,
+   "Kernel": 3
+  },
+  "theorems": {
+   "Faults": 3646,
+   "Structure.lean": 0,
+   "Rules": 2345,
+   "Constitution": 2,
+   "Structure and references": 9177,
+   "Kernel": 6
+  }
+ }
+}
