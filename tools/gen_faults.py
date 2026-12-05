@@ -14,7 +14,7 @@ from collections import defaultdict, Counter
 from pathlib import Path
 
 B, L = Path(sys.argv[1]), Path(sys.argv[2])
-PER_FILE = 300
+PER_FILE, CHUNK, CHUNK_PARENS = 100, 10, 10
 SECRE = re.compile(r"^(/us/(?:usc/t[^/]+/s[^/]+|cfr/t\d+/s[^/]+|cfr/t\d+/p[^/]+/app-[^/]+))(?:/(.*))?$")
 
 
@@ -48,6 +48,28 @@ for sid in struct:
     m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)$", sid)
     if m:
         nums[(m.group(1), m.group(2).lower())].add(m.group(3))
+
+
+def bucket(corpus, num):
+    """As in gen_struct.py: a CFR section's part, a Code section's leading number."""
+    if corpus == "cfr":
+        return num.split(".", 1)[0]
+    m = re.match(r"\d+", num)
+    return m.group(0) if m else num
+
+
+groups = defaultdict(lambda: defaultdict(set))
+for (corpus, t), ns_ in nums.items():
+    for x in ns_:
+        groups[(corpus, t)][bucket(corpus, x)].add(x)
+
+
+def quote_of(c):
+    """Words to quote for a reading: the phrase the check matched, else the start of the provision's words."""
+    q = (c.get("phrase") or "").strip()
+    if not q or q == "(hyperlink)":
+        q = re.sub(r"\s+", " ", c.get("text") or "").strip()[:100] or c["target"]
+    return q
 
 
 def lloc(sid, p):
@@ -98,6 +120,9 @@ stats = Counter()
 
 
 def add(fid, kind, site, target, words, note, ev, ev_ok, proves, source, sev=""):
+    if ev.startswith(('.reading ""', '.compilerNote ""')) or (ev.startswith(".overlap") and ev.split("⟩ ", 1)[1].startswith('""')):
+        ev_ok = False        # Lean's check needs a quote: kept in data/faults.jsonl, not in the Lean layer
+        stats["fault with no words to quote (data only)"] += 1
     faults.append({"id": fid, "kind": kind, "site": site, "target": target, "words": words, "note": note, "ev": ev,
                    "ev_ok": ev_ok, "proves": proves, "source": source, "sev": sev})
     stats[f"{kind} ({'proved' if proves and ev_ok else 'recorded'})"] += 1
@@ -115,9 +140,15 @@ def ref_evidence(target, kind_hint):
     m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)", canon(target))
     if m and (m.group(1), m.group(2).lower()) in nums:
         corpus, t, n = m.group(1), m.group(2).lower(), m.group(3)
-        holds = n not in nums[(corpus, t)]
         ns = f"UsLaw.{corpus.capitalize()}.T{t}"
-        return f".notAmong {lit(n)} {lit('/us/' + corpus + '/t' + t)} {ns}.nums", holds, "danglingRef", {f"{ns}.Index"}
+        g = groups[(corpus, t)]
+        b = bucket(corpus, n)
+        word = "part" if corpus == "cfr" else "leading number"
+        if b in g:   # not among the sections that share its part (CFR) or leading number (Code)
+            return (f".notAmong {lit(n)} {lit(f'/us/{corpus}/t{t}, {word} {b}')} {ns}.Idx.«b{b}»", n not in g[b], "danglingRef",
+                    {f"{ns}.Index"})
+        # no section at all with that part or leading number
+        return f".notAmong {lit(b)} {lit(f'/us/{corpus}/t{t}, every {word}')} {ns}.Idx.keys", True, "danglingRef", {f"{ns}.Index"}
     return None, False, None, set()
 
 
@@ -180,7 +211,7 @@ for cid, c in cand.items():
         if ts and ts in struct and tp:
             ev, ok, kind, imps = f".duplicate {index[ts][0]} {lit(tp)}", count(ts, tp) >= 2, "duplicateDesignation", {index[ts][1]}
         else:
-            ev, ok, kind = f".reading {lit(c.get('phrase', ''))} {lit(c.get('detail', ''))}", True, "duplicateDesignation"
+            ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "duplicateDesignation"
     elif k == "designation-gap":
         ts, tp = split(c["target"])
         m = re.match(r"^\((\w+)\) then \((\w+)\)$", c.get("phrase", ""))
@@ -191,7 +222,7 @@ for cid, c in cand.items():
                                   "designationGap", {index[ts][1]})
     elif k == "unbalanced-parens":
         if len(c.get("text", "")) >= 1500:   # cut at 1,500 characters: the balance of a cut text proves nothing
-            ev, ok, kind = f".reading {lit(c.get('phrase', ''))} {lit(c.get('detail', ''))}", True, "unbalancedParens"
+            ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "unbalancedParens"
             imports_of[cid] = {index[s][1]}
             add(cid, kind, (s, p), "", "", v.get("why", ""), ev, ok, False, "check+" + str(v.get("by")))
             continue
@@ -200,9 +231,9 @@ for cid, c in cand.items():
         for ch in words:
             d += (ch == "(") - (ch == ")")
             lo = min(lo, d)
-        ev, ok, kind = f".parens {chars(words)}", (d != 0 or lo < 0), "unbalancedParens"
+        ev, ok, kind = f".parens {chars(''.join(ch for ch in words if ch in '()'))}", (d != 0 or lo < 0), "unbalancedParens"
     elif k == "definition-ref-missing":
-        ev, ok, kind = f".reading {lit(c.get('phrase', ''))} {lit(c.get('detail', ''))}", True, "definitionRefMissing"
+        ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "definitionRefMissing"
     if ev is None or not ok:
         # the structure does not show the fault (the cited provision exists, or the text is not where the parser put it):
         # it stands on the triage's reading of the quoted words, recorded and not proved
@@ -215,7 +246,7 @@ for cid, c in cand.items():
             stats["fault of unknown kind"] += 1
             continue
         stats["fault on reading only (structure does not show it)"] += 1
-        ev, ok, imps = f".reading {lit(c.get('phrase', '') or c['target'])} {lit(v.get('why', '') or c.get('detail', ''))}", True, set()
+        ev, ok, imps = f".reading {lit(quote_of(c))} {lit(v.get('why', '') or c.get('detail', ''))}", True, set()
     imports_of[cid] = imps | {index[s][1]}
     add(cid, kind, (s, p), canon(c["target"]), c.get("phrase", ""), v.get("why", ""), ev, ok, not ev.startswith((".reading", ".compilerNote")),
         "check+" + str(v.get("by")))
@@ -298,7 +329,7 @@ d0 = L / "UsLaw" / "Faults"
 for (corpus, kind), fs in sorted(by_kind.items()):
     d = d0 / corpus / (kind[0].upper() + kind[1:])
     d.mkdir(parents=True, exist_ok=True)
-    fs.sort(key=lambda x: (x["site"][0], x["site"][1]))
+    fs.sort(key=lambda x: (x["target"], x["site"][0], x["site"][1]))   # by cited provision: fewer imports a file
     per = 40 if kind == "unbalancedParens" else PER_FILE
     for k in range(0, len(fs), per):
         ch = fs[k:k + per]
@@ -314,13 +345,19 @@ for (corpus, kind), fs in sorted(by_kind.items()):
             lines.append(f"noncomputable def {nm} : Fault := {{ id := {lit(f['id'])}, kind := .{kind}, site := {lloc(s, p)}, "
                          f"words := {lit(f['words'][:300])}, evidence := {f['ev']}, note := {lit(f['note'][:300])} }}")
         lines.append("")
+        # one theorem per chunk: the kernel's memory is per declaration, and a proof that a provision does not exist
+        # compares against every subdivision of its section
+        cs = CHUNK_PARENS if kind == "unbalancedParens" else CHUNK
+        chunks = [names[j:j + cs] for j in range(0, len(names), cs)]
+        lines.append("/-- Every fault in this file sits on an existing provision, and its evidence checks. -/")
+        for j, c in enumerate(chunks):
+            lines.append(f"theorem ok{j} : [{', '.join(c)}].all Fault.ok = true := by decide +kernel")
         lines.append(f"noncomputable def all : List Fault := [{', '.join(names)}]")
         proved = [n for n, f in zip(names, ch) if f["proves"]]
-        lines.append("/-- Every fault in this file sits on an existing provision, and its evidence checks. -/")
-        lines.append("theorem all_ok : all.all Fault.ok = true := by decide +kernel")
         if proved:
-            lines.append(f"/-- These faults are proved from the official structure (not merely recorded). -/")
-            lines.append(f"theorem proved : [{', '.join(proved)}].all (fun f => f.evidence.proves && f.evidence.check) = true := by decide +kernel")
+            lines.append(f"/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), "
+                         "not merely recorded. -/")
+            lines.append(f"theorem proved : [{', '.join(proved)}].all (fun f => f.evidence.proves) = true := by decide +kernel")
         lines += ["", f"end {ns}", ""]
         (d / f"F{k // per}.lean").write_text("\n".join(lines), encoding="utf-8")
         mods.append(ns)

@@ -141,13 +141,29 @@ for sid in index:
     m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)$", sid)
     if m:
         nums[(m.group(1), m.group(2).lower())].append(m.group(3))
+def bucket(corpus, num):
+    """The group a section number belongs to: its part in the CFR ("52" for 52.21), its leading number in the Code
+    ("1395" for 1395ww). A proof that a section does not exist then searches one group, not the whole title."""
+    if corpus == "cfr":
+        return num.split(".", 1)[0]
+    m = re.match(r"\d+", num)
+    return m.group(0) if m else num
+
+
 for (corpus, t), ns_ in nums.items():
-    ns = f"UsLaw.{corpus.capitalize()}.T{t}"
-    body = ", ".join(lit(x) for x in sorted(set(ns_)))
-    (L / "UsLaw" / corpus.capitalize() / f"T{t}" / "Index.lean").write_text(
-        f"/-! Every section number of the title (in force or not), as printed in the official edition. -/\n\nnamespace {ns}\n\n"
-        f"noncomputable def nums : List String := [{body}]\n\nend {ns}\n", encoding="utf-8")
-    modules.append(f"{ns}.Index")
+    ns = f"UsLaw.{corpus.capitalize()}.T{t}.Idx"
+    groups = defaultdict(set)
+    for x in ns_:
+        groups[bucket(corpus, x)].add(x)
+    word = "part" if corpus == "cfr" else "leading number"
+    out = [f"/-! Every section number of the title (in force or not), as printed in the official edition, grouped by {word}:",
+           f"`«bK»` holds every section number whose {word} is K, `keys` every {word} that has a section. -/", "",
+           f"namespace {ns}", ""]
+    for k in sorted(groups):
+        out.append(f"noncomputable def «b{k}» : List String := [{', '.join(lit(x) for x in sorted(groups[k]))}]")
+    out += ["", f"noncomputable def keys : List String := [{', '.join(lit(k) for k in sorted(groups))}]", "", f"end {ns}", ""]
+    (L / "UsLaw" / corpus.capitalize() / f"T{t}" / "Index.lean").write_text("\n".join(out), encoding="utf-8")
+    modules.append(f"UsLaw.{corpus.capitalize()}.T{t}.Index")
 
 
 # ---------- references ----------

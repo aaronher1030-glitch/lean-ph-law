@@ -157,18 +157,25 @@ def gen(corpus, rows_by_title):
         d.mkdir(parents=True, exist_ok=True)
         sids = sorted(rows, key=lambda s: index[s][1] + s)
         for k in range(0, len(sids), PER_FILE):
-            imports, defs, names = set(), [], []
+            imports, defs, names, sizes = set(), [], [], []
             for sid in sids[k:k + PER_FILE]:
                 imports.add(index[sid][1])
                 lname = "c_" + re.sub(r"[^0-9A-Za-z]", "_", sid[len("/us/const/"):] if corpus == "const" else sid.split("/", 4)[4])
                 names.append(lname)
                 defs.append(f"noncomputable def {lname} : Coverage :=\n" + coverage(sid, rows[sid], imports))
+                sizes.append(defs[-1].count("{ loc := "))
             mod = f"{ns}.N{k // PER_FILE}"
             lines = ["import UsLaw.Kernel.Norm"] + [f"import {m}" for m in sorted(imports)] + ["", f"namespace {mod}", "open UsLaw", ""]
             lines += [x + "\n" for x in defs]
             lines.append(f"noncomputable def all : List Coverage := [{', '.join(names)}]")
-            lines.append("/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/")
-            lines.append("theorem all_ok : all.all (fun c => c.ok && c.complete) = true := by decide +kernel")
+            lines.append("/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words "
+                         "is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/")
+            group, size, j = [], 0, 0
+            for nm, sz in zip(names, sizes):
+                group.append(nm); size += sz
+                if size >= 300 or nm == names[-1]:
+                    lines.append(f"theorem ok{j} : [{', '.join(group)}].all (fun c => c.ok && c.complete) = true := by decide +kernel")
+                    group, size, j = [], 0, j + 1
             lines += ["", f"end {mod}", ""]
             (d / f"N{k // PER_FILE}.lean").write_text("\n".join(lines), encoding="utf-8")
             modules.append(mod)

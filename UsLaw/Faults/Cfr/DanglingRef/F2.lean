@@ -1,0 +1,264 @@
+import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T12.Index
+import UsLaw.Cfr.T12.S0
+import UsLaw.Cfr.T12.S1
+import UsLaw.Cfr.T12.S10
+import UsLaw.Cfr.T12.S11
+import UsLaw.Cfr.T12.S12
+import UsLaw.Cfr.T12.S13
+import UsLaw.Cfr.T12.S15
+import UsLaw.Cfr.T12.S16
+import UsLaw.Cfr.T12.S17
+import UsLaw.Cfr.T12.S2
+import UsLaw.Cfr.T12.S21
+import UsLaw.Cfr.T12.S4
+import UsLaw.Cfr.T12.S6
+import UsLaw.Cfr.T13.Index
+import UsLaw.Cfr.T13.S1
+import UsLaw.Cfr.T13.S2
+import UsLaw.Cfr.T13.S3
+import UsLaw.Cfr.T13.S4
+import UsLaw.Cfr.T13.S5
+import UsLaw.Cfr.T14.Index
+import UsLaw.Cfr.T14.S0
+import UsLaw.Cfr.T14.S10
+import UsLaw.Cfr.T14.S12
+import UsLaw.Cfr.T14.S13
+import UsLaw.Cfr.T14.S15
+import UsLaw.Cfr.T14.S16
+import UsLaw.Cfr.T14.S17
+import UsLaw.Cfr.T14.S19
+import UsLaw.Cfr.T14.S20
+import UsLaw.Cfr.T14.S5
+import UsLaw.Cfr.T14.S8
+import UsLaw.Cfr.T14.S9
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T26.S9
+import UsLaw.Cfr.T37.S4
+import UsLaw.Cfr.T45.S9
+import UsLaw.Cfr.T48.S18
+import UsLaw.Cfr.T48.S21
+import UsLaw.Cfr.T48.S23
+import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T5.S16
+
+namespace UsLaw.Faults.Cfr.DanglingRef.F2
+open UsLaw
+
+/-- /us/cfr/t12/s362.3/ii: 12 CFR 345.12 was reorganized and no longer has paragraph (n)(1). -/
+noncomputable def f_362d7eb9db7a : Fault := { id := "362d7eb9db7a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s362.3», "ii", some 1⟩, words := "§ 345.12(n)(1)", evidence := .missing UsLaw.Cfr.T12.«s345.12» "n/1", note := "12 CFR 345.12 was reorganized and no longer has paragraph (n)(1)." }
+/-- /us/cfr/t12/s211.29/c/4/i: 12 CFR 346.19 (Pledge of Assets) was moved to 12 CFR Part 347. -/
+noncomputable def f_7b4432e72445 : Fault := { id := "7b4432e72445", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s211.29», "c/4/i", some 13⟩, words := "12 CFR 346.19", evidence := .notAmong "346.19" "/us/cfr/t12, part 346" UsLaw.Cfr.T12.Idx.«b346», note := "12 CFR 346.19 (Pledge of Assets) was moved to 12 CFR Part 347." }
+/-- /us/cfr/t12/s211.29/c/4/i: 12 CFR 346.20 (Asset Maintenance) was moved to 12 CFR Part 347. -/
+noncomputable def f_f7f8268e062d : Fault := { id := "f7f8268e062d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s211.29», "c/4/i", some 13⟩, words := "12 CFR 346.20", evidence := .notAmong "346.20" "/us/cfr/t12, part 346" UsLaw.Cfr.T12.Idx.«b346», note := "12 CFR 346.20 (Asset Maintenance) was moved to 12 CFR Part 347." }
+/-- /us/cfr/t12/s28.16/e: 12 CFR 346.207 was moved to 12 CFR 347.207. -/
+noncomputable def f_67a32f1859a4 : Fault := { id := "67a32f1859a4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s28.16», "e", some 17⟩, words := "12 CFR 346.207", evidence := .notAmong "346.207" "/us/cfr/t12, part 346" UsLaw.Cfr.T12.Idx.«b346», note := "12 CFR 346.207 was moved to 12 CFR 347.207." }
+/-- /us/cfr/t12/p363/app-Appendix-A-to-Part-363/c/c/4: 12 CFR part 350, including § 350.3, was rescinded and removed. -/
+noncomputable def f_49bd8cee3a99 : Fault := { id := "49bd8cee3a99", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«p363/app-Appendix-A-to-Part-363», "c/c/4", some 9⟩, words := "12 CFR 350.3", evidence := .notAmong "350" "/us/cfr/t12, every part" UsLaw.Cfr.T12.Idx.keys, note := "12 CFR part 350, including § 350.3, was rescinded and removed." }
+/-- /us/cfr/t12/s351.10/ii/E/iv/2: Uses lowercase letter 'l' instead of numeral '1' in § 351.3(b)(1)(i). -/
+noncomputable def f_1febf3a230a1 : Fault := { id := "1febf3a230a1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s351.10», "ii/E/iv/2", some 87⟩, words := "§ 351.3(b)(l)(i)", evidence := .missing UsLaw.Cfr.T12.«s351.3» "b/l/i", note := "Uses lowercase letter 'l' instead of numeral '1' in § 351.3(b)(1)(i)." }
+/-- /us/cfr/t12/s390.429: 12 CFR 390.12 does not exist; garbled transfer of former § 563g.12. -/
+noncomputable def f_92fd2eb9faa2 : Fault := { id := "92fd2eb9faa2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s390.429», "", none⟩, words := "§ 390.12", evidence := .notAmong "390.12" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.12 does not exist; garbled transfer of former § 563g.12." }
+/-- /us/cfr/t12/s324.2/14/vii/D/4/ii: 12 CFR 390.203 was removed when FDIC rescinded transferred OTS regulations in part 390. -/
+noncomputable def f_5aa258d6f219 : Fault := { id := "5aa258d6f219", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s324.2», "14/vii/D/4/ii", some 62⟩, words := "12 CFR 390.203", evidence := .notAmong "390.203" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.203 was removed when FDIC rescinded transferred OTS regulations in part 390." }
+/-- /us/cfr/t12/s324.202/ii/ix/10: 12 CFR 390.203 was removed when FDIC rescinded transferred OTS regulations in part 390. -/
+noncomputable def f_1bd51fccc91b : Fault := { id := "1bd51fccc91b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s324.202», "ii/ix/10", some 28⟩, words := "12 CFR 390.203", evidence := .notAmong "390.203" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.203 was removed when FDIC rescinded transferred OTS regulations in part 390." }
+/-- /us/cfr/t12/p363/app-Appendix-A-to-Part-363/ii: 12 CFR 390.338 was removed when FDIC rescinded transferred OTS rules. -/
+noncomputable def f_4d69bf18819f : Fault := { id := "4d69bf18819f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«p363/app-Appendix-A-to-Part-363», "ii", some 15⟩, words := "12 CFR 390.338", evidence := .notAmong "390.338" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.338 was removed when FDIC rescinded transferred OTS rules." }
+/-- /us/cfr/t12/s390.426: 12 CFR 390.340 was removed when FDIC rescinded transferred OTS rules. -/
+noncomputable def f_d10567f0423a : Fault := { id := "d10567f0423a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s390.426», "", none⟩, words := "§ 390.340", evidence := .notAmong "390.340" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.340 was removed when FDIC rescinded transferred OTS rules." }
+/-- /us/cfr/t12/s390.285: 12 CFR 390.350 was removed when FDIC rescinded transferred OTS rules. -/
+noncomputable def f_04b60ea9cb99 : Fault := { id := "04b60ea9cb99", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s390.285», "", none⟩, words := "§ 390.350", evidence := .notAmong "390.350" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.350 was removed when FDIC rescinded transferred OTS rules." }
+/-- /us/cfr/t12/s390.429: 12 CFR 390.355 was removed when FDIC rescinded transferred OTS rules. -/
+noncomputable def f_8b6792b4a715 : Fault := { id := "8b6792b4a715", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s390.429», "", none⟩, words := "§ 390.355(b)", evidence := .notAmong "390.355(b)" "/us/cfr/t12, part 390" UsLaw.Cfr.T12.Idx.«b390», note := "12 CFR 390.355 was removed when FDIC rescinded transferred OTS rules." }
+/-- /us/cfr/t12/s404.6/c: 12 CFR 404.4 does not exist in part 404. -/
+noncomputable def f_6b84b45594b4 : Fault := { id := "6b84b45594b4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s404.6», "c", some 7⟩, words := "§ 404.4", evidence := .notAmong "404.4" "/us/cfr/t12, part 404" UsLaw.Cfr.T12.Idx.«b404», note := "12 CFR 404.4 does not exist in part 404." }
+/-- /us/cfr/t12/s232.1/a: Medical information rule in 12 CFR 41.30 was removed and transferred to 12 CFR 1022.30. -/
+noncomputable def f_36d14a39a9c1 : Fault := { id := "36d14a39a9c1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s232.1», "a", some 0⟩, words := "§§ 41.30, 222.30, 334.30, 571.30, or 717.30", evidence := .notAmong "41.30" "/us/cfr/t12, part 41" UsLaw.Cfr.T12.Idx.«b41», note := "Medical information rule in 12 CFR 41.30 was removed and transferred to 12 CFR 1022.30." }
+/-- /us/cfr/t12/s44.10/ii/E/iv/2: Lowercase letter l used instead of digit 1; should be § 44.3(b)(1)(i). -/
+noncomputable def f_210fc34764ac : Fault := { id := "210fc34764ac", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s44.10», "ii/E/iv/2", some 87⟩, words := "§ 44.3(b)(l)(i)", evidence := .missing UsLaw.Cfr.T12.«s44.3» "b/l/i", note := "Lowercase letter l used instead of digit 1; should be § 44.3(b)(1)(i)." }
+/-- /us/cfr/t12/s6.3/b/3: 12 CFR 6.4(e) no longer exists; reclassification is now in § 6.4(d). -/
+noncomputable def f_c78fb077cbed : Fault := { id := "c78fb077cbed", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s6.3», "b/3", some 4⟩, words := "§ 6.4(e)", evidence := .missing UsLaw.Cfr.T12.«s6.4» "e", note := "12 CFR 6.4(e) no longer exists; reclassification is now in § 6.4(d)." }
+/-- /us/cfr/t12/s650.30/b: 12 CFR part 650 was renumbered in multiples of 5; § 650.52 no longer exists. -/
+noncomputable def f_90dd7a0fe904 : Fault := { id := "90dd7a0fe904", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s650.30», "b", some 1⟩, words := "§ 650.52 of this subpart", evidence := .notAmong "650.52" "/us/cfr/t12, part 650" UsLaw.Cfr.T12.Idx.«b650», note := "12 CFR part 650 was renumbered in multiples of 5; § 650.52 no longer exists." }
+/-- /us/cfr/t12/s650.70/d: 12 CFR part 650 was renumbered in multiples of 5; § 650.56 no longer exists. -/
+noncomputable def f_8a80c93fb2fb : Fault := { id := "8a80c93fb2fb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s650.70», "d", some 3⟩, words := "§ 650.56(b) of this subpart", evidence := .notAmong "650.56(b)" "/us/cfr/t12, part 650" UsLaw.Cfr.T12.Idx.«b650», note := "12 CFR part 650 was renumbered in multiples of 5; § 650.56 no longer exists." }
+/-- /us/cfr/t12/s650.45/a: 12 CFR part 650 was renumbered in multiples of 5; § 650.56 no longer exists. -/
+noncomputable def f_be5e9611114d : Fault := { id := "be5e9611114d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s650.45», "a", some 0⟩, words := "§ 650.56(b)(3)", evidence := .notAmong "650.56(b)" "/us/cfr/t12, part 650" UsLaw.Cfr.T12.Idx.«b650», note := "12 CFR part 650 was renumbered in multiples of 5; § 650.56 no longer exists." }
+/-- /us/cfr/t12/s650.50/a: 12 CFR part 650 was renumbered in multiples of 5; § 650.61 no longer exists. -/
+noncomputable def f_b70be66de9e3 : Fault := { id := "b70be66de9e3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s650.50», "a", some 0⟩, words := "§ 650.61 of this subpart", evidence := .notAmong "650.61" "/us/cfr/t12, part 650" UsLaw.Cfr.T12.Idx.«b650», note := "12 CFR part 650 was renumbered in multiples of 5; § 650.61 no longer exists." }
+/-- /us/cfr/t12/s650.30/a: 12 CFR part 650 was renumbered in multiples of 5; § 650.62 no longer exists. -/
+noncomputable def f_7b11823835b3 : Fault := { id := "7b11823835b3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s650.30», "a", some 0⟩, words := "§ 650.62 of this subpart", evidence := .notAmong "650.62" "/us/cfr/t12, part 650" UsLaw.Cfr.T12.Idx.«b650», note := "12 CFR part 650 was renumbered in multiples of 5; § 650.62 no longer exists." }
+/-- /us/cfr/t14/s380.34/c/7: 12 CFR 7.7010 was removed and recodified in 12 CFR part 7 (e.g., §§ 7.1016-7.1017). -/
+noncomputable def f_c2538c05bb0b : Fault := { id := "c2538c05bb0b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s380.34», "c/7", some 26⟩, words := "12 CFR 7.7010(a)", evidence := .notAmong "7.7010(a)" "/us/cfr/t12, part 7" UsLaw.Cfr.T12.Idx.«b7», note := "12 CFR 7.7010 was removed and recodified in 12 CFR part 7 (e.g., §§ 7.1016-7.1017)." }
+/-- /us/cfr/t12/s746.201/c: 12 CFR 701.32(b) was amended and no longer has paragraph (5). -/
+noncomputable def f_702677e3eeac : Fault := { id := "702677e3eeac", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s746.201», "c", some 2⟩, words := "§§ 701.14(e), 701.22(c), 701.23(g)(3), 701.32(b)(5), and 701.34(a)(4)", evidence := .missing UsLaw.Cfr.T12.«s701.32» "b/5", note := "12 CFR 701.32(b) was amended and no longer has paragraph (5)." }
+/-- /us/cfr/t12/s747.2004/a: 12 CFR 702.202(b) no longer has paragraph (7) after part 702 reorganization. -/
+noncomputable def f_a56dd8cae700 : Fault := { id := "a56dd8cae700", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s747.2004», "a", some 0⟩, words := "§ 702.202(b)(7), § 702.203(b)(8), § 702.204(b)(8), § 702.304(b) or § 702.305(b) of this chapter", evidence := .missing UsLaw.Cfr.T12.«s702.202» "b/7", note := "12 CFR 702.202(b) no longer has paragraph (7) after part 702 reorganization." }
+/-- /us/cfr/t12/p702/app-Appendix-A-to-Subpart-D-of-Part-702: 12 CFR 702.204(b) no longer has paragraph (11) after part 702 reorganization. -/
+noncomputable def f_1dce323c7a7a : Fault := { id := "1dce323c7a7a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«p702/app-Appendix-A-to-Subpart-D-of-Part-702», "", none⟩, words := "12 CFR 702.204(b)(11)", evidence := .missing UsLaw.Cfr.T12.«s702.204» "b/11", note := "12 CFR 702.204(b) no longer has paragraph (11) after part 702 reorganization." }
+/-- /us/cfr/t12/s747.2004/a: 12 CFR 702.204(b) no longer has paragraph (8) after part 702 reorganization. -/
+noncomputable def f_34dd8fd285aa : Fault := { id := "34dd8fd285aa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s747.2004», "a", some 0⟩, words := "§ 702.202(b)(7), § 702.203(b)(8), § 702.204(b)(8), § 702.304(b) or § 702.305(b) of this chapter", evidence := .missing UsLaw.Cfr.T12.«s702.204» "b/8", note := "12 CFR 702.204(b) no longer has paragraph (8) after part 702 reorganization." }
+/-- /us/cfr/t12/s747.2003/h: 12 CFR 702.302 was revised and no longer has a paragraph (d). -/
+noncomputable def f_4c30ba429daf : Fault := { id := "4c30ba429daf", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s747.2003», "h", some 22⟩, words := "§ 702.102(b) or § 702.302(d) of this chapter", evidence := .missing UsLaw.Cfr.T12.«s702.302» "d", note := "12 CFR 702.302 was revised and no longer has a paragraph (d)." }
+/-- /us/cfr/t12/s747.2004/e/4/ii: 12 CFR 702.302 was revised and no longer has a paragraph (d). -/
+noncomputable def f_ff707969aee4 : Fault := { id := "ff707969aee4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s747.2004», "e/4/ii", some 20⟩, words := "§§ 702.102(b) and 702.302(d) of this chapter", evidence := .missing UsLaw.Cfr.T12.«s702.302» "d", note := "12 CFR 702.302 was revised and no longer has a paragraph (d)." }
+/-- /us/cfr/t12/s702.701/c/1/i: 12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(i). -/
+noncomputable def f_e7d5c3f77b20 : Fault := { id := "e7d5c3f77b20", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s702.701», "c/1/i", some 4⟩, words := "§ 702.402(d)(1)(i)", evidence := .missing UsLaw.Cfr.T12.«s702.402» "d/1/i", note := "12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(i)." }
+/-- /us/cfr/t12/s702.701/c/2: 12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(ii)(A). -/
+noncomputable def f_9f40b64b6600 : Fault := { id := "9f40b64b6600", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s702.701», "c/2", some 6⟩, words := "§ 702.402(d)(1)(ii)(A)", evidence := .missing UsLaw.Cfr.T12.«s702.402» "d/1/ii/A", note := "12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(ii)(A)." }
+/-- /us/cfr/t12/s702.701/c/1/ii: 12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(ii)(B). -/
+noncomputable def f_ab3a63873847 : Fault := { id := "ab3a63873847", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s702.701», "c/1/ii", some 5⟩, words := "§ 702.402(d)(1)(ii)(B)", evidence := .missing UsLaw.Cfr.T12.«s702.402» "d/1/ii/B", note := "12 CFR 702.402 was reorganized and no longer has paragraph (d)(1)(ii)(B)." }
+/-- /us/cfr/t12/s232.1/a: Medical information rule in 12 CFR 717.30 was removed and transferred to 12 CFR 1022.30. -/
+noncomputable def f_db2e1347bc43 : Fault := { id := "db2e1347bc43", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s232.1», "a", some 0⟩, words := "§§ 41.30, 222.30, 334.30, 571.30, or 717.30", evidence := .notAmong "717.30" "/us/cfr/t12, part 717" UsLaw.Cfr.T12.Idx.«b717», note := "Medical information rule in 12 CFR 717.30 was removed and transferred to 12 CFR 1022.30." }
+/-- /us/cfr/t12/p717/app-Appendix-E-to-Part-717: 12 CFR 717.42 was removed and transferred to CFPB Regulation V (12 CFR 1022.42). -/
+noncomputable def f_8539edd874b9 : Fault := { id := "8539edd874b9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«p717/app-Appendix-E-to-Part-717», "", none⟩, words := "§ 717.42(b)", evidence := .notAmong "717.42(b)" "/us/cfr/t12, part 717" UsLaw.Cfr.T12.Idx.«b717», note := "12 CFR 717.42 was removed and transferred to CFPB Regulation V (12 CFR 1022.42)." }
+/-- /us/cfr/t12/s722.104/e: 12 CFR part 722 was renumbered into subparts A and B; § 722.2 became § 722.102. -/
+noncomputable def f_de73dedc5149 : Fault := { id := "de73dedc5149", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s722.104», "e", some 4⟩, words := "§ 722.2", evidence := .notAmong "722.2" "/us/cfr/t12, part 722" UsLaw.Cfr.T12.Idx.«b722», note := "12 CFR part 722 was renumbered into subparts A and B; § 722.2 became § 722.102." }
+/-- /us/cfr/t12/s1102.2/a/2: 12 CFR 722.2 was renumbered when Part 722 was reorganized. -/
+noncomputable def f_72caba96e6dc : Fault := { id := "72caba96e6dc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s1102.2», "a/2", some 2⟩, words := "12 CFR 722.2(f)", evidence := .notAmong "722.2(f)" "/us/cfr/t12, part 722" UsLaw.Cfr.T12.Idx.«b722», note := "12 CFR 722.2 was renumbered when Part 722 was reorganized." }
+/-- /us/cfr/t26/s1.1243-1/a: 13 CFR 107.3 was renumbered (definitions moved to 13 CFR 107.50). -/
+noncomputable def f_5191d00f95ea : Fault := { id := "5191d00f95ea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1243-1», "a", some 0⟩, words := "13 CFR 107.3", evidence := .notAmong "107.3" "/us/cfr/t13, part 107" UsLaw.Cfr.T13.Idx.«b107», note := "13 CFR 107.3 was renumbered (definitions moved to 13 CFR 107.50)." }
+/-- /us/cfr/t26/s1.1243-1/a/iii: 13 CFR 107.3 was renumbered (definitions moved to 13 CFR 107.50). -/
+noncomputable def f_24d583a394b8 : Fault := { id := "24d583a394b8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.1243-1», "a/iii", some 3⟩, words := "13 CFR 107.3", evidence := .notAmong "107.3" "/us/cfr/t13, part 107" UsLaw.Cfr.T13.Idx.«b107», note := "13 CFR 107.3 was renumbered (definitions moved to 13 CFR 107.50)." }
+/-- /us/cfr/t13/s112.12/c: 13 CFR 112.13 does not exist in part 112. -/
+noncomputable def f_5710dc42abaa : Fault := { id := "5710dc42abaa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s112.12», "c", some 3⟩, words := "§ 112.13", evidence := .notAmong "112.13" "/us/cfr/t13, part 112" UsLaw.Cfr.T13.Idx.«b112», note := "13 CFR 112.13 does not exist in part 112." }
+/-- /us/cfr/t13/s113.8/c: 13 CFR 113.9 does not exist in part 113. -/
+noncomputable def f_829cdafa5497 : Fault := { id := "829cdafa5497", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s113.8», "c", some 2⟩, words := "§ 113.9", evidence := .notAmong "113.9" "/us/cfr/t13, part 113" UsLaw.Cfr.T13.Idx.«b113», note := "13 CFR 113.9 does not exist in part 113." }
+/-- /us/cfr/t13/s120.398/ii: 13 CFR 120.160(d) no longer exists. -/
+noncomputable def f_61c258cdfb20 : Fault := { id := "61c258cdfb20", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s120.398», "ii", some 10⟩, words := "§ 120.130 or 120.160(d)", evidence := .missing UsLaw.Cfr.T13.«s120.160» "d", note := "13 CFR 120.160(d) no longer exists." }
+/-- /us/cfr/t13/s120.810/c: 13 CFR 120.822 was removed from part 120. -/
+noncomputable def f_a633788328f0 : Fault := { id := "a633788328f0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s120.810», "c", some 2⟩, words := "§§ 120.820, and 120.822 through 120.824", evidence := .notAmong "120.822" "/us/cfr/t13, part 120" UsLaw.Cfr.T13.Idx.«b120», note := "13 CFR 120.822 was removed from part 120." }
+/-- /us/cfr/t2/p910/app-Appendix-A-to-Subpart-D-of-Part-910/a: 13 CFR part 121 was reorganized into three-digit sections; 121.3 no longer exists. -/
+noncomputable def f_c09499013350 : Fault := { id := "c09499013350", kind := .danglingRef, site := ⟨UsLaw.Cfr.T2.«p910/app-Appendix-A-to-Subpart-D-of-Part-910», "a", some 0⟩, words := "13 CFR 121.3", evidence := .notAmong "121.3" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR part 121 was reorganized into three-digit sections; 121.3 no longer exists." }
+/-- /us/cfr/t37/s401.14: 13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121. -/
+noncomputable def f_b52c3b404aaa : Fault := { id := "b52c3b404aaa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, words := "13 CFR 121.3-12", evidence := .notAmong "121.3-12" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121." }
+/-- /us/cfr/t45/s650.4/a: 13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121. -/
+noncomputable def f_d7c0f6d7e7f1 : Fault := { id := "d7c0f6d7e7f1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s650.4», "a", some 0⟩, words := "13 CFR 121.3-12", evidence := .notAmong "121.3-12" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121." }
+/-- /us/cfr/t48/s352.227-11: 13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121. -/
+noncomputable def f_9936055934d5 : Fault := { id := "9936055934d5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s352.227-11», "", none⟩, words := "13 CFR 121.3-12", evidence := .notAmong "121.3-12" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-12 no longer exists; SBA size standards were recodified in 13 CFR part 121." }
+/-- /us/cfr/t37/s401.14: 13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq. -/
+noncomputable def f_921a890f29c4 : Fault := { id := "921a890f29c4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, words := "13 CFR 121.3-8", evidence := .notAmong "121.3-8" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq." }
+/-- /us/cfr/t45/s650.4/a: 13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq. -/
+noncomputable def f_1dbd56b24502 : Fault := { id := "1dbd56b24502", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s650.4», "a", some 0⟩, words := "13 CFR 121.3-8", evidence := .notAmong "121.3-8" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq." }
+/-- /us/cfr/t48/s352.227-11: 13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq. -/
+noncomputable def f_eeeba3c05626 : Fault := { id := "eeeba3c05626", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s352.227-11», "", none⟩, words := "13 CFR 121.3-8", evidence := .notAmong "121.3-8" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq." }
+/-- /us/cfr/t48/s970.5227-10/a: 13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq. -/
+noncomputable def f_eafba29323e7 : Fault := { id := "eafba29323e7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s970.5227-10», "a", some 0⟩, words := "13 CFR 121.3-8", evidence := .notAmong "121.3-8" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.3-8 was superseded when Part 121 was reorganized into § 121.101 et seq." }
+/-- /us/cfr/t37/s401.2/g: 13 CFR 121.5 no longer exists after part 121 was reorganized into three-digit sections. -/
+noncomputable def f_b11b579265b6 : Fault := { id := "b11b579265b6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T37.«s401.2», "g", some 6⟩, words := "13 CFR 121.5", evidence := .notAmong "121.5" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.5 no longer exists after part 121 was reorganized into three-digit sections." }
+/-- /us/cfr/t13/s125.4/d: 13 CFR 121.514 does not exist. -/
+noncomputable def f_142a58c94063 : Fault := { id := "142a58c94063", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s125.4», "d", some 12⟩, words := "§§ 121.501 through 121.514 of this chapter", evidence := .notAmong "121.514" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.514 does not exist." }
+/-- /us/cfr/t12/s208.22/a/3: 13 CFR 121.802 no longer exists; SBA size standards in Part 121 were reorganized. -/
+noncomputable def f_ecfae4fdaa22 : Fault := { id := "ecfae4fdaa22", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s208.22», "a/3", some 5⟩, words := "13 CFR 121.802(a)(2)", evidence := .notAmong "121.802(a)" "/us/cfr/t13, part 121" UsLaw.Cfr.T13.Idx.«b121», note := "13 CFR 121.802 no longer exists; SBA size standards in Part 121 were reorganized." }
+/-- /us/cfr/t13/s121.302/c: 13 CFR 123.408 was removed with subpart E. -/
+noncomputable def f_e732c0a1c0e4 : Fault := { id := "e732c0a1c0e4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s121.302», "c", some 2⟩, words := "§ 123.408 of this chapter", evidence := .notAmong "123.408" "/us/cfr/t13, part 123" UsLaw.Cfr.T13.Idx.«b123», note := "13 CFR 123.408 was removed with subpart E." }
+/-- /us/cfr/t48/s619.870/b: 13 CFR 124.308 no longer exists in part 124. -/
+noncomputable def f_012416c12c76 : Fault := { id := "012416c12c76", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s619.870», "b", some 1⟩, words := "13 CFR 124.308(g)", evidence := .notAmong "124.308(g)" "/us/cfr/t13, part 124" UsLaw.Cfr.T13.Idx.«b124», note := "13 CFR 124.308 no longer exists in part 124." }
+/-- /us/cfr/t13/s124.112/b/6: 13 CFR 124.520(b)(4) was removed when mentor-protégé rules moved to 125.9. -/
+noncomputable def f_741091807e36 : Fault := { id := "741091807e36", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s124.112», "b/6", some 7⟩, words := "§ 124.520(b)(4)", evidence := .missing UsLaw.Cfr.T13.«s124.520» "b/4", note := "13 CFR 124.520(b)(4) was removed when mentor-protégé rules moved to 125.9." }
+/-- /us/cfr/t48/s852.219-73: 13 CFR 125.18 was removed when SDVOSB/VOSB rules moved to 13 CFR part 128. -/
+noncomputable def f_3425ace6e61f : Fault := { id := "3425ace6e61f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s852.219-73», "", none⟩, words := "13 CFR 125.18(b)", evidence := .notAmong "125.18(b)" "/us/cfr/t13, part 125" UsLaw.Cfr.T13.Idx.«b125», note := "13 CFR 125.18 was removed when SDVOSB/VOSB rules moved to 13 CFR part 128." }
+/-- /us/cfr/t48/s852.219-74: 13 CFR 125.18 was removed when SDVOSB/VOSB rules moved to 13 CFR part 128. -/
+noncomputable def f_5265ba80e943 : Fault := { id := "5265ba80e943", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s852.219-74», "", none⟩, words := "13 CFR 125.18(b)", evidence := .notAmong "125.18(b)" "/us/cfr/t13, part 125" UsLaw.Cfr.T13.Idx.«b125», note := "13 CFR 125.18 was removed when SDVOSB/VOSB rules moved to 13 CFR part 128." }
+/-- /us/cfr/t13/s121.103/h/2/ii: 13 CFR 125.18 was moved to 13 CFR 128.402. -/
+noncomputable def f_e9730a690118 : Fault := { id := "e9730a690118", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s121.103», "h/2/ii", some 65⟩, words := "§ 125.18(b)(2)", evidence := .notAmong "125.18(b)" "/us/cfr/t13, part 125" UsLaw.Cfr.T13.Idx.«b125», note := "13 CFR 125.18 was moved to 13 CFR 128.402." }
+/-- /us/cfr/t13/s125.1/4/iii: 13 CFR 125.19 was moved to 13 CFR part 128. -/
+noncomputable def f_23c1fa190087 : Fault := { id := "23c1fa190087", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s125.1», "4/iii", some 6⟩, words := "§§ 124.506, 125.2(f), 125.19(c), 126.607(c) and 127.503 of this chapter", evidence := .notAmong "125.19(c)" "/us/cfr/t13, part 125" UsLaw.Cfr.T13.Idx.«b125», note := "13 CFR 125.19 was moved to 13 CFR part 128." }
+/-- /us/cfr/t13/s125.2/ii/E/ix: 13 CFR 125.6(j) does not exist; section ends at (h). -/
+noncomputable def f_0a50fd63ba67 : Fault := { id := "0a50fd63ba67", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s125.2», "ii/E/ix", some 70⟩, words := "§ 125.6(j)", evidence := .missing UsLaw.Cfr.T13.«s125.6» "j", note := "13 CFR 125.6(j) does not exist; section ends at (h)." }
+/-- /us/cfr/t13/s127.301: 13 CFR 127.306 does not exist. -/
+noncomputable def f_9d67e7c7c0c5 : Fault := { id := "9d67e7c7c0c5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s127.301», "", none⟩, words := "§ 127.306", evidence := .notAmong "127.306" "/us/cfr/t13, part 127" UsLaw.Cfr.T13.Idx.«b127», note := "13 CFR 127.306 does not exist." }
+/-- /us/cfr/t13/s131.110: 13 CFR 131.530 does not exist. -/
+noncomputable def f_be1d538376bf : Fault := { id := "be1d538376bf", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.110», "", none⟩, words := "§ 131.530", evidence := .notAmong "131.530" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR 131.530 does not exist." }
+/-- /us/cfr/t13/s131.330/b/2: 13 CFR 131.540 does not exist. -/
+noncomputable def f_57f185557599 : Fault := { id := "57f185557599", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.330», "b/2", some 3⟩, words := "§ 131.540", evidence := .notAmong "131.540" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR 131.540 does not exist." }
+/-- /us/cfr/t13/s131.330/a: 13 CFR 131.820 does not exist; Part 131 ends at 131.650. -/
+noncomputable def f_bc3579b34706 : Fault := { id := "bc3579b34706", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.330», "a", some 0⟩, words := "§ 131.820", evidence := .notAmong "131.820" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR 131.820 does not exist; Part 131 ends at 131.650." }
+/-- /us/cfr/t13/s131.320/a: 13 CFR part 131 ends at § 131.650; § 131.830 does not exist. -/
+noncomputable def f_ea40ee7b17bb : Fault := { id := "ea40ee7b17bb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.320», "a", some 0⟩, words := "§ 131.830", evidence := .notAmong "131.830" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR part 131 ends at § 131.650; § 131.830 does not exist." }
+/-- /us/cfr/t13/s131.600/b/2: 13 CFR part 131 ends at § 131.650; § 131.830 does not exist. -/
+noncomputable def f_190ffdd6b082 : Fault := { id := "190ffdd6b082", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.600», "b/2", some 3⟩, words := "§ 131.830", evidence := .notAmong "131.830" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR part 131 ends at § 131.650; § 131.830 does not exist." }
+/-- /us/cfr/t13/s131.110: 13 CFR 131.840 does not exist; Part 131 ends at 131.650. -/
+noncomputable def f_6f90ff462523 : Fault := { id := "6f90ff462523", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s131.110», "", none⟩, words := "§ 131.840", evidence := .notAmong "131.840" "/us/cfr/t13, part 131" UsLaw.Cfr.T13.Idx.«b131», note := "13 CFR 131.840 does not exist; Part 131 ends at 131.650." }
+/-- /us/cfr/t13/s134.612/b: 13 CFR 134.204(g) does not exist; section ends at (d). -/
+noncomputable def f_9749aed06c66 : Fault := { id := "9749aed06c66", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s134.612», "b", some 4⟩, words := "§ 134.204(g)", evidence := .missing UsLaw.Cfr.T13.«s134.204» "g", note := "13 CFR 134.204(g) does not exist; section ends at (d)." }
+/-- /us/cfr/t13/s307.20/m: 13 CFR 307.18(c) does not exist; section ends at (b). -/
+noncomputable def f_e47cc2121081 : Fault := { id := "e47cc2121081", kind := .danglingRef, site := ⟨UsLaw.Cfr.T13.«s307.20», "m", some 12⟩, words := "§ 307.18(c)", evidence := .missing UsLaw.Cfr.T13.«s307.18» "c", note := "13 CFR 307.18(c) does not exist; section ends at (b)." }
+/-- /us/cfr/t14/s1203.604/e/4: 14 CFR 1203.703 does not exist in part 1203. -/
+noncomputable def f_40a9850ce6f8 : Fault := { id := "40a9850ce6f8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1203.604», "e/4", some 15⟩, words := "§ 1203.703", evidence := .notAmong "1203.703" "/us/cfr/t14, part 1203" UsLaw.Cfr.T14.Idx.«b1203», note := "14 CFR 1203.703 does not exist in part 1203." }
+/-- /us/cfr/t14/s91.1063/b/3: 14 CFR 121.409(b)(2)(ii)(B) has no paragraph (6). -/
+noncomputable def f_b92ec2fb3923 : Fault := { id := "b92ec2fb3923", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s91.1063», "b/3", some 10⟩, words := "§§ 121.409(b)(2)(ii)(B)(6), 121.419(c)(1), 121.424(b) and 121.427(d)(1) of this chapter", evidence := .missing UsLaw.Cfr.T14.«s121.409» "b/2/ii/B/6", note := "14 CFR 121.409(b)(2)(ii)(B) has no paragraph (6)." }
+/-- /us/cfr/t14/s121.1/d: 14 CFR 121.457 was removed when drug and alcohol rules moved to part 120. -/
+noncomputable def f_ab47d6a686d9 : Fault := { id := "ab47d6a686d9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s121.1», "d", some 3⟩, words := "§§ 121.455, 121.457, 121.458 and 121.459", evidence := .notAmong "121.457" "/us/cfr/t14, part 121" UsLaw.Cfr.T14.Idx.«b121», note := "14 CFR 121.457 was removed when drug and alcohol rules moved to part 120." }
+/-- /us/cfr/t14/s121.1/d: 14 CFR 121.458 was removed when drug and alcohol rules moved to 14 CFR part 120. -/
+noncomputable def f_cd387d3c04ba : Fault := { id := "cd387d3c04ba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s121.1», "d", some 3⟩, words := "§§ 121.455, 121.457, 121.458 and 121.459", evidence := .notAmong "121.458" "/us/cfr/t14, part 121" UsLaw.Cfr.T14.Idx.«b121», note := "14 CFR 121.458 was removed when drug and alcohol rules moved to 14 CFR part 120." }
+/-- /us/cfr/t14/s121.1/d: 14 CFR 121.459 was removed when drug and alcohol rules moved to 14 CFR part 120. -/
+noncomputable def f_cf1b32bdfcb9 : Fault := { id := "cf1b32bdfcb9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s121.1», "d", some 3⟩, words := "§§ 121.455, 121.457, 121.458 and 121.459", evidence := .notAmong "121.459" "/us/cfr/t14, part 121" UsLaw.Cfr.T14.Idx.«b121», note := "14 CFR 121.459 was removed when drug and alcohol rules moved to 14 CFR part 120." }
+/-- /us/cfr/t14/s382.29/b/4: Typo for 14 CFR 121.571(a)(3), which governs passenger safety briefings. -/
+noncomputable def f_4d0e164f69ed : Fault := { id := "4d0e164f69ed", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s382.29», "b/4", some 5⟩, words := "14 CFR 121.57(a)(3)", evidence := .notAmong "121.57(a)" "/us/cfr/t14, part 121" UsLaw.Cfr.T14.Idx.«b121», note := "Typo for 14 CFR 121.571(a)(3), which governs passenger safety briefings." }
+/-- /us/cfr/t14/s1212.101/h: 14 CFR 1212.203 has only paragraphs (a) through (f); (g) does not exist. -/
+noncomputable def f_657281fdc220 : Fault := { id := "657281fdc220", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1212.101», "h", some 7⟩, words := "§ 1212.203(g)", evidence := .missing UsLaw.Cfr.T14.«s1212.203» "g", note := "14 CFR 1212.203 has only paragraphs (a) through (f); (g) does not exist." }
+/-- /us/cfr/t14/s1212.201/g/1/i: No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402). -/
+noncomputable def f_fad3d887d08f : Fault := { id := "fad3d887d08f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1212.201», "g/1/i", some 16⟩, words := "§ 1212.4", evidence := .notAmong "1212.4" "/us/cfr/t14, part 1212" UsLaw.Cfr.T14.Idx.«b1212», note := "No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402)." }
+/-- /us/cfr/t14/s1212.201/g/1/ii: No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402). -/
+noncomputable def f_2648b7af6394 : Fault := { id := "2648b7af6394", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1212.201», "g/1/ii", some 17⟩, words := "§ 1212.4", evidence := .notAmong "1212.4" "/us/cfr/t14, part 1212" UsLaw.Cfr.T14.Idx.«b1212», note := "No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402)." }
+/-- /us/cfr/t14/s1212.301/c: No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402). -/
+noncomputable def f_456913053362 : Fault := { id := "456913053362", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1212.301», "c", some 2⟩, words := "§ 1212.4", evidence := .notAmong "1212.4" "/us/cfr/t14, part 1212" UsLaw.Cfr.T14.Idx.«b1212», note := "No § 1212.4 exists; appeals procedures are in subpart 1212.4 (§§ 1212.400-1212.402)." }
+/-- /us/cfr/t14/p1215/app-Appendix-C-to-Part-1215: 14 CFR 1215.115(b) has no paragraph (5). -/
+noncomputable def f_a05c3f326eaa : Fault := { id := "a05c3f326eaa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«p1215/app-Appendix-C-to-Part-1215», "", none⟩, words := "§ 1215.115(b)(5)", evidence := .missing UsLaw.Cfr.T14.«s1215.115» "b/5", note := "14 CFR 1215.115(b) has no paragraph (5)." }
+/-- /us/cfr/t14/s1245.301/b: 14 CFR 1245.19 does not exist in part 1245. -/
+noncomputable def f_b7eb6091e525 : Fault := { id := "b7eb6091e525", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1245.301», "b", some 1⟩, words := "§ 1245.19(a)(5)", evidence := .notAmong "1245.19(a)" "/us/cfr/t14, part 1245" UsLaw.Cfr.T14.Idx.«b1245», note := "14 CFR 1245.19 does not exist in part 1245." }
+/-- /us/cfr/t14/s1251.102/n/2: 14 CFR 1251.2 does not exist in part 1251. -/
+noncomputable def f_93ab78020a24 : Fault := { id := "93ab78020a24", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1251.102», "n/2", some 36⟩, words := "§ 1251.2", evidence := .notAmong "1251.2" "/us/cfr/t14, part 1251" UsLaw.Cfr.T14.Idx.«b1251», note := "14 CFR 1251.2 does not exist in part 1251." }
+/-- /us/cfr/t14/s1252.203: 14 CFR 1252.10 does not exist in part 1252. -/
+noncomputable def f_f44639d2fe49 : Fault := { id := "f44639d2fe49", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1252.203», "", none⟩, words := "§ 1252.10", evidence := .notAmong "1252.10" "/us/cfr/t14, part 1252" UsLaw.Cfr.T14.Idx.«b1252», note := "14 CFR 1252.10 does not exist in part 1252." }
+/-- /us/cfr/t5/s2640.203/j: Cites 14 CFR 14.84 for FDA advisory committees; should be 21 CFR 14.84. -/
+noncomputable def f_0d19c7d43673 : Fault := { id := "0d19c7d43673", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s2640.203», "j", some 19⟩, words := "14 CFR 14.84", evidence := .notAmong "14.84" "/us/cfr/t14, part 14" UsLaw.Cfr.T14.Idx.«b14», note := "Cites 14 CFR 14.84 for FDA advisory committees; should be 21 CFR 14.84." }
+/-- /us/cfr/t14/s17.3/o: 14 CFR 17.59(a) only has paragraphs (1) through (4), no (6). -/
+noncomputable def f_fcfb24bb5eb6 : Fault := { id := "fcfb24bb5eb6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s17.3», "o", some 14⟩, words := "§§ 17.15(c)(2), 17.27(a)(1), or 17.59(a)(6)", evidence := .missing UsLaw.Cfr.T14.«s17.59» "a/6", note := "14 CFR 17.59(a) only has paragraphs (1) through (4), no (6)." }
+/-- /us/cfr/t14/s292.21/a/1: 14 CFR 221.177 no longer exists after Part 221 revision. -/
+noncomputable def f_ddd58026aa54 : Fault := { id := "ddd58026aa54", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s292.21», "a/1", some 1⟩, words := "14 CFR 221.177(a)(1)", evidence := .notAmong "221.177(a)" "/us/cfr/t14, part 221" UsLaw.Cfr.T14.Idx.«b221», note := "14 CFR 221.177 no longer exists after Part 221 revision." }
+/-- /us/cfr/t14/s292.21/a/1: 14 CFR 221.177 no longer exists after Part 221 revision. -/
+noncomputable def f_991be14960d7 : Fault := { id := "991be14960d7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s292.21», "a/1", some 1⟩, words := "14 CFR 221.177(b)(1)", evidence := .notAmong "221.177(b)" "/us/cfr/t14, part 221" UsLaw.Cfr.T14.Idx.«b221», note := "14 CFR 221.177 no longer exists after Part 221 revision." }
+/-- /us/cfr/t14/s221.90/a/2: 14 CFR 221.94(c)(1) only has clauses (i) through (iv); (v) does not exist. -/
+noncomputable def f_10164fb0e25e : Fault := { id := "10164fb0e25e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s221.90», "a/2", some 2⟩, words := "§ 221.94(c)(1)(v)", evidence := .missing UsLaw.Cfr.T14.«s221.94» "c/1/v", note := "14 CFR 221.94(c)(1) only has clauses (i) through (iv); (v) does not exist." }
+/-- /us/cfr/t14/p152/app-Appendix-C-to-Part-152: 14 CFR 25.15 does not exist in Part 25. -/
+noncomputable def f_3019c1cabd88 : Fault := { id := "3019c1cabd88", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«p152/app-Appendix-C-to-Part-152», "", none⟩, words := "§ 25.15", evidence := .notAmong "25.15" "/us/cfr/t14, part 25" UsLaw.Cfr.T14.Idx.«b25», note := "14 CFR 25.15 does not exist in Part 25." }
+/-- /us/cfr/t14/s121.157/a/2: 14 CFR 25.45 does not exist in part 25. -/
+noncomputable def f_a65644113d98 : Fault := { id := "a65644113d98", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s121.157», "a/2", some 2⟩, words := "§§ 25.45 through 25.75 and § 121.173(a)", evidence := .notAmong "25.45" "/us/cfr/t14, part 25" UsLaw.Cfr.T14.Idx.«b25», note := "14 CFR 25.45 does not exist in part 25." }
+/-- /us/cfr/t14/s121.157/a/2: 14 CFR 25.75 does not exist in part 25. -/
+noncomputable def f_65417c89f88a : Fault := { id := "65417c89f88a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s121.157», "a/2", some 2⟩, words := "§§ 25.45 through 25.75 and § 121.173(a)", evidence := .notAmong "25.75" "/us/cfr/t14, part 25" UsLaw.Cfr.T14.Idx.«b25», note := "14 CFR 25.75 does not exist in part 25." }
+/-- /us/cfr/t14/s135.151/g/1/iv: Typo for 14 CFR 29.1457(a)(6), matching §§ 23.1457, 25.1457, and 27.1457. -/
+noncomputable def f_60478fc146eb : Fault := { id := "60478fc146eb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s135.151», "g/1/iv", some 24⟩, words := "§ 29.457(a)(6) of this chapter", evidence := .notAmong "29.457(a)" "/us/cfr/t14, part 29" UsLaw.Cfr.T14.Idx.«b29», note := "Typo for 14 CFR 29.1457(a)(6), matching §§ 23.1457, 25.1457, and 27.1457." }
+/-- /us/cfr/t14/s135.151/g/2/iv: Typo for 14 CFR 29.1457(a)(6), matching §§ 23.1457, 25.1457, and 27.1457. -/
+noncomputable def f_4de1fbef8f2c : Fault := { id := "4de1fbef8f2c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s135.151», "g/2/iv", some 34⟩, words := "§ 29.457(a)(6) of this chapter", evidence := .notAmong "29.457(a)" "/us/cfr/t14, part 29" UsLaw.Cfr.T14.Idx.«b29», note := "Typo for 14 CFR 29.1457(a)(6), matching §§ 23.1457, 25.1457, and 27.1457." }
+/-- /us/cfr/t14/s298.65/b: 14 CFR 298.64 has been removed and no longer exists. -/
+noncomputable def f_f4fb038fafef : Fault := { id := "f4fb038fafef", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s298.65», "b", some 1⟩, words := "§§ 298.61, 298.62, 298.63 and 298.64 of this part", evidence := .notAmong "298.64" "/us/cfr/t14, part 298" UsLaw.Cfr.T14.Idx.«b298», note := "14 CFR 298.64 has been removed and no longer exists." }
+/-- /us/cfr/t14/s325.5/b: 14 CFR 325.7 is reserved and no longer exists, leaving a dangling live reference. -/
+noncomputable def f_5baa20f4d7bd : Fault := { id := "5baa20f4d7bd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s325.5», "b", some 1⟩, words := "§ 325.7(e)", evidence := .notAmong "325.7(e)" "/us/cfr/t14, part 325" UsLaw.Cfr.T14.Idx.«b325», note := "14 CFR 325.7 is reserved and no longer exists, leaving a dangling live reference." }
+/-- /us/cfr/t14/s45.13/a/7/iv: 14 CFR 34.7 only has subsections (a) through (g), no (h). -/
+noncomputable def f_5941bac19661 : Fault := { id := "5941bac19661", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s45.13», "a/7/iv", some 11⟩, words := "§ 34.7(h) of this chapter", evidence := .missing UsLaw.Cfr.T14.«s34.7» "h", note := "14 CFR 34.7 only has subsections (a) through (g), no (h)." }
+/-- /us/cfr/t14/s380.40/b/2: 14 CFR 380.50 does not exist in part 380. -/
+noncomputable def f_9a2fedb8aa8c : Fault := { id := "9a2fedb8aa8c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s380.40», "b/2", some 3⟩, words := "§§ 380.25, 380.28, 380.30 through 380.36, and 380.50", evidence := .notAmong "380.50" "/us/cfr/t14, part 380" UsLaw.Cfr.T14.Idx.«b380», note := "14 CFR 380.50 does not exist in part 380." }
+/-- /us/cfr/t14/s19-7/e: 14 CFR 385.27 no longer exists after Part 385 revision. -/
+noncomputable def f_0423bf59b748 : Fault := { id := "0423bf59b748", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s19-7», "e", some 9⟩, words := "14 CFR 385.27(b)", evidence := .notAmong "385.27(b)" "/us/cfr/t14, part 385" UsLaw.Cfr.T14.Idx.«b385», note := "14 CFR 385.27 no longer exists after Part 385 revision." }
+/-- /us/cfr/t14/s221.600/a/2: 14 CFR 385.50 was renumbered to 14 CFR 385.30. -/
+noncomputable def f_6df733d827ef : Fault := { id := "6df733d827ef", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s221.600», "a/2", some 2⟩, words := "14 CFR 385.50", evidence := .notAmong "385.50" "/us/cfr/t14, part 385" UsLaw.Cfr.T14.Idx.«b385», note := "14 CFR 385.50 was renumbered to 14 CFR 385.30." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_362d7eb9db7a, f_7b4432e72445, f_f7f8268e062d, f_67a32f1859a4, f_49bd8cee3a99, f_1febf3a230a1, f_92fd2eb9faa2, f_5aa258d6f219, f_1bd51fccc91b, f_4d69bf18819f].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_d10567f0423a, f_04b60ea9cb99, f_8b6792b4a715, f_6b84b45594b4, f_36d14a39a9c1, f_210fc34764ac, f_c78fb077cbed, f_90dd7a0fe904, f_8a80c93fb2fb, f_be5e9611114d].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_b70be66de9e3, f_7b11823835b3, f_c2538c05bb0b, f_702677e3eeac, f_a56dd8cae700, f_1dce323c7a7a, f_34dd8fd285aa, f_4c30ba429daf, f_ff707969aee4, f_e7d5c3f77b20].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_9f40b64b6600, f_ab3a63873847, f_db2e1347bc43, f_8539edd874b9, f_de73dedc5149, f_72caba96e6dc, f_5191d00f95ea, f_24d583a394b8, f_5710dc42abaa, f_829cdafa5497].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_61c258cdfb20, f_a633788328f0, f_c09499013350, f_b52c3b404aaa, f_d7c0f6d7e7f1, f_9936055934d5, f_921a890f29c4, f_1dbd56b24502, f_eeeba3c05626, f_eafba29323e7].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_b11b579265b6, f_142a58c94063, f_ecfae4fdaa22, f_e732c0a1c0e4, f_012416c12c76, f_741091807e36, f_3425ace6e61f, f_5265ba80e943, f_e9730a690118, f_23c1fa190087].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_0a50fd63ba67, f_9d67e7c7c0c5, f_be1d538376bf, f_57f185557599, f_bc3579b34706, f_ea40ee7b17bb, f_190ffdd6b082, f_6f90ff462523, f_9749aed06c66, f_e47cc2121081].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_40a9850ce6f8, f_b92ec2fb3923, f_ab47d6a686d9, f_cd387d3c04ba, f_cf1b32bdfcb9, f_4d0e164f69ed, f_657281fdc220, f_fad3d887d08f, f_2648b7af6394, f_456913053362].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_a05c3f326eaa, f_b7eb6091e525, f_93ab78020a24, f_f44639d2fe49, f_0d19c7d43673, f_fcfb24bb5eb6, f_ddd58026aa54, f_991be14960d7, f_10164fb0e25e, f_3019c1cabd88].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_a65644113d98, f_65417c89f88a, f_60478fc146eb, f_4de1fbef8f2c, f_f4fb038fafef, f_5baa20f4d7bd, f_5941bac19661, f_9a2fedb8aa8c, f_0423bf59b748, f_6df733d827ef].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_362d7eb9db7a, f_7b4432e72445, f_f7f8268e062d, f_67a32f1859a4, f_49bd8cee3a99, f_1febf3a230a1, f_92fd2eb9faa2, f_5aa258d6f219, f_1bd51fccc91b, f_4d69bf18819f, f_d10567f0423a, f_04b60ea9cb99, f_8b6792b4a715, f_6b84b45594b4, f_36d14a39a9c1, f_210fc34764ac, f_c78fb077cbed, f_90dd7a0fe904, f_8a80c93fb2fb, f_be5e9611114d, f_b70be66de9e3, f_7b11823835b3, f_c2538c05bb0b, f_702677e3eeac, f_a56dd8cae700, f_1dce323c7a7a, f_34dd8fd285aa, f_4c30ba429daf, f_ff707969aee4, f_e7d5c3f77b20, f_9f40b64b6600, f_ab3a63873847, f_db2e1347bc43, f_8539edd874b9, f_de73dedc5149, f_72caba96e6dc, f_5191d00f95ea, f_24d583a394b8, f_5710dc42abaa, f_829cdafa5497, f_61c258cdfb20, f_a633788328f0, f_c09499013350, f_b52c3b404aaa, f_d7c0f6d7e7f1, f_9936055934d5, f_921a890f29c4, f_1dbd56b24502, f_eeeba3c05626, f_eafba29323e7, f_b11b579265b6, f_142a58c94063, f_ecfae4fdaa22, f_e732c0a1c0e4, f_012416c12c76, f_741091807e36, f_3425ace6e61f, f_5265ba80e943, f_e9730a690118, f_23c1fa190087, f_0a50fd63ba67, f_9d67e7c7c0c5, f_be1d538376bf, f_57f185557599, f_bc3579b34706, f_ea40ee7b17bb, f_190ffdd6b082, f_6f90ff462523, f_9749aed06c66, f_e47cc2121081, f_40a9850ce6f8, f_b92ec2fb3923, f_ab47d6a686d9, f_cd387d3c04ba, f_cf1b32bdfcb9, f_4d0e164f69ed, f_657281fdc220, f_fad3d887d08f, f_2648b7af6394, f_456913053362, f_a05c3f326eaa, f_b7eb6091e525, f_93ab78020a24, f_f44639d2fe49, f_0d19c7d43673, f_fcfb24bb5eb6, f_ddd58026aa54, f_991be14960d7, f_10164fb0e25e, f_3019c1cabd88, f_a65644113d98, f_65417c89f88a, f_60478fc146eb, f_4de1fbef8f2c, f_f4fb038fafef, f_5baa20f4d7bd, f_5941bac19661, f_9a2fedb8aa8c, f_0423bf59b748, f_6df733d827ef]
+/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
+theorem proved : [f_362d7eb9db7a, f_7b4432e72445, f_f7f8268e062d, f_67a32f1859a4, f_49bd8cee3a99, f_1febf3a230a1, f_92fd2eb9faa2, f_5aa258d6f219, f_1bd51fccc91b, f_4d69bf18819f, f_d10567f0423a, f_04b60ea9cb99, f_8b6792b4a715, f_6b84b45594b4, f_36d14a39a9c1, f_210fc34764ac, f_c78fb077cbed, f_90dd7a0fe904, f_8a80c93fb2fb, f_be5e9611114d, f_b70be66de9e3, f_7b11823835b3, f_c2538c05bb0b, f_702677e3eeac, f_a56dd8cae700, f_1dce323c7a7a, f_34dd8fd285aa, f_4c30ba429daf, f_ff707969aee4, f_e7d5c3f77b20, f_9f40b64b6600, f_ab3a63873847, f_db2e1347bc43, f_8539edd874b9, f_de73dedc5149, f_72caba96e6dc, f_5191d00f95ea, f_24d583a394b8, f_5710dc42abaa, f_829cdafa5497, f_61c258cdfb20, f_a633788328f0, f_c09499013350, f_b52c3b404aaa, f_d7c0f6d7e7f1, f_9936055934d5, f_921a890f29c4, f_1dbd56b24502, f_eeeba3c05626, f_eafba29323e7, f_b11b579265b6, f_142a58c94063, f_ecfae4fdaa22, f_e732c0a1c0e4, f_012416c12c76, f_741091807e36, f_3425ace6e61f, f_5265ba80e943, f_e9730a690118, f_23c1fa190087, f_0a50fd63ba67, f_9d67e7c7c0c5, f_be1d538376bf, f_57f185557599, f_bc3579b34706, f_ea40ee7b17bb, f_190ffdd6b082, f_6f90ff462523, f_9749aed06c66, f_e47cc2121081, f_40a9850ce6f8, f_b92ec2fb3923, f_ab47d6a686d9, f_cd387d3c04ba, f_cf1b32bdfcb9, f_4d0e164f69ed, f_657281fdc220, f_fad3d887d08f, f_2648b7af6394, f_456913053362, f_a05c3f326eaa, f_b7eb6091e525, f_93ab78020a24, f_f44639d2fe49, f_0d19c7d43673, f_fcfb24bb5eb6, f_ddd58026aa54, f_991be14960d7, f_10164fb0e25e, f_3019c1cabd88, f_a65644113d98, f_65417c89f88a, f_60478fc146eb, f_4de1fbef8f2c, f_f4fb038fafef, f_5baa20f4d7bd, f_5941bac19661, f_9a2fedb8aa8c, f_0423bf59b748, f_6df733d827ef].all (fun f => f.evidence.proves) = true := by decide +kernel
+
+end UsLaw.Faults.Cfr.DanglingRef.F2

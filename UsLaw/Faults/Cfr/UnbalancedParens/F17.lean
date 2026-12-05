@@ -1,0 +1,106 @@
+import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T49.S22
+import UsLaw.Cfr.T49.S23
+import UsLaw.Cfr.T5.S3
+import UsLaw.Cfr.T50.S0
+import UsLaw.Cfr.T50.S1
+import UsLaw.Cfr.T50.S10
+import UsLaw.Cfr.T50.S2
+import UsLaw.Cfr.T50.S4
+import UsLaw.Cfr.T50.S5
+import UsLaw.Cfr.T50.S7
+import UsLaw.Cfr.T50.S8
+import UsLaw.Cfr.T50.S9
+
+namespace UsLaw.Faults.Cfr.UnbalancedParens.F17
+open UsLaw
+
+/-- /us/cfr/t49/s535.4/9/ii: Unclosed opening parenthesis in 49 CFR 535.4. -/
+noncomputable def f_33cc25226960 : Fault := { id := "33cc25226960", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s535.4», "9/ii", some 10⟩, words := "", evidence := .reading "(ii) Unless a vehicle is being shipped to a secondary manufacturer that will hold the certificate of" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 535.4." }
+/-- /us/cfr/t49/s571.105/3/c/B: Unclosed opening parenthesis in 49 CFR 571.105. -/
+noncomputable def f_5fe8b6501adf : Fault := { id := "5fe8b6501adf", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.105», "3/c/B", some 7⟩, words := "", evidence := .reading "(B) The average control force for the baseline check times 0.60, whichever is lower (but in no case" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 571.105." }
+/-- /us/cfr/t49/s571.108/h: Unmatched closing parenthesis in 49 CFR 571.108. -/
+noncomputable def f_2b4167314eae : Fault := { id := "2b4167314eae", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.108», "h", some 7⟩, words := "", evidence := .reading "(h) Means must be provided so that both the lower and upper beam function at design voltage when the" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in 49 CFR 571.108." }
+/-- /us/cfr/t49/s571.120: Unclosed opening parenthesis in 49 CFR 571.120. -/
+noncomputable def f_63cd76e829e2 : Fault := { id := "63cd76e829e2", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.120», "", none⟩, words := "", evidence := .reading "S1. Scope. This standard specifies tire and rim selection requirements, rim marking requirements and" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 571.120." }
+/-- /us/cfr/t49/s571.213/ii/4/m: Unclosed opening parenthesis in 49 CFR 571.213. -/
+noncomputable def f_27cdcfb49f72 : Fault := { id := "27cdcfb49f72", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.213», "ii/4/m", some 23⟩, words := "", evidence := .reading "(m) One of the following statements, inserting an address and a U.S. telephone number. If a manufact" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 571.213." }
+/-- /us/cfr/t49/s571.213/ii/5/d: Nested parenthetical '(in form of a website (printed URL)' is missing its outer closing parenthesis. -/
+noncomputable def f_7b9afde66eff : Fault := { id := "7b9afde66eff", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.213», "ii/5/d", some 31⟩, words := "", evidence := .reading "(d) If a manufacturer printed the electronic address (in form of a website (printed URL)) on the att" "open-close balance 1, lowest 0", note := "Nested parenthetical '(in form of a website (printed URL)' is missing its outer closing parenthesis." }
+/-- /us/cfr/t49/s571.213b/ii/4/m: Unclosed opening parenthesis in 49 CFR 571.213b. -/
+noncomputable def f_c3fcbfd3e8ec : Fault := { id := "c3fcbfd3e8ec", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.213b», "ii/4/m", some 24⟩, words := "", evidence := .reading "(m) Statements informing the owner of the importance of registering the child restraint system for r" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 571.213b." }
+/-- /us/cfr/t49/s571.213b/ii/5/d/G: Unclosed opening parenthesis in 49 CFR 571.213b. -/
+noncomputable def f_2158d22f8f68 : Fault := { id := "2158d22f8f68", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.213b», "ii/5/d/G", some 36⟩, words := "", evidence := .reading "(G) All instrumentation and data reduction are in conformance with SAE Recommended Practice J211/1," "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in 49 CFR 571.213b." }
+/-- /us/cfr/t49/s571.218/e: Unmatched closing parenthesis in paragraph (e) text. -/
+noncomputable def f_18cee63b34e7 : Fault := { id := "18cee63b34e7", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T49.«s571.218», "e", some 10⟩, words := "", evidence := .reading "(e) A plane 1 inch (2.5 cm) below and parallel to the reference plane in the posterior portion of th" "open-close balance -1, lowest -1", note := "Unmatched closing parenthesis in paragraph (e) text." }
+/-- /us/cfr/t5/s532.315/a: Unclosed opening parenthesis in paragraph (a) survey jobs table. -/
+noncomputable def f_1b00fd5eecb7 : Fault := { id := "1b00fd5eecb7", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T5.«s532.315», "a", some 0⟩, words := "", evidence := .reading "(a) For appropriated fund surveys, when the lead agency adds to the industries to be surveyed, it sh" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (a) survey jobs table." }
+/-- /us/cfr/t50/p679/app-Appendix-A-to-Part-679/d: Unclosed opening parenthesis in paragraph (d) (open-close balance 1). -/
+noncomputable def f_824fc0b7d788 : Fault := { id := "824fc0b7d788", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«p679/app-Appendix-A-to-Part-679», "d", some 3⟩, words := "", evidence := .reading "(d) Testing and Approval of Scales Used to Weigh Catch at Sea—Scales used to weigh catch at sea are" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (d) (open-close balance 1)." }
+/-- /us/cfr/t50/s17.11/h: Unclosed parentheses (balance 2) in the endangered wildlife table. -/
+noncomputable def f_70487279d1c2 : Fault := { id := "70487279d1c2", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.11», "h", some 11⟩, words := "", evidence := .reading "(h) The “List of Endangered and Threatened Wildlife” is provided in the table in this paragraph (h):" "open-close balance 2, lowest 0", note := "Unclosed parentheses (balance 2) in the endangered wildlife table." }
+/-- /us/cfr/t50/s17.12/h: Extra closing parenthesis (balance -1) in the endangered plants table. -/
+noncomputable def f_6d260c39bec3 : Fault := { id := "6d260c39bec3", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.12», "h", some 11⟩, words := "", evidence := .reading "(h) The “List of Endangered and Threatened Plants” is provided in the table in this paragraph (h): S" "open-close balance -1, lowest -1", note := "Extra closing parenthesis (balance -1) in the endangered plants table." }
+/-- /us/cfr/t50/s17.84/ii/I/m: Unclosed parenthesis (balance 1) in paragraph (m) text. -/
+noncomputable def f_a66c19c85b28 : Fault := { id := "a66c19c85b28", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.84», "ii/I/m", some 78⟩, words := "", evidence := .reading "(m) Spotfin chub (=turquoise shiner) (Erimonax monachus)—(1) Where is the spotfin chub designated as" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in paragraph (m) text." }
+/-- /us/cfr/t50/s17.84/ii/I/vi: Unclosed parenthesis (balance 1) in paragraph text. -/
+noncomputable def f_0b92e384a368 : Fault := { id := "0b92e384a368", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.84», "ii/I/vi", some 34⟩, words := "", evidence := .reading "(vi) To dispose of a dead specimen. (5) Any taking pursuant to paragraphs (j)(2), (j)(4)(iv), (j)(4)" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in paragraph text." }
+/-- /us/cfr/t50/s17.95/a: Unclosed parenthesis (balance 1) in mammals critical habitat entry. -/
+noncomputable def f_57ae3561172e : Fault := { id := "57ae3561172e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "a", some 0⟩, words := "", evidence := .reading "(a) Mammals. Florida Bonneted Bat (Eumops floridanus) (1) Critical habitat units are depicted for Ch" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in mammals critical habitat entry." }
+/-- /us/cfr/t50/s17.95/b: Unclosed parentheses (balance 2) in birds critical habitat entry. -/
+noncomputable def f_25cf7aceb85f : Fault := { id := "25cf7aceb85f", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "b", some 1⟩, words := "", evidence := .reading "(b) Birds. Akekee (Loxops caeruleirostris) (1) Critical habitat units are depicted for Kauai County," "open-close balance 2, lowest 0", note := "Unclosed parentheses (balance 2) in birds critical habitat entry." }
+/-- /us/cfr/t50/s17.95/c: Unclosed parenthesis (balance 1) in reptiles critical habitat entry. -/
+noncomputable def f_ea6493a4ca91 : Fault := { id := "ea6493a4ca91", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "c", some 2⟩, words := "", evidence := .reading "(c) Reptiles. Culebra Island Giant Anole (Anolis roosevetti) Mona Boa (Epicrates monensis monensis)" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in reptiles critical habitat entry." }
+/-- /us/cfr/t50/s17.95/d: Unclosed parenthesis (balance 1) in amphibians critical habitat entry. -/
+noncomputable def f_1d9378247a9c : Fault := { id := "1d9378247a9c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "d", some 3⟩, words := "", evidence := .reading "(d) Amphibians. Golden Coqui (Eleutherodactylus jasperi) Puerto Rico. Areas of land, water and airsp" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in amphibians critical habitat entry." }
+/-- /us/cfr/t50/s17.95/e: Unclosed parenthesis (balance 1) in fishes critical habitat entry. -/
+noncomputable def f_87fabdb384bf : Fault := { id := "87fabdb384bf", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "e", some 59⟩, words := "", evidence := .reading "(e) Fishes. Yaqui Catfish (Ictalurus pricei) Arizona, Cochise County. All aquatic habitats of San Be" "open-close balance 1, lowest 0", note := "Unclosed parenthesis (balance 1) in fishes critical habitat entry." }
+/-- /us/cfr/t50/s17.95/f: Unclosed parentheses (balance 5) in clams and snails critical habitat entry. -/
+noncomputable def f_835e0d711bfb : Fault := { id := "835e0d711bfb", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "f", some 60⟩, words := "", evidence := .reading "(f) Clams and Snails. Canoe Creek Clubshell (Pleurobema athearni) (1) Critical habitat units are dep" "open-close balance 5, lowest 0", note := "Unclosed parentheses (balance 5) in clams and snails critical habitat entry." }
+/-- /us/cfr/t50/s17.95/h/i: Element has unbalanced parentheses (balance 1, lowest -1). -/
+noncomputable def f_fabfaee55938 : Fault := { id := "fabfaee55938", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.95», "h/i", some 74⟩, words := "", evidence := .reading "(i) Insects. Rusty Patched Bumble Bee (Bombus affinis) (1) Critical habitat units are depicted for B" "open-close balance 1, lowest -1", note := "Element has unbalanced parentheses (balance 1, lowest -1)." }
+/-- /us/cfr/t50/s17.96/a: Element has five unclosed opening parentheses. -/
+noncomputable def f_3b491fd36dff : Fault := { id := "3b491fd36dff", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s17.96», "a", some 0⟩, words := "", evidence := .reading "(a) Flowering plants. Family Agavaceae: Agave eggersiana (No Common Name) (1) Critical habitat units" "open-close balance 5, lowest 0", note := "Element has five unclosed opening parentheses." }
+/-- /us/cfr/t50/s217.325/f/12/iii: Element has one unmatched closing parenthesis. -/
+noncomputable def f_3b7075cea89c : Fault := { id := "3b7075cea89c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s217.325», "f/12/iii", some 85⟩, words := "", evidence := .reading "(iii) In the event of a suspected or confirmed vessel strike of a marine mammal by any vessel associ" "open-close balance -1, lowest -1", note := "Element has one unmatched closing parenthesis." }
+/-- /us/cfr/t50/s226.211/ii: Element has one unmatched closing parenthesis. -/
+noncomputable def f_adf07ec35d04 : Fault := { id := "adf07ec35d04", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s226.211», "ii", some 26⟩, words := "", evidence := .reading "(ii) Beaver Hydrologic Sub-area 110720. Outlet(s) = Redwood Creek (Lat 41.1367, Long −123.9309) upst" "open-close balance -1, lowest -1", note := "Element has one unmatched closing parenthesis." }
+/-- /us/cfr/t50/s226.211/ii/9/xv: Element has one unmatched closing parenthesis. -/
+noncomputable def f_7e17954e8e68 : Fault := { id := "7e17954e8e68", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s226.211», "ii/9/xv", some 50⟩, words := "", evidence := .reading "(xv) Oceano Hydrologic Sub-area 331031. Outlet(s) = Arroyo Grande Creek (Lat 35.1011, Long −120.6308" "open-close balance -1, lowest -1", note := "Element has one unmatched closing parenthesis." }
+/-- /us/cfr/t50/s226.212/ii/11/m: Element has one unmatched closing parenthesis. -/
+noncomputable def f_71701e5b54dc : Fault := { id := "71701e5b54dc", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s226.212», "ii/11/m", some 79⟩, words := "", evidence := .reading "(m) Ozette Lake Sockeye Salmon (Oncorhynchus nerka). Critical habitat is designated to include the a" "open-close balance -1, lowest -1", note := "Element has one unmatched closing parenthesis." }
+/-- /us/cfr/t50/s226.217/b/2/i: Element has one unclosed opening parenthesis. -/
+noncomputable def f_c7632a9e4f7c : Fault := { id := "c7632a9e4f7c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s226.217», "b/2/i", some 7⟩, words := "", evidence := .reading "(i) HUC 10 watersheds in the Penobscot Bay SHRU analyzed for critical habitat, those that meet the c" "open-close balance 1, lowest 0", note := "Element has one unclosed opening parenthesis." }
+/-- /us/cfr/t50/s25.12/a: Element has one unclosed opening parenthesis. -/
+noncomputable def f_91b0e82153c1 : Fault := { id := "91b0e82153c1", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s25.12», "a", some 0⟩, words := "", evidence := .reading "(a) As used in the rules and regulations in this subchapter: Authorized official means any Federal," "open-close balance 1, lowest 0", note := "Element has one unclosed opening parenthesis." }
+/-- /us/cfr/t50/s32.37/ii/d/C: Element has one unmatched closing parenthesis. -/
+noncomputable def f_fbe6e3dec745 : Fault := { id := "fbe6e3dec745", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s32.37», "ii/d/C", some 21⟩, words := "", evidence := .reading "(C) You must possess only approved nontoxic shot, or pistol or rifle ammunition not larger than .22" "open-close balance -1, lowest -1", note := "Element has one unmatched closing parenthesis." }
+/-- /us/cfr/t50/s600.1107/h/i: Unclosed opening parenthesis in paragraph/appendix text (balance +1). -/
+noncomputable def f_65871f66153a : Fault := { id := "65871f66153a", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s600.1107», "h/i", some 34⟩, words := "", evidence := .reading "(i) Prohibitions and penalties. Fish buyers are prohibited from purchasing fish from fish sellers wh" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph/appendix text (balance +1)." }
+/-- /us/cfr/t50/s622.21/b: Extra closing parenthesis in paragraph (b) (balance -1). -/
+noncomputable def f_4f4c99485926 : Fault := { id := "4f4c99485926", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s622.21», "b", some 10⟩, words := "", evidence := .reading "(b) IFQ operations and requirements—(1) IFQ vessel accounts for Gulf red snapper. For a person aboar" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in paragraph (b) (balance -1)." }
+/-- /us/cfr/t50/s622.22/ii/B: Unclosed opening parenthesis in paragraph (B) (balance +1). -/
+noncomputable def f_899c7e1896ce : Fault := { id := "899c7e1896ce", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s622.22», "ii/B", some 11⟩, words := "", evidence := .reading "(B) Gag multi-use allocation may be used to possess, land, or sell either gag or red grouper under c" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (B) (balance +1)." }
+/-- /us/cfr/t50/s635.2: Extra closing parenthesis in § 635.2 definitions (balance -1). -/
+noncomputable def f_0f5ca8f17872 : Fault := { id := "0f5ca8f17872", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s635.2», "", none⟩, words := "", evidence := .reading "In addition to the definitions in the Magnuson-Stevens Act, ATCA, and § 600.10 of this chapter, the" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in § 635.2 definitions (balance -1)." }
+/-- /us/cfr/t50/s648.53/ii/d/D: Missing closing parenthesis in "(48,550 lb (22,022 kg * 1.25)". -/
+noncomputable def f_d935f7ea1e87 : Fault := { id := "d935f7ea1e87", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s648.53», "ii/d/D", some 20⟩, words := "", evidence := .reading "(D) Contribution factor example. If a vessel landed 48,550 lb (22,022 kg) of scallops in its best ye" "open-close balance 1, lowest 0", note := "Missing closing parenthesis in \"(48,550 lb (22,022 kg * 1.25)\"." }
+/-- /us/cfr/t50/s648.80/ii/F: Extra closing parenthesis in paragraph (F) (balance -1). -/
+noncomputable def f_9c7458a1af54 : Fault := { id := "9c7458a1af54", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s648.80», "ii/F", some 17⟩, words := "", evidence := .reading "(F) A vessel fishing in the Cultivator Shoal Whiting Fishery Exemption Area may fish for small-mesh" "open-close balance -1, lowest -1", note := "Extra closing parenthesis in paragraph (F) (balance -1)." }
+/-- /us/cfr/t50/s648.80/ii/G/vi: Unclosed opening parenthesis in paragraph (vi) (balance +1). -/
+noncomputable def f_9ddca56630df : Fault := { id := "9ddca56630df", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s648.80», "ii/G/vi", some 28⟩, words := "", evidence := .reading "(vi) Other restrictions and exemptions. A vessel is prohibited from fishing in the SNE Exemption Are" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (vi) (balance +1)." }
+/-- /us/cfr/t50/s648.86/ii/5/vi: Opening parenthesis typed as "9" in "91,361 kg)". -/
+noncomputable def f_e1762516041e : Fault := { id := "e1762516041e", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s648.86», "ii/5/vi", some 23⟩, words := "", evidence := .reading "(vi) Possession of northern red hake. Vessels participating in the small-mesh multispecies fishery a" "open-close balance -1, lowest -1", note := "Opening parenthesis typed as \"9\" in \"91,361 kg)\"." }
+/-- /us/cfr/t50/s660.604/ii/vi: Unclosed opening parenthesis in paragraph (vi) (balance +1). -/
+noncomputable def f_964b04cd514f : Fault := { id := "964b04cd514f", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s660.604», "ii/vi", some 111⟩, words := "", evidence := .reading "(vi) All discards must be discarded following instructions in the VMP per paragraph (e)(3)(iii) of t" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in paragraph (vi) (balance +1)." }
+/-- /us/cfr/t50/s679.2/20/ii: Unclosed opening parenthesis in § 679.2 text (balance +1). -/
+noncomputable def f_c36293cda43c : Fault := { id := "c36293cda43c", kind := .unbalancedParens, site := ⟨UsLaw.Cfr.T50.«s679.2», "20/ii", some 53⟩, words := "", evidence := .reading "(ii) The amount of annual halibut and crab PSC that may be used by an Amendment 80 cooperative while" "open-close balance 1, lowest 0", note := "Unclosed opening parenthesis in § 679.2 text (balance +1)." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_33cc25226960, f_5fe8b6501adf, f_2b4167314eae, f_63cd76e829e2, f_27cdcfb49f72, f_7b9afde66eff, f_c3fcbfd3e8ec, f_2158d22f8f68, f_18cee63b34e7, f_1b00fd5eecb7].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_824fc0b7d788, f_70487279d1c2, f_6d260c39bec3, f_a66c19c85b28, f_0b92e384a368, f_57ae3561172e, f_25cf7aceb85f, f_ea6493a4ca91, f_1d9378247a9c, f_87fabdb384bf].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_835e0d711bfb, f_fabfaee55938, f_3b491fd36dff, f_3b7075cea89c, f_adf07ec35d04, f_7e17954e8e68, f_71701e5b54dc, f_c7632a9e4f7c, f_91b0e82153c1, f_fbe6e3dec745].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_65871f66153a, f_4f4c99485926, f_899c7e1896ce, f_0f5ca8f17872, f_d935f7ea1e87, f_9c7458a1af54, f_9ddca56630df, f_e1762516041e, f_964b04cd514f, f_c36293cda43c].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_33cc25226960, f_5fe8b6501adf, f_2b4167314eae, f_63cd76e829e2, f_27cdcfb49f72, f_7b9afde66eff, f_c3fcbfd3e8ec, f_2158d22f8f68, f_18cee63b34e7, f_1b00fd5eecb7, f_824fc0b7d788, f_70487279d1c2, f_6d260c39bec3, f_a66c19c85b28, f_0b92e384a368, f_57ae3561172e, f_25cf7aceb85f, f_ea6493a4ca91, f_1d9378247a9c, f_87fabdb384bf, f_835e0d711bfb, f_fabfaee55938, f_3b491fd36dff, f_3b7075cea89c, f_adf07ec35d04, f_7e17954e8e68, f_71701e5b54dc, f_c7632a9e4f7c, f_91b0e82153c1, f_fbe6e3dec745, f_65871f66153a, f_4f4c99485926, f_899c7e1896ce, f_0f5ca8f17872, f_d935f7ea1e87, f_9c7458a1af54, f_9ddca56630df, f_e1762516041e, f_964b04cd514f, f_c36293cda43c]
+
+end UsLaw.Faults.Cfr.UnbalancedParens.F17

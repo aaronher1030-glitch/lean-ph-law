@@ -63,7 +63,7 @@ inductive Evidence where
   | levelSlip (s : Sec) (said fits : String)
   /-- a designation is skipped: the section has `before` and `after` and not `skipped`, which falls between them -/
   | gap (s : Sec) (before skipped after : String)
-  /-- the provision's own words (quoted words removed), whose parentheses do not balance -/
+  /-- the parentheses of the provision's own words, in order (words in quotation marks left out), which do not balance -/
   | parens (words : List Char)
   /-- the official compiler's note on the enacted words ("So in original. Probably should be ...") -/
   | compilerNote (note : String)
