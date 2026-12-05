@@ -6,6 +6,29 @@ import UsLaw.Usc.T43.S4
 namespace UsLaw.Rules.Usc.T16.N30
 open UsLaw
 
+noncomputable def c_s460t_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s460t–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s460t–1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands and interests within boundaries", quote := "acquire by donation, purchase with" },
+        { kind := .power, who := "Secretary", what := "acquire up to ten acres outside boundaries for visitor contact station", amt := "not to exceed ten acres", quote := "acquire, by any of the above" },
+        { kind := .power, who := "Secretary", what := "exchange non-Federal land for suitable Federal land in Montana/Wyoming", quote := "accept title to any non-Federal" },
+        { kind := .power, who := "Secretary", what := "accept or pay cash to equalize exchange values", quote := "accept cash from, or pay cash" },
+        { kind := .permission, who := "Secretary", what := "acquire Montana or Wyoming state property only by donation or exchange", quote := "acquired only by donation or exchange" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460t–1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "include Crow Indian tribal lands without tribal council request", quote := "No part of the tribal mountain" },
+        { kind := .power, who := "Secretary", what := "develop and administer included Indian lands subject to tribal council limitations", quote := "developed and administered in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460t–1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s460t–1», "c/1", some 3⟩, rules := [{ kind := .right, who := "Crow Indian Tribe", what := "develop and operate water-based recreational facilities along reservation shoreline", quote := "permitted to develop and operate water-based" },
+        { kind := .right, who := "Crow Indian Tribe", what := "retain revenues from operation of facilities", quote := "revenues resulting from the operation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460t–1», "c/2", some 4⟩, rules := [{ kind := .definition, who := "shoreline", what := "land bordering Yellowtail Reservoir and Crow Reservation boundary plus reservoir part", quote := "“shoreline” means that land which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s460t_2 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s460t–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s460t–2», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate recreation area administration with Yellowtail Reservoir project purposes", quote := "coordinate administration of the recreation area" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460t–2», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "utilize NPS and natural resources statutory authorities", quote := "utilize such statutory authorities relating" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s460t_3 : Coverage :=
   { sec := UsLaw.Usc.T16.«s460t–3»,
     items := [
@@ -1176,22 +1199,9 @@ noncomputable def c_s460z_12 : Coverage :=
         { kind := .effect, who := "State of Oregon", what := "retains civil and criminal jurisdiction and taxing power", scope := "Oregon Dunes NRA", quote := "Nothing in this subchapter shall deprive" }] }],
     worded := [none] }
 
-noncomputable def c_s460z_13 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s460z–13»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s460z–13», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for land acquisition", amt := "max $5,750,000", scope := "Oregon Dunes NRA", quote := "not to exceed $5,750,000" },
-        { kind := .appropriation, who := "Congress", what := "authorize appropriations for development", amt := "max $12,700,000", scope := "Oregon Dunes NRA", quote := "not more than $12,700,000 is" }] }],
-    worded := [none] }
-
-noncomputable def c_s460z_2 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s460z–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s460z–2», "", none⟩, rules := [{ kind := .establishment, who := "Congress", what := "Inland Sector as inland buffer sector", quote := "established as an inland buffer sector" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s460t_3, c_s460t_4, c_s460tt, c_s460u, c_s460u_1, c_s460u_10, c_s460u_11, c_s460u_13, c_s460u_14, c_s460u_15, c_s460u_16, c_s460u_17, c_s460u_18, c_s460u_19, c_s460u_2, c_s460u_20, c_s460u_21, c_s460u_22, c_s460u_23, c_s460u_24, c_s460u_25, c_s460u_26, c_s460u_3, c_s460u_5, c_s460u_6, c_s460u_7, c_s460u_8, c_s460u_9, c_s460uu, c_s460uu_1, c_s460uu_11, c_s460uu_12, c_s460uu_13, c_s460uu_14, c_s460uu_2, c_s460uu_21, c_s460uu_22, c_s460uu_3, c_s460uu_31, c_s460uu_32, c_s460uu_41, c_s460uu_42, c_s460uu_43, c_s460uu_44, c_s460uu_45, c_s460uu_46, c_s460uu_47, c_s460uu_48, c_s460uu_49, c_s460uu_50, c_s460v, c_s460v_1, c_s460v_2, c_s460v_3, c_s460v_4, c_s460v_5, c_s460v_6, c_s460v_7, c_s460v_8, c_s460vv, c_s460vv_1, c_s460vv_10, c_s460vv_11, c_s460vv_12, c_s460vv_13, c_s460vv_14, c_s460vv_15, c_s460vv_16, c_s460vv_17, c_s460vv_18, c_s460vv_19, c_s460vv_2, c_s460vv_3, c_s460vv_4, c_s460vv_5, c_s460vv_6, c_s460vv_7, c_s460vv_8, c_s460vv_9, c_s460w, c_s460w_1, c_s460w_2, c_s460w_3, c_s460w_4, c_s460w_5, c_s460w_6, c_s460w_7, c_s460x, c_s460x_1, c_s460x_10, c_s460x_11, c_s460x_12, c_s460x_13, c_s460x_14, c_s460x_15, c_s460x_2, c_s460x_3, c_s460x_4, c_s460x_5, c_s460x_6, c_s460x_7, c_s460x_8, c_s460x_9, c_s460y, c_s460y_1, c_s460y_2, c_s460y_3, c_s460y_4, c_s460y_5, c_s460y_6, c_s460y_7, c_s460y_8, c_s460y_9, c_s460z, c_s460z_1, c_s460z_10, c_s460z_11, c_s460z_12, c_s460z_13, c_s460z_2]
+noncomputable def all : List Coverage := [c_s460t_1, c_s460t_2, c_s460t_3, c_s460t_4, c_s460tt, c_s460u, c_s460u_1, c_s460u_10, c_s460u_11, c_s460u_13, c_s460u_14, c_s460u_15, c_s460u_16, c_s460u_17, c_s460u_18, c_s460u_19, c_s460u_2, c_s460u_20, c_s460u_21, c_s460u_22, c_s460u_23, c_s460u_24, c_s460u_25, c_s460u_26, c_s460u_3, c_s460u_5, c_s460u_6, c_s460u_7, c_s460u_8, c_s460u_9, c_s460uu, c_s460uu_1, c_s460uu_11, c_s460uu_12, c_s460uu_13, c_s460uu_14, c_s460uu_2, c_s460uu_21, c_s460uu_22, c_s460uu_3, c_s460uu_31, c_s460uu_32, c_s460uu_41, c_s460uu_42, c_s460uu_43, c_s460uu_44, c_s460uu_45, c_s460uu_46, c_s460uu_47, c_s460uu_48, c_s460uu_49, c_s460uu_50, c_s460v, c_s460v_1, c_s460v_2, c_s460v_3, c_s460v_4, c_s460v_5, c_s460v_6, c_s460v_7, c_s460v_8, c_s460vv, c_s460vv_1, c_s460vv_10, c_s460vv_11, c_s460vv_12, c_s460vv_13, c_s460vv_14, c_s460vv_15, c_s460vv_16, c_s460vv_17, c_s460vv_18, c_s460vv_19, c_s460vv_2, c_s460vv_3, c_s460vv_4, c_s460vv_5, c_s460vv_6, c_s460vv_7, c_s460vv_8, c_s460vv_9, c_s460w, c_s460w_1, c_s460w_2, c_s460w_3, c_s460w_4, c_s460w_5, c_s460w_6, c_s460w_7, c_s460x, c_s460x_1, c_s460x_10, c_s460x_11, c_s460x_12, c_s460x_13, c_s460x_14, c_s460x_15, c_s460x_2, c_s460x_3, c_s460x_4, c_s460x_5, c_s460x_6, c_s460x_7, c_s460x_8, c_s460x_9, c_s460y, c_s460y_1, c_s460y_2, c_s460y_3, c_s460y_4, c_s460y_5, c_s460y_6, c_s460y_7, c_s460y_8, c_s460y_9, c_s460z, c_s460z_1, c_s460z_10, c_s460z_11, c_s460z_12]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s460t_3, c_s460t_4, c_s460tt, c_s460u, c_s460u_1, c_s460u_10, c_s460u_11, c_s460u_13, c_s460u_14, c_s460u_15, c_s460u_16, c_s460u_17, c_s460u_18, c_s460u_19, c_s460u_2, c_s460u_20, c_s460u_21, c_s460u_22, c_s460u_23, c_s460u_24, c_s460u_25, c_s460u_26, c_s460u_3, c_s460u_5, c_s460u_6, c_s460u_7, c_s460u_8, c_s460u_9, c_s460uu, c_s460uu_1, c_s460uu_11, c_s460uu_12, c_s460uu_13, c_s460uu_14, c_s460uu_2, c_s460uu_21, c_s460uu_22, c_s460uu_3, c_s460uu_31, c_s460uu_32, c_s460uu_41, c_s460uu_42, c_s460uu_43, c_s460uu_44, c_s460uu_45, c_s460uu_46, c_s460uu_47, c_s460uu_48, c_s460uu_49, c_s460uu_50, c_s460v, c_s460v_1, c_s460v_2, c_s460v_3, c_s460v_4, c_s460v_5, c_s460v_6, c_s460v_7, c_s460v_8, c_s460vv, c_s460vv_1, c_s460vv_10, c_s460vv_11, c_s460vv_12, c_s460vv_13, c_s460vv_14, c_s460vv_15, c_s460vv_16, c_s460vv_17, c_s460vv_18, c_s460vv_19, c_s460vv_2, c_s460vv_3, c_s460vv_4, c_s460vv_5, c_s460vv_6, c_s460vv_7, c_s460vv_8, c_s460vv_9, c_s460w, c_s460w_1, c_s460w_2, c_s460w_3, c_s460w_4, c_s460w_5, c_s460w_6, c_s460w_7, c_s460x, c_s460x_1, c_s460x_10, c_s460x_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s460x_12, c_s460x_13, c_s460x_14, c_s460x_15, c_s460x_2, c_s460x_3, c_s460x_4, c_s460x_5, c_s460x_6, c_s460x_7, c_s460x_8, c_s460x_9, c_s460y, c_s460y_1, c_s460y_2, c_s460y_3, c_s460y_4, c_s460y_5, c_s460y_6, c_s460y_7, c_s460y_8, c_s460y_9, c_s460z, c_s460z_1, c_s460z_10, c_s460z_11, c_s460z_12, c_s460z_13, c_s460z_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s460t_1, c_s460t_2, c_s460t_3, c_s460t_4, c_s460tt, c_s460u, c_s460u_1, c_s460u_10, c_s460u_11, c_s460u_13, c_s460u_14, c_s460u_15, c_s460u_16, c_s460u_17, c_s460u_18, c_s460u_19, c_s460u_2, c_s460u_20, c_s460u_21, c_s460u_22, c_s460u_23, c_s460u_24, c_s460u_25, c_s460u_26, c_s460u_3, c_s460u_5, c_s460u_6, c_s460u_7, c_s460u_8, c_s460u_9, c_s460uu, c_s460uu_1, c_s460uu_11, c_s460uu_12, c_s460uu_13, c_s460uu_14, c_s460uu_2, c_s460uu_21, c_s460uu_22, c_s460uu_3, c_s460uu_31, c_s460uu_32, c_s460uu_41, c_s460uu_42, c_s460uu_43, c_s460uu_44, c_s460uu_45, c_s460uu_46, c_s460uu_47, c_s460uu_48, c_s460uu_49, c_s460uu_50, c_s460v, c_s460v_1, c_s460v_2, c_s460v_3, c_s460v_4, c_s460v_5, c_s460v_6, c_s460v_7, c_s460v_8, c_s460vv, c_s460vv_1, c_s460vv_10, c_s460vv_11, c_s460vv_12, c_s460vv_13, c_s460vv_14, c_s460vv_15, c_s460vv_16, c_s460vv_17, c_s460vv_18, c_s460vv_19, c_s460vv_2, c_s460vv_3, c_s460vv_4, c_s460vv_5, c_s460vv_6, c_s460vv_7, c_s460vv_8, c_s460vv_9, c_s460w, c_s460w_1, c_s460w_2, c_s460w_3, c_s460w_4, c_s460w_5, c_s460w_6, c_s460w_7, c_s460x, c_s460x_1, c_s460x_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s460x_11, c_s460x_12, c_s460x_13, c_s460x_14, c_s460x_15, c_s460x_2, c_s460x_3, c_s460x_4, c_s460x_5, c_s460x_6, c_s460x_7, c_s460x_8, c_s460x_9, c_s460y, c_s460y_1, c_s460y_2, c_s460y_3, c_s460y_4, c_s460y_5, c_s460y_6, c_s460y_7, c_s460y_8, c_s460y_9, c_s460z, c_s460z_1, c_s460z_10, c_s460z_11, c_s460z_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N30

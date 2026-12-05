@@ -761,7 +761,7 @@ noncomputable def c_s3373 : Coverage :=
 noncomputable def c_s3374 : Coverage :=
   { sec := UsLaw.Usc.T5.«s3374»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s3374», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s3374», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s3374», "a/1", some 1⟩, rules := [{ kind := .permission, who := "State or local government employee", what := "appointed in Federal agency without regard to competitive service provisions", refs := [⟨UsLaw.Usc.T5.«s3374», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3374», "a/1", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s3374», "a/2", some 2⟩, rules := [{ kind := .effect, who := "State or local government employee", what := "deemed on detail to the Federal agency", refs := [⟨UsLaw.Usc.T5.«s3374», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3374», "a/2", some 2⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s3374», "b", some 3⟩, rules := [{ kind := .right, who := "appointed employee", what := "pay under chapter 51 and subchapter III of chapter 53", refs := [⟨UsLaw.Usc.T5.«s3374», "b", some 3⟩], quote := "" },
@@ -782,7 +782,7 @@ noncomputable def c_s3374 : Coverage :=
 noncomputable def c_s3375 : Coverage :=
   { sec := UsLaw.Usc.T5.«s3375»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s3375», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s3375», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s3375», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s3375», "a/1/A", some 2⟩, rules := [{ kind := .appropriation, who := "Federal agency appropriations", what := "pay or reimburse employee travel and per diem to and from assignment", refs := [⟨UsLaw.Usc.T5.«s3375», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3375», "a/1/A", some 2⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s3375», "a/1/B", some 3⟩, rules := [{ kind := .appropriation, who := "Federal agency appropriations", what := "pay or reimburse per diem allowance at assignment location", refs := [⟨UsLaw.Usc.T5.«s3375», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3375», "a/1/B", some 3⟩], quote := "" }] },
@@ -1221,7 +1221,7 @@ noncomputable def c_s3581 : Coverage :=
 noncomputable def c_s3582 : Coverage :=
   { sec := UsLaw.Usc.T5.«s3582»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s3582», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s3582», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s3582», "a/1", some 1⟩, rules := [{ kind := .right, who := "transferred employee", what := "retain retirement coverage, rights, benefits, and service credit", cond := ["employee and agency contributions deposited"], quote := "retain coverage, rights, and benefits under" }] },
       { loc := ⟨UsLaw.Usc.T5.«s3582», "a/2", some 2⟩, rules := [{ kind := .right, who := "transferred employee", what := "retain life and health insurance coverage and service credit", cond := ["employee and agency contributions deposited"], quote := "retain coverage, rights, and benefits under" }] },
       { loc := ⟨UsLaw.Usc.T5.«s3582», "a/3", some 3⟩, rules := [{ kind := .right, who := "transferred employee", what := "retain workers compensation coverage subject to offset", quote := "retain coverage, rights, and benefits under" }] },

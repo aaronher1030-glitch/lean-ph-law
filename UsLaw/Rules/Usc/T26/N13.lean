@@ -10,6 +10,22 @@ import UsLaw.Usc.T26.S6
 namespace UsLaw.Rules.Usc.T26.N13
 open UsLaw
 
+noncomputable def c_s6699 : Coverage :=
+  { sec := UsLaw.Usc.T26.«s6699»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "S corporation", what := "pay monthly penalty under subsection (b)", exc := ["failure is due to reasonable cause"], when := "each month up to 12 months", refs := [⟨UsLaw.Usc.T26.«s6037», "", none⟩, ⟨UsLaw.Usc.T26.«s6699», "b", some 3⟩], quote := "fails to file such return at" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "S corporation", what := "pay monthly penalty under subsection (b)", exc := ["failure is due to reasonable cause"], when := "each month up to 12 months", refs := [⟨UsLaw.Usc.T26.«s6037», "", none⟩, ⟨UsLaw.Usc.T26.«s6699», "b", some 3⟩], quote := "files a return which fails to" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "b", some 3⟩, rules := [{ kind := .effect, who := "S corporation", what := "monthly penalty is $195 times number of shareholders", refs := [⟨UsLaw.Usc.T26.«s6699», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s6699», "b/2", some 5⟩], quote := "amount determined under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "c", some 6⟩, rules := [{ kind := .procedure, who := "Secretary", what := "assess penalty imposed by subsection (a) against S corporation", refs := [⟨UsLaw.Usc.T26.«s6699», "a", some 0⟩], quote := "shall be assessed against the S" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "d", some 7⟩, rules := [{ kind := .exemption, who := "Secretary", what := "deficiency procedures under subchapter B chapter 63 do not apply", refs := [⟨UsLaw.Usc.T26.«s6699», "a", some 0⟩], quote := "Subchapter B of chapter 63 (relating" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "e/1", some 9⟩, rules := [{ kind := .effect, who := "S corporation", what := "increase $195 amount by section 1(f)(3) cost-of-living adjustment", cond := ["return required in calendar year after 2014"], refs := [⟨UsLaw.Usc.T26.«s6699», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s1», "f/3", some 17⟩], quote := "shall be increased by an amount equal" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6699», "e/2", some 10⟩, rules := [{ kind := .effect, who := "Secretary", what := "round inflation-adjusted amount down to next lowest multiple of $5", cond := ["amount is not a multiple of $5"], refs := [⟨UsLaw.Usc.T26.«s6699», "e/1", some 9⟩], quote := "rounded to the next lowest multiple" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s6700 : Coverage :=
   { sec := UsLaw.Usc.T26.«s6700»,
     items := [
@@ -610,13 +626,13 @@ noncomputable def c_s6726 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s6726», "b/1", some 2⟩, rules := [{ kind := .effect, who := "penalty", what := "maximum penalty on failures for any 1 return capped at $10000", amt := "$10,000", refs := [⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩], quote := "shall not exceed $10,000." }] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "b/2", some 3⟩, rules := [{ kind := .effect, who := "penalty", what := "substitute $50000 for $10000 in paragraph (1)", cond := ["failure under (a)", "fund gross assets exceed $10000000 on last day"], amt := "$50,000; threshold $10,000,000", refs := [⟨UsLaw.Usc.T26.«s6726», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩], quote := "paragraph (1) shall be applied by substituting" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "c", some 4⟩, rules := [{ kind := .effect, who := "penalty", what := "substitute $2500 for $500, $50000 for $10000, $250000 for $50000", cond := ["failure described in subsection (a) is due to intentional disregard"], amt := "$2,500; $50,000; $250,000", refs := [⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6726», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s6726», "b/2", some 3⟩], quote := "If a failure described in subsection (a) is due" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/1", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/2", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/3", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Secretary", what := "substitute $2,500 for $500 in subsection (a)", cond := ["failure is due to intentional disregard"], amt := "$2,500", refs := [⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩], quote := "subsection (a) shall be applied by" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Secretary", what := "substitute $50,000 for $10,000 in subsection (b)(1)", cond := ["failure is due to intentional disregard"], amt := "$50,000", refs := [⟨UsLaw.Usc.T26.«s6726», "b/1", some 2⟩], quote := "subsection (b)(1) shall be applied" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6726», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Secretary", what := "substitute $250,000 for $50,000 in subsection (b)(2)", cond := ["failure is due to intentional disregard"], amt := "$250,000", refs := [⟨UsLaw.Usc.T26.«s6726», "b/2", some 3⟩], quote := "subsection (b)(2) shall be applied" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "d", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "d/1", some 9⟩, rules := [{ kind := .effect, who := "dollar amounts", what := "increase dollar amounts in (a), (b), (c) by cost-of-living adjustment", when := "return required in calendar year beginning after 2025", refs := [⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6726», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s6726», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s1», "f/3", some 17⟩], quote := "each of the dollar amounts in subsections (a)," }] },
-      { loc := ⟨UsLaw.Usc.T26.«s6726», "d/1/A", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s6726», "d/1/B", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s6726», "d/1/A", some 10⟩, rules := [{ kind := .effect, who := "dollar amounts", what := "multiplied by section 1(f)(3) cost-of-living adjustment", when := "calendar years beginning after 2025", refs := [⟨UsLaw.Usc.T26.«s6726», "d/1/B", some 11⟩], quote := "such dollar amount, multiplied by" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6726», "d/1/B", some 11⟩, rules := [{ kind := .effect, who := "cost-of-living adjustment", what := "determined under section 1(f)(3) substituting calendar year 2024 for 2016", when := "calendar years beginning after 2025", refs := [⟨UsLaw.Usc.T26.«s1», "f/3", some 17⟩], quote := "the cost-of-living adjustment determined under" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "d/2", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "d/2/A", some 13⟩, rules := [{ kind := .effect, who := "dollar amount", what := "round $500 and $2500 amounts to next lowest multiple of $10", cond := ["increased amount is not a multiple of $10"], refs := [⟨UsLaw.Usc.T26.«s6726», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6726», "c/1", some 5⟩, ⟨UsLaw.Usc.T26.«s6726», "d/1", some 9⟩], quote := "such dollar amount shall be rounded to the" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6726», "d/2/B", some 14⟩, rules := [{ kind := .effect, who := "dollar amount", what := "round $10000000 asset threshold to next lowest multiple of $10000", cond := ["increased amount is not a multiple of $10000"], refs := [⟨UsLaw.Usc.T26.«s6726», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s6726», "d/1", some 9⟩], quote := "such dollar amount shall be rounded to the next lowest multiple of $10,000" }] },
@@ -629,7 +645,7 @@ noncomputable def c_s6751 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s6751», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "include penalty name, code section, and computation with penalty notice", refs := [⟨UsLaw.Usc.T26.«s6751», "c", some 6⟩], quote := "The Secretary shall include with each notice" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6751», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6751», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "assess no penalty without written personal approval by immediate supervisor", exc := ["approved by designated higher level official", "exception applies"], refs := [⟨UsLaw.Usc.T26.«s6751», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s6751», "c", some 6⟩], quote := "No penalty under this title shall be assessed" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s6751», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s6751», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6751», "b/2/A", some 4⟩, rules := [{ kind := .exemption, who := "assessment", what := "paragraph (1) supervisor approval requirement does not apply", cond := ["addition under 6651, 6654, 6655, or 6662(b)(9) or (10)"], refs := [⟨UsLaw.Usc.T26.«s6751», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s6651», "", none⟩, ⟨UsLaw.Usc.T26.«s6654», "", none⟩, ⟨UsLaw.Usc.T26.«s6655», "", none⟩, ⟨UsLaw.Usc.T26.«s6662», "b/9", some 10⟩, ⟨UsLaw.Usc.T26.«s6662», "b/10", some 11⟩], quote := "any addition to tax under section 6651," }] },
       { loc := ⟨UsLaw.Usc.T26.«s6751», "b/2/B", some 5⟩, rules := [{ kind := .exemption, who := "assessment", what := "paragraph (1) supervisor approval requirement does not apply", cond := ["penalty automatically calculated through electronic means"], refs := [⟨UsLaw.Usc.T26.«s6751», "b/1", some 2⟩], quote := "any other penalty automatically calculated through electronic" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6751», "c", some 6⟩, rules := [{ kind := .definition, who := "penalty", what := "includes any addition to tax or any additional amount", quote := "the term “penalty” includes any addition to" }] }],
@@ -784,7 +800,7 @@ noncomputable def c_s6863 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s6863», "b/3/B/iii", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6863», "b/3/C", some 13⟩, rules := [{ kind := .power, who := "Tax Court", what := "review determination that seized property may be sold", refs := [⟨UsLaw.Usc.T26.«s6863», "b/3/A/iii", some 8⟩, ⟨UsLaw.Usc.T26.«s6863», "b/3/B", some 9⟩], quote := "Tax Court shall have jurisdiction to review" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6863», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s6863», "c/1", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s6863», "c/1", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6863», "c/1/A", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "sell seized property before district court judgment final", cond := ["section 7429(b) action commenced"], refs := [⟨UsLaw.Usc.T26.«s7429», "b", some 10⟩, ⟨UsLaw.Usc.T26.«s6862», "a", some 0⟩], quote := "on or before the day on which" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6863», "c/1/B", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "sell seized property before section 7429 periods expire", exc := ["action commenced under section 7429(b)"], refs := [⟨UsLaw.Usc.T26.«s7429», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s7429», "b", some 10⟩, ⟨UsLaw.Usc.T26.«s6862», "a", some 0⟩], quote := "before the day after the expiration of" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6863», "c/2", some 18⟩, rules := [{ kind := .effect, who := "property under paragraph (1)", what := "subsection (b)(3)(B) exceptions apply", refs := [⟨UsLaw.Usc.T26.«s6863», "b/3/B", some 9⟩, ⟨UsLaw.Usc.T26.«s6863», "c/1", some 15⟩], quote := "exceptions provided by subsection (b)(3)(B) shall" }] }],
@@ -800,8 +816,8 @@ noncomputable def c_s6867 : Coverage :=
   { sec := UsLaw.Usc.T26.«s6867»,
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s6867», "a", some 0⟩, rules := [{ kind := .effect, who := "cash", what := "presumed gross income of single individual with jeopardy", cond := ["possessor of over $10000 cash disclaims"], amt := "> $10,000", refs := [⟨UsLaw.Usc.T26.«s6867», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s6867», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s6851», "", none⟩, ⟨UsLaw.Usc.T26.«s6861», "", none⟩], quote := "it shall be presumed that such cash" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s6867», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s6867», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s6867», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual", what := "cash presumed gross income if not claimed as his", cond := ["possessor of cash over $10,000"], amt := "$10,000", refs := [⟨UsLaw.Usc.T26.«s6851», "", none⟩, ⟨UsLaw.Usc.T26.«s6861», "", none⟩], quote := "as his, or" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s6867», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "cash presumed gross income if not claimed as belonging to identifiable owner", cond := ["possessor of cash over $10,000"], amt := "$10,000", refs := [⟨UsLaw.Usc.T26.«s6851», "", none⟩, ⟨UsLaw.Usc.T26.«s6861», "", none⟩], quote := "as belonging to another person whose" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6867», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s6867», "b/1", some 4⟩, rules := [{ kind := .effect, who := "cash amount", what := "treated as taxable income for year of possession", quote := "entire amount of the cash shall be" }] },
       { loc := ⟨UsLaw.Usc.T26.«s6867», "b/2", some 5⟩, rules := [{ kind := .effect, who := "cash income", what := "treated as taxable at highest section 1 rate", refs := [⟨UsLaw.Usc.T26.«s1», "", none⟩], quote := "taxable at the highest rate of tax" }] },
@@ -932,7 +948,7 @@ noncomputable def c_s7012 : Coverage :=
 noncomputable def c_s7101 : Coverage :=
   { sec := UsLaw.Usc.T26.«s7101»,
     items := [
-      { loc := ⟨UsLaw.Usc.T26.«s7101», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s7101», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s7101», "1", some 0⟩, rules := [{ kind := .duty, who := "person required to furnish bond or security", what := "furnish bond in form and with sureties prescribed by regulations", quote := "bond or security shall be in" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7101», "2", some 1⟩, rules := [{ kind := .permission, who := "person required to furnish bond or security", what := "deposit US bonds or notes in lieu of bond or security", quote := "deposit bonds or notes of the" }] }],
     worded := [none, some 0, some 1] }
@@ -994,7 +1010,7 @@ noncomputable def c_s7122 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s7122», "c/2/B", some 15⟩, rules := [{ kind := .effect, who := "assessed tax or other amounts", what := "reduced by user fee imposed with respect to offer-in-compromise", quote := "reduced by any user fee imposed" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7122», "c/2/C", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "issue regulations waiving payment required under paragraph (1)", refs := [⟨UsLaw.Usc.T26.«s7122», "c/1", some 6⟩, ⟨UsLaw.Usc.T26.«s7122», "d/3", some 23⟩], quote := "issue regulations waiving any payment" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7122», "c/3", some 17⟩, rules := [{ kind := .exemption, who := "taxpayer with AGI not exceeding 250 percent of poverty level", what := "exempt from partial payment and user fee for offer-in-compromise", amt := "<= 250% of poverty level", refs := [⟨UsLaw.Usc.T26.«s7122», "c/1", some 6⟩], quote := "shall not apply to any" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s7122», "d", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s7122», "d", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s7122», "d/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe guidelines for IRS officers and employees to evaluate offers", quote := "prescribe guidelines for officers and employees" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7122», "d/2", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s7122», "d/2/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and publish schedules of national and local living expense allowances", quote := "develop and publish schedules of national" }] },
@@ -1533,11 +1549,11 @@ noncomputable def c_s7408 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s7408», "a", some 0⟩, rules := [{ kind := .power, who := "United States", what := "commence civil action to enjoin specified conduct", cond := ["requested by the Secretary"], refs := [⟨UsLaw.Usc.T26.«s7408», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s7402», "a", some 0⟩], quote := "commenced at the request of the" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7408», "b", some 1⟩, rules := [{ kind := .power, who := "court", what := "enjoin person from specified conduct or penalty activity", cond := ["person engaged in specified conduct and injunction appropriate"], refs := [⟨UsLaw.Usc.T26.«s7408», "c", some 4⟩], quote := "court may enjoin such person from" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s7408», "b/1", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s7408», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s7408», "b/1", some 2⟩, rules := [{ kind := .power, who := "court", what := "enjoin specified conduct or other activity subject to penalty", cond := ["person has engaged in specified conduct"], refs := [⟨UsLaw.Usc.T26.«s7408», "b/2", some 3⟩], quote := "that the person has engaged in" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s7408», "b/2", some 3⟩, rules := [{ kind := .power, who := "court", what := "enjoin specified conduct or other activity subject to penalty", cond := ["injunctive relief is appropriate to prevent recurrence"], refs := [⟨UsLaw.Usc.T26.«s7408», "b/1", some 2⟩], quote := "that injunctive relief is appropriate to" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7408», "c", some 4⟩, rules := [{ kind := .definition, who := "specified conduct", what := "action or failure subject to specified penalties or rules", refs := [⟨UsLaw.Usc.T26.«s6700», "", none⟩, ⟨UsLaw.Usc.T26.«s6701», "", none⟩, ⟨UsLaw.Usc.T26.«s6707», "", none⟩, ⟨UsLaw.Usc.T26.«s6708», "", none⟩], quote := "term “specified conduct” means any" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s7408», "c/1", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s7408», "c/2", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s7408», "c/1", some 5⟩, rules := [{ kind := .definition, who := "specified conduct", what := "action or failure subject to penalty under section 6700, 6701, 6707, or 6708", refs := [⟨UsLaw.Usc.T26.«s6700», "", none⟩, ⟨UsLaw.Usc.T26.«s6701», "", none⟩, ⟨UsLaw.Usc.T26.«s6707», "", none⟩, ⟨UsLaw.Usc.T26.«s6708», "", none⟩], quote := "subject to penalty under section 6700" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s7408», "c/2", some 6⟩, rules := [{ kind := .definition, who := "specified conduct", what := "action or failure violating regulations under cited title 31 section", quote := "in violation of any requirement under" }] },
       { loc := ⟨UsLaw.Usc.T26.«s7408», "d", some 7⟩, rules := [{ kind := .effect, who := "citizen or resident outside judicial districts", what := "treated as residing in the District of Columbia", cond := ["does not reside or have principal business in district"], quote := "treated for purposes of this section" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
@@ -1558,18 +1574,10 @@ noncomputable def c_s7409 : Coverage :=
         { kind := .definition, who := "political expenditures", what := "meaning given by section 4955", refs := [⟨UsLaw.Usc.T26.«s4955», "", none⟩], quote := "and “political expenditures” have the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s7410 : Coverage :=
-  { sec := UsLaw.Usc.T26.«s7410»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T26.«s7410», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s7410», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s7410», "3", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s6700, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6707A, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6715A, c_s6717, c_s6718, c_s6719, c_s6720, c_s6720A, c_s6720B, c_s6720C, c_s6721, c_s6722, c_s6723, c_s6724, c_s6725, c_s6726, c_s6751, c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6808, c_s6851, c_s6852, c_s6861, c_s6862, c_s6863, c_s6864, c_s6867, c_s6871, c_s6872, c_s6873, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s7001, c_s7011, c_s7012, c_s7101, c_s7102, c_s7103, c_s7121, c_s7122, c_s7123, c_s7124, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7212, c_s7213, c_s7213A, c_s7214, c_s7215, c_s7216, c_s7217, c_s7231, c_s7232, c_s7261, c_s7262, c_s7268, c_s7269, c_s7270, c_s7271, c_s7272, c_s7273, c_s7275, c_s7301, c_s7302, c_s7303, c_s7304, c_s7321, c_s7322, c_s7323, c_s7324, c_s7325, c_s7327, c_s7328, c_s7341, c_s7342, c_s7343, c_s7344, c_s7345, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410]
+noncomputable def all : List Coverage := [c_s6699, c_s6700, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6707A, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6715A, c_s6717, c_s6718, c_s6719, c_s6720, c_s6720A, c_s6720B, c_s6720C, c_s6721, c_s6722, c_s6723, c_s6724, c_s6725, c_s6726, c_s6751, c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6808, c_s6851, c_s6852, c_s6861, c_s6862, c_s6863, c_s6864, c_s6867, c_s6871, c_s6872, c_s6873, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s7001, c_s7011, c_s7012, c_s7101, c_s7102, c_s7103, c_s7121, c_s7122, c_s7123, c_s7124, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7212, c_s7213, c_s7213A, c_s7214, c_s7215, c_s7216, c_s7217, c_s7231, c_s7232, c_s7261, c_s7262, c_s7268, c_s7269, c_s7270, c_s7271, c_s7272, c_s7273, c_s7275, c_s7301, c_s7302, c_s7303, c_s7304, c_s7321, c_s7322, c_s7323, c_s7324, c_s7325, c_s7327, c_s7328, c_s7341, c_s7342, c_s7343, c_s7344, c_s7345, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6700, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6707A, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6715A, c_s6717, c_s6718, c_s6719, c_s6720, c_s6720A, c_s6720B, c_s6720C, c_s6721, c_s6722].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6699, c_s6700, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6707A, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6715A, c_s6717, c_s6718, c_s6719, c_s6720, c_s6720A, c_s6720B, c_s6720C, c_s6721, c_s6722].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s6723, c_s6724, c_s6725, c_s6726, c_s6751, c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6808, c_s6851, c_s6852, c_s6861, c_s6862, c_s6863, c_s6864, c_s6867, c_s6871, c_s6872, c_s6873, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s7001, c_s7011, c_s7012, c_s7101, c_s7102, c_s7103].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s7121, c_s7122, c_s7123, c_s7124, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7212, c_s7213, c_s7213A, c_s7214, c_s7215, c_s7216, c_s7217, c_s7231, c_s7232, c_s7261, c_s7262, c_s7268, c_s7269, c_s7270, c_s7271, c_s7272, c_s7273, c_s7275, c_s7301, c_s7302, c_s7303, c_s7304, c_s7321, c_s7322, c_s7323, c_s7324, c_s7325, c_s7327, c_s7328, c_s7341, c_s7342, c_s7343, c_s7344, c_s7345, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s7121, c_s7122, c_s7123, c_s7124, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7212, c_s7213, c_s7213A, c_s7214, c_s7215, c_s7216, c_s7217, c_s7231, c_s7232, c_s7261, c_s7262, c_s7268, c_s7269, c_s7270, c_s7271, c_s7272, c_s7273, c_s7275, c_s7301, c_s7302, c_s7303, c_s7304, c_s7321, c_s7322, c_s7323, c_s7324, c_s7325, c_s7327, c_s7328, c_s7341, c_s7342, c_s7343, c_s7344, c_s7345, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T26.N13

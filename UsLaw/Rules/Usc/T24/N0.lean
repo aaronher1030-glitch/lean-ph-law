@@ -642,7 +642,7 @@ noncomputable def c_s416 : Coverage :=
       { loc := ⟨UsLaw.Usc.T24.«s416», "c/4", some 20⟩, rules := [{ kind := .effect, who := "Administrator of each facility", what := "be a nonvoting member of Advisory Council", quote := "shall be a nonvoting member of" }] },
       { loc := ⟨UsLaw.Usc.T24.«s416», "c/5", some 21⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "designate Chairperson of Advisory Council", quote := "shall designate one member of the" }] },
       { loc := ⟨UsLaw.Usc.T24.«s416», "d", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T24.«s416», "d/1", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T24.«s416», "d/1", some 23⟩, rules := [{ kind := .effect, who := "member of the Advisory Council", what := "term of service is two years", exc := ["provided in paragraphs (2), (3), (4)"], refs := [⟨UsLaw.Usc.T24.«s416», "d/2", some 24⟩, ⟨UsLaw.Usc.T24.«s416», "d/3", some 25⟩, ⟨UsLaw.Usc.T24.«s416», "d/4", some 26⟩], quote := "shall be two years. The Secretary" }] },
       { loc := ⟨UsLaw.Usc.T24.«s416», "d/2", some 24⟩, rules := [{ kind := .permission, who := "member of Advisory Council", what := "continue serving after expiration until successor designated", exc := ["earlier terminated by Secretary of Defense"], quote := "may continue to serve as a" }] },
       { loc := ⟨UsLaw.Usc.T24.«s416», "d/3", some 25⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "terminate term of service before expiration", quote := "may terminate the term of service" }] },
       { loc := ⟨UsLaw.Usc.T24.«s416», "d/4", some 26⟩, rules := [{ kind := .effect, who := "member of Advisory Council", what := "serves only while assigned to qualifying position", quote := "serves as a member of the" }] },
@@ -703,8 +703,8 @@ noncomputable def c_s418 : Coverage :=
       { loc := ⟨UsLaw.Usc.T24.«s418», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "request inspection of facility by accrediting organization", quote := "shall request the inspection of each" }] },
       { loc := ⟨UsLaw.Usc.T24.«s418», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Operating Officer and Administrator", what := "make staff and records available for inspection", quote := "shall make all staff, other personnel" }] },
       { loc := ⟨UsLaw.Usc.T24.«s418», "c", some 2⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "submit inspection report and plan within 60 days", when := "not later than 60 days after receipt", refs := [⟨UsLaw.Usc.T24.«s418», "c/1", some 3⟩, ⟨UsLaw.Usc.T24.«s418», "c/2", some 4⟩], quote := "shall submit to the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T24.«s418», "c/1", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T24.«s418», "c/2", some 4⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T24.«s418», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "submit inspection report results to specified officials", when := "not later than 60 days after receiving inspection report", quote := "submit to the Secretary of Defense" }] },
+      { loc := ⟨UsLaw.Usc.T24.«s418», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "submit plan addressing report recommendations to specified officials", when := "not later than 60 days after receiving inspection report", quote := "plan to address any recommendations and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s419 : Coverage :=

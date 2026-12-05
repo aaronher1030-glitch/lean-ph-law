@@ -2,15 +2,89 @@ import UsLaw.Kernel.Norm
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T2.S3
 import UsLaw.Usc.T33.S3
 import UsLaw.Usc.T42.S10
 import UsLaw.Usc.T42.S9
 import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T5.S0
 
 namespace UsLaw.Rules.Usc.T42.N54
 open UsLaw
+
+noncomputable def c_s1962d_11a : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1962d–11a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11a», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Congress", what := "grant consent to construct Potomac River water diversion structure", refs := [⟨UsLaw.Usc.T42.«s1962d–11a», "a/2", some 2⟩], quote := "the consent of Congress is granted" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11a», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Washington Suburban Sanitary Commission", what := "not construct structure before written low-flow water allocation agreement is executed", refs := [⟨UsLaw.Usc.T42.«s1962d–11a», "a/1", some 1⟩], quote := "may not be constructed until" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11a», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "enter low-flow water allocation agreement and amendments or revisions", refs := [⟨UsLaw.Usc.T42.«s1962d–11a», "a/2", some 2⟩], quote := "is authorized to enter into the agreement" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11a», "c", some 4⟩, rules := [{ kind := .effect, who := "State of Maryland, Virginia, DC, Corps of Engineers", what := "preserve riparian rights and water appropriation authority existing October 22, 1976", exc := ["provided in subsection (a)(2) agreement"], refs := [⟨UsLaw.Usc.T42.«s1962d–11a», "a/2", some 2⟩], quote := "nothing in this section shall alter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1962d_11b : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1962d–11b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11b», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "permit water delivery from DC system to Maryland metropolitan entities", quote := "is authorized to permit the delivery" },
+        { kind := .duty, who := "requesting entity", what := "pay connection expenses, subsequent changes, and water use charges determined reasonable", refs := [⟨UsLaw.Usc.T42.«s1962d–11b», "a", some 0⟩], quote := "shall be paid by the requesting entity" },
+        { kind := .duty, who := "requesting entity", what := "pay water charges at prescribed times under prescribed regulations", refs := [⟨UsLaw.Usc.T42.«s1962d–11b», "a", some 0⟩], quote := "Payments shall be made at such time" },
+        { kind := .power, who := "Secretary of the Army", what := "revoke water permit at any time", refs := [⟨UsLaw.Usc.T42.«s1962d–11b», "a", some 0⟩], quote := "may revoke any permit for the use" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–11b», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "purchase water from Maryland or Virginia connected authorities and pay agreed charges", quote := "is authorized to purchase water from" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1962d_14a : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1962d–14a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare expeditious environmentally sound Alaska hydroelectric development is in national interest", quote := "expeditious development of hydroelectric power generating" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare Chief of Engineers expertise should be utilized for public projects", quote := "expertise of the Chief of Engineers can" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩, rules := [{ kind := .establishment, who := "United States", what := "establish Alaska Hydroelectric Power Development Fund in Treasury", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "e", some 8⟩, ⟨UsLaw.Usc.T42.«s1962d–14a», "f", some 9⟩], quote := "established in the Treasury of the United" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "c", some 4⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriation of $25,000,000 to Alaska Hydroelectric Fund", amt := "$25,000,000", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "authorized to be appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "d/1", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "request Secretary of Treasury invest excess fund moneys in US obligations", cond := ["moneys in fund exceed current needs"], refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "he may request the investment of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "d/2", some 7⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "deposit fund moneys in Federal Reserve bank or agreed financial institutions", cond := ["approved by Secretary of the Treasury"], refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "may deposit moneys of the fund" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "e", some 8⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "expend fund moneys for Alaska phase I design memorandum", cond := ["non-Federal authorities agree in writing to repay costs"], refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "authorized to make expenditures from the fund" },
+        { kind := .prohibition, who := "Secretary of the Army", what := "not transmit favorable phase I report to Congress before full repayment", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "e", some 8⟩], quote := "shall not transmit any favorable report" },
+        { kind := .power, who := "Secretary of the Army", what := "expend non-Federal funds deposited as advance against construction costs", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "authorized to make expenditures from non-Federal" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "f", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "construct authorized Alaska hydroelectric projects using deposited non-Federal funds", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩, ⟨UsLaw.Usc.T42.«s1962d–14a», "g/1", some 11⟩], quote := "authorized to construct such projects including" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "g", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of the Army, non-Federal public authorities", what := "agree in writing on full non-Federal construction cost payment and submit", when := "prior to initiating construction", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "b", some 3⟩], quote := "shall agree in writing, and submit" },
+        { kind := .duty, who := "non-Federal public authorities", what := "pay total non-Federal obligation on or before estimated generation date", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "g/1", some 11⟩], quote := "total non-Federal obligation shall be paid" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "g/2", some 12⟩, rules := [{ kind := .duty, who := "United States", what := "assume excess costs caused by acts of God, schedule failures, design failures", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "g/1", some 11⟩], quote := "United States shall assume the responsibility" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "h", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "convey project title, rights, and interests to non-Federal public authorities", when := "upon full payment under subsection (g)(1)", refs := [⟨UsLaw.Usc.T42.«s1962d–14a», "g/1", some 11⟩], quote := "authorized and directed, pursuant to the agreement" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–14a», "i", some 14⟩, rules := [{ kind := .effect, who := "Congress", what := "cite section as Alaska Hydroelectric Power Development Act", quote := "cited as the “Alaska Hydroelectric Power" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1962d_15 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1962d–15»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–15», "", none⟩, rules := [{ kind := .effect, who := "non-Federal interests", what := "damages hold-harmless requirement excludes damages from United States or contractor fault or negligence", quote := "does not include damages due to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1962d_16 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1962d–16»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "cooperate in preparing comprehensive water and related resources plans and submit reports", quote := "is authorized to cooperate with any State" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/2/A", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "provide technical assistance to requesting governmental agency or non-Federal interest", quote := "may provide technical assistance to such" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "technical assistance", what := "includes data integration, environmental analysis, and abandoned structure title research", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/2/A", some 3⟩], quote := "may include provision and integration of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/3", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "work with institution of higher education in carrying out subsection", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s1962d–16», "a/2", some 2⟩], quote := "may work with an institution of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "prioritize subsection assistance to address inland and coastal life safety risks", scope := "to maximum extent practicable", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a", some 0⟩], quote := "Secretary shall prioritize the provision of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "b/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "establish and collect assistance fees from non-Federal bodies recovering 50 percent", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a", some 0⟩], quote := "authorized to establish appropriate fees, as" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "b/2", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "accept and expend funds exceeding established fees for assistance", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "b/1", some 8⟩], quote := "may accept and expend funds in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "b/3", some 10⟩, rules := [{ kind := .permission, who := "non-Federal entities", what := "provide non-Federal cost-share through services, materials, supplies, or in-kind services", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "b/1", some 8⟩], quote := "non-Federal contribution for preparation of a" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "b/4", some 11⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "deposit collected fees into Contributions and Advances, Rivers and Harbors account", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "b/1", some 8⟩], quote := "Fees collected under this subsection shall" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "c/1", some 13⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize up to $30,000,000 annually for subsection (a)(1), maximum $5,000,000 per State", amt := "$30,000,000 annually", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/1", some 1⟩], quote := "authorized to be appropriated not to exceed" },
+        { kind := .power, who := "Secretary of the Army", what := "allow 2 or more States to combine subsection (a)(1) funds", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/1", some 1⟩], quote := "may allow 2 or more States" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "c/2", some 14⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $30,000,000 annually for technical assistance under subsection (a)(2)", amt := "$30,000,000 annually", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/2", some 2⟩], quote := "authorized to be appropriated $30,000,000 annually" },
+        { kind := .power, who := "Secretary of the Army", what := "use up to $2,000,000 annually for nonprofit cooperative agreements for rural communities", amt := "$2,000,000 annually", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "c/2", some 14⟩, ⟨UsLaw.Usc.T42.«s1962d–16», "a/2", some 2⟩], quote := "not more than $2,000,000 annually may" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "d", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "submit annual report on proposed subsection (a)(1) funding activities to committees", when := "concurrent with President's budget submission", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a/1", some 1⟩], quote := "Secretary shall submit to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "e", some 16⟩, rules := [{ kind := .definition, who := "State", what := "several States, Indian tribes, Puerto Rico, Guam, American Samoa, Virgin Islands, Northern Marianas, Trust Territory", quote := "term “State” means the several States" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "f/1", some 18⟩, rules := [{ kind := .effect, who := "Indian tribes, territories", what := "set assistance cost-share under referenced statutory provision", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "e", some 16⟩], quote := "cost-share for assistance under this section" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1962d–16», "f/2", some 19⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "waive assistance fee collection for economically disadvantaged community local governments", refs := [⟨UsLaw.Usc.T42.«s1962d–16», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1962d–16», "b/1", some 8⟩], quote := "authorized to waive the collection of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s1962d_17 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1962d–17»,
@@ -1125,7 +1199,7 @@ noncomputable def c_s2000d_6 : Coverage :=
 noncomputable def c_s2000d_7 : Coverage :=
   { sec := UsLaw.Usc.T42.«s2000d–7»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000d–7», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000d–7», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2000d–7», "a/1", some 1⟩, rules := [{ kind := .effect, who := "State", what := "not immune under Eleventh Amendment from federally assisted discrimination suits", quote := "A State shall not be immune under" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000d–7», "a/2", some 2⟩, rules := [{ kind := .effect, who := "any person", what := "remedies available against State same as other entities", refs := [⟨UsLaw.Usc.T42.«s2000d–7», "a/1", some 1⟩], quote := "remedies (including remedies both at law and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000d–7», "b", some 3⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "applies to violations occurring after October 21, 1986", when := "after October 21, 1986", refs := [⟨UsLaw.Usc.T42.«s2000d–7», "a", some 0⟩], quote := "The provisions of subsection (a) shall" }] }],
@@ -1288,105 +1362,10 @@ noncomputable def c_s2000e_16a : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2000e–16a», "c", some 2⟩, rules := [{ kind := .definition, who := "violation", what := "practice that violates [ref]", refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "", none⟩], quote := "“violation” means a practice that violates" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s2000e_16b : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2000e–16b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "covered employers", what := "discrimination against Presidential appointees or State employees", refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s1219», "", none⟩], quote := "shall be made free from any discrimination" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/1", some 5⟩, rules := [{ kind := .effect, who := "remedies under section 1219(a)(1) and section 2000e–16c(a)", what := "include specified Title VII and Section 1981 remedies", cond := ["violation of subsection (a)(1) or (a)(3)"], refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s1981», "", none⟩, ⟨UsLaw.Usc.T42.«s1981a», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–5», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–16», "d", some 8⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "may include, in the case of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/2", some 6⟩, rules := [{ kind := .effect, who := "remedies under section 1219(a)(1) and section 2000e–16c(a)", what := "include remedies appropriate under [ref]", cond := ["violation of subsection (a)(2)"], refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "may include, in the case of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "adjudicator", what := "award punitive damages", refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "b", some 4⟩], quote := "may not include punitive damages" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s2000e_16c : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2000e–16c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩, rules := [{ kind := .effect, who := "rights, protections, and remedies under [ref]", what := "apply to specified employees of State elected officials", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a/3", some 3⟩], quote := "shall apply with respect to employment" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/1", some 5⟩, rules := [{ kind := .right, who := "individual referred to in subsection (a)", what := "file complaint with EEOC", when := "not later than 180 days after violation", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "may file a complaint alleging a" },
-        { kind := .duty, who := "Equal Employment Opportunity Commission", what := "determine violation and set relief by final order", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "shall determine whether a violation has" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/A", some 7⟩, rules := [{ kind := .effect, who := "[ref]", what := "apply to any proceeding under this section", quote := "shall apply with respect to any proceeding" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/B", some 8⟩, rules := [{ kind := .definition, who := "any charge filed by a member of Commission...", what := "complaint filed under this section", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/A", some 7⟩], quote := "means a complaint filed under this section" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "c", some 9⟩, rules := [{ kind := .right, who := "party aggrieved by final order", what := "obtain review under chapter 158 of title 28", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩], quote := "may obtain a review of such order" },
-        { kind := .definition, who := "agency", what := "Equal Employment Opportunity Commission for review under chapter 158", quote := "shall be an “agency” as that" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d", some 10⟩, rules := [{ kind := .duty, who := "reviewing court", what := "set aside final order under subsection (b)", cond := ["arbitrary, unprocedural, or unsupported by evidence"], refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/1", some 11⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/2", some 12⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/3", some 13⟩], quote := "court shall set aside a final" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "e", some 14⟩, rules := [{ kind := .power, who := "court", what := "allow attorney's fees to prevailing individual", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "attorney’s fees may be allowed by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s2000e_17 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2000e–17»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–17», "", none⟩, rules := [{ kind := .prohibition, who := "agency or officer of United States", what := "deny, withhold, terminate, or suspend Government contract", exc := ["prior hearing and adjudication under [ref]"], quote := "No Government contract, or portion thereof" },
-        { kind := .effect, who := "affirmative action plan", what := "deemed accepted when compliance agency accepts without OFCC disapproval", when := "unless OFCC disapproves within 45 days", refs := [⟨UsLaw.Usc.T42.«s2000e–17», "", none⟩], quote := "deemed to have been accepted by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2000e_2 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2000e–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employer", what := "not fail to hire, discharge, or discriminate based on protected traits", quote := "fail or refuse to hire or" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employer", what := "not limit, segregate, or classify employees or applicants discriminatorily", quote := "limit, segregate, or classify his employees" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "b", some 3⟩, rules := [{ kind := .prohibition, who := "employment agency", what := "not fail to refer, classify, or discriminate based on protected traits", quote := "fail or refuse to refer for" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not exclude, expel, or discriminate based on protected traits", quote := "exclude or to expel from its" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not limit, segregate, classify, or fail to refer individuals discriminatorily", quote := "limit, segregate, or classify its membership" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not cause or attempt to cause employer discrimination", quote := "cause or attempt to cause an" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "d", some 8⟩, rules := [{ kind := .prohibition, who := "employer, labor organization, or training committee", what := "not discriminate in training or apprenticeship programs", quote := "discriminate against any individual because of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "e", some 9⟩, rules := [{ kind := .exemption, who := "employer, agency, union, training committee, or school", what := "act on religion, sex, national origin if BFOQ or religious school", quote := "bona fide occupational qualification reasonably necessary" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "f", some 10⟩, rules := [{ kind := .exemption, who := "employer, labor organization, committee, or agency", what := "act with respect to Communist Party or registered organization member", quote := "phrase “unlawful employment practice” shall not" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g", some 11⟩, rules := [{ kind := .exemption, who := "employer, employment agency, or labor organization", what := "fail to hire, discharge, or refuse referral for unfulfilled security requirements", cond := ["position has national security requirement", "individual has not fulfilled requirement"], refs := [⟨UsLaw.Usc.T42.«s2000e–2», "g/1", some 12⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "g/2", some 13⟩], quote := "not fulfilled or has ceased to" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "h", some 14⟩, rules := [{ kind := .exemption, who := "employer", what := "apply bona fide seniority, merit, production, or location systems, or authorized wage differentials", quote := "bona fide seniority or merit system" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "i", some 15⟩, rules := [{ kind := .exemption, who := "business or enterprise", what := "give preferential treatment to Indians living on or near reservation", scope := "on or near Indian reservation", quote := "preferential treatment is given to any" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "j", some 16⟩, rules := [{ kind := .effect, who := "subchapter", what := "not require preferential treatment to correct numeric or percentage imbalances", quote := "Nothing contained in this subchapter shall" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A/i", some 20⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish disparate impact practice by showing practice causes impact and no business necessity", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/i", some 23⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/ii", some 24⟩], quote := "practice that causes a disparate impact" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A/ii", some 21⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish disparate impact practice by showing alternative practice refused by respondent", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "k/1/C", some 25⟩], quote := "complaining party makes the demonstration" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/i", some 23⟩, rules := [{ kind := .duty, who := "complaining party", what := "demonstrate each challenged practice causes disparate impact unless inseparable", quote := "each particular challenged employment practice causes" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/ii", some 24⟩, rules := [{ kind := .exemption, who := "respondent", what := "not demonstrate business necessity if practice does not cause disparate impact", cond := ["respondent demonstrates practice causes no impact"], quote := "not be required to demonstrate that" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/C", some 25⟩, rules := [{ kind := .procedure, who := "complaining party", what := "demonstrate alternative employment practice in accordance with law on June 4, 1989", quote := "in accordance with the law as" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/2", some 26⟩, rules := [{ kind := .prohibition, who := "respondent", what := "not use business necessity defense against intentional discrimination claim", quote := "may not be used as a" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/3", some 27⟩, rules := [{ kind := .effect, who := "rule barring illegal drug users", what := "considered unlawful practice only if adopted with discriminatory intent", quote := "considered an unlawful employment practice under" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "l", some 28⟩, rules := [{ kind := .prohibition, who := "respondent", what := "not alter or use different cutoff scores on employment tests discriminatorily", quote := "adjust the scores of, use different" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "m", some 29⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish unlawful practice by demonstrating protected trait was motivating factor", quote := "was a motivating factor for any" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/A", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "not challenge employment practice implementing litigated or consent judgment under specified circumstances", exc := ["n/2"], refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B", some 33⟩], quote := "may not be challenged under the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i", some 34⟩, rules := [{ kind := .effect, who := "person with prior notice and opportunity to object", what := "barred from challenging litigated or consent judgment or order", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/I", some 35⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/II", some 36⟩], quote := "actual notice of the proposed judgment" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/I", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/II", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/ii", some 37⟩, rules := [{ kind := .effect, who := "adequately represented person", what := "barred from challenging litigated or consent judgment or order", exc := ["intervening change in law or fact"], quote := "whose interests were adequately represented by" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/A", some 39⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not alter intervention standards or rights of successful intervenors", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "alter the standards for intervention under" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/B", some 40⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not apply to rights of parties, class members, or Federal group", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "apply to the rights of parties" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/C", some 41⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not prevent challenges based on collusion, fraud, transparent invalidity, or jurisdiction", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "prevent challenges to a litigated or" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/D", some 42⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not authorize denial of constitutional due process", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "authorize or permit the denial to" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/3", some 43⟩, rules := [{ kind := .procedure, who := "challenger of consent judgment or order", what := "bring action in court and before judge entering judgment", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1", some 31⟩], quote := "brought in the court, and if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s2000e_3 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2000e–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employer, employment agency, joint committee, or labor organization", what := "not discriminate against individual for opposing unlawful practice or participating in proceeding", quote := "discriminate against any of his employees" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000e–3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employer, labor organization, agency, or joint committee", what := "not publish discriminatory notice or advertisement unless BFOQ applies", quote := "print or publish or cause to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s1962d_17, c_s1962d_18, c_s1962d_19, c_s1962d_2, c_s1962d_20, c_s1962d_21, c_s1962d_22, c_s1962d_3, c_s1962d_4, c_s1962d_5, c_s1962d_5a, c_s1962d_5b, c_s1962d_5c, c_s1962d_5d, c_s1962d_5e, c_s1962d_5f, c_s1962d_5g, c_s1962d_6, c_s1962d_7, c_s1962d_8, c_s1962d_9, c_s1975, c_s1975a, c_s1975b, c_s1975c, c_s1975d, c_s1981, c_s1981a, c_s1982, c_s1983, c_s1985, c_s1986, c_s1987, c_s1988, c_s1989, c_s1990, c_s1991, c_s1992, c_s1994, c_s1995, c_s1996, c_s1996a, c_s1996b, c_s1997, c_s1997a, c_s1997a_1, c_s1997b, c_s1997c, c_s1997d, c_s1997e, c_s1997f, c_s1997g, c_s1997h, c_s1997i, c_s1997j, c_s2000a, c_s2000a_1, c_s2000a_2, c_s2000a_3, c_s2000a_4, c_s2000a_5, c_s2000a_6, c_s2000aa, c_s2000aa_11, c_s2000aa_12, c_s2000aa_5, c_s2000aa_6, c_s2000aa_7, c_s2000b, c_s2000b_1, c_s2000b_2, c_s2000b_3, c_s2000bb, c_s2000bb_1, c_s2000bb_2, c_s2000bb_3, c_s2000bb_4, c_s2000c, c_s2000c_2, c_s2000c_3, c_s2000c_4, c_s2000c_5, c_s2000c_6, c_s2000c_7, c_s2000c_8, c_s2000c_9, c_s2000cc, c_s2000cc_1, c_s2000cc_2, c_s2000cc_3, c_s2000cc_4, c_s2000cc_5, c_s2000d, c_s2000d_1, c_s2000d_2, c_s2000d_3, c_s2000d_4, c_s2000d_4a, c_s2000d_5, c_s2000d_6, c_s2000d_7, c_s2000dd, c_s2000dd_0, c_s2000dd_1, c_s2000dd_2, c_s2000e, c_s2000e_1, c_s2000e_10, c_s2000e_11, c_s2000e_12, c_s2000e_13, c_s2000e_14, c_s2000e_15, c_s2000e_16, c_s2000e_16a, c_s2000e_16b, c_s2000e_16c, c_s2000e_17, c_s2000e_2, c_s2000e_3]
+noncomputable def all : List Coverage := [c_s1962d_11a, c_s1962d_11b, c_s1962d_14a, c_s1962d_15, c_s1962d_16, c_s1962d_17, c_s1962d_18, c_s1962d_19, c_s1962d_2, c_s1962d_20, c_s1962d_21, c_s1962d_22, c_s1962d_3, c_s1962d_4, c_s1962d_5, c_s1962d_5a, c_s1962d_5b, c_s1962d_5c, c_s1962d_5d, c_s1962d_5e, c_s1962d_5f, c_s1962d_5g, c_s1962d_6, c_s1962d_7, c_s1962d_8, c_s1962d_9, c_s1975, c_s1975a, c_s1975b, c_s1975c, c_s1975d, c_s1981, c_s1981a, c_s1982, c_s1983, c_s1985, c_s1986, c_s1987, c_s1988, c_s1989, c_s1990, c_s1991, c_s1992, c_s1994, c_s1995, c_s1996, c_s1996a, c_s1996b, c_s1997, c_s1997a, c_s1997a_1, c_s1997b, c_s1997c, c_s1997d, c_s1997e, c_s1997f, c_s1997g, c_s1997h, c_s1997i, c_s1997j, c_s2000a, c_s2000a_1, c_s2000a_2, c_s2000a_3, c_s2000a_4, c_s2000a_5, c_s2000a_6, c_s2000aa, c_s2000aa_11, c_s2000aa_12, c_s2000aa_5, c_s2000aa_6, c_s2000aa_7, c_s2000b, c_s2000b_1, c_s2000b_2, c_s2000b_3, c_s2000bb, c_s2000bb_1, c_s2000bb_2, c_s2000bb_3, c_s2000bb_4, c_s2000c, c_s2000c_2, c_s2000c_3, c_s2000c_4, c_s2000c_5, c_s2000c_6, c_s2000c_7, c_s2000c_8, c_s2000c_9, c_s2000cc, c_s2000cc_1, c_s2000cc_2, c_s2000cc_3, c_s2000cc_4, c_s2000cc_5, c_s2000d, c_s2000d_1, c_s2000d_2, c_s2000d_3, c_s2000d_4, c_s2000d_4a, c_s2000d_5, c_s2000d_6, c_s2000d_7, c_s2000dd, c_s2000dd_0, c_s2000dd_1, c_s2000dd_2, c_s2000e, c_s2000e_1, c_s2000e_10, c_s2000e_11, c_s2000e_12, c_s2000e_13, c_s2000e_14, c_s2000e_15, c_s2000e_16, c_s2000e_16a]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1962d_17, c_s1962d_18, c_s1962d_19, c_s1962d_2, c_s1962d_20, c_s1962d_21, c_s1962d_22, c_s1962d_3, c_s1962d_4, c_s1962d_5, c_s1962d_5a, c_s1962d_5b, c_s1962d_5c, c_s1962d_5d, c_s1962d_5e, c_s1962d_5f, c_s1962d_5g, c_s1962d_6, c_s1962d_7, c_s1962d_8, c_s1962d_9, c_s1975, c_s1975a, c_s1975b, c_s1975c, c_s1975d, c_s1981, c_s1981a, c_s1982, c_s1983, c_s1985, c_s1986, c_s1987, c_s1988, c_s1989, c_s1990, c_s1991, c_s1992, c_s1994, c_s1995, c_s1996, c_s1996a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1996b, c_s1997, c_s1997a, c_s1997a_1, c_s1997b, c_s1997c, c_s1997d, c_s1997e, c_s1997f, c_s1997g, c_s1997h, c_s1997i, c_s1997j, c_s2000a, c_s2000a_1, c_s2000a_2, c_s2000a_3, c_s2000a_4, c_s2000a_5, c_s2000a_6, c_s2000aa, c_s2000aa_11, c_s2000aa_12, c_s2000aa_5, c_s2000aa_6, c_s2000aa_7, c_s2000b, c_s2000b_1, c_s2000b_2, c_s2000b_3, c_s2000bb, c_s2000bb_1, c_s2000bb_2, c_s2000bb_3, c_s2000bb_4, c_s2000c, c_s2000c_2, c_s2000c_3, c_s2000c_4, c_s2000c_5, c_s2000c_6, c_s2000c_7, c_s2000c_8, c_s2000c_9, c_s2000cc, c_s2000cc_1, c_s2000cc_2, c_s2000cc_3, c_s2000cc_4, c_s2000cc_5, c_s2000d, c_s2000d_1, c_s2000d_2, c_s2000d_3, c_s2000d_4, c_s2000d_4a, c_s2000d_5, c_s2000d_6, c_s2000d_7, c_s2000dd, c_s2000dd_0, c_s2000dd_1, c_s2000dd_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2000e, c_s2000e_1, c_s2000e_10, c_s2000e_11, c_s2000e_12, c_s2000e_13, c_s2000e_14, c_s2000e_15, c_s2000e_16, c_s2000e_16a, c_s2000e_16b, c_s2000e_16c, c_s2000e_17, c_s2000e_2, c_s2000e_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1962d_11a, c_s1962d_11b, c_s1962d_14a, c_s1962d_15, c_s1962d_16, c_s1962d_17, c_s1962d_18, c_s1962d_19, c_s1962d_2, c_s1962d_20, c_s1962d_21, c_s1962d_22, c_s1962d_3, c_s1962d_4, c_s1962d_5, c_s1962d_5a, c_s1962d_5b, c_s1962d_5c, c_s1962d_5d, c_s1962d_5e, c_s1962d_5f, c_s1962d_5g, c_s1962d_6, c_s1962d_7, c_s1962d_8, c_s1962d_9, c_s1975, c_s1975a, c_s1975b, c_s1975c, c_s1975d, c_s1981, c_s1981a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1982, c_s1983, c_s1985, c_s1986, c_s1987, c_s1988, c_s1989, c_s1990, c_s1991, c_s1992, c_s1994, c_s1995, c_s1996, c_s1996a, c_s1996b, c_s1997, c_s1997a, c_s1997a_1, c_s1997b, c_s1997c, c_s1997d, c_s1997e, c_s1997f, c_s1997g, c_s1997h, c_s1997i, c_s1997j, c_s2000a, c_s2000a_1, c_s2000a_2, c_s2000a_3, c_s2000a_4, c_s2000a_5, c_s2000a_6, c_s2000aa, c_s2000aa_11, c_s2000aa_12, c_s2000aa_5, c_s2000aa_6, c_s2000aa_7, c_s2000b, c_s2000b_1, c_s2000b_2, c_s2000b_3, c_s2000bb, c_s2000bb_1, c_s2000bb_2, c_s2000bb_3, c_s2000bb_4, c_s2000c, c_s2000c_2, c_s2000c_3, c_s2000c_4, c_s2000c_5, c_s2000c_6, c_s2000c_7, c_s2000c_8, c_s2000c_9, c_s2000cc, c_s2000cc_1, c_s2000cc_2, c_s2000cc_3, c_s2000cc_4, c_s2000cc_5, c_s2000d, c_s2000d_1, c_s2000d_2, c_s2000d_3, c_s2000d_4, c_s2000d_4a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2000d_5, c_s2000d_6, c_s2000d_7, c_s2000dd, c_s2000dd_0, c_s2000dd_1, c_s2000dd_2, c_s2000e, c_s2000e_1, c_s2000e_10, c_s2000e_11, c_s2000e_12, c_s2000e_13, c_s2000e_14, c_s2000e_15, c_s2000e_16, c_s2000e_16a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N54

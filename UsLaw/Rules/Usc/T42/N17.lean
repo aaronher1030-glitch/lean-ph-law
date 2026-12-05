@@ -21,6 +21,36 @@ import UsLaw.Usc.T50.S2
 namespace UsLaw.Rules.Usc.T42.N17
 open UsLaw
 
+noncomputable def c_s6992h : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6992h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6992h», "", none⟩, rules := [{ kind := .duty, who := "Administrator of ATSDR", what := "prepare for Congress report on health effects of medical waste", when := "within 24 months after November 1, 1988", refs := [⟨UsLaw.Usc.T42.«s6992h», "1", some 0⟩, ⟨UsLaw.Usc.T42.«s6992h», "2", some 1⟩, ⟨UsLaw.Usc.T42.«s6992h», "3", some 2⟩, ⟨UsLaw.Usc.T42.«s6992h», "4", some 3⟩], quote := "shall prepare for Congress a report" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992h», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992h», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992h», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992h», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s6992i : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6992i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with affected States in promulgating regulations", quote := "the Administrator shall consult with the" },
+        { kind := .permission, who := "Administrator", what := "consult with other interested parties in promulgating regulations", quote := "may consult with other interested parties" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with International Joint Commission regarding Canadian waste", quote := "The Administrator shall also consult with" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992i», "b", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "promulgate specified 9-month regulations in interim final form", cond := ["promulgated within 9 months after 11/1/1988"], quote := "may promulgate such regulations in interim" },
+        { kind := .duty, who := "Administrator", what := "provide opportunity for public comment on interim final rule", quote := "the Administrator shall provide an opportunity" },
+        { kind := .exemption, who := "Administrator", what := "interim final regulations exempt from Paperwork Reduction Act", quote := "shall not be subject to the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6992i», "c", some 4⟩, rules := [{ kind := .effect, who := "subchapter", what := "does not affect Administrator's authority under subchapter III", quote := "Nothing in this subchapter shall affect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s6992j : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6992j»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6992j», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "take effect within 90 days after promulgation", exc := ["Administrator provides for shorter period"], quote := "shall take effect within 90 days" },
+        { kind := .power, who := "Administrator", what := "provide for shorter period prior to effective date", cond := ["finds regulated community does not need 90"], quote := "the Administrator may provide for a" }] }],
+    worded := [none] }
+
 noncomputable def c_s6992k : Coverage :=
   { sec := UsLaw.Usc.T42.«s6992k»,
     items := [
@@ -676,7 +706,7 @@ noncomputable def c_s7178 : Coverage :=
 noncomputable def c_s7191 : Coverage :=
   { sec := UsLaw.Usc.T42.«s7191»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s7191», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s7191», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7191», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rule, regulation, or order", what := "subject to subchapter II of chapter 5 of title 5", quote := "provisions of subchapter II of chapter 5" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7191», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Commission", what := "subchapter applies to Commission for specified functions", refs := [⟨UsLaw.Usc.T42.«s7191», "a/1", some 1⟩], quote := "this subchapter shall apply to the Commission" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7191», "b", some 3⟩, rules := [] },
@@ -938,8 +968,8 @@ noncomputable def c_s7258 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s7258», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "provide, construct, or maintain remote location facilities and services", when := "as necessary and when not otherwise available", quote := "is authorized to provide for, construct" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7258», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s7258», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s7258», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s7258», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "provide, construct, or maintain food and subsistence supplies", cond := ["necessary and not otherwise available"], scope := "employees and dependents at remote locations", refs := [⟨UsLaw.Usc.T42.«s7258», "a", some 0⟩], quote := "authorized to provide for, construct" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s7258», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "provide, construct, or maintain messing facilities", cond := ["necessary and not otherwise available"], scope := "employees and dependents at remote locations", refs := [⟨UsLaw.Usc.T42.«s7258», "a", some 0⟩], quote := "authorized to provide for, construct" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7258», "a/4", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7258», "a/5", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7258», "a/6", some 6⟩, rules := [] },
@@ -1172,7 +1202,7 @@ noncomputable def c_s7274e : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "c", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Energy and participant", what := "enter written agreement containing specified assistance and service terms", refs := [⟨UsLaw.Usc.T42.«s7274e», "c/1", some 8⟩, ⟨UsLaw.Usc.T42.«s7274e», "c/2", some 9⟩], quote := "shall be in writing, shall be" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "c/1", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s7274e», "d", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s7274e», "d", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "d/1", some 11⟩, rules := [{ kind := .duty, who := "participant", what := "pay United States total assistance plus interest upon breach", refs := [⟨UsLaw.Usc.T42.«s7274e», "c", some 7⟩, ⟨UsLaw.Usc.T42.«s7274e», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T42.«s7274e», "d/1/B", some 13⟩, ⟨UsLaw.Usc.T42.«s7274e», "d/4", some 18⟩], quote := "shall agree to pay to the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "d/1/A", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "d/1/B", some 13⟩, rules := [] },
@@ -1183,7 +1213,7 @@ noncomputable def c_s7274e : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "d/4", some 18⟩, rules := [{ kind := .effect, who := "assistance repayment", what := "bears interest at rate under section 427A(c) of HEA", quote := "shall bear interest at the applicable" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "e", some 19⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "give preference to applicants from cooperative education programs", quote := "may give a preference to an" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "f", some 20⟩, rules := [{ kind := .effect, who := "scholarship or fellowship", what := "taken into account determining Title IV HEA assistance eligibility", quote := "shall be taken into account in" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s7274e», "g", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s7274e», "g", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "g/1", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "award at least 20 scholarships and 20 fellowships", exc := ["insufficient qualified applicants"], when := "during fiscal year 1992", refs := [⟨UsLaw.Usc.T42.«s7274e», "g/2", some 23⟩], quote := "shall award at least 20 scholarships" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "g/2", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7274e», "h", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit report on program activities and recommendations to Congress", when := "not later than January 1, 1993", quote := "submit to Congress a report on" }] },
@@ -1404,7 +1434,7 @@ noncomputable def c_s7295 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s7295», "a", some 0⟩, rules := [{ kind := .effect, who := "existing orders, determinations, rules, permits, and privileges", what := "continue in effect until modified, terminated, or revoked", quote := "shall continue in effect according to their" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7295», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7295», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s7295», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s7295», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s7295», "b/1", some 4⟩, rules := [{ kind := .effect, who := "pending proceedings and applications", what := "continue without being affected by chapter", quote := "but such proceedings and applications, to the" },
         { kind := .effect, who := "orders issued in pending proceedings", what := "continue in effect until modified or revoked", quote := "orders issued in any such proceedings" }] },
       { loc := ⟨UsLaw.Usc.T42.«s7295», "b/2", some 5⟩, rules := [{ kind := .power, who := "Secretary and Federal Energy Regulatory Commission", what := "promulgate regulations for transfer of proceedings", quote := "authorized to promulgate regulations providing for" }] },
@@ -1480,33 +1510,10 @@ noncomputable def c_s7321 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s7321», "d", some 16⟩, rules := [{ kind := .duty, who := "President", what := "insure consultation with consumers and small businesses", quote := "President shall insure that consumers, small" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s7322 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s7322»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s7322», "a", some 0⟩, rules := [{ kind := .procedure, who := "proposed Plan", what := "referral to appropriate committees in Senate and House", quote := "Each proposed Plan shall be referred" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s7322», "b", some 1⟩, rules := [{ kind := .duty, who := "congressional committee", what := "review proposed Plan and report legislation if appropriate", quote := "Each such committee shall review the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7341 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s7341»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s7341», "", none⟩, rules := [{ kind := .effect, who := "provisions of chapter", what := "take effect 120 days after Secretary takes office", quote := "chapter shall take effect one hundred" },
-        { kind := .power, who := "President and appointing authorities", what := "nominate and appoint officers anytime after August 4, 1977", quote := "any of the officers provided for" },
-        { kind := .power, who := "Secretary and Federal Energy Regulatory Commission", what := "promulgate regulations anytime after August 4, 1977", quote := "promulgate regulations pursuant to [ref] at" },
-        { kind := .permission, who := "department or agency", what := "use available funds to pay officer compensation", quote := "may with the approval of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s7342 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s7342»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s7342», "", none⟩, rules := [{ kind := .power, who := "President", what := "designate acting officers if offices vacant on October 1, 1977", quote := "President may designate any officer, whose" },
-        { kind := .right, who := "acting officer", what := "receive compensation at rates provided for respective office", quote := "While so acting such persons shall" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s6992k, c_s7101, c_s7111, c_s7112, c_s7113, c_s7131, c_s7132, c_s7133, c_s7134, c_s7135, c_s7135a, c_s7136, c_s7137, c_s7139, c_s7140, c_s7141, c_s7142, c_s7142a, c_s7142b, c_s7142c, c_s7142d, c_s7144, c_s7144a, c_s7144b, c_s7144d, c_s7144e, c_s7151, c_s7151a, c_s7152, c_s7153, c_s7154, c_s7156, c_s7157, c_s7158, c_s7159, c_s7171, c_s7172, c_s7173, c_s7174, c_s7175, c_s7176, c_s7177, c_s7178, c_s7191, c_s7192, c_s7193, c_s7194, c_s7195, c_s7231, c_s7232, c_s7233, c_s7234, c_s7235, c_s7237, c_s7238, c_s7251, c_s7252, c_s7253, c_s7254, c_s7255, c_s7256, c_s7256c, c_s7257, c_s7257d, c_s7258, c_s7259, c_s7259a, c_s7260, c_s7261, c_s7261a, c_s7261b, c_s7261c, c_s7263, c_s7264, c_s7265, c_s7266, c_s7267, c_s7268, c_s7269, c_s7269b, c_s7269c, c_s7270, c_s7270a, c_s7270b, c_s7270c, c_s7273b, c_s7274, c_s7274e, c_s7274g, c_s7274l, c_s7274l_1, c_s7275, c_s7276, c_s7276a, c_s7276b, c_s7276c, c_s7276d, c_s7276e, c_s7276f, c_s7276g, c_s7277, c_s7278, c_s7278a, c_s7279, c_s7279a, c_s7291, c_s7292, c_s7293, c_s7294, c_s7295, c_s7296, c_s7297, c_s7298, c_s7299, c_s7300, c_s7301, c_s7321, c_s7322, c_s7341, c_s7342]
+noncomputable def all : List Coverage := [c_s6992h, c_s6992i, c_s6992j, c_s6992k, c_s7101, c_s7111, c_s7112, c_s7113, c_s7131, c_s7132, c_s7133, c_s7134, c_s7135, c_s7135a, c_s7136, c_s7137, c_s7139, c_s7140, c_s7141, c_s7142, c_s7142a, c_s7142b, c_s7142c, c_s7142d, c_s7144, c_s7144a, c_s7144b, c_s7144d, c_s7144e, c_s7151, c_s7151a, c_s7152, c_s7153, c_s7154, c_s7156, c_s7157, c_s7158, c_s7159, c_s7171, c_s7172, c_s7173, c_s7174, c_s7175, c_s7176, c_s7177, c_s7178, c_s7191, c_s7192, c_s7193, c_s7194, c_s7195, c_s7231, c_s7232, c_s7233, c_s7234, c_s7235, c_s7237, c_s7238, c_s7251, c_s7252, c_s7253, c_s7254, c_s7255, c_s7256, c_s7256c, c_s7257, c_s7257d, c_s7258, c_s7259, c_s7259a, c_s7260, c_s7261, c_s7261a, c_s7261b, c_s7261c, c_s7263, c_s7264, c_s7265, c_s7266, c_s7267, c_s7268, c_s7269, c_s7269b, c_s7269c, c_s7270, c_s7270a, c_s7270b, c_s7270c, c_s7273b, c_s7274, c_s7274e, c_s7274g, c_s7274l, c_s7274l_1, c_s7275, c_s7276, c_s7276a, c_s7276b, c_s7276c, c_s7276d, c_s7276e, c_s7276f, c_s7276g, c_s7277, c_s7278, c_s7278a, c_s7279, c_s7279a, c_s7291, c_s7292, c_s7293, c_s7294, c_s7295, c_s7296, c_s7297, c_s7298, c_s7299, c_s7300, c_s7301, c_s7321]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6992k, c_s7101, c_s7111, c_s7112, c_s7113, c_s7131, c_s7132, c_s7133, c_s7134, c_s7135, c_s7135a, c_s7136, c_s7137, c_s7139, c_s7140, c_s7141, c_s7142, c_s7142a, c_s7142b, c_s7142c, c_s7142d, c_s7144, c_s7144a, c_s7144b, c_s7144d, c_s7144e, c_s7151, c_s7151a, c_s7152, c_s7153].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s7154, c_s7156, c_s7157, c_s7158, c_s7159, c_s7171, c_s7172, c_s7173, c_s7174, c_s7175, c_s7176, c_s7177, c_s7178, c_s7191, c_s7192, c_s7193, c_s7194, c_s7195, c_s7231, c_s7232, c_s7233, c_s7234, c_s7235, c_s7237, c_s7238, c_s7251, c_s7252, c_s7253, c_s7254, c_s7255, c_s7256, c_s7256c, c_s7257, c_s7257d, c_s7258, c_s7259, c_s7259a, c_s7260, c_s7261, c_s7261a, c_s7261b, c_s7261c, c_s7263, c_s7264].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s7265, c_s7266, c_s7267, c_s7268, c_s7269, c_s7269b, c_s7269c, c_s7270, c_s7270a, c_s7270b, c_s7270c, c_s7273b, c_s7274, c_s7274e, c_s7274g, c_s7274l, c_s7274l_1, c_s7275, c_s7276, c_s7276a, c_s7276b, c_s7276c, c_s7276d, c_s7276e, c_s7276f, c_s7276g, c_s7277, c_s7278, c_s7278a, c_s7279, c_s7279a, c_s7291, c_s7292, c_s7293, c_s7294, c_s7295, c_s7296, c_s7297, c_s7298, c_s7299, c_s7300, c_s7301, c_s7321, c_s7322, c_s7341, c_s7342].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6992h, c_s6992i, c_s6992j, c_s6992k, c_s7101, c_s7111, c_s7112, c_s7113, c_s7131, c_s7132, c_s7133, c_s7134, c_s7135, c_s7135a, c_s7136, c_s7137, c_s7139, c_s7140, c_s7141, c_s7142, c_s7142a, c_s7142b, c_s7142c, c_s7142d, c_s7144, c_s7144a, c_s7144b, c_s7144d, c_s7144e, c_s7151, c_s7151a, c_s7152].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s7153, c_s7154, c_s7156, c_s7157, c_s7158, c_s7159, c_s7171, c_s7172, c_s7173, c_s7174, c_s7175, c_s7176, c_s7177, c_s7178, c_s7191, c_s7192, c_s7193, c_s7194, c_s7195, c_s7231, c_s7232, c_s7233, c_s7234, c_s7235, c_s7237, c_s7238, c_s7251, c_s7252, c_s7253, c_s7254, c_s7255, c_s7256, c_s7256c, c_s7257, c_s7257d, c_s7258, c_s7259, c_s7259a, c_s7260, c_s7261, c_s7261a, c_s7261b, c_s7261c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s7263, c_s7264, c_s7265, c_s7266, c_s7267, c_s7268, c_s7269, c_s7269b, c_s7269c, c_s7270, c_s7270a, c_s7270b, c_s7270c, c_s7273b, c_s7274, c_s7274e, c_s7274g, c_s7274l, c_s7274l_1, c_s7275, c_s7276, c_s7276a, c_s7276b, c_s7276c, c_s7276d, c_s7276e, c_s7276f, c_s7276g, c_s7277, c_s7278, c_s7278a, c_s7279, c_s7279a, c_s7291, c_s7292, c_s7293, c_s7294, c_s7295, c_s7296, c_s7297, c_s7298, c_s7299, c_s7300, c_s7301, c_s7321].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N17

@@ -790,7 +790,7 @@ noncomputable def c_s1513 : Coverage :=
       { loc := ⟨UsLaw.Usc.T18.«s1513», "a/2", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s1513», "a/2/A", some 5⟩, rules := [{ kind := .penalty, who := "offender", what := "punishment provided under sections 1111 and 1112", cond := ["killing"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩], quote := "in the case of a killing" }] },
       { loc := ⟨UsLaw.Usc.T18.«s1513», "a/2/B", some 6⟩, rules := [{ kind := .penalty, who := "offender", what := "imprisonment for not more than 30 years", cond := ["attempt"], amt := "<= 30 years", quote := "imprisonment for not more than 30 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1513», "b", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s1513», "b", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s1513», "b/1", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not cause bodily injury or property damage for proceeding", quote := "causes bodily injury to another person" }] },
       { loc := ⟨UsLaw.Usc.T18.«s1513», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not cause injury or property damage for reporting offense", quote := "any information relating to the commission" }] },
       { loc := ⟨UsLaw.Usc.T18.«s1513», "c", some 10⟩, rules := [{ kind := .penalty, who := "offender", what := "maximum term is higher of standard or charged offense", cond := ["retaliation for criminal case attendance or testimony"], quote := "the maximum term of imprisonment which" }] },

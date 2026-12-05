@@ -23,10 +23,10 @@ noncomputable def c_s522 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s522», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "prescribe required excess property transfer reimbursement with OMB Director approval", exc := ["subsections (b) and (c) apply"], refs := [⟨UsLaw.Usc.T40.«s522», "b", some 1⟩, ⟨UsLaw.Usc.T40.«s522», "c", some 6⟩], quote := "the Administrator of General Services, with" }] },
       { loc := ⟨UsLaw.Usc.T40.«s522», "b", some 1⟩, rules := [{ kind := .effect, who := "required reimbursement amount", what := "fair value of property as determined by Administrator", cond := ["net proceeds requested or agency covered by 31 USC ch 91 or specified"], refs := [⟨UsLaw.Usc.T40.«s522», "b/1", some 2⟩, ⟨UsLaw.Usc.T40.«s522», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T40.«s522», "b/2/B", some 5⟩], quote := "The amount of reimbursement required for" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s522», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s522», "b/1", some 2⟩, rules := [{ kind := .effect, who := "property transfer", what := "reimbursement is fair value if net proceeds requested", refs := [⟨UsLaw.Usc.T40.«s522», "b", some 1⟩], quote := "net proceeds are requested under" }] },
       { loc := ⟨UsLaw.Usc.T40.«s522», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T40.«s522», "b/2/A", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s522», "b/2/B", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s522», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "property transfer", what := "reimbursement is fair value if affected unit subject to chapter 91", refs := [⟨UsLaw.Usc.T40.«s522», "b", some 1⟩], quote := "subject to chapter 91 of title 31;" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s522», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "property transfer", what := "reimbursement is fair value if affected unit is specified organization", refs := [⟨UsLaw.Usc.T40.«s522», "b", some 1⟩], quote := "an organization specified in" }] },
       { loc := ⟨UsLaw.Usc.T40.«s522», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "retransfer excess property suitable for supply centers at prices set considering established prices", quote := "Excess property determined by the Administrator" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
@@ -191,7 +191,7 @@ noncomputable def c_s544 : Coverage :=
 noncomputable def c_s545 : Coverage :=
   { sec := UsLaw.Usc.T40.«s545»,
     items := [
-      { loc := ⟨UsLaw.Usc.T40.«s545», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s545», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "dispose or contract for disposal of surplus property only after advertising", exc := ["a/1/B"], quote := "may make or authorize a disposal" }] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "a/1/B", some 3⟩, rules := [] },
@@ -216,7 +216,7 @@ noncomputable def c_s545 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s545», "d", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "d/1", some 23⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "make negotiated fixed price sale of personal property directly or by contractor", refs := [⟨UsLaw.Usc.T40.«s545», "a", some 0⟩], quote := "may make a negotiated sale of" }] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "d/2", some 24⟩, rules := [{ kind := .permission, who := "Administrator of General Services", what := "offer personal property fixed price purchase first to specified public entities", refs := [⟨UsLaw.Usc.T40.«s545», "b/8", some 19⟩, ⟨UsLaw.Usc.T40.«s545», "d/1", some 23⟩], quote := "may be offered first to an" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s545», "e", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s545», "e", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "e/1", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "e/1/A", some 27⟩, rules := [{ kind := .duty, who := "executive agency", what := "prepare explanatory statement for specified negotiated disposals", exc := ["e/1/B"], refs := [⟨UsLaw.Usc.T40.«s545», "e/1/A/i", some 28⟩, ⟨UsLaw.Usc.T40.«s545», "e/1/A/ii", some 29⟩, ⟨UsLaw.Usc.T40.«s545», "e/1/A/iii", some 30⟩, ⟨UsLaw.Usc.T40.«s545», "e/1/A/iv", some 31⟩, ⟨UsLaw.Usc.T40.«s545», "e/1/A/v", some 32⟩], quote := "explanatory statement of the circumstances shall" }] },
       { loc := ⟨UsLaw.Usc.T40.«s545», "e/1/A/i", some 28⟩, rules := [] },
@@ -240,7 +240,7 @@ noncomputable def c_s547 : Coverage :=
   { sec := UsLaw.Usc.T40.«s547»,
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s547», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "consult with Secretary of Agriculture on surplus agricultural commodities disposal policies", quote := "shall consult with the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s547», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s547», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s547», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "transfer surplus agricultural commodities to Department of Agriculture without charge", quote := "shall transfer without charge to the" }] },
       { loc := ⟨UsLaw.Usc.T40.«s547», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Department of Agriculture", what := "deposit disposal receipts under available authority or credit net proceeds", quote := "Receipts resulting from disposal by the" }] },
       { loc := ⟨UsLaw.Usc.T40.«s547», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Department of Agriculture", what := "sell non-export transferred farm commodities below CCC quantity or price limits", refs := [⟨UsLaw.Usc.T40.«s547», "b/1", some 2⟩], quote := "may not be sold, other than" }] }],
@@ -338,9 +338,9 @@ noncomputable def c_s549 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s549», "f/4", some 74⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/A", some 75⟩, rules := [{ kind := .right, who := "state agency", what := "retain surplus property transferred under subsection (c) for functions", exc := ["otherwise directed by Administrator"], refs := [⟨UsLaw.Usc.T40.«s549», "c", some 16⟩], quote := "surplus property transferred to a state" }] },
       { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B", some 76⟩, rules := [{ kind := .effect, who := "state agency retention of surplus property", what := "subject to conditions imposed by Administrator, Education, or HHS", refs := [⟨UsLaw.Usc.T40.«s549», "f/4/A", some 75⟩, ⟨UsLaw.Usc.T40.«s549», "f/4/B/i", some 77⟩, ⟨UsLaw.Usc.T40.«s549», "f/4/B/ii", some 78⟩, ⟨UsLaw.Usc.T40.«s549», "f/4/B/iii", some 79⟩], quote := "Retention of surplus property under this" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/i", some 77⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/ii", some 78⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/iii", some 79⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/i", some 77⟩, rules := [{ kind := .power, who := "Administrator", what := "impose conditions on retention of surplus property", refs := [⟨UsLaw.Usc.T40.«s549», "f/4", some 74⟩], quote := "the Administrator;" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/ii", some 78⟩, rules := [{ kind := .power, who := "Secretary of Education", what := "impose conditions on property transferred under referenced section", refs := [⟨UsLaw.Usc.T40.«s549», "f/4", some 74⟩], quote := "the Secretary of Education, for property transferred" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s549», "f/4/B/iii", some 79⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "impose conditions on property transferred under referenced section", refs := [⟨UsLaw.Usc.T40.«s549», "f/4", some 74⟩], quote := "the Secretary of Health and Human Services," }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79] }
 
 noncomputable def c_s549a : Coverage :=
@@ -587,12 +587,12 @@ noncomputable def c_s559 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s559», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T40.«s559», "b", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s559», "b", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "executive agency", what := "dispose of property to private interest without antitrust advice", exc := ["b/2"], quote := "shall not dispose of property to a private interest" }] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "b/2", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "b/2/A", some 8⟩, rules := [{ kind := .exemption, who := "disposal of real property", what := "section not applicable if fair market value under $3,000,000", amt := "$3,000,000", quote := "real property, if the estimated fair market value" }] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "b/2/B", some 9⟩, rules := [{ kind := .exemption, who := "disposal of personal property", what := "section not applicable if under $3,000,000 excluding patents/inventions", exc := ["property is patent, process, technique, or invention"], amt := "$3,000,000", quote := "personal property (other than a patent" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s559», "c", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s559», "c", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "c/1", some 11⟩, rules := [{ kind := .duty, who := "executive agency", what := "transmit proposed disposal notice to Attorney General", quote := "shall promptly transmit notice of the proposed disposal" }] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "c/2", some 12⟩, rules := [{ kind := .duty, who := "executive agency", what := "simultaneously transmit notice copy to Administrator", exc := ["agency is General Services Administration"], refs := [⟨UsLaw.Usc.T40.«s559», "c/1", some 11⟩], quote := "simultaneously transmit a copy of the notice" }] },
       { loc := ⟨UsLaw.Usc.T40.«s559», "d", some 13⟩, rules := [{ kind := .duty, who := "Attorney General", what := "advise Administrator and agency whether disposition tends to violate antitrust", when := "within reasonable time, not later than 60 days", refs := [⟨UsLaw.Usc.T40.«s559», "c", some 10⟩], quote := "the Attorney General shall advise the Administrator" }] },
@@ -605,7 +605,7 @@ noncomputable def c_s559 : Coverage :=
 noncomputable def c_s571 : Coverage :=
   { sec := UsLaw.Usc.T40.«s571»,
     items := [
-      { loc := ⟨UsLaw.Usc.T40.«s571», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s571», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s571», "a/1", some 1⟩, rules := [{ kind := .duty, who := "federal agency", what := "deposit proceeds in Treasury as miscellaneous receipts", exc := ["otherwise provided in this subchapter"], refs := [⟨UsLaw.Usc.T40.«s571», "a/2", some 2⟩], quote := "shall be deposited in the Treasury as miscellaneous receipts." }] },
       { loc := ⟨UsLaw.Usc.T40.«s571», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s571», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "proceeds", what := "proceeds under chapter from excess property transfer", refs := [⟨UsLaw.Usc.T40.«s571», "a/1", some 1⟩], quote := "transfer of excess property to a federal agency" }] },
@@ -616,9 +616,9 @@ noncomputable def c_s571 : Coverage :=
 noncomputable def c_s572 : Coverage :=
   { sec := UsLaw.Usc.T40.«s572»,
     items := [
-      { loc := ⟨UsLaw.Usc.T40.«s572», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s572», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "set aside surplus real and personal property proceeds in Treasury", exc := ["b"], quote := "shall be set aside in a separate fund" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s572», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s572», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/2/A", some 3⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "obligate fund amounts for direct excess and surplus expenses", refs := [⟨UsLaw.Usc.T40.«s572», "a/1", some 1⟩, ⟨UsLaw.Usc.T40.«s572», "a/2/A/i", some 4⟩, ⟨UsLaw.Usc.T40.«s572», "a/2/A/ii", some 5⟩, ⟨UsLaw.Usc.T40.«s572», "a/2/A/iii", some 6⟩], quote := "may obligate an amount to pay the following direct expenses" }] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/2/A/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/2/A/ii", some 5⟩, rules := [] },
@@ -629,7 +629,7 @@ noncomputable def c_s572 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/2/C", some 10⟩, rules := [{ kind := .permission, who := "Administrator of General Services", what := "pay expense directly or reimburse fund or appropriation", refs := [⟨UsLaw.Usc.T40.«s572», "a/2", some 2⟩], quote := "may be used to pay an expense directly" }] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/3", some 11⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "transfer excess amounts beyond operating needs to miscellaneous receipts", when := "at least once each year", refs := [⟨UsLaw.Usc.T40.«s572», "a/1", some 1⟩], quote := "shall be transferred from the fund described in paragraph (1)" }] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "a/4", some 12⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "submit annual report of receipts, disbursements, and transfers", when := "annually", refs := [⟨UsLaw.Usc.T40.«s572», "a", some 0⟩], quote := "A report of receipts, disbursements, and transfers" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s572», "b", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s572», "b", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "b/1", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "b/1/A", some 15⟩, rules := [{ kind := .definition, who := "military installation", what := "meaning given in section 2687(e)(1) of title 10", refs := [⟨UsLaw.Usc.T10.«s2687», "e/1", some 14⟩], quote := "“military installation” has the meaning given that term" }] },
       { loc := ⟨UsLaw.Usc.T40.«s572», "b/1/B", some 16⟩, rules := [{ kind := .definition, who := "base closure law", what := "meaning given that term in referenced provision", quote := "“base closure law” has the meaning given" }] },
@@ -662,7 +662,7 @@ noncomputable def c_s573 : Coverage :=
 noncomputable def c_s574 : Coverage :=
   { sec := UsLaw.Usc.T40.«s574»,
     items := [
-      { loc := ⟨UsLaw.Usc.T40.«s574», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s574», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subsection", what := "applies to property acquired with non-general-fund or reimbursable amounts", refs := [⟨UsLaw.Usc.T40.«s574», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T40.«s574», "a/1/B", some 3⟩], quote := "This subsection applies to property acquired with amounts" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/1/B", some 3⟩, rules := [] },
@@ -671,7 +671,7 @@ noncomputable def c_s574 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "federal agency", what := "pay net proceeds to agency determining property excess", exc := ["a/4"], refs := [⟨UsLaw.Usc.T40.«s574», "a/1", some 1⟩, ⟨UsLaw.Usc.T40.«s574», "a/3", some 7⟩], quote := "paid to the federal agency that determined" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/3", some 7⟩, rules := [{ kind := .definition, who := "net proceeds", what := "proceeds less all expenses incurred for disposition or transfer", refs := [⟨UsLaw.Usc.T40.«s574», "a", some 0⟩], quote := "net proceeds of a disposition or transfer of property are the proceeds" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "a/4", some 8⟩, rules := [{ kind := .duty, who := "federal agency", what := "credit proceeds to miscellaneous receipts", cond := ["agency decides ascertaining net proceeds is uneconomical or impractical"], refs := [⟨UsLaw.Usc.T40.«s574», "a/2", some 4⟩], quote := "proceeds shall be credited to miscellaneous receipts." }] },
-      { loc := ⟨UsLaw.Usc.T40.«s574», "b", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s574», "b", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "b/1", some 10⟩, rules := [{ kind := .power, who := "federal agency disposing surplus property", what := "deposit disposition proceeds into Treasury special account for refunds/breach", refs := [⟨UsLaw.Usc.T40.«s574», "b/1/A", some 11⟩, ⟨UsLaw.Usc.T40.«s574», "b/1/B", some 12⟩], quote := "may deposit, in a special account in the Treasury" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "b/1/A", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "b/1/B", some 12⟩, rules := [] },
@@ -679,7 +679,7 @@ noncomputable def c_s574 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s574», "c", some 14⟩, rules := [{ kind := .effect, who := "sale proceeds", what := "credited in accordance with contractor work contract or subcontract", cond := ["contract or subcontract authorizes crediting to work cost"], quote := "then the proceeds of the sale shall be credited" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "d", some 15⟩, rules := [{ kind := .permission, who := "executive agency", what := "accept property instead of cash for surplus disposition", cond := ["President determines property is strategic or critical material"], quote := "may accept property instead of cash" },
         { kind := .effect, who := "accepted property", what := "valued at prevailing market price when cash payment due", refs := [⟨UsLaw.Usc.T40.«s574», "d", some 15⟩], quote := "valued at the prevailing market price when the cash" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s574», "e", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s574», "e", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "e/1", some 17⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "administer credit, lease, permit, and security for surplus disposition", cond := ["credit extended or disposition by lease or permit"], quote := "shall administer and manage the credit, lease, or permit" }] },
       { loc := ⟨UsLaw.Usc.T40.«s574», "e/2", some 18⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "enforce, adjust, and settle Government rights regarding credit/lease/permit", cond := ["credit extended or disposition by lease or permit"], quote := "may enforce, adjust, and settle any right" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
@@ -699,7 +699,7 @@ noncomputable def c_s581 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s581», "c/4/B", some 10⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "show total lease repair cost is less than alternative space", refs := [⟨UsLaw.Usc.T40.«s581», "c/4", some 8⟩], quote := "show that the total cost (rental, repair" }] },
       { loc := ⟨UsLaw.Usc.T40.«s581», "c/5", some 11⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "use insurance proceeds to repair Defense Industrial Reserve property", cond := ["directed by Secretary of Defense"], quote := "may use insurance proceeds received for damage" }] },
       { loc := ⟨UsLaw.Usc.T40.«s581», "c/6", some 12⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "contract up to five years for fixed equipment maintenance", quote := "may enter into a contract, for a period not exceeding five years" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s581», "d", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s581», "d", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s581», "d/1", some 14⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "lease federal building site at fair rental value until needed", quote := "may lease a federal building site or addition" }] },
       { loc := ⟨UsLaw.Usc.T40.«s581», "d/2", some 15⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "negotiate building site lease without advertising to former owner/tenant", cond := ["lessee is former owner or tenant", "negotiated incident to acquisition"], refs := [⟨UsLaw.Usc.T40.«s581», "d/1", some 14⟩, ⟨UsLaw.Usc.T40.«s581», "d/2/A/i", some 17⟩, ⟨UsLaw.Usc.T40.«s581», "d/2/A/ii", some 18⟩, ⟨UsLaw.Usc.T40.«s581», "d/2/B", some 19⟩], quote := "lease under this subsection may be negotiated without public advertising" }] },
       { loc := ⟨UsLaw.Usc.T40.«s581», "d/2/A", some 16⟩, rules := [] },
@@ -873,9 +873,9 @@ noncomputable def c_s589 : Coverage :=
   { sec := UsLaw.Usc.T40.«s589»,
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s589», "a", some 0⟩, rules := [{ kind := .power, who := "executive agency", what := "install, repair, and replace sidewalks around controlled owned property", refs := [⟨UsLaw.Usc.T40.«s589», "a/1", some 1⟩, ⟨UsLaw.Usc.T40.«s589», "a/2", some 2⟩, ⟨UsLaw.Usc.T40.«s589», "a/3", some 3⟩], quote := "executive agency may install, repair, and" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s589», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s589», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s589», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s589», "a/1", some 1⟩, rules := [{ kind := .power, who := "executive agency", what := "install repair and replace sidewalks around controlled buildings or property", refs := [⟨UsLaw.Usc.T40.«s589», "a", some 0⟩], quote := "under the agency’s control;" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s589», "a/2", some 2⟩, rules := [{ kind := .power, who := "executive agency", what := "install repair and replace sidewalks around federally owned property", refs := [⟨UsLaw.Usc.T40.«s589», "a", some 0⟩], quote := "owned by the Federal Government; and" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s589», "a/3", some 3⟩, rules := [{ kind := .power, who := "executive agency", what := "install repair and replace sidewalks around property in specified jurisdictions", scope := "State, DC, PR, or US territories", refs := [⟨UsLaw.Usc.T40.«s589», "a", some 0⟩], quote := "located in a State, the District of" }] },
       { loc := ⟨UsLaw.Usc.T40.«s589», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s589», "b/1", some 5⟩, rules := [{ kind := .permission, who := "executive agency", what := "carry out sidewalk work by reimbursement to jurisdiction", refs := [⟨UsLaw.Usc.T40.«s589», "a", some 0⟩], quote := "reimbursement to a State or political" }] },
       { loc := ⟨UsLaw.Usc.T40.«s589», "b/2", some 6⟩, rules := [{ kind := .permission, who := "executive agency", what := "carry out sidewalk work by means other than reimbursement", refs := [⟨UsLaw.Usc.T40.«s589», "a", some 0⟩], quote := "a means other than reimbursement" }] },
@@ -943,14 +943,14 @@ noncomputable def c_s592 : Coverage :=
   { sec := UsLaw.Usc.T40.«s592»,
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s592», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "Federal Buildings Fund in the Treasury", quote := "There is in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s592», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s592», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "deposit user charges into the Fund", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "shall be deposited into the Fund" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "deposit lease proceeds from federal building sites into the Fund", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "Proceeds from the lease of" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "deposit receipts for property loss or damage into the Fund", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "Receipts from carriers and others" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/2", some 6⟩, rules := [{ kind := .permission, who := "Administrator of General Services", what := "provide special services reimbursably and credit reimbursements to Fund", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "providing special services, not included" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "b/3", some 7⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "transfer surplus amounts out of Fund to miscellaneous receipts", cond := ["specified in an appropriation law"], refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "an amount specified in an appropriation" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s592», "c", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s592», "c", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "c/1", some 9⟩, rules := [{ kind := .effect, who := "Fund deposits", what := "available for real property management as specified in appropriation laws", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "available for real property management" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "c/2", some 10⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "transfer and consolidate available deposits into special account", refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "transferred and consolidated on the books" }] },
       { loc := ⟨UsLaw.Usc.T40.«s592», "c/3", some 11⟩, rules := [{ kind := .permission, who := "Administrator of General Services", what := "transfer amounts from Fund to repay Federal Financing Bank borrowing", cond := ["borrowing is a legal obligation of Fund"], refs := [⟨UsLaw.Usc.T40.«s592», "a", some 0⟩], quote := "transfer from the Fund an amount" }] },
@@ -1041,7 +1041,7 @@ noncomputable def c_s605 : Coverage :=
   { sec := UsLaw.Usc.T40.«s605»,
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s605», "a", some 0⟩, rules := [{ kind := .effect, who := "Acquisition Services Fund", what := "available to pay costs of motor vehicle pools and systems", quote := "available for use by or under" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s605», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s605», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s605», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "set vehicle and service prices to recover all operating costs", quote := "set prices for furnishing motor vehicles" }] },
       { loc := ⟨UsLaw.Usc.T40.«s605», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Administrator of General Services", what := "include replacement cost increment in prices for capital retention", quote := "include an increment for the estimated" }] },
       { loc := ⟨UsLaw.Usc.T40.«s605», "c", some 4⟩, rules := [{ kind := .procedure, who := "Administrator of General Services", what := "recover vehicle purchase price through amortization using accrual accounting", quote := "recovered only through charges for the" }] }],
@@ -1437,6 +1437,13 @@ noncomputable def c_s6307 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s6307», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "person violating subsection (a) damaging property over $100", what := "imprisonment for not more than five years", amt := "> $100", refs := [⟨UsLaw.Usc.T40.«s6307», "a/1", some 1⟩], quote := "period of imprisonment for the offense" }] },
       { loc := ⟨UsLaw.Usc.T40.«s6307», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "United States Attorney", what := "prosecute property damage offense by indictment in DC federal court", exc := ["defendant waives indictment in open court"], refs := [⟨UsLaw.Usc.T40.«s6307», "b/1", some 4⟩], quote := "Prosecution of an offense under this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s6501 : Coverage :=
+  { sec := UsLaw.Usc.T40.«s6501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T40.«s6501», "", none⟩, rules := [{ kind := .definition, who := "Chief Justice", what := "Chief Justice of the United States or their designee", exc := ["vacancy in office of Chief Justice"], scope := "this chapter", quote := "the term “Chief Justice” means the" },
+        { kind := .effect, who := "most senior associate justice", what := "deemed to be the Chief Justice", when := "vacancy in office of Chief Justice; until vacancy is filled", scope := "this chapter", quote := "most senior associate justice of the Supreme Court" }] }],
+    worded := [none] }
 
 noncomputable def c_s6502 : Coverage :=
   { sec := UsLaw.Usc.T40.«s6502»,
@@ -1835,22 +1842,11 @@ noncomputable def c_s702 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s702», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "prescribe regulations requiring recipient to pay return transportation costs", quote := "The Administrator shall prescribe regulations to carry" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s703 : Coverage :=
-  { sec := UsLaw.Usc.T40.«s703»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T40.«s703», "a", some 0⟩, rules := [{ kind := .effect, who := "medical materials or supplies", what := "section applies if situated abroad but donable under subchapter III", scope := "medical materials or supplies in foreign country", quote := "This section applies to medical materials or" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s703», "b", some 1⟩, rules := [{ kind := .permission, who := "executive agency", what := "donate medical materials or supplies not disposed of under section 702", quote := "An executive agency may donate medical materials" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s703», "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s703», "c/1", some 3⟩, rules := [{ kind := .duty, who := "executive agency", what := "donate medical materials and supplies for use in foreign country", quote := "The medical materials and supplies must be" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s703», "c/2", some 4⟩, rules := [{ kind := .duty, who := "executive agency", what := "make donation to nonprofit medical or health organization", quote := "The donation must be made to a" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s703», "c/3", some 5⟩, rules := [{ kind := .duty, who := "executive agency", what := "make donation without cost to donee except care and handling", quote := "The donation must be made without cost" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s521, c_s522, c_s523, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s530, c_s541, c_s542, c_s543, c_s544, c_s545, c_s546, c_s547, c_s548, c_s549, c_s549a, c_s550, c_s551, c_s552, c_s553, c_s554, c_s555, c_s556, c_s557, c_s558, c_s559, c_s571, c_s572, c_s573, c_s574, c_s581, c_s582, c_s583, c_s584, c_s585, c_s586, c_s587, c_s588, c_s589, c_s590, c_s591, c_s592, c_s593, c_s601, c_s602, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s610, c_s6101, c_s6102, c_s611, c_s6111, c_s6112, c_s6113, c_s6114, c_s6121, c_s6122, c_s6123, c_s6131, c_s6132, c_s6133, c_s6134, c_s6135, c_s6136, c_s6137, c_s621, c_s622, c_s623, c_s624, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6701, c_s6702, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6731, c_s6732, c_s6733, c_s6734, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6909, c_s6910, c_s6921, c_s6922, c_s6923, c_s6924, c_s701, c_s702, c_s703]
+noncomputable def all : List Coverage := [c_s521, c_s522, c_s523, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s530, c_s541, c_s542, c_s543, c_s544, c_s545, c_s546, c_s547, c_s548, c_s549, c_s549a, c_s550, c_s551, c_s552, c_s553, c_s554, c_s555, c_s556, c_s557, c_s558, c_s559, c_s571, c_s572, c_s573, c_s574, c_s581, c_s582, c_s583, c_s584, c_s585, c_s586, c_s587, c_s588, c_s589, c_s590, c_s591, c_s592, c_s593, c_s601, c_s602, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s610, c_s6101, c_s6102, c_s611, c_s6111, c_s6112, c_s6113, c_s6114, c_s6121, c_s6122, c_s6123, c_s6131, c_s6132, c_s6133, c_s6134, c_s6135, c_s6136, c_s6137, c_s621, c_s622, c_s623, c_s624, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6701, c_s6702, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6731, c_s6732, c_s6733, c_s6734, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6909, c_s6910, c_s6921, c_s6922, c_s6923, c_s6924, c_s701, c_s702]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s521, c_s522, c_s523, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s530, c_s541, c_s542, c_s543, c_s544, c_s545, c_s546, c_s547, c_s548, c_s549, c_s549a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s550, c_s551, c_s552, c_s553, c_s554, c_s555, c_s556, c_s557, c_s558, c_s559, c_s571, c_s572, c_s573, c_s574, c_s581, c_s582, c_s583, c_s584, c_s585, c_s586, c_s587].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s588, c_s589, c_s590, c_s591, c_s592, c_s593, c_s601, c_s602, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s610, c_s6101, c_s6102, c_s611, c_s6111, c_s6112, c_s6113, c_s6114, c_s6121, c_s6122, c_s6123, c_s6131, c_s6132, c_s6133, c_s6134, c_s6135, c_s6136, c_s6137, c_s621, c_s622, c_s623].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s624, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6701, c_s6702, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6731, c_s6732, c_s6733, c_s6734, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6909, c_s6910, c_s6921, c_s6922, c_s6923, c_s6924, c_s701, c_s702, c_s703].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s624, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6701, c_s6702, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6731, c_s6732, c_s6733, c_s6734, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6909, c_s6910, c_s6921, c_s6922, c_s6923, c_s6924, c_s701, c_s702].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T40.N1

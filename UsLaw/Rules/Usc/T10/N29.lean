@@ -137,7 +137,7 @@ noncomputable def c_s7772 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s7772», "c/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "accept funds and in-kind gifts for Center phase", quote := "accept funds and in-kind gifts" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7772», "c/2/B", some 6⟩, rules := [{ kind := .permission, who := "Secretary of the Army", what := "permit Foundation to contract for Center phase development", quote := "permit the Army Historical Foundation to" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7772», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "accept phase and assume administrative jurisdiction", when := "upon satisfactory completion and satisfaction of obligations", quote := "Secretary shall accept such phase of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s7772», "e", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s7772», "e", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s7772», "e/1", some 9⟩, rules := [{ kind := .power, who := "Commander of Center of Military History", what := "accept, hold, administer, invest, spend personal property gifts", cond := ["value $250,000 or less for Museum or Center"], amt := "<= $250,000", quote := "may, without regard to [ref], accept" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7772», "e/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "pay or authorize expenses connected to gift conveyance", refs := [⟨UsLaw.Usc.T10.«s7772», "e/1", some 9⟩], quote := "Secretary may pay or authorize the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7772», "f", some 11⟩, rules := [] },

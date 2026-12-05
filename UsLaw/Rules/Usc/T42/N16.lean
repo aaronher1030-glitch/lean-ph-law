@@ -5,6 +5,7 @@ import UsLaw.Usc.T10.S5
 import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T33.S3
 import UsLaw.Usc.T40.S0
+import UsLaw.Usc.T42.S16
 import UsLaw.Usc.T42.S17
 import UsLaw.Usc.T42.S19
 import UsLaw.Usc.T42.S20
@@ -12,6 +13,40 @@ import UsLaw.Usc.T5.S0
 
 namespace UsLaw.Rules.Usc.T42.N16
 open UsLaw
+
+noncomputable def c_s6868 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6868»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6868», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "finally disapprove application without reasonable notice and public hearing", quote := "The Secretary shall not finally disapprove" },
+        { kind := .permission, who := "Secretary", what := "consolidate applications within a State into single hearing", quote := "The Secretary may consolidate into a" },
+        { kind := .duty, who := "Secretary", what := "notify of ineligibility upon finding failure to comply substantially", cond := ["finding of failure to comply substantially after notice and hearing"], quote := "he shall notify the agency or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6868», "b", some 1⟩, rules := [{ kind := .definition, who := "Reasonable notice under this section", what := "written notice of intent with reasons and time to correct", quote := "Reasonable notice under this section shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s6869 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6869»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6869», "a", some 0⟩, rules := [{ kind := .right, who := "dissatisfied applicant", what := "file petition for review in court of appeals", when := "within 60 days after notice", quote := "such applicant may, within 60 days" },
+        { kind := .duty, who := "clerk of the court", what := "forthwith transmit copy of petition to Secretary", quote := "A copy of the petition shall" },
+        { kind := .duty, who := "Secretary", what := "file administrative record in court of appeals", quote := "The Secretary thereupon shall file in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6869», "b", some 1⟩, rules := [{ kind := .effect, who := "findings of fact by Secretary", what := "conclusive if supported by substantial evidence", quote := "The findings of fact by the" },
+        { kind := .power, who := "court of appeals", what := "remand case to Secretary for further evidence", quote := "The court may, for good cause" },
+        { kind := .power, who := "Secretary", what := "make modified findings of fact upon remand", quote := "the Secretary may thereupon make new" },
+        { kind := .duty, who := "Secretary", what := "certify record of further proceedings to court", quote := "The Secretary shall certify to the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6869», "c", some 2⟩, rules := [{ kind := .power, who := "court of appeals", what := "affirm or set aside Secretary's action in whole or part", quote := "The court shall have jurisdiction to" },
+        { kind := .effect, who := "judgment of court of appeals", what := "subject to Supreme Court review by certiorari or certification", quote := "The judgment of the court shall" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s6870 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6870»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6870», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "exclude, deny benefits, or discriminate under federally assisted program", scope := "United States", quote := "No person in the United States" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6870», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify recipient of noncompliance with nondiscrimination provisions", quote := "he shall notify the recipient thereof" },
+        { kind := .duty, who := "Secretary", what := "refer to Attorney General, exercise Title VI powers, or take lawful action", cond := ["recipient fails to comply within reasonable period"], refs := [⟨UsLaw.Usc.T42.«s6870», "b/1", some 2⟩, ⟨UsLaw.Usc.T42.«s6870», "b/2", some 3⟩, ⟨UsLaw.Usc.T42.«s6870», "b/3", some 4⟩], quote := "the Secretary shall—" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s6871 : Coverage :=
   { sec := UsLaw.Usc.T42.«s6871»,
@@ -637,7 +672,7 @@ noncomputable def c_s6924 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6924», "j", some 88⟩, rules := [{ kind := .prohibition, who := "person", what := "store land disposal prohibited hazardous waste", exc := ["solely to accumulate quantities necessary for proper recovery, treatment, disposal"], quote := "the storage of such hazardous waste" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6924», "k", some 89⟩, rules := [{ kind := .definition, who := "land disposal", what := "placement of hazardous waste in landfill, impoundment, pile, well, cave, etc", quote := "“land disposal”, when used with respect" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6924», "l", some 90⟩, rules := [{ kind := .prohibition, who := "person", what := "use contaminated waste or oil for dust suppression or road treatment", exc := ["waste identified solely on basis of ignitability"], quote := "The use of waste or used" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6924», "m", some 91⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6924», "m", some 91⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6924», "m/1", some 92⟩, rules := [{ kind := .duty, who := "Administrator", what := "promulgate treatment regulations specifying toxicity and migration reduction levels or methods", refs := [⟨UsLaw.Usc.T42.«s6924», "d", some 25⟩, ⟨UsLaw.Usc.T42.«s6924», "e", some 45⟩, ⟨UsLaw.Usc.T42.«s6924», "f", some 51⟩, ⟨UsLaw.Usc.T42.«s6924», "g", some 56⟩], quote := "Administrator shall, after notice and an" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6924», "m/2", some 93⟩, rules := [{ kind := .exemption, who := "treated hazardous waste", what := "waste meeting treatment standards exempt from land disposal prohibition", refs := [⟨UsLaw.Usc.T42.«s6924», "d", some 25⟩, ⟨UsLaw.Usc.T42.«s6924», "e", some 45⟩, ⟨UsLaw.Usc.T42.«s6924», "f", some 51⟩, ⟨UsLaw.Usc.T42.«s6924», "g", some 56⟩], quote := "such waste or residue thereof shall" },
         { kind := .effect, who := "treatment regulation", what := "treatment regulation effective on same date as applicable land disposal prohibition", refs := [⟨UsLaw.Usc.T42.«s6924», "d", some 25⟩, ⟨UsLaw.Usc.T42.«s6924», "e", some 45⟩, ⟨UsLaw.Usc.T42.«s6924», "f", some 51⟩, ⟨UsLaw.Usc.T42.«s6924», "g", some 56⟩], quote := "Any regulation promulgated under this subsection" }] },
@@ -752,7 +787,7 @@ noncomputable def c_s6925 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6925», "e/3/B", some 28⟩, rules := [{ kind := .procedure, who := "owner or operator", what := "certify compliance with groundwater monitoring and financial responsibility requirements", refs := [⟨UsLaw.Usc.T42.«s6925», "e/3", some 26⟩], quote := "certifies that such facility is in" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6925», "f", some 29⟩, rules := [{ kind := .effect, who := "surface coal mining permit", what := "deemed to be permit issued pursuant to this section", refs := [⟨UsLaw.Usc.T42.«s6925», "f", some 29⟩], quote := "deemed to be a permit issued" },
         { kind := .exemption, who := "coal mining wastes and overburden", what := "regulations under this subchapter inapplicable to covered wastes and overburden", refs := [⟨UsLaw.Usc.T42.«s6925», "f", some 29⟩], quote := "Regulations promulgated by the Administrator under" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6925», "g", some 30⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6925», "g", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6925», "g/1", some 31⟩, rules := [{ kind := .power, who := "Administrator", what := "issue research, development, and demonstration permit for innovative treatment", refs := [⟨UsLaw.Usc.T42.«s6925», "g/1", some 31⟩], quote := "Administrator may issue a research, development" },
         { kind := .power, who := "Administrator", what := "establish permit conditions without separate regulations", refs := [⟨UsLaw.Usc.T42.«s6925», "g/1", some 31⟩], quote := "apply the criteria set forth in" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6925», "g/1/A", some 32⟩, rules := [{ kind := .duty, who := "Administrator", what := "limit operation to 1 year unless renewed", amt := "1 year", refs := [⟨UsLaw.Usc.T42.«s6925», "g/1", some 31⟩], quote := "operation of the facility for not" }] },
@@ -1452,7 +1487,7 @@ noncomputable def c_s6943 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6943», "b/2", some 9⟩, rules := [{ kind := .purpose, who := "State plan", what := "encourage contractors with the State to use recycled oil", quote := "Encouragement of persons contracting with the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6943», "b/3", some 10⟩, rules := [{ kind := .purpose, who := "State plan", what := "inform public of uses of recycled oil", quote := "Informing the public of the uses" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6943», "b/4", some 11⟩, rules := [{ kind := .establishment, who := "State plan", what := "establish program assuring proper management of used oil", quote := "Establishment and implementation of a program" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6943», "c", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6943», "c", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6943», "c/1", some 13⟩, rules := [{ kind := .right, who := "State", what := "be eligible for feasibility planning assistance", cond := ["Administrator determines State will perform planning duties"], refs := [⟨UsLaw.Usc.T42.«s6943», "c/1/A", some 14⟩, ⟨UsLaw.Usc.T42.«s6943», "c/1/B", some 15⟩, ⟨UsLaw.Usc.T42.«s6943», "c/1/C", some 16⟩, ⟨UsLaw.Usc.T42.«s6943», "c/1/D", some 17⟩], quote := "eligible for assistance under" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6943», "c/1/A", some 14⟩, rules := [{ kind := .duty, who := "State", what := "analyze feasibility of waste stream conservation and recovery programs", quote := "analyze and determine the economic and technical" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6943», "c/1/B", some 15⟩, rules := [{ kind := .duty, who := "State", what := "analyze impediments to waste conservation and recovery and recommend solutions", quote := "analyze the legal, institutional, and economic" }] },
@@ -1527,8 +1562,8 @@ noncomputable def c_s6945 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/A/ii", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i", some 47⟩, rules := [{ kind := .power, who := "Administrator", what := "commence enforcement action against coal combustion residuals unit in approved State", cond := ["State requests assistance or action necessary for compliance"], refs := [⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/I", some 48⟩, ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/II", some 49⟩], quote := "Administrator may commence an administrative or" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/I", some 48⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/II", some 49⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/I", some 48⟩, rules := [{ kind := .power, who := "Administrator", what := "commence administrative or judicial enforcement action", cond := ["State requests enforcement assistance"], scope := "coal combustion residuals unit in approved State", refs := [⟨UsLaw.Usc.T42.«s6945», "d/4/B", some 46⟩], quote := "Administrator may commence an administrative" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/II", some 49⟩, rules := [{ kind := .power, who := "Administrator", what := "commence administrative or judicial enforcement action", cond := ["Administrator determines action likely necessary for criteria compliance"], scope := "coal combustion residuals unit in approved State", refs := [⟨UsLaw.Usc.T42.«s6945», "d/4/B", some 46⟩], quote := "Administrator may commence an administrative" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/ii", some 50⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify State before issuing order or commencing civil action", refs := [⟨UsLaw.Usc.T42.«s6945», "d/4/B/i/II", some 49⟩], quote := "the Administrator shall notify the State" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/iii", some 51⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6945», "d/4/B/iii/I", some 52⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit annual report on enforcement actions to congressional committees", when := "annually by December 31", refs := [⟨UsLaw.Usc.T42.«s6945», "d/4/B/i", some 47⟩], quote := "Administrator shall submit to the Committee" }] },
@@ -1553,7 +1588,7 @@ noncomputable def c_s6946 : Coverage :=
         { kind := .duty, who := "Governor of such State", what := "establish or designate State agency identified under this paragraph", quote := "A State agency identified under this paragraph" },
         { kind := .effect, who := "local or regional agencies identified", what := "be composed of at least a majority of elected local officials", quote := "Local or regional agencies identified under this" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6946», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Governor", what := "establish or designate State agency to develop and implement plan", cond := ["agencies not identified under paragraph (1)"], when := "before 270 days after regulation promulgation", refs := [⟨UsLaw.Usc.T42.«s6946», "b/1", some 2⟩], quote := "the governor shall, before the date" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6946», "c", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6946», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6946», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Governors of respective States", what := "consult, cooperate, and enter agreements identifying interstate regional boundaries", refs := [⟨UsLaw.Usc.T42.«s6946», "a", some 0⟩], quote := "Governors of the respective States, after consultation" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6946», "c/2", some 6⟩, rules := [{ kind := .duty, who := "elected officials of local government units", what := "jointly establish or designate agency to develop interstate regional plan", when := "within 180 days after region identified", refs := [⟨UsLaw.Usc.T42.«s6946», "c/1", some 5⟩], quote := "appropriate elected officials of general purpose units" },
         { kind := .power, who := "Governors of respective States", what := "establish or designate single representative organization to develop regional plan", cond := ["local officials do not establish agency"], refs := [⟨UsLaw.Usc.T42.«s6946», "c/1", some 5⟩], quote := "the Governors of the respective States may" }] },
@@ -1610,9 +1645,9 @@ noncomputable def c_s6948 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6948», "d/1", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance to State and local governments", quote := "The Administrator may provide technical assistance to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6948», "d/2", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance to States regarding used oil recycling impediments", cond := ["requested"], quote := "the Administrator may, upon request, provide" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3", some 18⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance regarding impediments to waste energy and materials recovery", cond := ["requested"], refs := [⟨UsLaw.Usc.T42.«s6948», "d/3/A", some 19⟩, ⟨UsLaw.Usc.T42.«s6948», "d/3/B", some 20⟩, ⟨UsLaw.Usc.T42.«s6948», "d/3/C", some 21⟩], quote := "the Administrator is authorized to provide technical" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/A", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/B", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/C", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/A", some 19⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance to remove laws or policies impeding systems", cond := ["requested"], refs := [⟨UsLaw.Usc.T42.«s6948», "d/3", some 18⟩], quote := "authorized to provide technical assistance" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/B", some 20⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance to remove financing impediments", cond := ["requested"], refs := [⟨UsLaw.Usc.T42.«s6948», "d/3", some 18⟩], quote := "authorized to provide technical assistance" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6948», "d/3/C", some 21⟩, rules := [{ kind := .power, who := "Administrator", what := "provide technical assistance to remove institutional arrangement impediments", cond := ["requested"], refs := [⟨UsLaw.Usc.T42.«s6948», "d/3", some 18⟩], quote := "authorized to provide technical assistance" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6948», "e", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6948», "e/1", some 23⟩, rules := [{ kind := .duty, who := "Administrator", what := "identify local governments owning qualifying disposal facilities over drinking aquifers", quote := "The Administrator, in cooperation with State and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6948», "e/2", some 24⟩, rules := [{ kind := .appropriation, who := "Administrator", what := "grants for containment and stabilization of solid waste at identified sites", amt := "$2,500,000 for FY1980; $1,500,000 each for FY1981-FY1982", refs := [⟨UsLaw.Usc.T42.«s6948», "e/1", some 23⟩], quote := "There is authorized to be appropriated to" },
@@ -1777,7 +1812,7 @@ noncomputable def c_s6962 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6962», "i/3", some 44⟩, rules := [{ kind := .duty, who := "procuring agencies", what := "adopt case-by-case policy, minimum content standards, or equivalent alternative", refs := [⟨UsLaw.Usc.T42.«s6962», "i/3/A", some 45⟩, ⟨UsLaw.Usc.T42.«s6962», "i/3/B", some 46⟩], quote := "Procuring agencies shall adopt one of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6962», "i/3/A", some 45⟩, rules := [{ kind := .permission, who := "procuring agencies", what := "adopt case-by-case award policy for highest percentage recovered materials", refs := [⟨UsLaw.Usc.T42.«s6962», "c/1/A", some 4⟩, ⟨UsLaw.Usc.T42.«s6962», "c/1/B", some 5⟩, ⟨UsLaw.Usc.T42.«s6962», "c/1/C", some 6⟩, ⟨UsLaw.Usc.T42.«s6962», "h/1", some 28⟩], quote := "a policy of awarding contracts to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6962», "i/3/B", some 46⟩, rules := [{ kind := .permission, who := "procuring agencies", what := "adopt minimum recovered materials content standards specifications", refs := [⟨UsLaw.Usc.T42.«s6962», "c/1/A", some 4⟩, ⟨UsLaw.Usc.T42.«s6962», "c/1/B", some 5⟩, ⟨UsLaw.Usc.T42.«s6962», "c/1/C", some 6⟩, ⟨UsLaw.Usc.T42.«s6962», "h/1", some 28⟩], quote := "Minimum recovered materials content specifications which" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6962», "j", some 47⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6962», "j", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6962», "j/1", some 48⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with each procuring agency to clarify responsibilities", quote := "consult with each procuring agency, including" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6962», "j/2", some 49⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide each procuring agency information on section requirements", quote := "provide to each procuring agency information" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6962», "k", some 50⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit annual report to Congress describing federally procured recycled products", refs := [⟨UsLaw.Usc.T42.«s6962», "k/1", some 51⟩, ⟨UsLaw.Usc.T42.«s6962», "k/2", some 52⟩], quote := "shall submit to Congress an annual" }] },
@@ -2311,7 +2346,7 @@ noncomputable def c_s6984 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6984», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Administrator", what := "require finding federal interest will terminate with appropriate compensation", refs := [⟨UsLaw.Usc.T42.«s6984», "a", some 0⟩], quote := "will be disposed of or terminated" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6984», "b", some 6⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "obligate financial assistance for full-scale demonstration facility", when := "after October 21, 1986", quote := "No obligation may be made" },
         { kind := .prohibition, who := "Administrator", what := "expend funds for full-scale demonstration facility", when := "after October 21, 1990", quote := "No expenditure of funds" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6984», "c", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6984», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6984», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "endeavor to arrange maximum practicable cost sharing", quote := "endeavor to enter into agreements" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6984», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "enter arrangements to monitor full-scale solid waste facilities", quote := "enter into arrangements, wherever practicable" },
         { kind := .exemption, who := "facility", what := "patent rights need not vest in United States", cond := ["Administrator provides only monitoring/evaluation instruments or funds"], quote := "shall not be required to vest" }] },
@@ -2349,7 +2384,7 @@ noncomputable def c_s6986 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6986», "c/1/B", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "make grant for solid waste disposal facility construction", cond := ["project advances state of the art"], refs := [⟨UsLaw.Usc.T42.«s6986», "c/1", some 5⟩], quote := "project advances the state of the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "c/2", some 8⟩, rules := [{ kind := .effect, who := "project", what := "Federal share capped at 50 or 75 percent", amt := "<= 50% or <= 75%", refs := [⟨UsLaw.Usc.T42.«s6986», "c/1", some 5⟩], quote := "shall be not more than 50" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6986», "d/1", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6986», "d/1", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "d/1/A", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "promulgate regulations establishing grant procedure covering diverse communities", quote := "promulgate regulations establishing a procedure" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "d/1/B", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "promulgate regulations establishing deadlines for grant requests and action", quote := "provides deadlines for submission of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider public benefits, commercial viability, general applicability, and planning", quote := "consideration shall be given by the" }] },
@@ -2358,7 +2393,7 @@ noncomputable def c_s6986 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6986», "e/2", some 16⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "provide grant for land acquisition or prohibited operating costs", refs := [⟨UsLaw.Usc.T42.«s6986», "e/1", some 15⟩], quote := "may not be provided for land" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "e/3", some 17⟩, rules := [{ kind := .effect, who := "Administrator", what := "grant conditioned on applicant satisfactory O&M provision", refs := [⟨UsLaw.Usc.T42.«s6986», "e/1", some 15⟩], quote := "may not be made until the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "e/4", some 18⟩, rules := [{ kind := .power, who := "Administrator", what := "impose additional conditions and requirements on grants", quote := "may be made subject to such" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6986», "f", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6986», "f", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "f/1", some 20⟩, rules := [{ kind := .effect, who := "funds authorized", what := "single State grants capped at 15 percent of total", amt := "<= 15%", quote := "Not more than 15 percent of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6986», "f/2", some 21⟩, rules := [{ kind := .duty, who := "Administrator", what := "prescribe application of subsection to multistate area projects", quote := "prescribe by regulation the manner in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
@@ -2438,14 +2473,14 @@ noncomputable def c_s6991b : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "promulgate release detection, prevention, and correction regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "distinguish between types, classes, and ages of tanks", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "include leak detection or inventory control requirements in regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "include recordkeeping requirements in regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "include release reporting requirements in regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "include corrective action requirements in regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "include tank closure requirements in regulations", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "include financial responsibility requirements in regulations", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "d", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "d", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "d/1", some 10⟩, rules := [{ kind := .permission, who := "owner or operator", what := "establish financial responsibility through insurance, guarantee, bond, letter, self-insurance", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "d/2", some 11⟩, rules := [{ kind := .right, who := "claimant", what := "assert claim directly against guarantor", cond := ["owner or operator is in bankruptcy", "or jurisdiction cannot be obtained"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "d/3", some 12⟩, rules := [{ kind := .effect, who := "guarantor", what := "total liability is limited to aggregate amount provided as evidence", quote := "" }] },
@@ -2462,17 +2497,17 @@ noncomputable def c_s6991b : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "d/5/D/i", some 24⟩, rules := [{ kind := .other, who := "Administrator", what := "condition that steps are being taken to form risk retention group", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "d/5/D/ii", some 25⟩, rules := [{ kind := .other, who := "Administrator", what := "condition that State is taking steps to establish fund", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "e", some 26⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue performance standards for new underground storage tanks", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "f", some 27⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "f", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "f/1", some 28⟩, rules := [{ kind := .effect, who := "petroleum tank regulations and standards", what := "effective not later than 30 months after November 8, 1984", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "f/2", some 29⟩, rules := [{ kind := .effect, who := "new tank performance standards", what := "effective not later than 36 months after November 8, 1984", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "f/3", some 30⟩, rules := [{ kind := .effect, who := "requirements and financial responsibility regulations", what := "effective not later than 48 months after November 8, 1984", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "g", some 31⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "g", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "g/1", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "install underground storage tank for storing regulated substances", exc := ["tank meets corrosion, structural, protective, and compatibility requirements"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "g/1/A", some 33⟩, rules := [{ kind := .other, who := "tank", what := "must prevent releases due to corrosion or structural failure", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "g/1/B", some 34⟩, rules := [{ kind := .other, who := "tank", what := "must be cathodically protected, noncorrosive, or clad", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "g/1/C", some 35⟩, rules := [{ kind := .other, who := "tank", what := "construction or lining material must be compatible with substance", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "g/2", some 36⟩, rules := [{ kind := .permission, who := "person", what := "install storage tank without corrosion protection", cond := ["soil resistivity is 12,000 ohm/cm or more"], exc := ["more stringent standard prescribed by rule"], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h", some 37⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/1", some 38⟩, rules := [{ kind := .duty, who := "Administrator", what := "use Trust Fund monies for corrective and enforcement costs", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/1/A", some 39⟩, rules := [{ kind := .power, who := "Administrator or State", what := "require owner or operator to undertake corrective action for petroleum release", cond := ["corrective action will be done properly and promptly"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/1/B", some 40⟩, rules := [{ kind := .power, who := "Administrator or State", what := "undertake corrective action with respect to petroleum release", cond := ["necessary to protect human health and the environment"], quote := "" }] },
@@ -2487,46 +2522,46 @@ noncomputable def c_s6991b : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/3", some 49⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "give priority to petroleum releases posing greatest threat", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/4", some 50⟩, rules := [{ kind := .power, who := "Administrator", what := "issue corrective action orders to owner or operator", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/5", some 51⟩, rules := [{ kind := .permission, who := "Administrator or State", what := "include resident relocation and alternative water supplies in corrective action", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6", some 52⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6", some 52⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/A", some 53⟩, rules := [{ kind := .effect, who := "owner or operator", what := "liable to Administrator or State for corrective or enforcement costs", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/B", some 54⟩, rules := [{ kind := .permission, who := "Administrator or State", what := "consider financial responsibility amounts and factors in seeking cost recovery", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/C", some 55⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/C", some 55⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/C/i", some 56⟩, rules := [{ kind := .effect, who := "indemnification or conveyance agreement", what := "does not transfer liability imposed under subsection", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/C/ii", some 57⟩, rules := [{ kind := .effect, who := "person or guarantor", what := "cause of action by subrogation or otherwise is not barred", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/D", some 58⟩, rules := [{ kind := .definition, who := "facility", what := "all underground petroleum tanks owned or operated on single/contiguous parcel", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E", some 59⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E", some 59⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E/i", some 60⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "consider owner or operator ability to pay in cost recovery", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E/ii", some 61⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "consider basic business operations, financial condition, revenue constraints", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E/iii", some 62⟩, rules := [{ kind := .duty, who := "owner or operator", what := "promptly provide all relevant information needed to determine ability to pay", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E/iv", some 63⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "consider alternative payment methods if lump sum cannot be paid", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/6/E/v", some 64⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "seek full cost recovery without subsection (B) factors upon misrepresentation", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7", some 65⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7", some 65⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7/A", some 66⟩, rules := [{ kind := .permission, who := "State", what := "exercise corrective action authorities under cooperative agreement", cond := ["Administrator makes capability determination", "cooperative agreement entered into"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7/A/i", some 67⟩, rules := [{ kind := .other, who := "Administrator", what := "determine State has capability for corrective and enforcement actions", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7/A/ii", some 68⟩, rules := [{ kind := .other, who := "Administrator", what := "enter into cooperative agreement setting out State actions", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/7/B", some 69⟩, rules := [{ kind := .duty, who := "State", what := "pay 10 percent of corrective action costs", exc := ["immediate action necessary to respond to imminent and substantial endangerment"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/8", some 70⟩, rules := [{ kind := .power, who := "Administrator", what := "authorize use of emergency procurement powers", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/9", some 71⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/9", some 71⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/9/A", some 72⟩, rules := [{ kind := .definition, who := "owner and operator", what := "does not include person holding security interest without participating in management", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/9/B", some 73⟩, rules := [{ kind := .effect, who := "person holding security interest or fiduciary", what := "security interest and fiduciary provisions apply to underground storage tank liability", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/9/C", some 74⟩, rules := [{ kind := .effect, who := "1995 final rule", what := "prevails over inconsistent security interest or fiduciary provisions", when := "rule in effect on September 30, 1996", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/10", some 75⟩, rules := [{ kind := .definition, who := "exposure assessment", what := "assessment to determine extent or potential of individual exposure to petroleum", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/11", some 76⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "expend Trust Fund monies for cleanup at facility without required financial responsibility", exc := ["action under paragraph (5)", "or no solvent owner", "or imminent endangerment"], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/12", some 77⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/12", some 77⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/12/A", some 78⟩, rules := [{ kind := .permission, who := "Administrator and States", what := "use available funds for corrective action for oxygenated fuel releases", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "h/12/B", some 79⟩, rules := [{ kind := .duty, who := "Administrator or State", what := "carry out corrective actions in accordance with paragraph (2) and agreement", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i", some 80⟩, rules := [{ kind := .duty, who := "Administrator", what := "require funded States to require secondary containment or financial responsibility/certification", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1", some 81⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1", some 81⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/A", some 82⟩, rules := [{ kind := .duty, who := "owner or operator", what := "secondarily contain and monitor new or replaced tank or piping", cond := ["within 1,000 feet of community water system or drinking well"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/B", some 83⟩, rules := [{ kind := .effect, who := "new tank system", what := "secondary containment requirement applies to all tanks and connected pipes", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/C", some 84⟩, rules := [{ kind := .effect, who := "replaced tank or piping", what := "secondary containment requirement applies only to specific tank or pipe replaced", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/D", some 85⟩, rules := [{ kind := .duty, who := "installer", what := "include under-dispenser spill containment for new dispenser within 1,000 feet of well", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/E", some 86⟩, rules := [{ kind := .exemption, who := "tank, piping, or dispenser repairs", what := "paragraph does not apply to repairs restoring operating condition", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/F", some 87⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/F", some 87⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/F/i", some 88⟩, rules := [{ kind := .definition, who := "secondarily contained", what := "release detection and prevention system meeting 40 CFR 280.43(g)", refs := [⟨UsLaw.Cfr.T40.«s280.43», "g", some 37⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/F/ii", some 89⟩, rules := [{ kind := .definition, who := "underground storage tank", what := "statutory definition excluding tank combinations or multiple pipes to a tank", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/1/F/iii", some 90⟩, rules := [{ kind := .definition, who := "installation of a new motor fuel dispenser system", what := "installation of dispenser and equipment to connect to tank system", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2", some 91⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2", some 91⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/A", some 92⟩, rules := [{ kind := .duty, who := "manufacturer or installer", what := "maintain evidence of financial responsibility under subsection (d)", exc := ["demonstrated to be already covered as owner or operator"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/B", some 93⟩, rules := [{ kind := .duty, who := "Administrator and State", what := "require installer to be certified, licensed, inspected, or compliant", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/B/i", some 94⟩, rules := [{ kind := .other, who := "installer", what := "certified or licensed by tank and piping manufacturer", quote := "" }] },
@@ -2536,8 +2571,8 @@ noncomputable def c_s6991b : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/B/v", some 98⟩, rules := [{ kind := .other, who := "installer", what := "compliant with nationally recognized code of practice and instructions", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/B/vi", some 99⟩, rules := [{ kind := .other, who := "installer", what := "compliant with another method determined no less protective", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "i/2/C", some 100⟩, rules := [{ kind := .effect, who := "owner or operator", what := "liability is not altered or affected by subparagraph (A)", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "j", some 101⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s6991b», "j/1", some 102⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "j", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s6991b», "j/1", some 102⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "j/1/A", some 103⟩, rules := [{ kind := .duty, who := "State", what := "submit State compliance report on government-owned tanks to Administrator", when := "not later than 2 years after August 8, 2005", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "j/1/A/i", some 104⟩, rules := [{ kind := .other, who := "State", what := "report lists location and owner of noncompliant government tanks", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991b», "j/1/A/ii", some 105⟩, rules := [{ kind := .other, who := "State", what := "report specifies inspection date and corrective compliance actions", quote := "" }] },
@@ -2569,7 +2604,7 @@ noncomputable def c_s6991c : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "b/1", some 13⟩, rules := [{ kind := .power, who := "Administrator", what := "approve State program", cond := ["requirements are no less stringent than Federal standards"], refs := [⟨UsLaw.Usc.T42.«s6991c», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/4", some 4⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/5", some 5⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/6", some 6⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/7", some 7⟩], quote := "may be approved only if the requirements" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "b/2/A", some 15⟩, rules := [{ kind := .power, who := "Administrator", what := "approve State program with less stringent requirements", cond := ["only State regulatory action is required"], when := "during 1-year period from regulations", refs := [⟨UsLaw.Usc.T42.«s6991c», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/5", some 5⟩], quote := "approved without regard to whether or not" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "b/2/B", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "approve State program with less stringent requirements", cond := ["State legislative action is required"], when := "during 2-year period or additional 1-year", refs := [⟨UsLaw.Usc.T42.«s6991c», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s6991c», "a/5", some 5⟩], quote := "If such State legislative action is required" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991c», "c", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991c», "c", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "c/1", some 18⟩, rules := [{ kind := .permission, who := "State or local agency", what := "submit corrective action and compensation programs as financial responsibility evidence", refs := [⟨UsLaw.Usc.T42.«s6991c», "a/6", some 6⟩], quote := "may be submitted for approval under subsection" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "c/2", some 19⟩, rules := [{ kind := .power, who := "Administrator", what := "promulgate regulations specifying financial responsibility methods, terms, and coverage amounts", quote := "Financial responsibility required by this subsection may" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "c/3", some 20⟩, rules := [{ kind := .right, who := "claimant", what := "assert claim directly against guarantor", cond := ["owner or operator in bankruptcy or lacks jurisdiction"], quote := "any claim arising from conduct for which" },
@@ -2578,7 +2613,7 @@ noncomputable def c_s6991c : Coverage :=
         { kind := .effect, who := "guarantor liability", what := "not limited regarding other statutory, contractual, or common law", quote := "Nothing in this subsection shall be construed" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "c/5", some 22⟩, rules := [{ kind := .definition, who := "guarantor", what := "any person other than owner or operator providing financial responsibility", quote := "“guarantor” means any person, other than" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "c/6", some 23⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw approval of State fund or assurance program", quote := "Administrator may withdraw approval of any State" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6991c», "d", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6991c», "d", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "d/1", some 25⟩, rules := [{ kind := .duty, who := "Administrator", what := "make determination whether State program complies with section", when := "within 180 days of receipt", quote := "within one hundred and eighty days of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6991c», "d/2", some 26⟩, rules := [{ kind := .duty, who := "Administrator", what := "approve State program in lieu of Federal program", cond := ["program complies and provides adequate enforcement"], quote := "he shall approve the State program in" },
         { kind := .effect, who := "State", what := "has primary enforcement responsibility with respect to its program", cond := ["program approved"], quote := "State shall have primary enforcement responsibility with" }] },
@@ -2792,7 +2827,7 @@ noncomputable def c_s6992 : Coverage :=
   { sec := UsLaw.Usc.T42.«s6992»,
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s6992», "a", some 0⟩, rules := [{ kind := .establishment, who := "demonstration program", what := "covers NY, NJ, CT, Great Lakes States, and petitioned States", exc := ["Governor opts out under subsection (b)"], refs := [⟨UsLaw.Usc.T42.«s6992», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s6992», "c", some 5⟩], quote := "The States within the demonstration program" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s6992», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s6992», "b/1", some 2⟩, rules := [{ kind := .duty, who := "the Administrator", what := "remove non-Atlantic State from demonstration program upon Governor notice", refs := [⟨UsLaw.Usc.T42.«s6992», "a", some 0⟩], quote := "the Administrator shall remove such State" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6992», "b/2", some 3⟩, rules := [{ kind := .duty, who := "the Administrator", what := "remove State from program if State has equally stringent tracking program", refs := [⟨UsLaw.Usc.T42.«s6992», "a", some 0⟩], quote := "the Administrator shall, if the Administrator" }] },
       { loc := ⟨UsLaw.Usc.T42.«s6992», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Governor", what := "submit opt-out notice within 30 days after program regulations", when := "within 30 days after regulations", refs := [⟨UsLaw.Usc.T42.«s6992», "b/1", some 2⟩, ⟨UsLaw.Usc.T42.«s6992», "b/2", some 3⟩], quote := "Notifications under paragraphs (1) or (2)" }] },
@@ -2885,44 +2920,14 @@ noncomputable def c_s6992f : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6992f», "c", some 4⟩, rules := [{ kind := .duty, who := "State or local government", what := "require submission form identical in content and format", exc := ["requiring supplemental tracking information"], quote := "shall require that the form be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s6992h : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6992h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6992h», "", none⟩, rules := [{ kind := .duty, who := "Administrator of ATSDR", what := "prepare for Congress report on health effects of medical waste", when := "within 24 months after November 1, 1988", refs := [⟨UsLaw.Usc.T42.«s6992h», "1", some 0⟩, ⟨UsLaw.Usc.T42.«s6992h», "2", some 1⟩, ⟨UsLaw.Usc.T42.«s6992h», "3", some 2⟩, ⟨UsLaw.Usc.T42.«s6992h», "4", some 3⟩], quote := "shall prepare for Congress a report" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992h», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992h», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992h», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992h», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6992i : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6992i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with affected States in promulgating regulations", quote := "the Administrator shall consult with the" },
-        { kind := .permission, who := "Administrator", what := "consult with other interested parties in promulgating regulations", quote := "may consult with other interested parties" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992i», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with International Joint Commission regarding Canadian waste", quote := "The Administrator shall also consult with" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992i», "b", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "promulgate specified 9-month regulations in interim final form", cond := ["promulgated within 9 months after 11/1/1988"], quote := "may promulgate such regulations in interim" },
-        { kind := .duty, who := "Administrator", what := "provide opportunity for public comment on interim final rule", quote := "the Administrator shall provide an opportunity" },
-        { kind := .exemption, who := "Administrator", what := "interim final regulations exempt from Paperwork Reduction Act", quote := "shall not be subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6992i», "c", some 4⟩, rules := [{ kind := .effect, who := "subchapter", what := "does not affect Administrator's authority under subchapter III", quote := "Nothing in this subchapter shall affect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6992j : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6992j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6992j», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "take effect within 90 days after promulgation", exc := ["Administrator provides for shorter period"], quote := "shall take effect within 90 days" },
-        { kind := .power, who := "Administrator", what := "provide for shorter period prior to effective date", cond := ["finds regulated community does not need 90"], quote := "the Administrator may provide for a" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s6871, c_s6872, c_s6873, c_s6881, c_s6891, c_s6892, c_s6901, c_s6901a, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6908a, c_s6911, c_s6911a, c_s6912, c_s6913, c_s6914, c_s6914a, c_s6914b, c_s6914b_1, c_s6915, c_s6916, c_s6917, c_s6921, c_s6922, c_s6923, c_s6924, c_s6925, c_s6926, c_s6927, c_s6928, c_s6929, c_s6930, c_s6931, c_s6933, c_s6934, c_s6935, c_s6936, c_s6937, c_s6938, c_s6939, c_s6939a, c_s6939b, c_s6939c, c_s6939d, c_s6939e, c_s6939f, c_s6939g, c_s6941, c_s6941a, c_s6942, c_s6943, c_s6944, c_s6945, c_s6946, c_s6947, c_s6948, c_s6949, c_s6949a, c_s6951, c_s6952, c_s6953, c_s6954, c_s6955, c_s6956, c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6966, c_s6966a, c_s6966b, c_s6966c, c_s6966d, c_s6971, c_s6972, c_s6973, c_s6974, c_s6975, c_s6976, c_s6977, c_s6978, c_s6979, c_s6979b, c_s6981, c_s6982, c_s6983, c_s6984, c_s6985, c_s6986, c_s6987, c_s6991, c_s6991a, c_s6991b, c_s6991c, c_s6991d, c_s6991e, c_s6991f, c_s6991g, c_s6991h, c_s6991i, c_s6991j, c_s6991k, c_s6991l, c_s6991m, c_s6992, c_s6992a, c_s6992b, c_s6992c, c_s6992d, c_s6992e, c_s6992f, c_s6992h, c_s6992i, c_s6992j]
+noncomputable def all : List Coverage := [c_s6868, c_s6869, c_s6870, c_s6871, c_s6872, c_s6873, c_s6881, c_s6891, c_s6892, c_s6901, c_s6901a, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6908a, c_s6911, c_s6911a, c_s6912, c_s6913, c_s6914, c_s6914a, c_s6914b, c_s6914b_1, c_s6915, c_s6916, c_s6917, c_s6921, c_s6922, c_s6923, c_s6924, c_s6925, c_s6926, c_s6927, c_s6928, c_s6929, c_s6930, c_s6931, c_s6933, c_s6934, c_s6935, c_s6936, c_s6937, c_s6938, c_s6939, c_s6939a, c_s6939b, c_s6939c, c_s6939d, c_s6939e, c_s6939f, c_s6939g, c_s6941, c_s6941a, c_s6942, c_s6943, c_s6944, c_s6945, c_s6946, c_s6947, c_s6948, c_s6949, c_s6949a, c_s6951, c_s6952, c_s6953, c_s6954, c_s6955, c_s6956, c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6966, c_s6966a, c_s6966b, c_s6966c, c_s6966d, c_s6971, c_s6972, c_s6973, c_s6974, c_s6975, c_s6976, c_s6977, c_s6978, c_s6979, c_s6979b, c_s6981, c_s6982, c_s6983, c_s6984, c_s6985, c_s6986, c_s6987, c_s6991, c_s6991a, c_s6991b, c_s6991c, c_s6991d, c_s6991e, c_s6991f, c_s6991g, c_s6991h, c_s6991i, c_s6991j, c_s6991k, c_s6991l, c_s6991m, c_s6992, c_s6992a, c_s6992b, c_s6992c, c_s6992d, c_s6992e, c_s6992f]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6871, c_s6872, c_s6873, c_s6881, c_s6891, c_s6892, c_s6901, c_s6901a, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6908a, c_s6911, c_s6911a, c_s6912, c_s6913, c_s6914, c_s6914a, c_s6914b, c_s6914b_1, c_s6915, c_s6916, c_s6917, c_s6921].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6868, c_s6869, c_s6870, c_s6871, c_s6872, c_s6873, c_s6881, c_s6891, c_s6892, c_s6901, c_s6901a, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s6908, c_s6908a, c_s6911, c_s6911a, c_s6912, c_s6913, c_s6914, c_s6914a, c_s6914b, c_s6914b_1, c_s6915, c_s6916, c_s6917, c_s6921].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s6922, c_s6923, c_s6924, c_s6925, c_s6926, c_s6927, c_s6928].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s6929, c_s6930, c_s6931, c_s6933, c_s6934, c_s6935, c_s6936, c_s6937, c_s6938, c_s6939, c_s6939a, c_s6939b, c_s6939c, c_s6939d, c_s6939e, c_s6939f, c_s6939g].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s6941, c_s6941a, c_s6942, c_s6943, c_s6944, c_s6945, c_s6946, c_s6947, c_s6948, c_s6949, c_s6949a, c_s6951, c_s6952, c_s6953, c_s6954, c_s6955, c_s6956, c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6966].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s6966a, c_s6966b, c_s6966c, c_s6966d, c_s6971, c_s6972, c_s6973, c_s6974, c_s6975, c_s6976, c_s6977, c_s6978, c_s6979, c_s6979b, c_s6981, c_s6982].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s6983, c_s6984, c_s6985, c_s6986, c_s6987, c_s6991, c_s6991a, c_s6991b, c_s6991c, c_s6991d, c_s6991e].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s6991f, c_s6991g, c_s6991h, c_s6991i, c_s6991j, c_s6991k, c_s6991l, c_s6991m, c_s6992, c_s6992a, c_s6992b, c_s6992c, c_s6992d, c_s6992e, c_s6992f, c_s6992h, c_s6992i, c_s6992j].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s6991f, c_s6991g, c_s6991h, c_s6991i, c_s6991j, c_s6991k, c_s6991l, c_s6991m, c_s6992, c_s6992a, c_s6992b, c_s6992c, c_s6992d, c_s6992e, c_s6992f].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N16

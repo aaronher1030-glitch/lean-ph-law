@@ -11,6 +11,35 @@ import UsLaw.Usc.T7.S6
 namespace UsLaw.Rules.Usc.T15.N14
 open UsLaw
 
+noncomputable def c_s3201 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s3201»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage conservation of energy supplied by gas utilities", quote := "conservation of energy supplied by gas utilities" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage optimization of facility and resource efficiency by gas utility systems", quote := "optimization of the efficiency of use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage equitable rates to gas consumers of natural gas", quote := "equitable rates to gas consumers of natural" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "b", some 4⟩, rules := [{ kind := .effect, who := "this chapter", what := "applies to gas utility and related proceedings", cond := ["non-resale natural gas sales exceeded 10B cu ft", "sales exceeded threshold in qualifying prior calendar year"], amt := "> 10 billion cubic feet", quote := "This chapter applies to each gas utility" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "c", some 5⟩, rules := [{ kind := .exemption, who := "operations of a gas utility or related proceedings", what := "exempt from chapter requirements", cond := ["operations or proceedings relate to resale sales"], quote := "The requirements of this chapter do not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3201», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish list identifying covered gas utilities for calendar year", when := "before beginning of each calendar year", quote := "Secretary shall publish a list identifying each" },
+        { kind := .duty, who := "each State regulatory authority", what := "notify Secretary of each listed gas utility under its ratemaking authority", when := "promptly after publication of such list", quote := "State regulatory authority shall notify the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3202 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s3202»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "1", some 0⟩, rules := [{ kind := .definition, who := "gas consumer", what := "person or agency purchasing gas other than resale", quote := "The term “gas consumer” means any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "2", some 1⟩, rules := [{ kind := .definition, who := "gas utility", what := "entity distributing gas and selling to ultimate consumers", quote := "The term “gas utility” means any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "3", some 2⟩, rules := [{ kind := .definition, who := "State regulated gas utility", what := "gas utility subject to State ratemaking authority", refs := [⟨UsLaw.Usc.T15.«s3202», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s3202», "8", some 7⟩], quote := "The term “State regulated gas utility”" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "4", some 3⟩, rules := [{ kind := .definition, who := "nonregulated gas utility", what := "gas utility not regulated by State authority", refs := [⟨UsLaw.Usc.T15.«s3202», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s3202», "3", some 2⟩], quote := "The term “nonregulated gas utility” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "5", some 4⟩, rules := [{ kind := .definition, who := "rate", what := "price, charge, rule, practice, or contract for sales", refs := [⟨UsLaw.Usc.T15.«s3202», "1", some 0⟩], quote := "The term “rate” means any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "6", some 5⟩, rules := [{ kind := .definition, who := "ratemaking authority", what := "authority to fix, modify, approve, or disapprove rates", refs := [⟨UsLaw.Usc.T15.«s3202», "5", some 4⟩], quote := "The term “ratemaking authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "7", some 6⟩, rules := [{ kind := .definition, who := "sale", what := "includes exchange of natural gas", quote := "The term “sale” when used with" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "8", some 7⟩, rules := [{ kind := .definition, who := "State regulatory authority", what := "State agency having ratemaking authority over gas utilities", refs := [⟨UsLaw.Usc.T15.«s3202», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s3202», "6", some 5⟩], quote := "The term “State regulatory authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "9", some 8⟩, rules := [{ kind := .definition, who := "integrated resource planning", what := "systematic comparison between demand-side and gas supply", refs := [⟨UsLaw.Usc.T15.«s3202», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s3202», "10", some 9⟩], quote := "The term “integrated resource planning” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s3202», "10", some 9⟩, rules := [{ kind := .definition, who := "demand-side management", what := "energy conservation, efficiency, and load management techniques", quote := "The term “demand-side management” includes" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
 noncomputable def c_s3203 : Coverage :=
   { sec := UsLaw.Usc.T15.«s3203»,
     items := [
@@ -75,7 +104,7 @@ noncomputable def c_s3205 : Coverage :=
 noncomputable def c_s3206 : Coverage :=
   { sec := UsLaw.Usc.T15.«s3206»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s3206», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3206», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3206», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "study and report to Congress on gas utility rate design", when := "within 18 months after November 9, 1978", refs := [⟨UsLaw.Usc.T15.«s3206», "a/2", some 2⟩], quote := "shall study and report to Congress" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3206», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3206», "a/2/A", some 3⟩, rules := [] },
@@ -1059,7 +1088,7 @@ noncomputable def c_s3706 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s3706», "b", some 1⟩, rules := [{ kind := .right, who := "any person or institution", what := "apply to Secretary for grant or cooperative agreement", quote := "Any person or institution may apply" },
         { kind := .power, who := "Assistant Secretary", what := "prescribe form, manner, and content of application", quote := "Assistant Secretary shall prescribe" },
         { kind := .duty, who := "Secretary of Commerce", what := "act upon application", when := "within 90 days after receiving information", quote := "Secretary shall act upon each such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s3706», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3706», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3706», "c/1", some 3⟩, rules := [{ kind := .effect, who := "grant or cooperative agreement", what := "subject to paragraph (2) and Secretary's terms", refs := [⟨UsLaw.Usc.T15.«s3706», "c/2", some 4⟩], quote := "shall be subject to the limitations" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3706», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient of proceeds", what := "keep records prescribed by Secretary for audit and evaluation", quote := "keep such records as the Secretary" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
@@ -1304,7 +1333,7 @@ noncomputable def c_s3711a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s3711a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President or Secretary", what := "present award with ceremonies deemed proper", quote := "presentation of the award shall be made" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3711a», "b/3", some 4⟩, rules := [{ kind := .permission, who := "award recipient", what := "publicize receipt and use award in advertising", cond := ["recipient agrees to help improve quality management"], quote := "may publicize its receipt of such award" },
         { kind := .prohibition, who := "award recipient", what := "receive another award in same category for 5 years", quote := "ineligible to receive another such award" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s3711a», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3711a», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3711a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "President or Secretary", what := "make separate awards to qualifying organizations in categories", refs := [⟨UsLaw.Usc.T15.«s3711a», "c/1/A", some 7⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/B", some 8⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/C", some 9⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/D", some 10⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/E", some 11⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/F", some 12⟩, ⟨UsLaw.Usc.T15.«s3711a», "c/1/G", some 13⟩], quote := "separate awards shall be made to qualifying" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3711a», "c/1/A", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3711a», "c/1/B", some 8⟩, rules := [] },
@@ -1548,7 +1577,7 @@ noncomputable def c_s3719 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s3719», "m/4/B", some 57⟩, rules := [{ kind := .prohibition, who := "head of an agency", what := "award over $1,000,000 without approval of agency head", amt := "$1,000,000", quote := "award of more than $1,000,000" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3719», "n", some 58⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "develop contract vehicle providing agencies products and services", quote := "develop a contract vehicle for both" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3719», "o", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s3719», "o/1", some 60⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3719», "o/1", some 60⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "not responsible for participant compliance with Federal law", quote := "The Federal Government shall not, by virtue" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3719», "o/2", some 61⟩, rules := [{ kind := .effect, who := "other prize authority", what := "section does not affect prize authority authorized by other law", quote := "Nothing in this section affects the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3719», "p", some 62⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3719», "p/1", some 63⟩, rules := [{ kind := .duty, who := "Director", what := "submit biennial report to congressional committees on prize competitions", when := "by March 1 of every other year", refs := [⟨UsLaw.Usc.T15.«s3719», "b", some 5⟩], quote := "submit to the Committee on Commerce" }] },
@@ -1816,7 +1845,7 @@ noncomputable def c_s3722a : Coverage :=
         { kind := .prohibition, who := "recipient", what := "count other Federal government funds toward non-Federal share", quote := "Federal funding from other government sources may not count" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3722a», "e/5/B", some 87⟩, rules := [{ kind := .effect, who := "Federal share", what := "up to 90 percent for small, rural, or underserved consortia", refs := [⟨UsLaw.Usc.T15.«s3722a», "e/5/A", some 86⟩], quote := "may be up to 90 percent" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3722a», "e/5/C", some 88⟩, rules := [{ kind := .effect, who := "Federal share", what := "up to 100 percent for Tribal government-led consortia", quote := "may be up to 100 percent" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s3722a», "f", some 89⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3722a», "f", some 89⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3722a», "f/1", some 90⟩, rules := [{ kind := .duty, who := "Secretary", what := "award strategy implementation grants or cooperative agreements competitively", refs := [⟨UsLaw.Usc.T15.«s3722a», "h", some 135⟩], quote := "shall use a competitive, merit-review process" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3722a», "f/2", some 91⟩, rules := [{ kind := .permission, who := "regional technology and innovation hub", what := "use implementation funds for authorized strategy activities", refs := [⟨UsLaw.Usc.T15.«s3722a», "e", some 64⟩, ⟨UsLaw.Usc.T15.«s3722a», "f/2/A", some 92⟩, ⟨UsLaw.Usc.T15.«s3722a», "f/2/B", some 102⟩, ⟨UsLaw.Usc.T15.«s3722a», "f/2/C", some 107⟩, ⟨UsLaw.Usc.T15.«s3722a», "f/2/D", some 112⟩], quote := "may be used by the regional technology" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3722a», "f/2/A", some 92⟩, rules := [] },
@@ -2324,7 +2353,7 @@ noncomputable def c_s3902 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s3902», "e", some 38⟩, rules := [{ kind := .power, who := "Federal or State court", what := "enjoin unlawful solicitation, sale, or impaired operation", refs := [⟨UsLaw.Usc.T15.«s3902», "e/1", some 39⟩, ⟨UsLaw.Usc.T15.«s3902», "e/2", some 40⟩], quote := "authority of any Federal or State" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3902», "e/1", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3902», "e/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s3902», "f", some 41⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s3902», "f", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s3902», "f/1", some 42⟩, rules := [{ kind := .power, who := "State", what := "enforce non-exempt state laws against risk retention groups", refs := [⟨UsLaw.Usc.T15.«s3902», "a/1/G", some 12⟩, ⟨UsLaw.Usc.T15.«s3902», "f/2", some 43⟩], quote := "authority of any State to make" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3902», "f/2", some 43⟩, rules := [{ kind := .procedure, who := "State", what := "obtain injunction for subsection (e) conduct from competent court", refs := [⟨UsLaw.Usc.T15.«s3902», "e/1", some 39⟩, ⟨UsLaw.Usc.T15.«s3902», "e/2", some 40⟩], quote := "such injunction must be obtained from" }] },
       { loc := ⟨UsLaw.Usc.T15.«s3902», "g", some 44⟩, rules := [{ kind := .power, who := "State", what := "bring action in any Federal or State court", quote := "authority of any State to bring" }] },
@@ -2593,54 +2622,13 @@ noncomputable def c_s4052 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s4052», "", none⟩, rules := [{ kind := .appropriation, who := "Department of Commerce", what := "authorizes necessary sums for export promotion programs", when := "fiscal years 1995 and 1996", quote := "There are authorized to be appropriated" }] }],
     worded := [none] }
 
-noncomputable def c_s4053 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s4053»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture and Secretary of Energy", what := "submit report on Federal barter programs to Congress", when := "not later than 90 days after 1985-07-12", quote := "shall, not later than 90 days" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "b/1", some 2⟩, rules := [{ kind := .power, who := "President", what := "barter Government agricultural stocks for foreign petroleum or materials", quote := "to barter stocks of agricultural commodities" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "b/2", some 3⟩, rules := [{ kind := .power, who := "President", what := "purchase foreign petroleum or materials acquired through barter", quote := "to purchase petroleum and petroleum products" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "c", some 4⟩, rules := [{ kind := .effect, who := "acquired petroleum products or materials", what := "subject to applicable storage distribution or use laws", refs := [⟨UsLaw.Usc.T15.«s4053», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s4053», "b/2", some 3⟩], quote := "nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "d", some 5⟩, rules := [{ kind := .duty, who := "President", what := "safeguard conventional export markets from displacement by barters", refs := [⟨UsLaw.Usc.T15.«s4053», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s4053», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s4053», "b/2", some 3⟩], quote := "The President shall take steps to" },
-        { kind := .duty, who := "President", what := "ensure barters are consistent with US international obligations", refs := [⟨UsLaw.Usc.T15.«s4053», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s4053», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s4053», "b/2", some 3⟩], quote := "the President shall ensure that any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4053», "e", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "report to Congress on energy security impacts", when := "within 90 days after acquisition", refs := [⟨UsLaw.Usc.T15.«s4053», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s4053», "b/2", some 3⟩], quote := "The Secretary of Energy shall report" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4101 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s4101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic energy resources reduce foreign oil dependence", quote := "Arctic, onshore and offshore, contains vital" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic is critical to national defense", quote := "the Arctic is critical to national" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic renewable resources represent great commercial assets", quote := "renewable resources of the Arctic, specifically" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic conditions affect global weather and agriculture", quote := "Arctic conditions directly affect global weather" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds polar air pollution requires international cooperation", quote := "industrial pollution not originating in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic is natural laboratory for human adaptation", quote := "Arctic is a natural laboratory for" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic atmospheric conditions unique for communications testing", quote := "atmospheric conditions peculiar to the Arctic" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/8", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic marine technology critical to energy recovery", quote := "Arctic marine technology is critical to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/9", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds icebreaking fleet essential for security and environment", quote := "important security, economic, and environmental interests" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/10", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds foreign Arctic technologies exceed current US capabilities", quote := "most Arctic-rim countries possess Arctic technologies" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/11", some 11⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Federal Arctic research fragmented and uncoordinated", quote := "Federal Arctic research is fragmented and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/12", some 12⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds improved coordination necessary for Arctic research efficiency", quote := "improved logistical coordination and support for" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/13", some 13⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds comprehensive national Arctic research policy necessary", quote := "a comprehensive national policy and program" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/14", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Federal Government should focus on basic data", quote := "Federal Government, in cooperation with State" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/15", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds research into Arctic development effects is necessary", quote := "research into the long-range health, environmental" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/16", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Arctic research expands knowledge and international cooperation", quote := "Arctic research expands knowledge of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "a/17", some 17⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Alaskan Arctic essential habitat for Arctic wildlife", quote := "Alaskan Arctic provides an essential habitat" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "b", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "b/1", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "establishes national policy and program plan for research", quote := "to establish national policy, priorities, and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "b/2", some 20⟩, rules := [{ kind := .purpose, who := "Congress", what := "establishes Arctic Research Commission to recommend policy", quote := "to establish an Arctic Research Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "b/3", some 21⟩, rules := [{ kind := .purpose, who := "Congress", what := "designates National Science Foundation as lead agency", quote := "to designate the National Science Foundation" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s4101», "b/4", some 22⟩, rules := [{ kind := .purpose, who := "Congress", what := "establishes Interagency Arctic Research Policy Committee", quote := "to establish an Interagency Arctic Research" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def all : List Coverage := [c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3301, c_s3361, c_s3362, c_s3363, c_s3364, c_s3371, c_s3372, c_s3373, c_s3374, c_s3375, c_s3391, c_s3391a, c_s3392, c_s3393, c_s3394, c_s3411, c_s3412, c_s3414, c_s3415, c_s3416, c_s3418, c_s3431, c_s3432, c_s3501, c_s3502, c_s3503, c_s3601, c_s3602, c_s3603, c_s3604, c_s3605, c_s3606, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3615, c_s3616, c_s3701, c_s3702, c_s3703, c_s3704, c_s3704a, c_s3704b, c_s3704b_1, c_s3704b_2, c_s3705, c_s3706, c_s3707, c_s3708, c_s3710, c_s3710a, c_s3710b, c_s3710c, c_s3710d, c_s3711, c_s3711a, c_s3711b, c_s3711c, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s3720, c_s3721, c_s3722, c_s3722a, c_s3722b, c_s3723, c_s3724, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3809, c_s3810, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s4001, c_s4002, c_s4003, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015, c_s4016, c_s4017, c_s4018, c_s4019, c_s4020, c_s4021, c_s4051, c_s4052, c_s4053, c_s4101]
+noncomputable def all : List Coverage := [c_s3201, c_s3202, c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3301, c_s3361, c_s3362, c_s3363, c_s3364, c_s3371, c_s3372, c_s3373, c_s3374, c_s3375, c_s3391, c_s3391a, c_s3392, c_s3393, c_s3394, c_s3411, c_s3412, c_s3414, c_s3415, c_s3416, c_s3418, c_s3431, c_s3432, c_s3501, c_s3502, c_s3503, c_s3601, c_s3602, c_s3603, c_s3604, c_s3605, c_s3606, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3615, c_s3616, c_s3701, c_s3702, c_s3703, c_s3704, c_s3704a, c_s3704b, c_s3704b_1, c_s3704b_2, c_s3705, c_s3706, c_s3707, c_s3708, c_s3710, c_s3710a, c_s3710b, c_s3710c, c_s3710d, c_s3711, c_s3711a, c_s3711b, c_s3711c, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s3720, c_s3721, c_s3722, c_s3722a, c_s3722b, c_s3723, c_s3724, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3809, c_s3810, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s4001, c_s4002, c_s4003, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015, c_s4016, c_s4017, c_s4018, c_s4019, c_s4020, c_s4021, c_s4051, c_s4052]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3301, c_s3361, c_s3362, c_s3363, c_s3364, c_s3371].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3201, c_s3202, c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3301, c_s3361, c_s3362, c_s3363, c_s3364, c_s3371].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s3372, c_s3373, c_s3374, c_s3375, c_s3391, c_s3391a, c_s3392, c_s3393, c_s3394, c_s3411, c_s3412, c_s3414, c_s3415, c_s3416, c_s3418, c_s3431, c_s3432, c_s3501, c_s3502, c_s3503, c_s3601, c_s3602, c_s3603, c_s3604, c_s3605, c_s3606, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3615, c_s3616, c_s3701, c_s3702, c_s3703, c_s3704].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s3704a, c_s3704b, c_s3704b_1, c_s3704b_2, c_s3705, c_s3706, c_s3707, c_s3708, c_s3710, c_s3710a, c_s3710b, c_s3710c, c_s3710d, c_s3711, c_s3711a, c_s3711b, c_s3711c, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s3717, c_s3718, c_s3719, c_s3720, c_s3721, c_s3722, c_s3722a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s3722b, c_s3723, c_s3724, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3809, c_s3810, c_s3901, c_s3902].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s3903, c_s3904, c_s3905, c_s3906, c_s4001, c_s4002, c_s4003, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015, c_s4016, c_s4017, c_s4018, c_s4019, c_s4020, c_s4021, c_s4051, c_s4052, c_s4053, c_s4101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s3903, c_s3904, c_s3905, c_s3906, c_s4001, c_s4002, c_s4003, c_s4011, c_s4012, c_s4013, c_s4014, c_s4015, c_s4016, c_s4017, c_s4018, c_s4019, c_s4020, c_s4021, c_s4051, c_s4052].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N14

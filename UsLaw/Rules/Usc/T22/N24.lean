@@ -106,6 +106,18 @@ noncomputable def c_s6991 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s6991», "2", some 1⟩, rules := [{ kind := .purpose, who := "United States", what := "prepare to counter efforts to block Taiwan accession", quote := "United States should be prepared to aggressively counter" }] }],
     worded := [none, some 0, some 1] }
 
+noncomputable def c_s7001 : Coverage :=
+  { sec := UsLaw.Usc.T22.«s7001»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for Broadcasting Capital Improvements", when := "fiscal year 2003", amt := "$65,000,000", quote := "authorized to be appropriated for “Department" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b/1", some 2⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for International Broadcasting Operations", when := "fiscal years 2001, 2002, 2003", amt := "$34,000,000 each fiscal year", refs := [⟨UsLaw.Usc.T22.«s7001», "b/2", some 3⟩], quote := "authorized to be appropriated $34,000,000 for each" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Broadcasting Board of Governors", what := "increase personnel to enhance marketing programming in China", refs := [⟨UsLaw.Usc.T22.«s7001», "b/1", some 2⟩], quote := "increase personnel for the program development" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Broadcasting Board of Governors", what := "enable Radio Free Asia expansion of news and web capabilities", refs := [⟨UsLaw.Usc.T22.«s7001», "b/1", some 2⟩], quote := "enable Radio Free Asia’s expansion of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7001», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "Broadcasting Board of Governors", what := "support VOA enhancements including new news bureaus abroad", refs := [⟨UsLaw.Usc.T22.«s7001», "b/1", some 2⟩], quote := "VOA enhancements, including the opening" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
 noncomputable def c_s7002 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7002»,
     items := [
@@ -549,9 +561,9 @@ noncomputable def c_s7104a : Coverage :=
   { sec := UsLaw.Usc.T22.«s7104a»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s7104a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "award agreement over $500,000 without compliance certification", exc := ["recipient certifies compliance plan and due diligence"], amt := "$500,000", scope := "outside the United States", refs := [⟨UsLaw.Usc.T22.«s7104a», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s7104a», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s7104a», "a/3", some 3⟩], quote := "may not provide or enter into" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "recipient representative", what := "certify recipient implemented and complies with prevention plan", refs := [⟨UsLaw.Usc.T22.«s7104», "g", some 34⟩], quote := "the recipient has implemented a plan" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "recipient representative", what := "certify recipient implemented prevention, monitoring, and termination procedures", refs := [⟨UsLaw.Usc.T22.«s7104», "g", some 34⟩], quote := "the recipient has implemented procedures to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7104a», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "recipient representative", what := "certify recipient and associated persons not engaged in prohibited activities", refs := [⟨UsLaw.Usc.T22.«s7104», "g", some 34⟩], quote := "neither the recipient, nor any subcontractor" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7104a», "b", some 4⟩, rules := [{ kind := .effect, who := "plan or procedures", what := "must be appropriate to size, complexity, and activities", refs := [⟨UsLaw.Usc.T22.«s7104a», "a", some 0⟩], quote := "shall be appropriate to the size" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7104a», "c", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "provide plan copy upon request and post relevant contents", quote := "recipient shall provide a copy of" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7104a», "d", some 6⟩, rules := [{ kind := .power, who := "President", what := "establish minimum requirements for contractor plans and procedures", quote := "President, in consultation with the Secretary" }] }],
@@ -637,7 +649,7 @@ noncomputable def c_s7105 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/A", some 13⟩, rules := [{ kind := .right, who := "trafficking victim or T-visa nonimmigrant alien", what := "receive benefits and services under Federal or State programs as refugees", refs := [⟨UsLaw.Usc.T22.«s7105», "b/1/B", some 14⟩], quote := "shall be eligible for benefits and services" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/B", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/B", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/B/i", some 15⟩, rules := [{ kind := .duty, who := "specified Federal agency heads", what := "expand benefits and services to victims of severe trafficking", exc := ["lack of appropriations for nonentitlement programs"], refs := [⟨UsLaw.Usc.T22.«s7105», "b/1/C", some 20⟩], quote := "shall expand benefits and services to victims" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/B/ii", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "make grants for a national communication system assisting trafficking victims", when := "beginning in fiscal year 2017", quote := "shall make grants for a national communication" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7105», "b/1/B/ii/I", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "post national human trafficking hotline contact information in all Federal buildings", scope := "all Federal buildings", quote := "In a visible place in all Federal" }] },
@@ -883,7 +895,7 @@ noncomputable def c_s7107 : Coverage :=
 noncomputable def c_s7108 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7108»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s7108», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7108», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7108», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "exercise specified statutory sanction authorities against significant traffickers in persons", refs := [⟨UsLaw.Usc.T22.«s7108», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s7108», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T22.«s7108», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T22.«s7108», "a/1/D", some 5⟩], quote := "President may exercise the authorities set" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7108», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7108», "a/1/B", some 3⟩, rules := [] },
@@ -1433,7 +1445,7 @@ noncomputable def c_s7430 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7430»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s7430», "a", some 0⟩, rules := [{ kind := .exemption, who := "/us/usc/t22/s7423, /us/usc/t22/s7425", what := "not apply to presidential actions under constitutional authorities", quote := "shall not apply to any action" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7430», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7430», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7430», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "submit notification of action to appropriate congressional committees", exc := ["full notification could jeopardize security or law enforcement"], when := "not later than 15 days after action", refs := [⟨UsLaw.Usc.T22.«s7430», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s7430», "b/2", some 3⟩], quote := "President shall submit a notification of" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7430», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "notify action taken, and later provide full notification", cond := ["full notification could jeopardize security or law enforcement"], when := "not later than 15 days after action", refs := [⟨UsLaw.Usc.T22.«s7430», "b/1", some 2⟩], quote := "President shall notify the appropriate congressional" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7430», "c", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "not construed as grant of statutory authority", quote := "Nothing in this section shall be" }] }],
@@ -1692,7 +1704,7 @@ noncomputable def c_s7551 : Coverage :=
 noncomputable def c_s7552 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7552»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s7552», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7552», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7552», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "US physical protection force should not utilize private contractors", quote := "should not utilize private contracted personnel" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7552», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "US allies should be invited to participate in protection force", quote := "United States allies should be invited to volunteer" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7552», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "protection force should be limited and succeeded by Afghan forces", quote := "should be limited in duration and should" }] }],
@@ -2063,8 +2075,8 @@ noncomputable def c_s7611 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/B", some 173⟩, rules := [{ kind := .duty, who := "specified Inspectors General", what := "include schedule for audits, inspections, reviews", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "plans developed under subparagraph (A) shall include" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C", some 174⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/i", some 175⟩, rules := [{ kind := .duty, who := "specified Inspectors General", what := "complete initial plan by specified deadline", when := "later of 2008-09-01 or 60 days after 2008-07-30", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "first plan developed under subparagraph (A) shall" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/i/I", some 176⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/i/II", some 177⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/i/I", some 176⟩, rules := [{ kind := .duty, who := "Inspectors General", what := "complete initial plan not later than September 1, 2008", when := "not later than September 1, 2008", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "September 1, 2008; or" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/i/II", some 177⟩, rules := [{ kind := .duty, who := "Inspectors General", what := "complete initial plan not later than 60 days after enactment", when := "60 days after July 30, 2008", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "60 days after July 30," }] },
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/ii", some 178⟩, rules := [{ kind := .duty, who := "specified Inspectors General", what := "complete plans 30 days before respective fiscal year", when := "30 days before FY 2010 through 2013", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "Each of the plans for fiscal years" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/iii", some 179⟩, rules := [{ kind := .duty, who := "specified Inspectors General", what := "complete FY 2014 plan within 60 days", when := "within 60 days after 2013-12-02", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "plan developed under subparagraph (A) for fiscal" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7611», "f/1/C/iv", some 180⟩, rules := [{ kind := .duty, who := "specified Inspectors General", what := "complete plans 30 days before respective fiscal year", when := "30 days before FY 2015 through 2025", refs := [⟨UsLaw.Usc.T22.«s7611», "f/1/A", some 172⟩], quote := "Each of the last eleven plans developed" }] },
@@ -2153,14 +2165,14 @@ noncomputable def c_s7622 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/A", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense on transparency and accountability", quote := "transparency and accountability are crucial to" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense Fund addressed GAO concerns", quote := "the Global Fund has made significant" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/i", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/ii", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/iii", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/i", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "Global Fund made progress by improving risk capabilities", quote := "improving risk assessment and risk management" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/ii", some 17⟩, rules := [{ kind := .purpose, who := "Congress", what := "Global Fund made progress by providing clearer guidance", quote := "providing clearer guidance for and oversight" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/B/iii", some 18⟩, rules := [{ kind := .purpose, who := "Congress", what := "Global Fund made progress by strengthening Inspector General", quote := "strengthening the Office of the Inspector" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/C", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense on Inspector General resourcing", quote := "the provision of sufficient resources and" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/D", some 20⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense on audits benchmark", quote := "regular, publicly published financial, programmatic, and" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/E", some 21⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense Fund should track disbursements", quote := "the Global Fund should establish and" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/E/i", some 22⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/E/ii", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/E/i", some 22⟩, rules := [{ kind := .purpose, who := "Congress", what := "Global Fund should track subrecipient funds disbursed", quote := "the amount of funds disbursed to" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/E/ii", some 23⟩, rules := [{ kind := .purpose, who := "Congress", what := "Global Fund should track resource distribution by grant", quote := "the distribution of resources, by grant" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/F", some 24⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense recipient countries exempt duties", quote := "relevant national authorities in recipient countries" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/G", some 25⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense coordinators standardize indicators", quote := "the Global Fund, UNAIDS, and the" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7622», "a/2/H", some 26⟩, rules := [{ kind := .purpose, who := "Congress", what := "express sense evaluation consider fiscal calendars", refs := [⟨UsLaw.Usc.T22.«s7622», "d/4/A/i", some 41⟩], quote := "timetable for evaluations of contributions from" }] },
@@ -2311,7 +2323,7 @@ noncomputable def c_s7631 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7631», "c/1/E", some 14⟩, rules := [{ kind := .duty, who := "Global AIDS Coordinator and Administrator of USAID", what := "support community-based programs in high HIV/AIDS and food insecurity areas", quote := "support programs to address these often" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7631», "c/2", some 15⟩, rules := [{ kind := .appropriation, who := "President", what := "sums necessary for fiscal years 2009-2013 to carry out subsection", refs := [⟨UsLaw.Usc.T22.«s7631», "c", some 5⟩], quote := "authorized to be appropriated to the" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7631», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s7631», "d/1", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7631», "d/1", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7631», "d/1/A", some 18⟩, rules := [{ kind := .right, who := "eligible organization", what := "not be required to endorse or utilize multisectoral HIV/AIDS approach", quote := "shall not be required, as a" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7631», "d/1/B", some 19⟩, rules := [{ kind := .right, who := "eligible organization", what := "not participate in program to which organization has religious or moral objection", quote := "religious or moral objection; and" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7631», "d/2", some 20⟩, rules := [{ kind := .prohibition, who := "federal government", what := "not discriminate against organization refusing requirements described in paragraph (1)", refs := [⟨UsLaw.Usc.T22.«s7631», "d/1", some 17⟩], quote := "shall not be discriminated against in" }] },
@@ -2377,7 +2389,7 @@ noncomputable def c_s7634 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7634»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s7634», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coordinator of US Government Activities to Combat Malaria Globally", what := "established within USAID and appointed by President", quote := "There is established within the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7634», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7634», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7634», "b/1", some 2⟩, rules := [{ kind := .power, who := "Malaria Coordinator", what := "operate internationally to reduce malaria prevalence, mortality, and incidence", quote := "operate internationally to carry out prevention" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7634», "b/2", some 3⟩, rules := [{ kind := .power, who := "Malaria Coordinator", what := "provide grants and enter into contracts and cooperative agreements", quote := "provide grants to, and enter into" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7634», "b/3", some 4⟩, rules := [{ kind := .power, who := "Malaria Coordinator", what := "transfer and allocate executive branch agency funds appropriated for malaria", refs := [⟨UsLaw.Usc.T22.«s7634», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s7634», "b/2", some 3⟩], quote := "transfer and allocate executive branch agency" }] },
@@ -2515,9 +2527,9 @@ noncomputable def c_s7653 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7653», "c", some 8⟩, rules := [{ kind := .definition, who := "reporting period", what := "period since enactment or most recent report", quote := "the term “reporting period” means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def all : List Coverage := [c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6981, c_s6982, c_s6983, c_s6984, c_s6991, c_s7002, c_s7003, c_s7101, c_s7102, c_s7103, c_s7103a, c_s7103b, c_s7104, c_s7104a, c_s7104b, c_s7104c, c_s7104d, c_s7104e, c_s7105, c_s7105a, c_s7105b, c_s7106, c_s7107, c_s7108, c_s7109, c_s7109a, c_s7109b, c_s7110, c_s7111, c_s7112, c_s7113, c_s7114, c_s7115, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7301, c_s7302, c_s7303, c_s7304, c_s7401, c_s7402, c_s7421, c_s7422, c_s7423, c_s7424, c_s7425, c_s7427, c_s7428, c_s7429, c_s7430, c_s7431, c_s7432, c_s7433, c_s7501, c_s7511, c_s7512, c_s7513, c_s7514, c_s7515, c_s7516, c_s7517, c_s7518, c_s7551, c_s7552, c_s7553, c_s7554, c_s7555, c_s7556, c_s7601, c_s7602, c_s7603, c_s7604, c_s7611, c_s7612, c_s7612a, c_s7621, c_s7622, c_s7623, c_s7624, c_s7631, c_s7631a, c_s7632, c_s7633, c_s7634, c_s7635, c_s7636, c_s7651, c_s7652, c_s7653]
+noncomputable def all : List Coverage := [c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6981, c_s6982, c_s6983, c_s6984, c_s6991, c_s7001, c_s7002, c_s7003, c_s7101, c_s7102, c_s7103, c_s7103a, c_s7103b, c_s7104, c_s7104a, c_s7104b, c_s7104c, c_s7104d, c_s7104e, c_s7105, c_s7105a, c_s7105b, c_s7106, c_s7107, c_s7108, c_s7109, c_s7109a, c_s7109b, c_s7110, c_s7111, c_s7112, c_s7113, c_s7114, c_s7115, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205, c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7301, c_s7302, c_s7303, c_s7304, c_s7401, c_s7402, c_s7421, c_s7422, c_s7423, c_s7424, c_s7425, c_s7427, c_s7428, c_s7429, c_s7430, c_s7431, c_s7432, c_s7433, c_s7501, c_s7511, c_s7512, c_s7513, c_s7514, c_s7515, c_s7516, c_s7517, c_s7518, c_s7551, c_s7552, c_s7553, c_s7554, c_s7555, c_s7556, c_s7601, c_s7602, c_s7603, c_s7604, c_s7611, c_s7612, c_s7612a, c_s7621, c_s7622, c_s7623, c_s7624, c_s7631, c_s7631a, c_s7632, c_s7633, c_s7634, c_s7635, c_s7636, c_s7651, c_s7652, c_s7653]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6981, c_s6982, c_s6983, c_s6984, c_s6991, c_s7002, c_s7003, c_s7101, c_s7102, c_s7103, c_s7103a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6961, c_s6962, c_s6963, c_s6964, c_s6965, c_s6981, c_s6982, c_s6983, c_s6984, c_s6991, c_s7001, c_s7002, c_s7003, c_s7101, c_s7102, c_s7103, c_s7103a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s7103b, c_s7104, c_s7104a, c_s7104b, c_s7104c, c_s7104d, c_s7104e, c_s7105, c_s7105a, c_s7105b, c_s7106].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s7107, c_s7108, c_s7109, c_s7109a, c_s7109b, c_s7110, c_s7111, c_s7112, c_s7113, c_s7114, c_s7115, c_s7201, c_s7202, c_s7203, c_s7204, c_s7205].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s7206, c_s7207, c_s7208, c_s7209, c_s7210, c_s7211, c_s7301, c_s7302, c_s7303, c_s7304, c_s7401, c_s7402, c_s7421, c_s7422, c_s7423, c_s7424, c_s7425, c_s7427, c_s7428, c_s7429, c_s7430, c_s7431, c_s7432, c_s7433, c_s7501, c_s7511, c_s7512, c_s7513].all (fun c => c.ok && c.complete) = true := by decide +kernel

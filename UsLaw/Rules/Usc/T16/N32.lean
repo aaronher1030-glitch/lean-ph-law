@@ -9,6 +9,19 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Usc.T16.N32
 open UsLaw
 
+noncomputable def c_s460mmm_2 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s460mmm–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–2», "a", some 0⟩, rules := [{ kind := .establishment, who := "McInnis Canyons National Conservation Area", what := "established in Colorado and Utah", scope := "Colorado and Utah", quote := "is established the McInnis Canyons" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–2», "b", some 1⟩, rules := [{ kind := .effect, who := "Conservation Area", what := "consists of approximately 122,300 acres depicted on Map", amt := "122,300 acres", refs := [⟨UsLaw.Usc.T16.«s460mmm–1», "4", some 3⟩], quote := "Conservation Area shall consist of approximately" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s460mmm_3 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s460mmm–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–3», "", none⟩, rules := [{ kind := .establishment, who := "Black Ridge Canyons Wilderness", what := "designated as wilderness component", amt := "75,550 acres", scope := "Mesa County, CO and Grand County, UT", refs := [⟨UsLaw.Usc.T16.«s460mmm–1», "4", some 3⟩], quote := "hereby designated as wilderness and therefore" }] }],
+    worded := [none] }
+
 noncomputable def c_s460mmm_4 : Coverage :=
   { sec := UsLaw.Usc.T16.«s460mmm–4»,
     items := [
@@ -48,7 +61,7 @@ noncomputable def c_s460mmm_4 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "j/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage acquired land as part of Conservation Area or Wilderness", refs := [⟨UsLaw.Usc.T16.«s460mmm–4», "j/1", some 32⟩], quote := "managed as part of the Conservation Area" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "k", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "establish minimal interpretive facilities or sites in cooperation", quote := "may establish minimal interpretive facilities or sites" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l/1", some 36⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l/1", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l/1/A", some 37⟩, rules := [{ kind := .purpose, who := "Congress", what := "find wilderness lands are located at stream headwaters", quote := "lands designated as wilderness by this subchapter are" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l/1/B", some 38⟩, rules := [{ kind := .purpose, who := "Congress", what := "find wilderness lands generally not suitable for water facilities", quote := "lands designated as wilderness by this subchapter generally" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–4», "l/1/C", some 39⟩, rules := [{ kind := .purpose, who := "Congress", what := "find management of wilderness values possible in different ways", quote := "possible to provide for proper management and protection" }] },
@@ -97,8 +110,8 @@ noncomputable def c_s460mmm_6 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint member nominated by grazing allotment permittees", refs := [⟨UsLaw.Usc.T16.«s460mmm–6», "d", some 5⟩], quote := "A member nominated by the permittees holding grazing" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint member of or nominated by Northwest RAC", refs := [⟨UsLaw.Usc.T16.«s460mmm–6», "d", some 5⟩], quote := "A member of or nominated by the Northwest" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint seven local members reflecting purposes and stakeholder interests", refs := [⟨UsLaw.Usc.T16.«s460mmm–6», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/A", some 10⟩, ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/B", some 11⟩], quote := "Seven members residing in, or within reasonable proximity" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/A", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/B", some 11⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/A", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint members reflecting purposes of Conservation Area or Wilderness", quote := "purposes for which the Conservation Area" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460mmm–6», "d/4/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint members reflecting affected stakeholders' interests", quote := "interests of the stakeholders that are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s460mmm_7 : Coverage :=
@@ -367,7 +380,7 @@ noncomputable def c_s460nnn_51 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "b/9", some 10⟩, rules := [{ kind := .procedure, who := "Secretary", what := "appoint wild horse expert nominated by BLM Director", scope := "Steens Mountain", quote := "A person with expertise and interest" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "b/10", some 11⟩, rules := [{ kind := .procedure, who := "Secretary", what := "appoint person without financial interest nominated by Governor", scope := "Cooperative Management and Protection Area", quote := "A person who has no financial" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "c", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult community of interest when reviewing nominees", refs := [⟨UsLaw.Usc.T16.«s460nnn–51», "b", some 1⟩], quote := "In reviewing nominees submitted under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "d", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "d", some 13⟩, rules := [{ kind := .duty, who := "advisory council", what := "elect chairperson and establish necessary rules and procedures", quote := "advisory council shall elect a chairperson" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "d/1", some 14⟩, rules := [{ kind := .effect, who := "advisory council member", what := "appointed for 3-year staggered term", amt := "3 years", quote := "Members of the advisory council shall" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "d/2", some 15⟩, rules := [{ kind := .permission, who := "advisory council member", what := "reappointed to serve on advisory council", quote := "A member may be reappointed to" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460nnn–51», "d/3", some 16⟩, rules := [{ kind := .procedure, who := "Secretary", what := "fill vacancy in same manner as original appointment", quote := "A vacancy on the advisory council" }] },
@@ -727,7 +740,7 @@ noncomputable def c_s460qqq_3 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "c", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "allow only uses furthering statutory purpose", quote := "Secretary shall allow only such uses" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "d", some 17⟩, rules := [{ kind := .permission, who := "anyone", what := "use motorized vehicles on designated roads and trails", exc := ["administrative purposes", "emergency"], refs := [⟨UsLaw.Usc.T16.«s460qqq–3», "b", some 5⟩], quote := "permitted only on roads and trails" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e/1", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e/1", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e/1/A", some 20⟩, rules := [{ kind := .effect, who := "public land in Conservation Area", what := "withdrawn from entry and appropriation under public land laws", quote := "all public land in the Conservation" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e/1/B", some 21⟩, rules := [{ kind := .effect, who := "public land in Conservation Area", what := "withdrawn from location, entry, and patent under mining laws", quote := "location, entry, and patent under" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460qqq–3», "e/1/C", some 22⟩, rules := [{ kind := .effect, who := "public land in Conservation Area", what := "withdrawn from mineral leasing, materials, geothermal leasing laws", quote := "operation of the mineral leasing, mineral" }] },
@@ -809,9 +822,9 @@ noncomputable def c_s460rrr_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/3/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing Colorado Division of Water Resources", quote := "1 member shall represent the Colorado Division of Water Resources" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/3/C", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing Rio Grande Water Conservation District", quote := "1 member shall represent the Rio" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 4 knowledgeable local citizen members representing public", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/A", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/B", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/C", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/A", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint four members representing the general public", quote := "represent the general public" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/B", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint four local regional citizen members", quote := "be citizens of the local region" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "c/4/C", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint members knowledgeable in Natural Area preservation", quote := "have knowledge and experience in the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "d", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "d/1", some 16⟩, rules := [{ kind := .effect, who := "Commission member", what := "term of office is 5 years", exc := ["manager of Alamosa National Wildlife Refuge"], refs := [⟨UsLaw.Usc.T16.«s460rrr–2», "c/2", some 6⟩], quote := "term of office of a member" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–2», "d/2", some 17⟩, rules := [{ kind := .permission, who := "Secretary", what := "reappoint Commission member upon term completion", quote := "member may be reappointed to the" }] },
@@ -839,8 +852,8 @@ noncomputable def c_s460rrr_3 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/A", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "assist Colorado in preserving State land and wildlife", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "assist the State of Colorado in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/B", some 10⟩, rules := [{ kind := .power, who := "Commission", what := "assist Colorado and subdivisions in public awareness", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "assist the State of Colorado and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/C", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "encourage political subdivisions to adopt consistent land policies", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "encourage political subdivisions of the State" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/C/i", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/C/ii", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/C/i", some 12⟩, rules := [{ kind := .permission, who := "Commission", what := "encourage local land use policies consistent with management", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "management of the Natural Area; and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/C/ii", some 13⟩, rules := [{ kind := .permission, who := "Commission", what := "encourage local land use policies consistent with management plan", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "the management plan; and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–3», "d/2/D", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "encourage and assist private landowners in plan implementation", refs := [⟨UsLaw.Usc.T16.«s460rrr–3», "d/1", some 7⟩], quote := "encourage and assist private landowners in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
@@ -867,8 +880,8 @@ noncomputable def c_s460rrr_4 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary, Commission", what := "include resource inventory in management plans", quote := "inventory of the resources contained in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/B", some 19⟩, rules := [{ kind := .duty, who := "Secretary, Commission", what := "recommend resource management policies in management plans", quote := "recommendation of policies for resource management" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/B/i", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/B/ii", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/B/i", some 20⟩, rules := [{ kind := .duty, who := "management plans", what := "include recommendations that protect Natural Area resources", quote := "protect the resources of the Natural" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "c/3/B/ii", some 21⟩, rules := [{ kind := .duty, who := "management plans", what := "include recommendations providing for solitude and pristine values", quote := "provide for solitude, quiet use, and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460rrr–4», "d", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of management plans in Federal Register", refs := [⟨UsLaw.Usc.T16.«s460rrr–4», "a", some 0⟩], quote := "Secretary shall publish notice of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
@@ -1277,8 +1290,8 @@ noncomputable def c_s460xxx : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/3/B", some 23⟩, rules := [{ kind := .permission, who := "public", what := "use motorized vehicles only on roads identified on map", scope := "Designated Road Areas", quote := "motorized vehicles shall be permitted only" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4", some 24⟩, rules := [{ kind := .permission, who := "livestock owners", what := "continue grazing established before March 30, 2009", scope := "National Conservation Area", refs := [⟨UsLaw.Usc.T16.«s460xxx», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A", some 25⟩, ⟨UsLaw.Usc.T16.«s460xxx», "e/4/B", some 28⟩], quote := "The grazing of livestock in the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A/i", some 26⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A/ii", some 27⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A/i", some 26⟩, rules := [{ kind := .permission, who := "livestock owners", what := "continue grazing subject to Secretary's regulations", quote := "reasonable regulations, policies, and practices" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/A/ii", some 27⟩, rules := [{ kind := .permission, who := "livestock owners", what := "continue grazing subject to applicable law", quote := "applicable law (including regulations); and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/4/B", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "e/5", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct wildland fire operations in National Conservation Area", quote := "Nothing in this section prohibits the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460xxx», "f", some 30⟩, rules := [] },
@@ -1379,7 +1392,7 @@ noncomputable def c_s460yyy_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "c/2/C", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider information developed in studies of adjacent lands", refs := [⟨UsLaw.Usc.T16.«s460yyy–2», "c/1", some 19⟩], quote := "take into consideration any information developed" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "c/2/D", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for cooperative agreement with Lincoln County", refs := [⟨UsLaw.Usc.T16.«s460yyy–2», "c/1", some 19⟩], quote := "provide for a cooperative agreement with" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d/1", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d/1", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d/1/A", some 27⟩, rules := [{ kind := .power, who := "Secretary", what := "establish facilities for scientific research", quote := "the conduct of scientific research; and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d/1/B", some 28⟩, rules := [{ kind := .power, who := "Secretary", what := "establish facilities for interpretation of Conservation Area resources", quote := "the interpretation of the historical, cultural" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460yyy–2», "d/2", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into cooperative agreements with New Mexico and others", quote := "enter into cooperative agreements with the" }] },
@@ -1632,7 +1645,7 @@ noncomputable def c_s460zzz_4 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "b/2/A", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "b/2/B", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "b/2/B/i", some 9⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "b/2/B/ii", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "b/2/B/ii", some 10⟩, rules := [{ kind := .permission, who := "livestock owners", what := "continue grazing in Wilderness in accordance with guidelines", quote := "guidelines set forth in Appendix A" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "c", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "c/1", some 12⟩, rules := [{ kind := .effect, who := "subchapter", what := "does not create buffer zone around Conservation Area", quote := "Nothing in this subchapter creates a" }] },
       { loc := ⟨UsLaw.Usc.T16.«s460zzz–4», "c/2", some 13⟩, rules := [{ kind := .effect, who := "activities outside", what := "seen or heard activity outside boundary not precluded", scope := "outside Conservation Area", quote := "shall not preclude the activity or" }] },
@@ -1799,31 +1812,11 @@ noncomputable def c_s470aaa : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s470aaa», "6", some 9⟩, rules := [{ kind := .definition, who := "State", what := "50 States, DC, Puerto Rico, and territories or possessions", quote := "“State” means the 50 States, the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s470aaa_1 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s470aaa–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–1», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage and protect paleontological resources on Federal land scientifically", quote := "Secretary shall manage and protect paleontological" },
-        { kind := .duty, who := "Secretary", what := "develop inventory, monitoring, and educational plans emphasizing coordination", quote := "Secretary shall develop appropriate plans for" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–1», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Agriculture", what := "coordinate implementation of chapter to extent possible", quote := "coordinate in the implementation of this chapter" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s470aaa_10 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s470aaa–10»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "1", some 0⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect specified mining and mineral laws", quote := "Nothing in this chapter shall be construed to—" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "2", some 1⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect reclamation and multiple use laws", quote := "invalidate, modify, or impose any additional restrictions or permitting requirements on any activities permitted at any time under existing laws" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "3", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "does not apply to casual fossil collecting", quote := "apply to, or require a permit for, casual collecting" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "4", some 3⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect non-Federal land or resource recovery", quote := "affect any land other than Federal land" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "5", some 4⟩, rules := [{ kind := .effect, who := "chapter", what := "does not diminish other agency protection authorities", quote := "alter or diminish the authority of a Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "6", some 5⟩, rules := [{ kind := .effect, who := "chapter", what := "creates no private rights or civil standing", quote := "create any right, privilege, benefit, or entitlement" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s460mmm_4, c_s460mmm_5, c_s460mmm_6, c_s460mmm_7, c_s460nnn, c_s460nnn_1, c_s460nnn_101, c_s460nnn_102, c_s460nnn_103, c_s460nnn_104, c_s460nnn_105, c_s460nnn_11, c_s460nnn_12, c_s460nnn_121, c_s460nnn_122, c_s460nnn_2, c_s460nnn_21, c_s460nnn_22, c_s460nnn_23, c_s460nnn_24, c_s460nnn_25, c_s460nnn_3, c_s460nnn_41, c_s460nnn_42, c_s460nnn_51, c_s460nnn_52, c_s460nnn_53, c_s460nnn_61, c_s460nnn_62, c_s460nnn_63, c_s460nnn_64, c_s460nnn_71, c_s460nnn_72, c_s460nnn_81, c_s460nnn_82, c_s460nnn_91, c_s460nnn_92, c_s460ooo, c_s460ooo_1, c_s460ooo_2, c_s460ooo_3, c_s460ooo_4, c_s460ooo_5, c_s460ooo_6, c_s460ooo_7, c_s460ppp, c_s460ppp_1, c_s460ppp_2, c_s460ppp_3, c_s460ppp_4, c_s460ppp_5, c_s460ppp_6, c_s460ppp_7, c_s460qqq, c_s460qqq_1, c_s460qqq_2, c_s460qqq_3, c_s460qqq_4, c_s460qqq_5, c_s460rrr, c_s460rrr_1, c_s460rrr_2, c_s460rrr_3, c_s460rrr_4, c_s460rrr_5, c_s460rrr_6, c_s460rrr_7, c_s460rrr_8, c_s460sss, c_s460ttt, c_s460ttt_1, c_s460ttt_2, c_s460uuu, c_s460vvv, c_s460ww, c_s460ww_1, c_s460ww_2, c_s460ww_3, c_s460ww_4, c_s460ww_5, c_s460www, c_s460xx, c_s460xx_1, c_s460xx_2, c_s460xx_3, c_s460xx_4, c_s460xx_5, c_s460xx_6, c_s460xxx, c_s460yy, c_s460yy_1, c_s460yyy, c_s460yyy_1, c_s460yyy_2, c_s460yyy_3, c_s460zz, c_s460zz_1, c_s460zz_11, c_s460zz_2, c_s460zz_3, c_s460zz_4, c_s460zz_5, c_s460zz_6, c_s460zzz, c_s460zzz_1, c_s460zzz_2, c_s460zzz_3, c_s460zzz_4, c_s460zzz_5, c_s460zzz_6, c_s460zzz_7, c_s469d, c_s469e, c_s469g, c_s469h, c_s469n, c_s470aa, c_s470aaa, c_s470aaa_1, c_s470aaa_10]
+noncomputable def all : List Coverage := [c_s460mmm_2, c_s460mmm_3, c_s460mmm_4, c_s460mmm_5, c_s460mmm_6, c_s460mmm_7, c_s460nnn, c_s460nnn_1, c_s460nnn_101, c_s460nnn_102, c_s460nnn_103, c_s460nnn_104, c_s460nnn_105, c_s460nnn_11, c_s460nnn_12, c_s460nnn_121, c_s460nnn_122, c_s460nnn_2, c_s460nnn_21, c_s460nnn_22, c_s460nnn_23, c_s460nnn_24, c_s460nnn_25, c_s460nnn_3, c_s460nnn_41, c_s460nnn_42, c_s460nnn_51, c_s460nnn_52, c_s460nnn_53, c_s460nnn_61, c_s460nnn_62, c_s460nnn_63, c_s460nnn_64, c_s460nnn_71, c_s460nnn_72, c_s460nnn_81, c_s460nnn_82, c_s460nnn_91, c_s460nnn_92, c_s460ooo, c_s460ooo_1, c_s460ooo_2, c_s460ooo_3, c_s460ooo_4, c_s460ooo_5, c_s460ooo_6, c_s460ooo_7, c_s460ppp, c_s460ppp_1, c_s460ppp_2, c_s460ppp_3, c_s460ppp_4, c_s460ppp_5, c_s460ppp_6, c_s460ppp_7, c_s460qqq, c_s460qqq_1, c_s460qqq_2, c_s460qqq_3, c_s460qqq_4, c_s460qqq_5, c_s460rrr, c_s460rrr_1, c_s460rrr_2, c_s460rrr_3, c_s460rrr_4, c_s460rrr_5, c_s460rrr_6, c_s460rrr_7, c_s460rrr_8, c_s460sss, c_s460ttt, c_s460ttt_1, c_s460ttt_2, c_s460uuu, c_s460vvv, c_s460ww, c_s460ww_1, c_s460ww_2, c_s460ww_3, c_s460ww_4, c_s460ww_5, c_s460www, c_s460xx, c_s460xx_1, c_s460xx_2, c_s460xx_3, c_s460xx_4, c_s460xx_5, c_s460xx_6, c_s460xxx, c_s460yy, c_s460yy_1, c_s460yyy, c_s460yyy_1, c_s460yyy_2, c_s460yyy_3, c_s460zz, c_s460zz_1, c_s460zz_11, c_s460zz_2, c_s460zz_3, c_s460zz_4, c_s460zz_5, c_s460zz_6, c_s460zzz, c_s460zzz_1, c_s460zzz_2, c_s460zzz_3, c_s460zzz_4, c_s460zzz_5, c_s460zzz_6, c_s460zzz_7, c_s469d, c_s469e, c_s469g, c_s469h, c_s469n, c_s470aa, c_s470aaa]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s460mmm_4, c_s460mmm_5, c_s460mmm_6, c_s460mmm_7, c_s460nnn, c_s460nnn_1, c_s460nnn_101, c_s460nnn_102, c_s460nnn_103, c_s460nnn_104, c_s460nnn_105, c_s460nnn_11, c_s460nnn_12, c_s460nnn_121, c_s460nnn_122, c_s460nnn_2, c_s460nnn_21, c_s460nnn_22, c_s460nnn_23, c_s460nnn_24, c_s460nnn_25, c_s460nnn_3, c_s460nnn_41, c_s460nnn_42, c_s460nnn_51, c_s460nnn_52, c_s460nnn_53, c_s460nnn_61, c_s460nnn_62, c_s460nnn_63, c_s460nnn_64, c_s460nnn_71, c_s460nnn_72, c_s460nnn_81, c_s460nnn_82, c_s460nnn_91, c_s460nnn_92, c_s460ooo, c_s460ooo_1, c_s460ooo_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s460ooo_3, c_s460ooo_4, c_s460ooo_5, c_s460ooo_6, c_s460ooo_7, c_s460ppp, c_s460ppp_1, c_s460ppp_2, c_s460ppp_3, c_s460ppp_4, c_s460ppp_5, c_s460ppp_6, c_s460ppp_7, c_s460qqq, c_s460qqq_1, c_s460qqq_2, c_s460qqq_3, c_s460qqq_4, c_s460qqq_5, c_s460rrr, c_s460rrr_1, c_s460rrr_2, c_s460rrr_3, c_s460rrr_4, c_s460rrr_5, c_s460rrr_6, c_s460rrr_7, c_s460rrr_8, c_s460sss, c_s460ttt, c_s460ttt_1, c_s460ttt_2, c_s460uuu].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s460vvv, c_s460ww, c_s460ww_1, c_s460ww_2, c_s460ww_3, c_s460ww_4, c_s460ww_5, c_s460www, c_s460xx, c_s460xx_1, c_s460xx_2, c_s460xx_3, c_s460xx_4, c_s460xx_5, c_s460xx_6, c_s460xxx, c_s460yy, c_s460yy_1, c_s460yyy, c_s460yyy_1, c_s460yyy_2, c_s460yyy_3, c_s460zz, c_s460zz_1, c_s460zz_11, c_s460zz_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s460zz_3, c_s460zz_4, c_s460zz_5, c_s460zz_6, c_s460zzz, c_s460zzz_1, c_s460zzz_2, c_s460zzz_3, c_s460zzz_4, c_s460zzz_5, c_s460zzz_6, c_s460zzz_7, c_s469d, c_s469e, c_s469g, c_s469h, c_s469n, c_s470aa, c_s470aaa, c_s470aaa_1, c_s470aaa_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s460mmm_2, c_s460mmm_3, c_s460mmm_4, c_s460mmm_5, c_s460mmm_6, c_s460mmm_7, c_s460nnn, c_s460nnn_1, c_s460nnn_101, c_s460nnn_102, c_s460nnn_103, c_s460nnn_104, c_s460nnn_105, c_s460nnn_11, c_s460nnn_12, c_s460nnn_121, c_s460nnn_122, c_s460nnn_2, c_s460nnn_21, c_s460nnn_22, c_s460nnn_23, c_s460nnn_24, c_s460nnn_25, c_s460nnn_3, c_s460nnn_41, c_s460nnn_42, c_s460nnn_51, c_s460nnn_52, c_s460nnn_53, c_s460nnn_61, c_s460nnn_62, c_s460nnn_63, c_s460nnn_64, c_s460nnn_71, c_s460nnn_72, c_s460nnn_81, c_s460nnn_82, c_s460nnn_91, c_s460nnn_92, c_s460ooo, c_s460ooo_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s460ooo_2, c_s460ooo_3, c_s460ooo_4, c_s460ooo_5, c_s460ooo_6, c_s460ooo_7, c_s460ppp, c_s460ppp_1, c_s460ppp_2, c_s460ppp_3, c_s460ppp_4, c_s460ppp_5, c_s460ppp_6, c_s460ppp_7, c_s460qqq, c_s460qqq_1, c_s460qqq_2, c_s460qqq_3, c_s460qqq_4, c_s460qqq_5, c_s460rrr, c_s460rrr_1, c_s460rrr_2, c_s460rrr_3, c_s460rrr_4, c_s460rrr_5, c_s460rrr_6, c_s460rrr_7, c_s460rrr_8, c_s460sss, c_s460ttt, c_s460ttt_1, c_s460ttt_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s460uuu, c_s460vvv, c_s460ww, c_s460ww_1, c_s460ww_2, c_s460ww_3, c_s460ww_4, c_s460ww_5, c_s460www, c_s460xx, c_s460xx_1, c_s460xx_2, c_s460xx_3, c_s460xx_4, c_s460xx_5, c_s460xx_6, c_s460xxx, c_s460yy, c_s460yy_1, c_s460yyy, c_s460yyy_1, c_s460yyy_2, c_s460yyy_3, c_s460zz, c_s460zz_1, c_s460zz_11, c_s460zz_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s460zz_3, c_s460zz_4, c_s460zz_5, c_s460zz_6, c_s460zzz, c_s460zzz_1, c_s460zzz_2, c_s460zzz_3, c_s460zzz_4, c_s460zzz_5, c_s460zzz_6, c_s460zzz_7, c_s469d, c_s469e, c_s469g, c_s469h, c_s469n, c_s470aa, c_s470aaa].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N32

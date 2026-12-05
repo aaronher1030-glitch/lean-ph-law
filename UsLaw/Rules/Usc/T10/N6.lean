@@ -147,7 +147,7 @@ noncomputable def c_s8617 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h/1", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h/1/A", some 23⟩, rules := [{ kind := .definition, who := "eligible nonprofit organization", what := "501(c)(3) organization preserving Navy history", refs := [⟨UsLaw.Usc.T10.«s8617», "h/1/B", some 24⟩], quote := "“eligible nonprofit organization” means an entity" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8617», "h/1/B", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8617», "h/1/B", some 24⟩, rules := [{ kind := .definition, who := "eligible nonprofit organization", what := "entity primarily preserving and promoting Navy history and heritage", quote := "primary purpose the preservation and promotion" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h/2", some 25⟩, rules := [{ kind := .definition, who := "museum", what := "National Museum of the United States Navy", quote := "“museum” means the National Museum of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h/3", some 26⟩, rules := [{ kind := .definition, who := "Navy indicator", what := "trademarks, insignia, and names of Navy or Marines", quote := "“Navy indicator” includes trademarks and service" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8617», "h/4", some 27⟩, rules := [{ kind := .definition, who := "partner organization", what := "eligible nonprofit under agreement or lease under section", refs := [⟨UsLaw.Usc.T10.«s8617», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s8617», "d", some 9⟩, ⟨UsLaw.Usc.T10.«s8617», "h/1", some 22⟩], quote := "“partner organization” means an eligible nonprofit" }] }],
@@ -567,9 +567,9 @@ noncomputable def c_s8675 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s8675», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "appraise each vessel stricken from Naval Vessel Register", quote := "shall appraise each vessel stricken from the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8675», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "sell stricken vessel if considered in national interest", quote := "may sell the vessel. Any such sale" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8675», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8675», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8675», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "sell stricken vessel not subject to other disposal law", quote := "may be sold under this section" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8675», "c/2", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8675», "c/2", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8675», "c/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "sell stricken vessel to highest bidder after 30 days advertising", refs := [⟨UsLaw.Usc.T10.«s8675», "c/1", some 3⟩], quote := "sell the vessel to the highest acceptable" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8675», "c/2/B", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "sell stricken vessel by competitive negotiation to most advantageous offeror", refs := [⟨UsLaw.Usc.T10.«s8675», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s8675», "c/3", some 7⟩], quote := "sell the vessel by competitive negotiation to" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8675», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "publish notice in Commerce Business Daily before competitive negotiation", refs := [⟨UsLaw.Usc.T10.«s8675», "c/2/B", some 6⟩], quote := "shall publish notice of the intention to" }] },
@@ -608,7 +608,7 @@ noncomputable def c_s8676a : Coverage :=
   { sec := UsLaw.Usc.T10.«s8676a»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s8676a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "use stricken vessel for experimental purposes", quote := "may use for experimental purposes any vessel" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8676a», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8676a», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8676a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "carry out practicable stripping and required environmental remediation before use", refs := [⟨UsLaw.Usc.T10.«s8676a», "a", some 0⟩], quote := "shall carry out such stripping of the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8676a», "b/2", some 3⟩, rules := [{ kind := .permission, who := "contractor", what := "sell material and equipment stripped from vessel", refs := [⟨UsLaw.Usc.T10.«s8676a», "b/1", some 2⟩], quote := "may be sold by the contractor or" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8676a», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Secretary of the Navy", what := "credit stripping proceeds to appropriations for stripping and remediation services", refs := [⟨UsLaw.Usc.T10.«s8676a», "b/1", some 2⟩], quote := "proceeds from the stripping of a vessel" }] },
@@ -676,7 +676,7 @@ noncomputable def c_s8679 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8679»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s8679», "a", some 0⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "not construct vessel or major hull/superstructure component in foreign shipyard", exc := ["authorized by Presidential waiver"], refs := [⟨UsLaw.Usc.T10.«s8679», "b", some 1⟩], quote := "no vessel to be constructed for any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8679», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8679», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8679», "b/1", some 2⟩, rules := [{ kind := .power, who := "President", what := "authorize exceptions to foreign construction prohibition in national security interest", refs := [⟨UsLaw.Usc.T10.«s8679», "a", some 0⟩], quote := "may authorize exceptions to the prohibition" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8679», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "transmit notice of exception determination to Congress", refs := [⟨UsLaw.Usc.T10.«s8679», "b/1", some 2⟩], quote := "shall transmit notice to Congress of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8679», "c", some 4⟩, rules := [{ kind := .exemption, who := "inflatable boat", what := "inflatable boat or rigid inflatable boat exempt from foreign construction prohibition", refs := [⟨UsLaw.Usc.T10.«s8679», "a", some 0⟩], quote := "is not a vessel for the purpose" }] }],
@@ -798,7 +798,7 @@ noncomputable def c_s8682 : Coverage :=
 noncomputable def c_s8683 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8683»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8683», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8683», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8683», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use appropriations for unusual cost overruns on prior-year work", quote := "Appropriations available to the Department of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8683», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify Congress promptly before incurring payment obligation", refs := [⟨UsLaw.Usc.T10.«s8683», "a/1", some 1⟩], quote := "Secretary of Defense shall notify Congress" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8683», "b", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use expired appropriations for scope-of-work changes", refs := [⟨UsLaw.Usc.T10.«s8683», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s8683», "b/2", some 5⟩], quote := "may be used after the otherwise-applicable" }] },
@@ -831,7 +831,7 @@ noncomputable def c_s8685 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s8685», "b/2/B/ii", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8685», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "shipbuilder", what := "not allocate indirect private costs exceeding established accounting practice amounts", quote := "may not exceed the amount of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8685», "c", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "modify cost reimbursement rules for a particular agreement", refs := [⟨UsLaw.Usc.T10.«s8685», "b", some 1⟩], quote := "may be modified by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8685», "d", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8685», "d", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8685», "d/1", some 11⟩, rules := [{ kind := .effect, who := "agreement", what := "applies to effective and newly awarded Navy contracts", refs := [⟨UsLaw.Usc.T10.«s8685», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s8685», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T10.«s8685», "d/1/B", some 13⟩], quote := "shall apply to each of the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8685», "d/1/A", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8685», "d/1/B", some 13⟩, rules := [] },
@@ -1174,7 +1174,7 @@ noncomputable def c_s8703 : Coverage :=
 noncomputable def c_s8704 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8704»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8704», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s8704», "", none⟩, rules := [{ kind := .effect, who := "Amounts received under this chapter", what := "credited to naval salvage appropriations or deposited into general fund", quote := "Amounts received under this chapter shall be credited" }] }],
     worded := [none] }
 
 noncomputable def c_s8715 : Coverage :=
@@ -1188,7 +1188,7 @@ noncomputable def c_s8715 : Coverage :=
 noncomputable def c_s8716 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8716»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8716», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8716», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Navy", what := "arrange to exchange data with foreign almanac offices", quote := "Secretary of the Navy may arrange to exchange data" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8716», "b", some 1⟩, rules := [{ kind := .duty, who := "Nautical Almanac Office", what := "conduct work so navigators' portion is computable without foreign cooperation", when := "in an emergency", quote := "work of the Nautical Almanac Office shall be" }] }],
     worded := [some 0, some 1] }
 
@@ -1214,13 +1214,13 @@ noncomputable def c_s8721 : Coverage :=
 noncomputable def c_s8722 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8722»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8722», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8722», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "explore, prospect, conserve, develop, use, and operate naval petroleum reserves", refs := [⟨UsLaw.Usc.T10.«s8722», "c", some 4⟩], quote := "explore, prospect, conserve, develop, use, and operate" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "use and operate naval petroleum reserves for protection, conservation, maintenance, testing", exc := ["otherwise provided in this chapter", "authorized under paragraph (2)"], refs := [⟨UsLaw.Usc.T10.«s8722», "c", some 4⟩, ⟨UsLaw.Usc.T10.«s8722», "b/2", some 3⟩], quote := "naval petroleum reserves shall be used and operated" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "produce petroleum from naval petroleum reserves", cond := ["approved by President for national defense", "authorized by joint resolution"], exc := ["otherwise provided in this chapter"], refs := [⟨UsLaw.Usc.T10.«s8722», "c", some 4⟩], quote := "production of petroleum whenever and to the extent" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "further explore, develop, and operate Naval Petroleum Reserves Numbered 1, 2, 3", quote := "to further explore, develop, and operate such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/B", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/B", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/B/i", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "produce reserves at maximum efficient rate during production extension", refs := [⟨UsLaw.Usc.T10.«s8722», "c/2", some 12⟩], quote := "produce, during any extension of a period" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/B/ii", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "produce reserves at lesser rate", cond := ["minimum price cannot be attained", "consistent with engineering and conservation"], refs := [⟨UsLaw.Usc.T10.«s8722», "c/2", some 12⟩], quote := "at a lesser rate consistent with sound" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8722», "c/1/C", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "sell or dispose of United States share of produced petroleum", when := "during production period or extension", quote := "sell or otherwise dispose of the United States" }] },
@@ -1234,7 +1234,7 @@ noncomputable def c_s8722 : Coverage :=
 noncomputable def c_s8723 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8723»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8723», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s8723», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "reexamine need for oil shale petroleum and reduce production if needed", quote := "The Secretary shall from time to time reexamine" }] }],
     worded := [none] }
 
 noncomputable def c_s8724 : Coverage :=
@@ -1263,7 +1263,7 @@ noncomputable def c_s8725 : Coverage :=
 noncomputable def c_s8727 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8727»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8727», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s8727», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "make agreements regarding naval petroleum reserves lands with Presidential consent", quote := "may make agreements, with respect to lands" }] }],
     worded := [none] }
 
 noncomputable def c_s8728 : Coverage :=
@@ -1275,7 +1275,7 @@ noncomputable def c_s8728 : Coverage :=
 noncomputable def c_s8729 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8729»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8729», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s8729», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "re-lease certain lands and grant former lessee preferential rights", quote := "may re-lease lands in the naval petroleum" }] }],
     worded := [none] }
 
 noncomputable def c_s8730 : Coverage :=

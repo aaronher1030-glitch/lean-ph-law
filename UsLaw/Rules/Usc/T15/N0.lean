@@ -1036,21 +1036,21 @@ noncomputable def c_s46 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s46», "i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "conduct investigations of foreign antitrust law violations", quote := "conduct investigations of possible violations of foreign" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j", some 9⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/1", some 10⟩, rules := [{ kind := .power, who := "Commission", what := "provide investigative assistance to foreign law enforcement agency", when := "upon qualifying written request", refs := [⟨UsLaw.Usc.T15.«s46», "j/2", some 11⟩], quote := "provide the assistance described in paragraph (2)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/2", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/2/A", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "conduct investigations to collect information pertinent to foreign request", quote := "conduct such investigation as the Commission deems" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/2/B", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "seek and accept appointment by district court to assist foreign tribunals", quote := "seek and accept appointment by a United" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/3", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "consider relevant factors when deciding to provide foreign assistance", refs := [⟨UsLaw.Usc.T15.«s46», "j/3/A", some 15⟩, ⟨UsLaw.Usc.T15.«s46», "j/3/B", some 16⟩, ⟨UsLaw.Usc.T15.«s46», "j/3/C", some 17⟩], quote := "the Commission shall consider all relevant factors" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/A", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/B", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/C", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/A", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether foreign agency agreed to or will provide reciprocity", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether the requesting agency has agreed to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/B", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether complying with request prejudices US public interest", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether compliance with the request would prejudice" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/C", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether foreign proceeding concerns acts injuring significant persons", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether the requesting agency’s investigation or enforcement" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/4", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "negotiate and conclude international agreement for reciprocal assistance", when := "with approval and oversight of Secretary of State", refs := [⟨UsLaw.Usc.T15.«s46», "j/4/A", some 19⟩, ⟨UsLaw.Usc.T15.«s46», "j/4/B", some 20⟩, ⟨UsLaw.Usc.T15.«s46», "j/4/C", some 21⟩], quote := "negotiate and conclude an international agreement" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/A", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/B", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/C", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/A", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to provide investigative assistance under subsection (j)", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "provide assistance using the powers set forth" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/B", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to disclose materials under subsection (f)", refs := [⟨UsLaw.Usc.T15.«s46», "f", some 5⟩], quote := "disclose materials and information in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/C", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to cooperate and protect received materials", quote := "engage in further cooperation, and protect materials" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/5", some 22⟩, rules := [{ kind := .effect, who := "Commission", what := "authority granted is in addition to other authority", quote := "The authority provided by this subsection is" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/6", some 23⟩, rules := [{ kind := .prohibition, who := "Commission", what := "act regarding banks, savings institutions, credit unions, common carriers", exc := ["in accordance with undesignated proviso"], quote := "shall not authorize the Commission to take" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "j/7", some 24⟩, rules := [{ kind := .prohibition, who := "Commission", what := "provide investigative assistance to state sponsor of international terrorism", exc := ["determination is rescinded"], quote := "The Commission may not provide investigative assistance" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "k", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "k", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "k/1", some 26⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit evidence of Federal criminal violations to Attorney General", quote := "to transmit such evidence to the Attorney" },
         { kind := .permission, who := "Attorney General", what := "institute criminal proceedings under appropriate statutes", quote := "who may institute criminal proceedings under appropriate" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "k/2", some 27⟩, rules := [{ kind := .duty, who := "Commission", what := "endeavor to ensure foreign criminal materials may be used in US", quote := "Commission shall endeavor to ensure, with respect" }] },
@@ -1059,11 +1059,11 @@ noncomputable def c_s46 : Coverage :=
         { kind := .prohibition, who := "officer or employee of Commission", what := "disclose line-of-business data identifying particular establishment", quote := "No officer or employee of the Commission" },
         { kind := .prohibition, who := "any person", what := "examine line-of-business reports unless designated sworn FTC personnel", quote := "No one other than designated sworn officers" },
         { kind := .power, who := "Commission", what := "conduct studies and prepare reports on insurance business", when := "upon request by majority of specified Congressional committee", quote := "Commission shall have authority to conduct studies" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/1", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "l/1", some 29⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for cooperative law enforcement groups", quote := "operating expenses and other costs of bilateral" }] },
       { loc := ⟨UsLaw.Usc.T15.«s46», "l/2", some 30⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/A", some 31⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/B", some 32⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/C", some 33⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/A", some 31⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for meals during consultations and meetings", quote := "incidental expenses as meals taken in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/B", some 32⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for travel to or from meetings", quote := "travel and transportation to or from such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/C", some 33⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for lodging or subsistence", quote := "other related lodging or subsistence" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
 noncomputable def c_s46a : Coverage :=
@@ -1124,7 +1124,7 @@ noncomputable def c_s51 : Coverage :=
 noncomputable def c_s52 : Coverage :=
   { sec := UsLaw.Usc.T15.«s52»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s52», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s52», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s52», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person, partnership, or corporation", what := "disseminate false advertisement via mail or in commerce inducing purchases", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "It shall be unlawful for any person" }] },
       { loc := ⟨UsLaw.Usc.T15.«s52», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person, partnership, or corporation", what := "disseminate false advertisement inducing purchases in or affecting commerce", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "By any means, for the purpose of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s52», "b", some 3⟩, rules := [{ kind := .effect, who := "false advertisement", what := "constitutes unfair or deceptive act or practice in or affecting commerce", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "shall be an unfair or deceptive act" }] }],
@@ -1509,7 +1509,7 @@ noncomputable def c_s57b_2b : Coverage :=
 noncomputable def c_s57b_3 : Coverage :=
   { sec := UsLaw.Usc.T15.«s57b–3»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "rule", what := "Commission rule under section 46 or referenced law", refs := [⟨UsLaw.Usc.T15.«s57b–3», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s57b–3», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–3», "a/1/C", some 4⟩], quote := "The term “rule” means any rule" }] },
       { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1/B", some 3⟩, rules := [] },
@@ -1873,12 +1873,12 @@ noncomputable def c_s69e : Coverage :=
 noncomputable def c_s69f : Coverage :=
   { sec := UsLaw.Usc.T15.«s69f»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s69f», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "a/1", some 1⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "enforce designated sections under Federal Trade Commission Act rules", refs := [⟨UsLaw.Usc.T15.«s69a», "", none⟩, ⟨UsLaw.Usc.T15.«s69d», "", none⟩, ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩], quote := "shall be enforced by the Federal" }] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "prevent violations of designated sections under FTCA jurisdiction", refs := [⟨UsLaw.Usc.T15.«s69a», "", none⟩, ⟨UsLaw.Usc.T15.«s69d», "", none⟩, ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩], quote := "authorized and directed to prevent any person" }] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe rules governing disclosure of information and administration", quote := "authorized and directed to prescribe rules" }] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "c", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "inspect, test fur products, and cooperate with other government agencies", quote := "authorized (1) to cause inspections" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "d", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s69f», "d", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "d/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturer or dealer in fur products or furs", what := "maintain and preserve required records for at least three years", quote := "shall maintain proper records showing" }] },
       { loc := ⟨UsLaw.Usc.T15.«s69f», "d/2", some 7⟩, rules := [{ kind := .penalty, who := "manufacturer or dealer in fur products or furs", what := "forfeit $100 per day for neglect or refusal to maintain records", amt := "$100 per day", quote := "forfeit to the United States the sum" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
@@ -1886,7 +1886,7 @@ noncomputable def c_s69f : Coverage :=
 noncomputable def c_s69g : Coverage :=
   { sec := UsLaw.Usc.T15.«s69g»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s69g», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s69g», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fur product or fur", what := "liable to condemnation and seizure upon reasonable cause of violation", quote := "liable to be proceeded against" },
         { kind := .power, who := "Commission", what := "bring libel proceedings in rem in district court", quote := "may be brought by the Commission" }] },
       { loc := ⟨UsLaw.Usc.T15.«s69g», "a/2", some 2⟩, rules := [{ kind := .power, who := "district court", what := "dispose of condemned fur products by destruction, sale, release, or charity", quote := "disposed of, in the discretion of" }] },
@@ -1988,7 +1988,7 @@ noncomputable def c_s70b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s70b», "h", some 12⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded if reused stuffing unless upholstered product bears approved label", quote := "shall be misbranded if it" }] },
       { loc := ⟨UsLaw.Usc.T15.«s70b», "i", some 13⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "falsely advertised in mail order material unless origin clearly stated", quote := "shall be considered to be" }] },
       { loc := ⟨UsLaw.Usc.T15.«s70b», "j", some 14⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded if identification not affixed at inside neck or conspicuous place", quote := "shall be misbranded if a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "k", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s70b», "k", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s70b», "k/1", some 16⟩, rules := [{ kind := .duty, who := "anyone", what := "mark specified socks with country of origin on package front", refs := [⟨UsLaw.Usc.T15.«s70b», "k/2", some 17⟩], quote := "shall be marked as legibly," }] },
       { loc := ⟨UsLaw.Usc.T15.«s70b», "k/2", some 17⟩, rules := [{ kind := .exemption, who := "package", what := "exempt from sock origin marking if containing several different types of goods", refs := [⟨UsLaw.Usc.T15.«s70b», "k/1", some 16⟩], quote := "shall not be subject to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }

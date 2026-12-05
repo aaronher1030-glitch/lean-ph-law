@@ -6,6 +6,26 @@ import UsLaw.Usc.T54.S0
 namespace UsLaw.Rules.Usc.T16.N33
 open UsLaw
 
+noncomputable def c_s470aaa_1 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s470aaa–1»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–1», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage and protect paleontological resources on Federal land scientifically", quote := "Secretary shall manage and protect paleontological" },
+        { kind := .duty, who := "Secretary", what := "develop inventory, monitoring, and educational plans emphasizing coordination", quote := "Secretary shall develop appropriate plans for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–1», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior and Secretary of Agriculture", what := "coordinate implementation of chapter to extent possible", quote := "coordinate in the implementation of this chapter" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s470aaa_10 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s470aaa–10»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "1", some 0⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect specified mining and mineral laws", quote := "Nothing in this chapter shall be construed to—" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "2", some 1⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect reclamation and multiple use laws", quote := "invalidate, modify, or impose any additional restrictions or permitting requirements on any activities permitted at any time under existing laws" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "3", some 2⟩, rules := [{ kind := .effect, who := "chapter", what := "does not apply to casual fossil collecting", quote := "apply to, or require a permit for, casual collecting" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "4", some 3⟩, rules := [{ kind := .effect, who := "chapter", what := "does not affect non-Federal land or resource recovery", quote := "affect any land other than Federal land" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "5", some 4⟩, rules := [{ kind := .effect, who := "chapter", what := "does not diminish other agency protection authorities", quote := "alter or diminish the authority of a Federal agency" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–10», "6", some 5⟩, rules := [{ kind := .effect, who := "chapter", what := "creates no private rights or civil standing", quote := "create any right, privilege, benefit, or entitlement" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
 noncomputable def c_s470aaa_11 : Coverage :=
   { sec := UsLaw.Usc.T16.«s470aaa–11»,
     items := [
@@ -95,7 +115,7 @@ noncomputable def c_s470aaa_6 : Coverage :=
 noncomputable def c_s470aaa_7 : Coverage :=
   { sec := UsLaw.Usc.T16.«s470aaa–7»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s470aaa–7», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s470aaa–7», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s470aaa–7», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "pay reward consistent with amounts in regulations", quote := "The Secretary may pay from penalties collected" }] },
       { loc := ⟨UsLaw.Usc.T16.«s470aaa–7», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "pay reward up to half of penalties", cond := ["no regulation exists"], quote := "an amount up to ½ of the penalties," },
         { kind := .effect, who := "reward amount", what := "divided among multiple information providers", quote := "the amount shall be divided among the persons." },
@@ -377,7 +397,7 @@ noncomputable def c_s471i : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s471i», "g/1", some 42⟩, rules := [{ kind := .duty, who := "State of New Jersey", what := "submit comprehensive management plan to Secretary", when := "within 18 months of funds", refs := [⟨UsLaw.Usc.T16.«s471i», "d", some 14⟩, ⟨UsLaw.Usc.T16.«s471i», "g/1", some 42⟩], quote := "adopt and submit to the Secretary" },
         { kind := .power, who := "Secretary of the Interior", what := "obtain reimbursement if plan submission untimely", refs := [⟨UsLaw.Usc.T16.«s471i», "g/1", some 42⟩], quote := "obtain reimbursement or offset from the" },
         { kind := .duty, who := "Secretary of the Interior", what := "approve or disapprove plan; submit to Congress", when := "within 90 days after submission", refs := [⟨UsLaw.Usc.T16.«s471i», "g/1", some 42⟩], quote := "either approve or disapprove the plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s471i», "g/2", some 43⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s471i», "g/2", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "g/2/A", some 44⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "consider public and governmental involvement in plan", refs := [⟨UsLaw.Usc.T16.«s471i», "g/2/A", some 44⟩], quote := "planning entity has afforded adequate opportunity" }] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "g/2/B", some 45⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "consider State assurances of timely program initiation", refs := [⟨UsLaw.Usc.T16.«s471i», "g/2/B", some 45⟩], quote := "adequate assurances from appropriate State officials" }] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "g/2/C", some 46⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "consider provision for Federal representative participation", refs := [⟨UsLaw.Usc.T16.«s471i», "g/2/C", some 46⟩], quote := "provision is made for the participation" }] },
@@ -405,7 +425,7 @@ noncomputable def c_s471i : Coverage :=
         { kind := .power, who := "planning entity", what := "halt proposed action and forward to Secretary", exc := ["finding of no adverse impact"], refs := [⟨UsLaw.Usc.T16.«s471i», "i", some 62⟩], quote := "notify the Clearinghouse and other affected" },
         { kind := .prohibition, who := "person", what := "halt action deemed significantly adverse by Secretary | during: development of management plan", refs := [⟨UsLaw.Usc.T16.«s471i», "i", some 62⟩], quote := "significantly adverse to the purposes of" }] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "j", some 63⟩, rules := [{ kind := .exemption, who := "person", what := "court or agency orders unaffected by this section", refs := [⟨UsLaw.Usc.T16.«s471i», "j", some 63⟩], quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s471i», "k", some 64⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s471i», "k", some 64⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "k/1", some 65⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize Pinelands appropriations", amt := "max $26,000,000", refs := [⟨UsLaw.Usc.T16.«s471i», "k/1", some 65⟩], quote := "authorized to be appropriated not to" }] },
       { loc := ⟨UsLaw.Usc.T16.«s471i», "k/2", some 66⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize additional land acquisition appropriations", amt := "max $14,500,000", refs := [⟨UsLaw.Usc.T16.«s471i», "h", some 55⟩, ⟨UsLaw.Usc.T16.«s471i», "k/2", some 66⟩], quote := "authorized to be appropriated not to exceed $14,500,000" },
         { kind := .other, who := "State of New Jersey", what := "count Pinelands Development Bank contributions to share", amt := "max $5,000,000", refs := [⟨UsLaw.Usc.T16.«s471i», "k/2", some 66⟩], quote := "counted as part of the State" }] },
@@ -509,7 +529,7 @@ noncomputable def c_s472a : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s472a», "f", some 15⟩, rules := [{ kind := .permission, who := "Secretary of Agriculture", what := "dispose of forest products related to research and demonstration projects", quote := "authorized to dispose of, by sale" }] },
       { loc := ⟨UsLaw.Usc.T16.«s472a», "g", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s472a», "g/1", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "conduct designation and harvesting supervision using Forest Service employees", quote := "shall be conducted by persons employed by" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s472a», "g/2", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s472a», "g/2", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s472a», "g/2/A", some 19⟩, rules := [{ kind := .prohibition, who := "persons employed by Secretary of Agriculture", what := "have personal interest in purchase or harvest of products", refs := [⟨UsLaw.Usc.T16.«s472a», "g/1", some 17⟩], quote := "shall have no personal interest in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s472a», "g/2/B", some 20⟩, rules := [{ kind := .prohibition, who := "persons employed by Secretary of Agriculture", what := "be directly or indirectly employed by purchaser of products", refs := [⟨UsLaw.Usc.T16.«s472a», "g/1", some 17⟩], quote := "shall not be directly or indirectly in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s472a», "g/3", some 21⟩, rules := [{ kind := .effect, who := "designation methods", what := "designation by prescription and description are valid methods", quote := "Designation by prescription and designation by" }] },
@@ -1295,23 +1315,9 @@ noncomputable def c_s528 : Coverage :=
         { kind := .effect, who := "national forest lands", what := "use or administration of mineral resources not affected", quote := "Nothing herein shall be construed so" }] }],
     worded := [none] }
 
-noncomputable def c_s529 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s529»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s529», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "develop and administer renewable surface resources for multiple use, sustained yield", quote := "authorized and directed to develop and" },
-        { kind := .duty, who := "Secretary of Agriculture", what := "give due consideration to relative values of resources", quote := "due consideration shall be given to" },
-        { kind := .purpose, who := "Congress", what := "declare establishment and maintenance of wilderness areas consistent", quote := "establishment and maintenance of areas of" }] }],
-    worded := [none] }
-
-noncomputable def c_s530 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s530»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s530», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "cooperate with State and local agencies in forest development and management", quote := "authorized to cooperate with interested State" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s470aaa_11, c_s470aaa_2, c_s470aaa_3, c_s470aaa_4, c_s470aaa_5, c_s470aaa_6, c_s470aaa_7, c_s470aaa_8, c_s470aaa_9, c_s470bb, c_s470cc, c_s470dd, c_s470ee, c_s470ff, c_s470gg, c_s470hh, c_s470ii, c_s470jj, c_s470kk, c_s470ll, c_s470mm, c_s471a, c_s471c, c_s471d, c_s471e, c_s471f, c_s471g, c_s471h, c_s471i, c_s471j, c_s472, c_s472a, c_s473, c_s474, c_s475, c_s477, c_s478, c_s478a, c_s479, c_s479a, c_s480, c_s481, c_s482, c_s482a, c_s482b, c_s482c, c_s482d, c_s482e, c_s482f, c_s482g, c_s482h, c_s482h_1, c_s482h_2, c_s482h_3, c_s482i, c_s482j, c_s482k, c_s482l, c_s482m, c_s482n, c_s482n_1, c_s482n_2, c_s482n_3, c_s482o, c_s482p, c_s482q, c_s484a, c_s485, c_s486, c_s487, c_s487a, c_s488, c_s490, c_s492, c_s494, c_s495, c_s496, c_s497, c_s497a, c_s497b, c_s497c, c_s497d, c_s497e, c_s498, c_s499, c_s500, c_s501, c_s502, c_s504, c_s504a, c_s505, c_s505a, c_s505b, c_s508b, c_s511, c_s515, c_s516, c_s517, c_s517a, c_s518, c_s519, c_s519a, c_s520, c_s521, c_s521a, c_s521b, c_s521c, c_s521d, c_s521e, c_s521f, c_s521g, c_s521h, c_s521i, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s530]
+noncomputable def all : List Coverage := [c_s470aaa_1, c_s470aaa_10, c_s470aaa_11, c_s470aaa_2, c_s470aaa_3, c_s470aaa_4, c_s470aaa_5, c_s470aaa_6, c_s470aaa_7, c_s470aaa_8, c_s470aaa_9, c_s470bb, c_s470cc, c_s470dd, c_s470ee, c_s470ff, c_s470gg, c_s470hh, c_s470ii, c_s470jj, c_s470kk, c_s470ll, c_s470mm, c_s471a, c_s471c, c_s471d, c_s471e, c_s471f, c_s471g, c_s471h, c_s471i, c_s471j, c_s472, c_s472a, c_s473, c_s474, c_s475, c_s477, c_s478, c_s478a, c_s479, c_s479a, c_s480, c_s481, c_s482, c_s482a, c_s482b, c_s482c, c_s482d, c_s482e, c_s482f, c_s482g, c_s482h, c_s482h_1, c_s482h_2, c_s482h_3, c_s482i, c_s482j, c_s482k, c_s482l, c_s482m, c_s482n, c_s482n_1, c_s482n_2, c_s482n_3, c_s482o, c_s482p, c_s482q, c_s484a, c_s485, c_s486, c_s487, c_s487a, c_s488, c_s490, c_s492, c_s494, c_s495, c_s496, c_s497, c_s497a, c_s497b, c_s497c, c_s497d, c_s497e, c_s498, c_s499, c_s500, c_s501, c_s502, c_s504, c_s504a, c_s505, c_s505a, c_s505b, c_s508b, c_s511, c_s515, c_s516, c_s517, c_s517a, c_s518, c_s519, c_s519a, c_s520, c_s521, c_s521a, c_s521b, c_s521c, c_s521d, c_s521e, c_s521f, c_s521g, c_s521h, c_s521i, c_s524, c_s525, c_s526, c_s527, c_s528]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s470aaa_11, c_s470aaa_2, c_s470aaa_3, c_s470aaa_4, c_s470aaa_5, c_s470aaa_6, c_s470aaa_7, c_s470aaa_8, c_s470aaa_9, c_s470bb, c_s470cc, c_s470dd, c_s470ee, c_s470ff, c_s470gg, c_s470hh, c_s470ii, c_s470jj, c_s470kk, c_s470ll, c_s470mm, c_s471a, c_s471c, c_s471d, c_s471e, c_s471f, c_s471g, c_s471h, c_s471i, c_s471j, c_s472, c_s472a, c_s473, c_s474, c_s475, c_s477, c_s478, c_s478a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s479, c_s479a, c_s480, c_s481, c_s482, c_s482a, c_s482b, c_s482c, c_s482d, c_s482e, c_s482f, c_s482g, c_s482h, c_s482h_1, c_s482h_2, c_s482h_3, c_s482i, c_s482j, c_s482k, c_s482l, c_s482m, c_s482n, c_s482n_1, c_s482n_2, c_s482n_3, c_s482o, c_s482p, c_s482q, c_s484a, c_s485, c_s486, c_s487, c_s487a, c_s488, c_s490, c_s492, c_s494, c_s495, c_s496, c_s497, c_s497a, c_s497b, c_s497c, c_s497d, c_s497e, c_s498, c_s499, c_s500, c_s501, c_s502, c_s504, c_s504a, c_s505, c_s505a, c_s505b, c_s508b, c_s511, c_s515, c_s516, c_s517, c_s517a, c_s518, c_s519, c_s519a, c_s520, c_s521, c_s521a, c_s521b, c_s521c, c_s521d, c_s521e, c_s521f, c_s521g, c_s521h, c_s521i, c_s524, c_s525, c_s526, c_s527, c_s528, c_s529, c_s530].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s470aaa_1, c_s470aaa_10, c_s470aaa_11, c_s470aaa_2, c_s470aaa_3, c_s470aaa_4, c_s470aaa_5, c_s470aaa_6, c_s470aaa_7, c_s470aaa_8, c_s470aaa_9, c_s470bb, c_s470cc, c_s470dd, c_s470ee, c_s470ff, c_s470gg, c_s470hh, c_s470ii, c_s470jj, c_s470kk, c_s470ll, c_s470mm, c_s471a, c_s471c, c_s471d, c_s471e, c_s471f, c_s471g, c_s471h, c_s471i, c_s471j, c_s472, c_s472a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s473, c_s474, c_s475, c_s477, c_s478, c_s478a, c_s479, c_s479a, c_s480, c_s481, c_s482, c_s482a, c_s482b, c_s482c, c_s482d, c_s482e, c_s482f, c_s482g, c_s482h, c_s482h_1, c_s482h_2, c_s482h_3, c_s482i, c_s482j, c_s482k, c_s482l, c_s482m, c_s482n, c_s482n_1, c_s482n_2, c_s482n_3, c_s482o, c_s482p, c_s482q, c_s484a, c_s485, c_s486, c_s487, c_s487a, c_s488, c_s490, c_s492, c_s494, c_s495, c_s496, c_s497, c_s497a, c_s497b, c_s497c, c_s497d, c_s497e, c_s498, c_s499, c_s500, c_s501, c_s502, c_s504, c_s504a, c_s505, c_s505a, c_s505b, c_s508b, c_s511, c_s515, c_s516, c_s517, c_s517a, c_s518, c_s519, c_s519a, c_s520, c_s521, c_s521a, c_s521b, c_s521c, c_s521d, c_s521e, c_s521f, c_s521g, c_s521h, c_s521i, c_s524, c_s525, c_s526, c_s527, c_s528].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N33

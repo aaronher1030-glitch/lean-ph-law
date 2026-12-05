@@ -239,7 +239,7 @@ noncomputable def c_s305103 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T54.«s305103», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary and Administrator", what := "maintain process and policies for identifying and selecting eligible entities", quote := "The Secretary and the Administrator shall maintain" }] },
       { loc := ⟨UsLaw.Usc.T54.«s305103», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T54.«s305103», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s305103», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s305103», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "review conveyance applications when property determined excess", refs := [⟨UsLaw.Usc.T54.«s305103», "b/1", some 2⟩], quote := "review all applications for the conveyance" }] },
       { loc := ⟨UsLaw.Usc.T54.«s305103», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "forward single approved conveyance application to Administrator", refs := [⟨UsLaw.Usc.T54.«s305103», "b/1", some 2⟩], quote := "forward to the Administrator a single approved" }] },
       { loc := ⟨UsLaw.Usc.T54.«s305103», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with State Historic Preservation Officer when selecting entity", quote := "When selecting an eligible entity, the Secretary" }] },
@@ -384,7 +384,7 @@ noncomputable def c_s305306 : Coverage :=
 noncomputable def c_s305501 : Coverage :=
   { sec := UsLaw.Usc.T54.«s305501»,
     items := [
-      { loc := ⟨UsLaw.Usc.T54.«s305501», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s305501», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s305501», "1", some 0⟩, rules := [{ kind := .definition, who := "building arts", what := "practical and scholarly aspects of architecture, preservation, construction, and planning", quote := "“building arts” includes all practical and" }] },
       { loc := ⟨UsLaw.Usc.T54.«s305501», "2", some 1⟩, rules := [{ kind := .definition, who := "Committee", what := "Committee for a National Museum of the Building Arts, Incorporated", quote := "“Committee” means the Committee for a" }] }],
     worded := [none, some 0, some 1] }
@@ -898,7 +898,7 @@ noncomputable def c_s308703 : Coverage :=
       { loc := ⟨UsLaw.Usc.T54.«s308703», "a", some 0⟩, rules := [{ kind := .establishment, who := "Department of the Interior", what := "establish National Maritime Heritage Grants Program", refs := [⟨UsLaw.Usc.T54.«s308703», "a/1", some 1⟩, ⟨UsLaw.Usc.T54.«s308703», "a/2", some 2⟩], quote := "There is established in the Department" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T54.«s308703», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s308703», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "make annual grant to National Trust for education projects", refs := [⟨UsLaw.Usc.T54.«s308703», "b", some 3⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2", some 5⟩], quote := "shall make an annual grant to" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/2", some 5⟩, rules := [{ kind := .duty, who := "National Trust", what := "use annual grant to make subgrants for approved projects", refs := [⟨UsLaw.Usc.T54.«s308703», "b", some 3⟩, ⟨UsLaw.Usc.T54.«s308703», "b/1", some 4⟩, ⟨UsLaw.Usc.T54.«s308703», "f", some 40⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2/B", some 10⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2/C", some 15⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2/D", some 19⟩, ⟨UsLaw.Usc.T54.«s308703», "b/2/E", some 20⟩], quote := "Amounts received by the National Trust as" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/2/A", some 6⟩, rules := [] },
@@ -916,7 +916,7 @@ noncomputable def c_s308703 : Coverage :=
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/2/C/iii", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/2/D", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "b/2/E", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T54.«s308703», "c", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s308703», "c", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "c/1", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "make grants to State Historic Preservation Officers for preservation", refs := [⟨UsLaw.Usc.T54.«s308703», "c", some 21⟩, ⟨UsLaw.Usc.T54.«s308703», "c/2", some 23⟩], quote := "shall make grants to State Historic" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "c/2", some 23⟩, rules := [{ kind := .duty, who := "State Historic Preservation Officer", what := "use grant for projects or subgrants for preservation", refs := [⟨UsLaw.Usc.T54.«s308703», "c", some 21⟩, ⟨UsLaw.Usc.T54.«s308703», "c/1", some 22⟩, ⟨UsLaw.Usc.T54.«s308703», "f", some 40⟩, ⟨UsLaw.Usc.T54.«s308703», "c/2/A", some 24⟩, ⟨UsLaw.Usc.T54.«s308703», "c/2/B", some 25⟩, ⟨UsLaw.Usc.T54.«s308703», "c/2/C", some 26⟩, ⟨UsLaw.Usc.T54.«s308703», "c/2/D", some 27⟩], quote := "Amounts received by a State Historic Preservation" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "c/2/A", some 24⟩, rules := [] },
@@ -943,7 +943,7 @@ noncomputable def c_s308703 : Coverage :=
       { loc := ⟨UsLaw.Usc.T54.«s308703», "g/2", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "g/3", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "g/4", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T54.«s308703», "h", some 48⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s308703», "h", some 48⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "h/1", some 49⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "h/1/A", some 50⟩, rules := [{ kind := .duty, who := "National Trust", what := "administer subgrants for maritime heritage education projects", refs := [⟨UsLaw.Usc.T54.«s308703», "h/1", some 49⟩, ⟨UsLaw.Usc.T54.«s308703», "b", some 3⟩], quote := "The National Trust is responsible for" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308703», "h/1/B", some 51⟩, rules := [{ kind := .duty, who := "Secretary", what := "administer direct grants for maritime heritage preservation projects", refs := [⟨UsLaw.Usc.T54.«s308703», "h/1", some 49⟩, ⟨UsLaw.Usc.T54.«s308703», "c", some 21⟩], quote := "The Secretary is responsible for administering" }] },
@@ -1004,8 +1004,8 @@ noncomputable def c_s308705 : Coverage :=
   { sec := UsLaw.Usc.T54.«s308705»,
     items := [
       { loc := ⟨UsLaw.Usc.T54.«s308705», "a", some 0⟩, rules := [{ kind := .establishment, who := "America’s National Maritime Museum", what := "composed of museums designated by law meeting specified criteria", refs := [⟨UsLaw.Usc.T54.«s308705», "a/1", some 1⟩, ⟨UsLaw.Usc.T54.«s308705», "a/2", some 2⟩], quote := "America’s National Maritime Museum shall be" }] },
-      { loc := ⟨UsLaw.Usc.T54.«s308705», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T54.«s308705», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s308705», "a/1", some 1⟩, rules := [{ kind := .definition, who := "America’s National Maritime Museum museum", what := "museum housing collection representing maritime heritage", quote := "house a collection of maritime artifacts" }] },
+      { loc := ⟨UsLaw.Usc.T54.«s308705», "a/2", some 2⟩, rules := [{ kind := .definition, who := "America’s National Maritime Museum museum", what := "museum providing public maritime heritage outreach", quote := "provide outreach programs to educate the" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308705», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s308705», "b/1", some 4⟩, rules := [{ kind := .establishment, who := "The Mariners’ Museum", what := "designated museum of America’s National Maritime Museum", refs := [⟨UsLaw.Usc.T54.«s308705», "a", some 0⟩], quote := "The Mariners’ Museum, located at" }] },
       { loc := ⟨UsLaw.Usc.T54.«s308705», "b/2", some 5⟩, rules := [{ kind := .establishment, who := "The South Street Seaport Museum", what := "designated museum of America’s National Maritime Museum", refs := [⟨UsLaw.Usc.T54.«s308705», "a", some 0⟩], quote := "The South Street Seaport Museum, located" }] },
@@ -1183,22 +1183,25 @@ noncomputable def c_s312102 : Coverage :=
 noncomputable def c_s312103 : Coverage :=
   { sec := UsLaw.Usc.T54.«s312103»,
     items := [
-      { loc := ⟨UsLaw.Usc.T54.«s312103», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T54.«s312103», "", none⟩, rules := [{ kind := .duty, who := "National Trust", what := "have principal office in District of Columbia", quote := "National Trust shall have its principal" },
+        { kind := .effect, who := "National Trust", what := "deemed resident of District of Columbia for venue", quote := "deemed, for purposes of venue in" },
+        { kind := .power, who := "National Trust", what := "establish offices in other places", quote := "may establish offices in other places" }] }],
     worded := [none] }
 
 noncomputable def c_s312104 : Coverage :=
   { sec := UsLaw.Usc.T54.«s312104»,
     items := [
       { loc := ⟨UsLaw.Usc.T54.«s312104», "a", some 0⟩, rules := [{ kind := .establishment, who := "Board", what := "board of trustees directing National Trust composed of ex officio and general trustees", refs := [⟨UsLaw.Usc.T54.«s312104», "a/1", some 1⟩, ⟨UsLaw.Usc.T54.«s312104», "a/2", some 2⟩], quote := "affairs of the National Trust shall" }] },
-      { loc := ⟨UsLaw.Usc.T54.«s312104», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T54.«s312104», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T54.«s312104», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "board of trustees", what := "Attorney General Secretary Director National Gallery ex officio", quote := "Attorney General, the Secretary, and the" }] },
+      { loc := ⟨UsLaw.Usc.T54.«s312104», "a/2", some 2⟩, rules := [{ kind := .establishment, who := "board of trustees", what := "not fewer than 6 general US citizen trustees", quote := "Not fewer than 6 general trustees" }] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "b", some 3⟩, rules := [{ kind := .power, who := "Attorney General and Secretary", what := "designate departmental officer to act on Board", quote := "designate any officer of their respective" }] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "c/1", some 5⟩, rules := [{ kind := .power, who := "Board and National Trust members", what := "fix number of and choose general trustees", refs := [⟨UsLaw.Usc.T54.«s312104», "a/2", some 2⟩], quote := "number of general trustees shall be" }] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "c/2", some 6⟩, rules := [{ kind := .effect, who := "general trustees", what := "term prescribed by Board not to exceed 5 years", refs := [⟨UsLaw.Usc.T54.«s312104», "c/1", some 5⟩], quote := "terms of office of the general" }] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "c/3", some 7⟩, rules := [{ kind := .effect, who := "successor general trustee", what := "term expires 5 years from predecessor term expiration or serves vacancy remainder", refs := [⟨UsLaw.Usc.T54.«s312104», "c/1", some 5⟩, ⟨UsLaw.Usc.T54.«s312104», "c/2", some 6⟩], quote := "successor to a general trustee shall" }] },
       { loc := ⟨UsLaw.Usc.T54.«s312104», "d", some 8⟩, rules := [{ kind := .procedure, who := "Board", what := "elect chairman by majority vote of Board members", quote := "chairman of the Board shall be" }] },
-      { loc := ⟨UsLaw.Usc.T54.«s312104», "e", some 9⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T54.«s312104», "e", some 9⟩, rules := [{ kind := .prohibition, who := "Board members", what := "not be paid compensation for services", quote := "No compensation shall be paid to" },
+        { kind := .right, who := "Board members", what := "reimbursement for travel and actual necessary expenses", quote := "they shall be reimbursed for travel" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s312105 : Coverage :=

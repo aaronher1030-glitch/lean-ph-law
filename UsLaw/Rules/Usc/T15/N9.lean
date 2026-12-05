@@ -7,6 +7,24 @@ import UsLaw.Usc.T5.S0
 namespace UsLaw.Rules.Usc.T15.N9
 open UsLaw
 
+noncomputable def c_s790a : Coverage :=
+  { sec := UsLaw.Usc.T15.«s790a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "establish National Energy Information System operated by Office", refs := [⟨UsLaw.Usc.T15.«s790a», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s790a», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s790a», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s790a», "a/4", some 4⟩], quote := "duty of the Director to establish" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "include specified energy information in System at earliest date", refs := [⟨UsLaw.Usc.T15.«s790a», "b/1", some 6⟩, ⟨UsLaw.Usc.T15.«s790a», "b/2", some 7⟩, ⟨UsLaw.Usc.T15.«s790a», "b/3", some 8⟩, ⟨UsLaw.Usc.T15.«s790a», "b/4", some 9⟩, ⟨UsLaw.Usc.T15.«s790a», "b/5", some 10⟩, ⟨UsLaw.Usc.T15.«s790a», "b/6", some 11⟩, ⟨UsLaw.Usc.T15.«s790a», "b/7", some 12⟩], quote := "System shall contain such energy information" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/7", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
 noncomputable def c_s790b : Coverage :=
   { sec := UsLaw.Usc.T15.«s790b»,
     items := [
@@ -173,7 +191,7 @@ noncomputable def c_s796 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s796», "c/3/A", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s796», "c/3/B", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s796», "d", some 28⟩, rules := [{ kind := .effect, who := "energy information", what := "confidential trade secret or proprietary info under section 1905 of title 18", exc := ["requested by designated agency or Congress"], refs := [⟨UsLaw.Usc.T15.«s796», "d", some 28⟩], quote := "shall be confidential in accordance with the provisions" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s796», "e", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s796», "e", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s796», "e/1", some 30⟩, rules := [{ kind := .definition, who := "energy information", what := "fuel reserves, production, and related financial or proprietary matters", refs := [⟨UsLaw.Usc.T15.«s796», "e/1", some 30⟩], quote := "The term “energy information” includes" }] },
       { loc := ⟨UsLaw.Usc.T15.«s796», "e/2", some 31⟩, rules := [{ kind := .definition, who := "person", what := "entity or individual doing business in any part of United States", refs := [⟨UsLaw.Usc.T15.«s796», "e/2", some 31⟩], quote := "The term “person” means any natural person" }] },
       { loc := ⟨UsLaw.Usc.T15.«s796», "e/3", some 32⟩, rules := [{ kind := .definition, who := "United States", what := "States, District of Columbia, Puerto Rico, and territories and possessions", refs := [⟨UsLaw.Usc.T15.«s796», "e/3", some 32⟩], quote := "The term “United States” when used in the geographical sense" }] },
@@ -1011,20 +1029,20 @@ noncomputable def c_s1602 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/1/C/ii", some 43⟩, rules := [{ kind := .exemption, who := "points and fees", what := "excludes eligible pro-rated refundable National Housing Act mortgage insurance", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/4", some 54⟩], quote := "amount that is not in excess" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/1/C/iii", some 44⟩, rules := [{ kind := .exemption, who := "points and fees", what := "excludes any mortgage insurance premium paid after closing", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/4", some 54⟩], quote := "any premium paid by the consumer" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩, rules := [{ kind := .power, who := "Bureau", what := "may biennially adjust percentage points in paragraph (1)(A) by regulation", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A", some 29⟩], quote := "Bureau may by regulation increase or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/A/i", some 47⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/A/ii", some 48⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/A/i", some 47⟩, rules := [{ kind := .power, who := "Bureau", what := "adjust high-cost mortgage percentage points", cond := ["consistent with consumer protections against abuse"], refs := [⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩], quote := "consistent with the consumer protections against" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/A/ii", some 48⟩, rules := [{ kind := .power, who := "Bureau", what := "adjust high-cost mortgage percentage points", cond := ["warranted by need for credit"], refs := [⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩], quote := "warranted by the need for credit" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/B", some 49⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/B/i", some 50⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "must not adjust first-mortgage percentage points outside 6 to 10 points", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/i/I", some 31⟩, ⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩], quote := "may not result in the number" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/B/ii", some 51⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "must not adjust subordinate-mortgage percentage points outside 8 to 12 points", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/i/II", some 32⟩, ⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩], quote := "number of percentage points referred to in paragraph (1)(A)(i)(II)" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/2/C", some 52⟩, rules := [{ kind := .duty, who := "Bureau", what := "must consult consumer and lender representatives before adjusting percentage points", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/2/A", some 46⟩], quote := "Bureau shall consult with representatives of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/3", some 53⟩, rules := [{ kind := .duty, who := "Bureau", what := "must adjust paragraph (1)(B)(ii) dollar amount annually by CPI", when := "annually on January 1", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii/II", some 35⟩], quote := "adjusted annually on January 1 by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4", some 54⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4", some 54⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/A", some 55⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes all finance charge items except interest", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "items included in the finance charge" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/B", some 56⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes all compensation paid to mortgage originator", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "compensation paid directly or indirectly by" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C", some 57⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes specified closing charges unless reasonable, uncompensated, and third-party", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "each of the charges listed in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/i", some 58⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/ii", some 59⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/iii", some 60⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/i", some 58⟩, rules := [{ kind := .exemption, who := "reasonable charge", what := "excluded from points and fees", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/4/C", some 57⟩], quote := "the charge is reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/ii", some 59⟩, rules := [{ kind := .exemption, who := "uncompensated charge", what := "excluded from points and fees", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/4/C", some 57⟩], quote := "the creditor receives no direct or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/C/iii", some 60⟩, rules := [{ kind := .exemption, who := "third party charge", what := "excluded from points and fees", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/4/C", some 57⟩], quote := "the charge is paid to a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/D", some 61⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes upfront credit insurance premiums and debt cancellation fees", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "premiums or other charges payable at" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/E", some 62⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes maximum prepayment fees chargeable under credit transaction terms", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "maximum prepayment fees and penalties which" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "bb/4/F", some 63⟩, rules := [{ kind := .definition, who := "points and fees", what := "includes all refinancing prepayment penalties paid to same creditor", refs := [⟨UsLaw.Usc.T15.«s1602», "bb/1/A/ii", some 33⟩], quote := "prepayment fees or penalties that are" }] },
@@ -1041,9 +1059,9 @@ noncomputable def c_s1602 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/1", some 74⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "“Commission” means the Federal Trade Commission" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2", some 75⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩, rules := [{ kind := .definition, who := "mortgage originator", what := "person who for gain takes application, assists, or negotiates loan", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/C", some 81⟩, ⟨UsLaw.Usc.T15.«s1602», "dd/2/D", some 89⟩, ⟨UsLaw.Usc.T15.«s1602», "dd/2/E", some 90⟩, ⟨UsLaw.Usc.T15.«s1602», "dd/2/F", some 96⟩, ⟨UsLaw.Usc.T15.«s1602», "dd/2/G", some 97⟩], quote := "means any person who, for direct" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/i", some 77⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/ii", some 78⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/iii", some 79⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/i", some 77⟩, rules := [{ kind := .definition, who := "mortgage originator", what := "person taking residential mortgage loan application", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩], quote := "takes a residential mortgage loan application" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/ii", some 78⟩, rules := [{ kind := .definition, who := "mortgage originator", what := "person assisting consumer to obtain mortgage loan", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩], quote := "assists a consumer in obtaining or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/A/iii", some 79⟩, rules := [{ kind := .definition, who := "mortgage originator", what := "person offering or negotiating mortgage terms", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩], quote := "offers or negotiates terms of a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/B", some 80⟩, rules := [{ kind := .definition, who := "mortgage originator", what := "includes person representing they can perform activities under subparagraph (A)", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩], quote := "includes any person who represents to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/C", some 81⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1602», "dd/2/C/i", some 82⟩, rules := [{ kind := .exemption, who := "mortgage originator", what := "excludes purely administrative or clerical tasks", refs := [⟨UsLaw.Usc.T15.«s1602», "dd/2/A", some 76⟩, ⟨UsLaw.Usc.T15.«s1602», "dd/2/B", some 80⟩], quote := "performs purely administrative or clerical tasks" }] },
@@ -1229,7 +1247,7 @@ noncomputable def c_s1608 : Coverage :=
 noncomputable def c_s1610 : Coverage :=
   { sec := UsLaw.Usc.T15.«s1610»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s1610», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1610», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1610», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Bureau", what := "determine whether State credit disclosure laws are inconsistent with subchapter", quote := "Bureau shall determine whether any such" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1610», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Bureau", what := "determine whether State-required disclosure is substantially same in meaning as subchapter", quote := "Bureau shall determine whether any disclosure" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1610», "b", some 3⟩, rules := [{ kind := .effect, who := "State law", what := "state credit charge laws not annulled, altered, affected, or extended", quote := "this subchapter does not otherwise annul," }] },
@@ -1273,7 +1291,7 @@ noncomputable def c_s1615 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1615», "a/3/B", some 5⟩, rules := [{ kind := .effect, who := "prepayment", what := "subsection applies to prepayment resulting from obligation acceleration", refs := [⟨UsLaw.Usc.T15.«s1615», "a/1", some 1⟩], quote := "prepayment made as a result of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1615», "b", some 6⟩, rules := [{ kind := .duty, who := "creditor", what := "compute unearned interest refund using at least actuarial method", cond := ["precomputed credit exceeding 61 months"], refs := [⟨UsLaw.Usc.T15.«s1615», "a", some 0⟩], quote := "creditor shall compute the refund based" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1615», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1615», "c/1", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1615», "c/1", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1615», "c/1/A", some 9⟩, rules := [{ kind := .duty, who := "creditor or assignee", what := "provide prepayment statement showing amount needed to prepay in full", when := "within 5 days of request", quote := "provide the consumer with a statement" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1615», "c/1/B", some 10⟩, rules := [{ kind := .duty, who := "creditor or assignee", what := "disclose refund amount included in full prepayment amount", when := "within 5 days of request", refs := [⟨UsLaw.Usc.T15.«s1615», "c/1/A", some 9⟩], quote := "amount of such refund." }] },
       { loc := ⟨UsLaw.Usc.T15.«s1615», "c/2", some 11⟩, rules := [{ kind := .duty, who := "creditor or assignee", what := "provide prepayment statement in writing if request was in writing", cond := ["customer's request is in writing"], refs := [⟨UsLaw.Usc.T15.«s1615», "c/1", some 8⟩], quote := "statement under paragraph (1) shall be" }] },
@@ -1328,14 +1346,14 @@ noncomputable def c_s1632 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1632», "a", some 0⟩, rules := [{ kind := .duty, who := "creditor or lessor", what := "disclose required information clearly, conspicuously, emphasizing rate and finance charge", exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T15.«s1632», "c", some 2⟩], quote := "Information required by this subchapter shall" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "b", some 1⟩, rules := [{ kind := .permission, who := "creditor or lessor", what := "supply additional information or explanation with required disclosures", exc := ["prohibited by sections 1637a(b)(3) or 1638(b)(1)"], refs := [⟨UsLaw.Usc.T15.«s1637a», "b/3", some 72⟩, ⟨UsLaw.Usc.T15.«s1638», "b/1", some 34⟩], quote := "Any creditor or lessor may supply" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1632», "c/1", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1632», "c/1", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/1/A", some 4⟩, rules := [{ kind := .duty, who := "the Bureau", what := "prescribe by regulations form and manner of required disclosures", refs := [⟨UsLaw.Usc.T15.«s1637», "c", some 46⟩], quote := "disclosed in the form and manner" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/1/B", some 5⟩, rules := [{ kind := .duty, who := "creditor", what := "place disclosures conspicuously on application, solicitation, or document", refs := [⟨UsLaw.Usc.T15.«s1637», "c", some 46⟩], quote := "placed in a conspicuous and prominent" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/A", some 7⟩, rules := [{ kind := .duty, who := "the Bureau", what := "require disclosures in table with clear and concise headings", refs := [⟨UsLaw.Usc.T15.«s1632», "c/1/A", some 4⟩], quote := "the Bureau shall require that the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/A/i", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/B", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/B", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/B/i", some 11⟩, rules := [{ kind := .permission, who := "the Bureau", what := "list table items in different order than referenced paragraphs", refs := [⟨UsLaw.Usc.T15.«s1632», "c/2/A", some 7⟩], quote := "list the items required to be" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/B/ii", some 12⟩, rules := [{ kind := .permission, who := "the Bureau", what := "employ different terminology in table if conveying substantially same meaning", exc := ["subject to subparagraph (C)"], refs := [⟨UsLaw.Usc.T15.«s1632», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T15.«s1632», "c/2/C", some 13⟩], quote := "employ terminology which is different" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1632», "c/2/C", some 13⟩, rules := [{ kind := .duty, who := "creditor", what := "include term \"grace period\" in heading or statement thereunder", quote := "shall contain the term “grace period”" }] },
@@ -1516,9 +1534,9 @@ noncomputable def c_s1637 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/5", some 122⟩, rules := [{ kind := .power, who := "Bureau", what := "require additional disclosures or modify disclosures in applications or solicitations", refs := [⟨UsLaw.Usc.T15.«s1637», "c", some 46⟩, ⟨UsLaw.Usc.T15.«s1637», "d", some 154⟩], quote := "Bureau may, by regulation, require the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6", some 123⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A", some 124⟩, rules := [{ kind := .duty, who := "creditor", what := "disclose introductory label, end date, and subsequent APR", cond := ["application or solicitation offers temporary APR"], exc := ["envelope or enclosure exception applies"], refs := [⟨UsLaw.Usc.T15.«s1637», "c/1", some 47⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/A/i", some 125⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/A/ii", some 126⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/A/iii", some 127⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/B", some 128⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/i", some 125⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/ii", some 126⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/iii", some 127⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/i", some 125⟩, rules := [{ kind := .duty, who := "credit card offeror", what := "use term introductory immediately proximate to APR", refs := [⟨UsLaw.Usc.T15.«s1637», "c/6/A", some 124⟩], quote := "use the term “introductory” in immediate" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/ii", some 126⟩, rules := [{ kind := .duty, who := "credit card offeror", what := "state end of introductory period and fixed APR", cond := ["post-introductory rate is fixed"], refs := [⟨UsLaw.Usc.T15.«s1637», "c/6/A", some 124⟩], quote := "state in a clear and conspicuous" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/A/iii", some 127⟩, rules := [{ kind := .duty, who := "credit card offeror", what := "state end of introductory period and variable APR", cond := ["post-introductory rate varies with index"], refs := [⟨UsLaw.Usc.T15.«s1637», "c/6/A", some 124⟩], quote := "state in a clear and conspicuous manner" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/B", some 128⟩, rules := [{ kind := .exemption, who := "creditor", what := "introductory rate subsequent APR disclosures exempt on envelopes", refs := [⟨UsLaw.Usc.T15.«s1637», "c/6/A/ii", some 126⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/A/iii", some 127⟩], quote := "do not apply with respect to any" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/C", some 129⟩, rules := [{ kind := .duty, who := "creditor", what := "disclose revocation circumstances and post-revocation APR", cond := ["temporary APR is revocable"], refs := [⟨UsLaw.Usc.T15.«s1637», "c/1", some 47⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/C/i", some 130⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6/C/ii", some 131⟩], quote := "clearly and conspicuously disclose, in a prominent" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/C/i", some 130⟩, rules := [] },
@@ -1531,11 +1549,11 @@ noncomputable def c_s1637 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/6/E", some 137⟩, rules := [{ kind := .effect, who := "introductory rate rules", what := "do not supersede other disclosure requirements", refs := [⟨UsLaw.Usc.T15.«s1637», "c", some 46⟩, ⟨UsLaw.Usc.T15.«s1637», "c/1", some 47⟩], quote := "Nothing in this paragraph may be construed" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7", some 138⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/A", some 139⟩, rules := [{ kind := .duty, who := "person making internet solicitation", what := "disclose terms and introductory rate info in online solicitation", when := "in internet-based credit card solicitation", refs := [⟨UsLaw.Usc.T15.«s1637», "c/1/A", some 48⟩, ⟨UsLaw.Usc.T15.«s1637», "c/1/B", some 63⟩, ⟨UsLaw.Usc.T15.«s1637», "c/6", some 123⟩], quote := "person making the solicitation shall clearly and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/A/i", some 140⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/A/ii", some 141⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/A/i", some 140⟩, rules := [{ kind := .duty, who := "online credit card solicitor", what := "clearly and conspicuously disclose required account terms", refs := [⟨UsLaw.Usc.T15.«s1637», "c/7/A", some 139⟩], quote := "the information described in subparagraphs (A)" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/A/ii", some 141⟩, rules := [{ kind := .duty, who := "online credit card solicitor", what := "clearly and conspicuously disclose introductory rate terms", refs := [⟨UsLaw.Usc.T15.«s1637», "c/7/A", some 139⟩], quote := "the information described in paragraph (6)" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/B", some 142⟩, rules := [{ kind := .duty, who := "person making internet solicitation", what := "make disclosures readily accessible and regularly updated", refs := [⟨UsLaw.Usc.T15.«s1637», "c/7/A", some 139⟩], quote := "disclosures required by subparagraph (A) shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/B/i", some 143⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/B/ii", some 144⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/B/i", some 143⟩, rules := [{ kind := .procedure, who := "online credit card solicitor", what := "make disclosures readily accessible proximate to solicitation", refs := [⟨UsLaw.Usc.T15.«s1637», "c/7/B", some 142⟩], quote := "readily accessible to consumers in close" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/B/ii", some 144⟩, rules := [{ kind := .duty, who := "online credit card solicitor", what := "update disclosures regularly for current policies terms fees", refs := [⟨UsLaw.Usc.T15.«s1637», "c/7/B", some 142⟩], quote := "updated regularly to reflect the current" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/C", some 145⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/C/i", some 146⟩, rules := [{ kind := .definition, who := "Internet", what := "international computer network of packet switched data networks", quote := "term “Internet” means the international computer" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637», "c/7/C/ii", some 147⟩, rules := [{ kind := .definition, who := "interactive computer service", what := "service system or provider enabling computer server access", quote := "term “interactive computer service” means any information" }] },
@@ -1693,7 +1711,7 @@ noncomputable def c_s1637a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "b/2/D", some 71⟩, rules := [{ kind := .permission, who := "creditor", what := "provide variable rate information separately from other disclosures", refs := [⟨UsLaw.Usc.T15.«s1637a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1637a», "a/2", some 2⟩], quote := "variable rate information described in subsection (a)(2)" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "b/3", some 72⟩, rules := [{ kind := .duty, who := "creditor", what := "consistently select one annual rate consistent with plan", refs := [⟨UsLaw.Usc.T15.«s1637a», "a/2/G", some 15⟩], quote := "creditor shall consistently select one rate" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "c", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1637a», "c/1", some 74⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1637a», "c/1", some 74⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "c/1/A", some 75⟩, rules := [{ kind := .duty, who := "person", what := "provide applicant with subsection (a) disclosures under subsection (b)", scope := "third-party applications", refs := [⟨UsLaw.Usc.T15.«s1637a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1637a», "b", some 63⟩], quote := "such person shall provide such consumer" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "c/1/B", some 76⟩, rules := [{ kind := .duty, who := "person", what := "provide applicant with pamphlet required under subsection (e)", scope := "third-party applications", refs := [⟨UsLaw.Usc.T15.«s1637a», "e", some 79⟩], quote := "pamphlet required under subsection (e); or" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1637a», "c/2", some 77⟩, rules := [{ kind := .prohibition, who := "person", what := "not impose nonrefundable fee before 3 days after disclosures received", cond := ["specific plan terms unavailable"], when := "before 3 days after consumer receives disclosures", scope := "third-party applications", refs := [⟨UsLaw.Usc.T15.«s1637a», "a", some 0⟩], quote := "no nonrefundable fee may be imposed" }] },
@@ -2107,7 +2125,7 @@ noncomputable def c_s1639c : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/2/F/iv", some 83⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/2/F/iv/I", some 84⟩, rules := [{ kind := .other, who := "documentation requirements", what := "not construed to require compliance with appendix Q to 12 CFR 1026", scope := "b/2/F", refs := [⟨UsLaw.Usc.T15.«s1639c», "b/2/F/ii/I/ee", some 76⟩], quote := "not be construed to require compliance" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/2/F/iv/II", some 85⟩, rules := [{ kind := .other, who := "documentation requirements", what := "construed to permit multiple methods of documentation", scope := "b/2/F", refs := [⟨UsLaw.Usc.T15.«s1639c», "b/2/F/ii/I/ee", some 76⟩], quote := "be construed to permit multiple methods" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/3", some 86⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/3", some 86⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/3/A", some 87⟩, rules := [{ kind := .duty, who := "Bureau", what := "prescribe regulations to carry out purposes of subsection (b)", refs := [⟨UsLaw.Usc.T15.«s1639c», "b", some 30⟩], quote := "The Bureau shall prescribe regulations to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/3/B", some 88⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "b/3/B/i", some 89⟩, rules := [{ kind := .power, who := "Bureau", what := "revise, add to, or subtract from qualified mortgage criteria", quote := "The Bureau may prescribe regulations that" }] },
@@ -2125,7 +2143,7 @@ noncomputable def c_s1639c : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c", some 101⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1", some 102⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/A", some 103⟩, rules := [{ kind := .prohibition, who := "residential mortgage loan", what := "not contain prepayment penalty terms if not a qualified mortgage", refs := [⟨UsLaw.Usc.T15.«s1639c», "b/2", some 32⟩], quote := "A residential mortgage loan that is" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/B", some 104⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/B", some 104⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/B/i", some 105⟩, rules := [{ kind := .other, who := "residential mortgage loan", what := "excluded from qualified mortgage under subsection (c) if adjustable rate", scope := "c", quote := "has an adjustable rate; or" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/B/ii", some 106⟩, rules := [{ kind := .other, who := "residential mortgage loan", what := "excluded from qualified mortgage under subsection (c) if APR exceeds APOR", scope := "c", refs := [⟨UsLaw.Usc.T15.«s1639c», "c/1/B/ii/I", some 107⟩, ⟨UsLaw.Usc.T15.«s1639c», "c/1/B/ii/II", some 108⟩, ⟨UsLaw.Usc.T15.«s1639c», "c/1/B/ii/III", some 109⟩], quote := "has an annual percentage rate that" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1639c», "c/1/B/ii/I", some 107⟩, rules := [{ kind := .other, who := "first lien conforming loan", what := "excluded if APR exceeds APOR by 1.5 or more percentage points", amt := ">= 1.5%", scope := "c/1/B/ii", quote := "by 1.5 or more percentage" }] },
@@ -2262,19 +2280,12 @@ noncomputable def c_s1639e : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1639e», "k/3", some 29⟩, rules := [{ kind := .duty, who := "appropriate agency", what := "assess any penalty under this subsection", quote := "shall assess any penalty under this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s1639f : Coverage :=
-  { sec := UsLaw.Usc.T15.«s1639f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s1639f», "a", some 0⟩, rules := [{ kind := .prohibition, who := "servicer", what := "fail to credit payment as of date of receipt", exc := ["/us/usc/t15/s1639f/b"], quote := "no servicer shall fail to credit" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1639f», "b", some 1⟩, rules := [{ kind := .duty, who := "servicer", what := "credit nonconforming payment as of 5 days after receipt", quote := "servicer shall credit the payment as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s790b, c_s790c, c_s790e, c_s790f, c_s790g, c_s790h, c_s791, c_s792, c_s793, c_s794, c_s795, c_s796, c_s797, c_s798, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1451, c_s1452, c_s1453, c_s1454, c_s1455, c_s1456, c_s1458, c_s1459, c_s1460, c_s1461, c_s1471, c_s1472, c_s1472a, c_s1473, c_s1474, c_s1476, c_s1477, c_s1501, c_s1503a, c_s1503b, c_s1505, c_s1506, c_s1507, c_s1507b, c_s1507c, c_s1508, c_s1509, c_s1510, c_s1511, c_s1511b, c_s1511c, c_s1511d, c_s1512, c_s1513, c_s1513a, c_s1513b, c_s1514, c_s1515, c_s1516, c_s1516a, c_s1517, c_s1518, c_s1519, c_s1521, c_s1521a, c_s1522, c_s1523, c_s1524, c_s1525, c_s1526, c_s1527, c_s1527a, c_s1529, c_s1530, c_s1531, c_s1532, c_s1534, c_s1536, c_s1537, c_s1538, c_s1539, c_s1540, c_s1541, c_s1542, c_s1543, c_s1544, c_s1545, c_s1546, c_s1547, c_s1548, c_s1601, c_s1602, c_s1603, c_s1604, c_s1605, c_s1606, c_s1607, c_s1608, c_s1610, c_s1611, c_s1612, c_s1613, c_s1615, c_s1616, c_s1631, c_s1632, c_s1633, c_s1634, c_s1635, c_s1637, c_s1637a, c_s1638, c_s1638a, c_s1639, c_s1639a, c_s1639b, c_s1639c, c_s1639d, c_s1639e, c_s1639f]
+noncomputable def all : List Coverage := [c_s790a, c_s790b, c_s790c, c_s790e, c_s790f, c_s790g, c_s790h, c_s791, c_s792, c_s793, c_s794, c_s795, c_s796, c_s797, c_s798, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1451, c_s1452, c_s1453, c_s1454, c_s1455, c_s1456, c_s1458, c_s1459, c_s1460, c_s1461, c_s1471, c_s1472, c_s1472a, c_s1473, c_s1474, c_s1476, c_s1477, c_s1501, c_s1503a, c_s1503b, c_s1505, c_s1506, c_s1507, c_s1507b, c_s1507c, c_s1508, c_s1509, c_s1510, c_s1511, c_s1511b, c_s1511c, c_s1511d, c_s1512, c_s1513, c_s1513a, c_s1513b, c_s1514, c_s1515, c_s1516, c_s1516a, c_s1517, c_s1518, c_s1519, c_s1521, c_s1521a, c_s1522, c_s1523, c_s1524, c_s1525, c_s1526, c_s1527, c_s1527a, c_s1529, c_s1530, c_s1531, c_s1532, c_s1534, c_s1536, c_s1537, c_s1538, c_s1539, c_s1540, c_s1541, c_s1542, c_s1543, c_s1544, c_s1545, c_s1546, c_s1547, c_s1548, c_s1601, c_s1602, c_s1603, c_s1604, c_s1605, c_s1606, c_s1607, c_s1608, c_s1610, c_s1611, c_s1612, c_s1613, c_s1615, c_s1616, c_s1631, c_s1632, c_s1633, c_s1634, c_s1635, c_s1637, c_s1637a, c_s1638, c_s1638a, c_s1639, c_s1639a, c_s1639b, c_s1639c, c_s1639d, c_s1639e]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s790b, c_s790c, c_s790e, c_s790f, c_s790g, c_s790h, c_s791, c_s792, c_s793, c_s794, c_s795, c_s796, c_s797, c_s798, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1451, c_s1452, c_s1453, c_s1454, c_s1455, c_s1456, c_s1458, c_s1459, c_s1460, c_s1461, c_s1471, c_s1472, c_s1472a, c_s1473, c_s1474, c_s1476, c_s1477, c_s1501, c_s1503a, c_s1503b, c_s1505, c_s1506, c_s1507, c_s1507b, c_s1507c, c_s1508, c_s1509, c_s1510, c_s1511, c_s1511b, c_s1511c, c_s1511d].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s790a, c_s790b, c_s790c, c_s790e, c_s790f, c_s790g, c_s790h, c_s791, c_s792, c_s793, c_s794, c_s795, c_s796, c_s797, c_s798, c_s1363, c_s1364, c_s1365, c_s1366, c_s1367, c_s1368, c_s1451, c_s1452, c_s1453, c_s1454, c_s1455, c_s1456, c_s1458, c_s1459, c_s1460, c_s1461, c_s1471, c_s1472, c_s1472a, c_s1473, c_s1474, c_s1476, c_s1477, c_s1501, c_s1503a, c_s1503b, c_s1505, c_s1506, c_s1507, c_s1507b, c_s1507c, c_s1508, c_s1509, c_s1510, c_s1511, c_s1511b, c_s1511c, c_s1511d].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1512, c_s1513, c_s1513a, c_s1513b, c_s1514, c_s1515, c_s1516, c_s1516a, c_s1517, c_s1518, c_s1519, c_s1521, c_s1521a, c_s1522, c_s1523, c_s1524, c_s1525, c_s1526, c_s1527, c_s1527a, c_s1529, c_s1530, c_s1531, c_s1532, c_s1534, c_s1536, c_s1537, c_s1538, c_s1539, c_s1540, c_s1541, c_s1542, c_s1543, c_s1544, c_s1545, c_s1546, c_s1547, c_s1548, c_s1601, c_s1602, c_s1603, c_s1604, c_s1605, c_s1606].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1607, c_s1608, c_s1610, c_s1611, c_s1612, c_s1613, c_s1615, c_s1616, c_s1631, c_s1632, c_s1633, c_s1634, c_s1635, c_s1637].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s1637a, c_s1638, c_s1638a, c_s1639].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s1639a, c_s1639b, c_s1639c, c_s1639d, c_s1639e, c_s1639f].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s1639a, c_s1639b, c_s1639c, c_s1639d, c_s1639e].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N9

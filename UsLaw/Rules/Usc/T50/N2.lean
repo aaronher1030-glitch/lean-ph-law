@@ -7,6 +7,13 @@ import UsLaw.Usc.T50.S2
 namespace UsLaw.Rules.Usc.T50.N2
 open UsLaw
 
+noncomputable def c_s2314 : Coverage :=
+  { sec := UsLaw.Usc.T50.«s2314»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T50.«s2314», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "maintain at least one domestic terrorism rapid response team", quote := "develop and maintain at least one" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s2314», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "incorporate rapid response team guidance into emergency response plans", refs := [⟨UsLaw.Usc.T50.«s2314», "a", some 0⟩], quote := "shall incorporate into the National Response" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s2315 : Coverage :=
   { sec := UsLaw.Usc.T50.«s2315»,
     items := [
@@ -369,7 +376,7 @@ noncomputable def c_s783 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s783», "c", some 2⟩, rules := [{ kind := .penalty, who := "person convicted of violation", what := "fine, imprisonment up to ten years, and office ineligibility", amt := "$10,000, 10 years", refs := [⟨UsLaw.Usc.T50.«s783», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s783», "b", some 1⟩], quote := "punished by a fine of not" }] },
       { loc := ⟨UsLaw.Usc.T50.«s783», "d", some 3⟩, rules := [{ kind := .procedure, who := "United States", what := "prosecute violation within ten years", amt := "10 years", refs := [⟨UsLaw.Usc.T50.«s783», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s783», "b", some 1⟩], quote := "within ten years after the commission" }] },
       { loc := ⟨UsLaw.Usc.T50.«s783», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s783», "e/1", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s783», "e/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s783», "e/1/A", some 6⟩, rules := [{ kind := .effect, who := "convicted person", what := "forfeit proceeds obtained directly or indirectly from violation", quote := "forfeit to the United States irrespective" }] },
       { loc := ⟨UsLaw.Usc.T50.«s783», "e/1/B", some 7⟩, rules := [{ kind := .effect, who := "convicted person", what := "forfeit property used or intended to commit violation", quote := "person’s property used, or intended to" }] },
       { loc := ⟨UsLaw.Usc.T50.«s783», "e/2", some 8⟩, rules := [{ kind := .duty, who := "court imposing sentence", what := "order defendant forfeit all property described in paragraph (1)", refs := [⟨UsLaw.Usc.T50.«s783», "e/1", some 5⟩], quote := "shall order that the defendant forfeit" }] },
@@ -608,8 +615,8 @@ noncomputable def c_s2361 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T50.«s2361», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2361», "1", some 0⟩, rules := [{ kind := .purpose, who := "specified cabinet Secretaries", what := "contract directly with suppliers in independent former Soviet states", cond := ["resulting in significant savings and substantial expedition"], refs := [⟨UsLaw.Usc.T50.«s2361», "1/A", some 1⟩, ⟨UsLaw.Usc.T50.«s2361», "1/B", some 2⟩], quote := "contract directly with suppliers in" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s2361», "1/A", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s2361», "1/B", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s2361», "1/A", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of Defense, Energy, Treasury, and State", what := "contract directly with Soviet suppliers to achieve significant savings", quote := "contract directly with suppliers in independent states" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s2361», "1/B", some 2⟩, rules := [{ kind := .purpose, who := "Secretary of Defense, Energy, Treasury, and State", what := "contract directly with Soviet suppliers to expedite completion", quote := "substantially expedite completion of the programs referred" }] },
       { loc := ⟨UsLaw.Usc.T50.«s2361», "2", some 3⟩, rules := [{ kind := .purpose, who := "specified cabinet Secretaries", what := "seek innovative contracting approaches to avoid delay", quote := "seek means to use innovative" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
@@ -641,8 +648,8 @@ noncomputable def c_s2365 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T50.«s2365», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2365», "1", some 0⟩, rules := [{ kind := .purpose, who := "specified cabinet Secretaries", what := "purchase, package, and transport at-risk weapons-grade nuclear materials", cond := ["significant risk of theft and no feasible alternative"], refs := [⟨UsLaw.Usc.T50.«s2365», "1/A", some 1⟩, ⟨UsLaw.Usc.T50.«s2365», "1/B", some 2⟩], quote := "purchase, package, and transport to" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s2365», "1/A", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s2365», "1/B", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s2365», "1/A", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of Defense, Energy, Treasury, and State", what := "purchase, package, and transport materials if significant theft risk", quote := "purchase, package, and transport to secure" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s2365», "1/B", some 2⟩, rules := [{ kind := .purpose, who := "Secretary of Defense, Energy, Treasury, and State", what := "purchase, package, and transport materials if no feasible alternative", quote := "purchase, package, and transport to secure" }] },
       { loc := ⟨UsLaw.Usc.T50.«s2365», "2", some 3⟩, rules := [{ kind := .purpose, who := "United States Government", what := "import materials into United States if necessary to secure", cond := ["necessary to secure the materials"], quote := "materials should be imported into" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
@@ -856,7 +863,7 @@ noncomputable def c_s2410 : Coverage :=
 noncomputable def c_s2411 : Coverage :=
   { sec := UsLaw.Usc.T50.«s2411»,
     items := [
-      { loc := ⟨UsLaw.Usc.T50.«s2411», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s2411», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2411», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Director for Cost Estimating and Program Evaluation", what := "established in the Administration", quote := "There is in the Administration a" }] },
       { loc := ⟨UsLaw.Usc.T50.«s2411», "a/2", some 2⟩, rules := [{ kind := .effect, who := "position of the Director", what := "be a Senior Executive Service position", quote := "The position of the Director shall" }] },
       { loc := ⟨UsLaw.Usc.T50.«s2411», "b", some 3⟩, rules := [] },
@@ -1082,8 +1089,8 @@ noncomputable def c_s2445 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s2445», "b/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2445», "b/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2445», "c", some 6⟩, rules := [{ kind := .power, who := "Secretary of Energy or Administrator", what := "waive bonus limitation case-by-case upon congressional notification", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Usc.T50.«s2445», "a/1", some 1⟩, ⟨UsLaw.Usc.T50.«s2445», "b", some 3⟩, ⟨UsLaw.Usc.T50.«s2445», "c/1", some 7⟩, ⟨UsLaw.Usc.T50.«s2445», "c/2", some 8⟩], quote := "may waive the limitation on the" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s2445», "c/1", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s2445», "c/2", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s2445», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary or Administrator", what := "notify appropriate congressional committees of waiver", refs := [⟨UsLaw.Usc.T50.«s2445», "c/2", some 8⟩], quote := "notifies the appropriate congressional committees of such" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s2445», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "Secretary or Administrator", what := "wait 60 days following notification before waiver takes effect", refs := [⟨UsLaw.Usc.T50.«s2445», "c/1", some 7⟩], quote := "a period of 60 days elapses" }] },
       { loc := ⟨UsLaw.Usc.T50.«s2445», "d", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2445», "d/1", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s2445», "d/1/A", some 11⟩, rules := [] },
@@ -1467,18 +1474,10 @@ noncomputable def c_s3003 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3003», "7/B", some 25⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s3004 : Coverage :=
-  { sec := UsLaw.Usc.T50.«s3004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T50.«s3004», "a", some 0⟩, rules := [{ kind := .definition, who := "Department of the Army", what := "Department at seat of government and all field activities/forces/installations", quote := "The term “Department of the Army”" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3004», "b", some 1⟩, rules := [{ kind := .definition, who := "Department of the Navy", what := "Department at seat of government, Marine Corps, operating forces, Coast Guard", quote := "The term “Department of the Navy”" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3004», "c", some 2⟩, rules := [{ kind := .definition, who := "Department of the Air Force", what := "Department at seat of government and all field activities/forces/installations", quote := "The term “Department of the Air Force”" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s2315, c_s2316, c_s2317, c_s2331, c_s2332, c_s2333, c_s2334, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2351, c_s2352, c_s2353, c_s2354, c_s2357, c_s2357a, c_s455, c_s491, c_s492, c_s493, c_s494, c_s501, c_s502, c_s503, c_s504, c_s511, c_s512, c_s513, c_s514, c_s515, c_s521, c_s522, c_s523, c_s524, c_s783, c_s796, c_s797, c_s831, c_s832, c_s834, c_s835, c_s841, c_s842, c_s843, c_s844, c_s851, c_s852, c_s853, c_s854, c_s855, c_s856, c_s857, c_s858, c_s2357b, c_s2357c, c_s2357d, c_s2357e, c_s2357f, c_s2357g, c_s2361, c_s2362, c_s2363, c_s2364, c_s2365, c_s2367, c_s2368, c_s2370, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2409, c_s2410, c_s2411, c_s2412, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2441, c_s2441a, c_s2443, c_s2444, c_s2445, c_s2446, c_s2451, c_s2452, c_s2453, c_s2454, c_s2455a, c_s2461, c_s2462, c_s2463, c_s2464, c_s2465, c_s2466, c_s2471, c_s2481, c_s2484, c_s2901, c_s2902, c_s2911, c_s2912, c_s2921, c_s2922, c_s2923, c_s2931, c_s2932, c_s3001, c_s3002, c_s3003, c_s3004]
+noncomputable def all : List Coverage := [c_s2314, c_s2315, c_s2316, c_s2317, c_s2331, c_s2332, c_s2333, c_s2334, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2351, c_s2352, c_s2353, c_s2354, c_s2357, c_s2357a, c_s455, c_s491, c_s492, c_s493, c_s494, c_s501, c_s502, c_s503, c_s504, c_s511, c_s512, c_s513, c_s514, c_s515, c_s521, c_s522, c_s523, c_s524, c_s783, c_s796, c_s797, c_s831, c_s832, c_s834, c_s835, c_s841, c_s842, c_s843, c_s844, c_s851, c_s852, c_s853, c_s854, c_s855, c_s856, c_s857, c_s858, c_s2357b, c_s2357c, c_s2357d, c_s2357e, c_s2357f, c_s2357g, c_s2361, c_s2362, c_s2363, c_s2364, c_s2365, c_s2367, c_s2368, c_s2370, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2409, c_s2410, c_s2411, c_s2412, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2441, c_s2441a, c_s2443, c_s2444, c_s2445, c_s2446, c_s2451, c_s2452, c_s2453, c_s2454, c_s2455a, c_s2461, c_s2462, c_s2463, c_s2464, c_s2465, c_s2466, c_s2471, c_s2481, c_s2484, c_s2901, c_s2902, c_s2911, c_s2912, c_s2921, c_s2922, c_s2923, c_s2931, c_s2932, c_s3001, c_s3002, c_s3003]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2315, c_s2316, c_s2317, c_s2331, c_s2332, c_s2333, c_s2334, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2351, c_s2352, c_s2353, c_s2354, c_s2357, c_s2357a, c_s455, c_s491, c_s492, c_s493, c_s494, c_s501, c_s502, c_s503, c_s504, c_s511, c_s512, c_s513, c_s514, c_s515, c_s521, c_s522, c_s523, c_s524, c_s783, c_s796, c_s797, c_s831, c_s832, c_s834, c_s835, c_s841, c_s842, c_s843, c_s844, c_s851, c_s852, c_s853, c_s854, c_s855, c_s856, c_s857, c_s858, c_s2357b, c_s2357c, c_s2357d, c_s2357e, c_s2357f, c_s2357g, c_s2361, c_s2362, c_s2363, c_s2364, c_s2365, c_s2367].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2314, c_s2315, c_s2316, c_s2317, c_s2331, c_s2332, c_s2333, c_s2334, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2351, c_s2352, c_s2353, c_s2354, c_s2357, c_s2357a, c_s455, c_s491, c_s492, c_s493, c_s494, c_s501, c_s502, c_s503, c_s504, c_s511, c_s512, c_s513, c_s514, c_s515, c_s521, c_s522, c_s523, c_s524, c_s783, c_s796, c_s797, c_s831, c_s832, c_s834, c_s835, c_s841, c_s842, c_s843, c_s844, c_s851, c_s852, c_s853, c_s854, c_s855, c_s856, c_s857, c_s858, c_s2357b, c_s2357c, c_s2357d, c_s2357e, c_s2357f, c_s2357g, c_s2361, c_s2362, c_s2363, c_s2364, c_s2365, c_s2367].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s2368, c_s2370, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2409, c_s2410, c_s2411, c_s2412, c_s2421, c_s2422, c_s2423, c_s2424, c_s2425, c_s2426, c_s2441, c_s2441a, c_s2443, c_s2444, c_s2445, c_s2446].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2451, c_s2452, c_s2453, c_s2454, c_s2455a, c_s2461, c_s2462, c_s2463, c_s2464, c_s2465, c_s2466, c_s2471, c_s2481, c_s2484, c_s2901, c_s2902, c_s2911, c_s2912, c_s2921, c_s2922, c_s2923, c_s2931, c_s2932, c_s3001, c_s3002, c_s3003, c_s3004].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2451, c_s2452, c_s2453, c_s2454, c_s2455a, c_s2461, c_s2462, c_s2463, c_s2464, c_s2465, c_s2466, c_s2471, c_s2481, c_s2484, c_s2901, c_s2902, c_s2911, c_s2912, c_s2921, c_s2922, c_s2923, c_s2931, c_s2932, c_s3001, c_s3002, c_s3003].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T50.N2

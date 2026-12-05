@@ -119,8 +119,8 @@ noncomputable def c_s2106 : Coverage :=
         { kind := .duty, who := "American Battle Monuments Commission", what := "deposit transferred amounts into repair fund", refs := [⟨UsLaw.Usc.T36.«s2106», "d", some 8⟩], quote := "deposited by the Commission in the" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2106», "d", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s2106», "d/1", some 9⟩, rules := [{ kind := .establishment, who := "Treasury", what := "fund for repair and long-term maintenance of memorials", refs := [⟨UsLaw.Usc.T36.«s2106», "c", some 7⟩, ⟨UsLaw.Usc.T36.«s2106», "d/1/A", some 10⟩, ⟨UsLaw.Usc.T36.«s2106», "d/1/B", some 11⟩], quote := "fund in the Treasury that is" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s2106», "d/1/A", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T36.«s2106», "d/1/B", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s2106», "d/1/A", some 10⟩, rules := [{ kind := .establishment, who := "fund in Treasury", what := "consists of deposited amounts, interest, and credited proceeds", refs := [⟨UsLaw.Usc.T36.«s2106», "d/2", some 12⟩], quote := "amounts deposited into, and interest and" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s2106», "d/1/B", some 11⟩, rules := [{ kind := .establishment, who := "fund in Treasury", what := "consists of obligations obtained under paragraph (3)", refs := [⟨UsLaw.Usc.T36.«s2106», "d/3", some 13⟩], quote := "obligations obtained under paragraph (3) of" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2106», "d/2", some 12⟩, rules := [{ kind := .duty, who := "American Battle Monuments Commission", what := "deposit accepted amounts into fund", refs := [⟨UsLaw.Usc.T36.«s2106», "c", some 7⟩], quote := "deposit into the fund the amounts" },
         { kind := .duty, who := "Secretary of the Treasury", what := "credit interest and proceeds to fund", refs := [⟨UsLaw.Usc.T36.«s2106», "d/1", some 9⟩], quote := "credit to the fund the interest" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2106», "d/3", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "invest unrequired parts of fund in US-backed obligations", refs := [⟨UsLaw.Usc.T36.«s2106», "d/1", some 9⟩], quote := "invest any part of the fund" }] },
@@ -271,10 +271,10 @@ noncomputable def c_s2111 : Coverage :=
       { loc := ⟨UsLaw.Usc.T36.«s2111», "a", some 0⟩, rules := [{ kind := .purpose, who := "President", what := "make necessary arrangements with foreign authorities", quote := "requested to make the necessary arrangements" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2111», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1", some 2⟩, rules := [{ kind := .power, who := "President", what := "transfer foreign military cemetery duties, powers, and equipment", refs := [⟨UsLaw.Usc.T36.«s2111», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T36.«s2111», "b/1/B/i", some 5⟩, ⟨UsLaw.Usc.T36.«s2111», "b/1/B/ii", some 6⟩], quote := "by executive order may transfer to" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/A", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/A", some 3⟩, rules := [{ kind := .power, who := "President", what := "transfer permanent overseas military cemetery administrative duties to Commission", quote := "President by executive order may transfer" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/B/i", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/B/ii", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/B/i", some 5⟩, rules := [{ kind := .power, who := "President", what := "transfer unneeded overseas military cemetery or depot supplies to Commission", quote := "President by executive order may transfer" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s2111», "b/1/B/ii", some 6⟩, rules := [{ kind := .power, who := "President", what := "transfer requested overseas supplies to Commission for transferred duties", refs := [⟨UsLaw.Usc.T36.«s2111», "b/1/A", some 3⟩], quote := "President by executive order may transfer" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2111», "b/2", some 7⟩, rules := [{ kind := .duty, who := "American Battle Monuments Commission", what := "maintain cemetery and improvements after transfer", refs := [⟨UsLaw.Usc.T36.«s2111», "b/1", some 2⟩], quote := "maintain the cemetery and all improvements" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
@@ -432,7 +432,7 @@ noncomputable def c_s21502 : Coverage :=
 noncomputable def c_s21503 : Coverage :=
   { sec := UsLaw.Usc.T36.«s21503»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s21503», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s21503», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s21503», "a/1", some 1⟩, rules := [{ kind := .effect, who := "board of governors", what := "governing body of corporation", quote := "board of governors is the governing body" }] },
       { loc := ⟨UsLaw.Usc.T36.«s21503», "a/2", some 2⟩, rules := [{ kind := .duty, who := "corporation", what := "maintain 12 governors elected across 3 classes for 3-year terms", amt := ">= 12 governors", quote := "board shall have at least 12 governors" }] },
       { loc := ⟨UsLaw.Usc.T36.«s21503», "b", some 3⟩, rules := [{ kind := .effect, who := "five governors", what := "constitute quorum for transacting corporate business", amt := "5 governors", quote := "Five governors are a quorum" },
@@ -639,7 +639,7 @@ noncomputable def c_s22102 : Coverage :=
 noncomputable def c_s22103 : Coverage :=
   { sec := UsLaw.Usc.T36.«s22103»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s22103», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s22103», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s22103», "a/1", some 1⟩, rules := [{ kind := .effect, who := "executive council", what := "governing body of corporation subject to member meeting directions", quote := "executive council is the governing body" }] },
       { loc := ⟨UsLaw.Usc.T36.«s22103», "a/2", some 2⟩, rules := [{ kind := .effect, who := "executive council", what := "consists of specified officers and at least 24 additional individuals", amt := ">= 24 individuals", quote := "council consists of a president" }] },
       { loc := ⟨UsLaw.Usc.T36.«s22103», "b", some 3⟩, rules := [{ kind := .duty, who := "corporation", what := "elect officers and one-third of council at each annual meeting", quote := "officers of the corporation and one-third" }] },
@@ -730,10 +730,10 @@ noncomputable def c_s22303 : Coverage :=
 noncomputable def c_s22304 : Coverage :=
   { sec := UsLaw.Usc.T36.«s22304»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s22304», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s22304», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s22304», "a/1", some 1⟩, rules := [{ kind := .effect, who := "board of directors", what := "governing body responsible between member meetings for policies and contributions", quote := "board of directors is the governing body" }] },
       { loc := ⟨UsLaw.Usc.T36.«s22304», "a/2", some 2⟩, rules := [{ kind := .effect, who := "directors", what := "number, selection, and terms as provided in constitution and bylaws", quote := "number of directors, their manner of selection" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s22304», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s22304», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s22304», "b/1", some 4⟩, rules := [{ kind := .effect, who := "officers", what := "president, vice presidents, secretary, treasurer, assistant officers provided by bylaws", quote := "officers of the corporation are a president" }] },
       { loc := ⟨UsLaw.Usc.T36.«s22304», "b/2", some 5⟩, rules := [{ kind := .effect, who := "officers", what := "election, term, and duties as provided in constitution and bylaws", quote := "manner of election, term of office" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -1118,7 +1118,7 @@ noncomputable def c_s2302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T36.«s2302», "b/1", some 2⟩, rules := [{ kind := .other, who := "Secretary of the Interior", what := "appoint one ex officio nonvoting member", quote := "One appointed by the Secretary of" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2302», "b/2", some 3⟩, rules := [{ kind := .other, who := "Secretary of State", what := "appoint one ex officio nonvoting member", quote := "One appointed by the Secretary of" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2302», "b/3", some 4⟩, rules := [{ kind := .other, who := "Secretary of Education", what := "appoint one ex officio nonvoting member", quote := "One appointed by the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s2302», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s2302», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s2302», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Council members", what := "serve 5-year terms", exc := ["otherwise provided in subsection (c)"], refs := [⟨UsLaw.Usc.T36.«s2302», "c/2", some 7⟩, ⟨UsLaw.Usc.T36.«s2302», "c/3", some 8⟩], quote := "Council members shall serve for 5-year" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2302», "c/2", some 7⟩, rules := [{ kind := .effect, who := "congressional members of Council", what := "terms expire at end of term of Congress", quote := "appointed during any term of Congress" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2302», "c/3", some 8⟩, rules := [{ kind := .effect, who := "vacancy appointee", what := "appointed only for remainder of predecessor's term", quote := "appointed only for the remainder of" },

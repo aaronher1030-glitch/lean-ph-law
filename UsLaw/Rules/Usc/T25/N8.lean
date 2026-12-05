@@ -2,10 +2,17 @@ import UsLaw.Kernel.Norm
 import UsLaw.Usc.T25.S0
 import UsLaw.Usc.T25.S7
 import UsLaw.Usc.T40.S0
+import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T5.S0
 
 namespace UsLaw.Rules.Usc.T25.N8
 open UsLaw
+
+noncomputable def c_s4151 : Coverage :=
+  { sec := UsLaw.Usc.T25.«s4151»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T25.«s4151», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate amounts made available for assistance among complying Indian tribes", refs := [⟨UsLaw.Usc.T25.«s4152», "", none⟩], quote := "For each fiscal year, the Secretary shall" }] }],
+    worded := [none] }
 
 noncomputable def c_s4152 : Coverage :=
   { sec := UsLaw.Usc.T25.«s4152»,
@@ -344,7 +351,7 @@ noncomputable def c_s4222 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s4222», "c", some 6⟩, rules := [{ kind := .prohibition, who := "Department of Hawaiian Home Lands", what := "use grant amounts for purposes not consistent with approved housing plan", exc := ["provided in subsection (e)"], refs := [⟨UsLaw.Usc.T25.«s4222», "e", some 12⟩], quote := "amounts provided under a grant under this" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4222», "d", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4222», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "authorize Department by regulation to use grant percentage for administrative expenses", refs := [⟨UsLaw.Usc.T25.«s4222», "d/2", some 9⟩], quote := "The Secretary shall, by regulation, authorize" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4222», "d/2", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4222», "d/2", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4222», "d/2/A", some 10⟩, rules := [{ kind := .definition, who := "administrative and planning expenses", what := "includes salaries for administering and managing affordable housing activities", refs := [⟨UsLaw.Usc.T25.«s4222», "d/1", some 8⟩], quote := "costs for salaries of individuals engaged" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4222», "d/2/B", some 11⟩, rules := [{ kind := .definition, who := "administrative and planning expenses", what := "includes expenses incurred in preparing a housing plan", refs := [⟨UsLaw.Usc.T25.«s4222», "d/1", some 8⟩], quote := "expenses incurred in preparing a housing plan" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4222», "e", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "make all reasonable efforts to maximize private sector participation", refs := [⟨UsLaw.Usc.T25.«s4221», "2", some 1⟩], quote := "The Director shall make all reasonable efforts" }] }],
@@ -437,7 +444,7 @@ noncomputable def c_s4224 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s4224», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "review housing plan only to extent Secretary considers necessary", refs := [⟨UsLaw.Usc.T25.«s4224», "a/1/A", some 2⟩], quote := "The Secretary shall have the discretion to" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify Director whether plan complies within 60 days of receipt", when := "within 60 days after receiving plan", refs := [⟨UsLaw.Usc.T25.«s4223», "", none⟩], quote := "Not later than 60 days after" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2/B", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2/B", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2/B/i", some 7⟩, rules := [{ kind := .effect, who := "housing plan", what := "deemed compliant if Secretary fails to notify within 60 days", when := "upon expiration of 60-day period", refs := [⟨UsLaw.Usc.T25.«s4224», "a/2/A", some 5⟩], quote := "the plan shall be considered to have" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4224», "a/2/B/ii", some 8⟩, rules := [{ kind := .effect, who := "Director", what := "considered notified of compliance if Secretary fails to act", when := "upon expiration of 60-day period", refs := [⟨UsLaw.Usc.T25.«s4224», "a/2/A", some 5⟩], quote := "the Director shall be considered to have" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4224», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify reasons for noncompliance and necessary modifications in notice", cond := ["Secretary determines plan does not comply"], refs := [⟨UsLaw.Usc.T25.«s4224», "a/2/A", some 5⟩], quote := "the Secretary shall specify in the notice" }] },
@@ -460,14 +467,14 @@ noncomputable def c_s4225 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T25.«s4225», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Department of Hawaiian Home Lands", what := "retain program income realized from grant amounts", cond := ["realized after initial disbursement", "Director agrees to affordable housing use"], refs := [⟨UsLaw.Usc.T25.«s4225», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T25.«s4225», "a/1/B", some 3⟩], quote := "The Department of Hawaiian Home Lands may" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/1/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/1/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/1/A", some 2⟩, rules := [{ kind := .right, who := "Department of Hawaiian Home Lands", what := "retain program income from grant amounts", cond := ["income realized after initial disbursement of grant amounts"], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/1/B", some 3⟩, rules := [{ kind := .right, who := "Department of Hawaiian Home Lands", what := "retain program income from grant amounts", cond := ["Director agrees to use income for affordable housing"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce grant amount solely based on Department retaining program income", refs := [⟨UsLaw.Usc.T25.«s4225», "a/1", some 1⟩], quote := "The Secretary may not reduce the grant" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/2/A", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/2/B", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/2/A", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce grant amount based solely on retention of income", refs := [⟨UsLaw.Usc.T25.«s4225», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s4225», "a/2/B", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "reduce grant amount based solely on amount retained", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "a/3", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "exclude small amounts from program income by regulation", quote := "The Secretary may, by regulation, exclude" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s4225», "b/1", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4225», "b/1", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "b/1/A", some 10⟩, rules := [{ kind := .duty, who := "contracting parties", what := "include prevailing wage provision for architects, technical personnel, and laborers", refs := [⟨UsLaw.Usc.T25.«s4225», "b/2", some 12⟩], quote := "Any contract or agreement for assistance, sale," }] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "b/1/B", some 11⟩, rules := [{ kind := .duty, who := "contracting parties", what := "include Davis-Bacon prevailing wage provision for development laborers and mechanics", refs := [⟨UsLaw.Usc.T25.«s4225», "b/2", some 12⟩], quote := "a provision that an amount not less" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4225», "b/2", some 12⟩, rules := [{ kind := .exemption, who := "volunteers", what := "exempt from prevailing wage requirements if uncompensated or paid nominal fee", refs := [⟨UsLaw.Usc.T25.«s4225», "b/1", some 9⟩], quote := "Paragraph (1) and provisions relating to" }] }],
@@ -479,12 +486,12 @@ noncomputable def c_s4226 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "carry out alternative environmental protection procedures", refs := [⟨UsLaw.Usc.T25.«s4226», "a/1/B", some 5⟩], quote := "The Secretary may carry out the alternative" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/A/i", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/A/ii", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/A/i", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "carry out alternative environmental protection procedures", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/A/ii", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "carry out alternative environmental procedures ensuring public protection", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/1/B", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "release funds if Director assumes all NEPA environmental responsibilities", refs := [⟨UsLaw.Usc.T25.«s4226», "a/1/A", some 2⟩], quote := "the Secretary may by regulation provide for" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue environmental regulations only after consulting Council on Environmental Quality", refs := [⟨UsLaw.Usc.T25.«s4226», "a/2/B", some 8⟩], quote := "The Secretary shall issue regulations to carry" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/B", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/B", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/B/i", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "include environmental review monitoring provisions in regulations", refs := [⟨UsLaw.Usc.T25.«s4226», "a/2/A", some 7⟩], quote := "provide for the monitoring of the environmental" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/B/ii", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "facilitate training for performance of environmental reviews in regulations", refs := [⟨UsLaw.Usc.T25.«s4226», "a/2/A", some 7⟩], quote := "facilitate training for the performance of such" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4226», "a/2/B/iii", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for suspension or termination of assumed responsibilities in regulations", refs := [⟨UsLaw.Usc.T25.«s4226», "a/2/A", some 7⟩], quote := "provide for the suspension or termination of" }] },
@@ -676,8 +683,8 @@ noncomputable def c_s4237 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s4237», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "limit availability of payments to unaffected programs, projects, or activities", cond := ["Department failed to comply substantially after notice and hearing"], exc := ["subsection (b) applies"], quote := "limit the availability of payments under" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4237», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "continue action under paragraph (1) until Department remedies noncompliance", quote := "shall continue that action until the" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4237», "b", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance to increase Department capability and capacity", cond := ["noncompliance not willful pattern and results from limited capability"], refs := [⟨UsLaw.Usc.T25.«s4237», "b/1", some 7⟩, ⟨UsLaw.Usc.T25.«s4237», "b/2", some 8⟩], quote := "may provide technical assistance for the" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4237», "b/1", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s4237», "b/2", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4237», "b/1", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance to Department", cond := ["failure is not willful noncompliance", "limited capability or capacity causes failure"], refs := [⟨UsLaw.Usc.T25.«s4237», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s4237», "b/2", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "provide technical assistance to Department", cond := ["failure is not willful noncompliance", "limited capability or capacity causes failure"], refs := [⟨UsLaw.Usc.T25.«s4237», "b/1", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4237», "c", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4237», "c/1", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "refer matter to Attorney General recommending appropriate civil action", cond := ["Secretary believes Department failed to comply substantially"], quote := "may refer the matter to the" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4237», "c/2", some 11⟩, rules := [{ kind := .power, who := "Attorney General", what := "bring civil action in district court for appropriate relief", refs := [⟨UsLaw.Usc.T25.«s4237», "c/2/A", some 12⟩, ⟨UsLaw.Usc.T25.«s4237», "c/2/B", some 13⟩], quote := "Attorney General may bring a civil" }] },
@@ -724,7 +731,7 @@ noncomputable def c_s4238 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s4238», "b", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4238», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "review activities and assisted housing annually to assess compliance", when := "not less frequently than annually", quote := "shall review the activities conducted and" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4238», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "include onsite inspection of housing in each review", quote := "review under paragraph (1) shall include" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s4238», "b/3", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s4238», "b/3", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s4238», "b/3/A", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "include review results in performance report submitted under [ref]", refs := [⟨UsLaw.Usc.T25.«s4238», "b/3/A", some 9⟩], quote := "included in a performance report of" }] },
       { loc := ⟨UsLaw.Usc.T25.«s4238», "b/3/B", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "make review results available to public", quote := "made available to the public." }] },
       { loc := ⟨UsLaw.Usc.T25.«s4238», "c", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "establish performance measures necessary to assess compliance", quote := "Secretary shall establish such performance measures" }] }],
@@ -1575,7 +1582,7 @@ noncomputable def c_s5307 : Coverage :=
   { sec := UsLaw.Usc.T25.«s5307»,
     items := [
       { loc := ⟨UsLaw.Usc.T25.«s5307», "a", some 0⟩, rules := [{ kind := .duty, who := "contractors and subcontractors", what := "pay laborers and mechanics prevailing wages on construction", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T40.«s3142», "", none⟩, ⟨UsLaw.Usc.T40.«s3143», "", none⟩, ⟨UsLaw.Usc.T40.«s3144», "", none⟩, ⟨UsLaw.Usc.T40.«s3146», "", none⟩, ⟨UsLaw.Usc.T40.«s3147», "", none⟩], quote := "shall be paid wages at not" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s5307», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s5307», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s5307», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor or grantee", what := "give preferences and opportunities for training and employment to Indians", quote := "preferences and opportunities for training and" }] },
       { loc := ⟨UsLaw.Usc.T25.«s5307», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contractor or grantee", what := "give award preference to Indian organizations and Indian-owned enterprises", quote := "preference in the award of subcontracts" }] },
       { loc := ⟨UsLaw.Usc.T25.«s5307», "c", some 4⟩, rules := [{ kind := .effect, who := "tribal employment or contract preference laws", what := "govern administration of self-determination contract intended to benefit one tribe", refs := [⟨UsLaw.Usc.T25.«s5307», "a", some 0⟩, ⟨UsLaw.Usc.T25.«s5307», "b", some 1⟩], quote := "tribal employment or contract preference laws" }] }],
@@ -1587,17 +1594,11 @@ noncomputable def c_s5308 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s5308», "", none⟩, rules := [{ kind := .exemption, who := "chapter", what := "not subject to chapter 63 of title 31 requirements", refs := [⟨UsLaw.Usc.T25.«s5321», "", none⟩], quote := "shall not be subject to the" }] }],
     worded := [none] }
 
-noncomputable def c_s5309 : Coverage :=
-  { sec := UsLaw.Usc.T25.«s5309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T25.«s5309», "", none⟩, rules := [{ kind := .power, who := "appropriate Secretary", what := "determine use of excess construction funds after consultation with tribes", when := "actual costs are less than estimated", quote := "use of the resulting excess funds" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s4152, c_s4161, c_s4162, c_s4163, c_s4164, c_s4165, c_s4166, c_s4167, c_s4168, c_s4181, c_s4182, c_s4183, c_s4184, c_s4191, c_s4192, c_s4193, c_s4194, c_s4195, c_s4196, c_s4211, c_s4212, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4240, c_s4241, c_s4242, c_s4243, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4306a, c_s4307, c_s4351, c_s4352, c_s4353, c_s4354, c_s4355, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116, c_s5117, c_s5118, c_s5119, c_s5120, c_s5121, c_s5122, c_s5123, c_s5124, c_s5125, c_s5126, c_s5127, c_s5128, c_s5129, c_s5130, c_s5131, c_s5132, c_s5133, c_s5134, c_s5135, c_s5136, c_s5137, c_s5138, c_s5139, c_s5140, c_s5141, c_s5142, c_s5143, c_s5144, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5208, c_s5209, c_s5210, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305, c_s5306, c_s5307, c_s5308, c_s5309]
+noncomputable def all : List Coverage := [c_s4151, c_s4152, c_s4161, c_s4162, c_s4163, c_s4164, c_s4165, c_s4166, c_s4167, c_s4168, c_s4181, c_s4182, c_s4183, c_s4184, c_s4191, c_s4192, c_s4193, c_s4194, c_s4195, c_s4196, c_s4211, c_s4212, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4240, c_s4241, c_s4242, c_s4243, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4306a, c_s4307, c_s4351, c_s4352, c_s4353, c_s4354, c_s4355, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116, c_s5117, c_s5118, c_s5119, c_s5120, c_s5121, c_s5122, c_s5123, c_s5124, c_s5125, c_s5126, c_s5127, c_s5128, c_s5129, c_s5130, c_s5131, c_s5132, c_s5133, c_s5134, c_s5135, c_s5136, c_s5137, c_s5138, c_s5139, c_s5140, c_s5141, c_s5142, c_s5143, c_s5144, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5208, c_s5209, c_s5210, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305, c_s5306, c_s5307, c_s5308]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s4152, c_s4161, c_s4162, c_s4163, c_s4164, c_s4165, c_s4166, c_s4167, c_s4168, c_s4181, c_s4182, c_s4183, c_s4184, c_s4191, c_s4192, c_s4193, c_s4194, c_s4195, c_s4196, c_s4211, c_s4212, c_s4221, c_s4222, c_s4223, c_s4224].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s4151, c_s4152, c_s4161, c_s4162, c_s4163, c_s4164, c_s4165, c_s4166, c_s4167, c_s4168, c_s4181, c_s4182, c_s4183, c_s4184, c_s4191, c_s4192, c_s4193, c_s4194, c_s4195, c_s4196, c_s4211, c_s4212, c_s4221, c_s4222, c_s4223, c_s4224].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4240, c_s4241, c_s4242, c_s4243, c_s4301, c_s4302, c_s4303].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s4304, c_s4305, c_s4306, c_s4306a, c_s4307, c_s4351, c_s4352, c_s4353, c_s4354, c_s4355, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116, c_s5117, c_s5118, c_s5119, c_s5120, c_s5121, c_s5122, c_s5123, c_s5124, c_s5125, c_s5126, c_s5127, c_s5128, c_s5129, c_s5130, c_s5131, c_s5132, c_s5133, c_s5134, c_s5135, c_s5136, c_s5137, c_s5138, c_s5139, c_s5140, c_s5141, c_s5142, c_s5143, c_s5144, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5208, c_s5209, c_s5210, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s5306, c_s5307, c_s5308, c_s5309].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s5306, c_s5307, c_s5308].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T25.N8

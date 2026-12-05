@@ -14,6 +14,275 @@ import UsLaw.Usc.T7.S4
 namespace UsLaw.Rules.Usc.T42.N51
 open UsLaw
 
+noncomputable def c_s1437n : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1437n»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/1", some 1⟩, rules := [{ kind := .permission, who := "public housing agency", what := "establish and utilize income-mix criteria", refs := [⟨UsLaw.Usc.T42.«s1437n», "", none⟩], quote := "may establish and utilize income-mix criteria" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "public housing agency", what := "ensure at least 40 percent units occupied by extremely low-income families", exc := ["credit applies under a/4"], amt := ">= 40%", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/4", some 10⟩], quote := "not less than 40 percent shall be occupied" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3/A", some 5⟩, rules := [{ kind := .prohibition, who := "public housing agency", what := "not concentrate very low-income families in certain projects or buildings", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/2", some 2⟩], quote := "may not, in complying with the requirements" },
+        { kind := .duty, who := "Secretary", what := "review income and occupancy characteristics to ensure compliance", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/3/A", some 5⟩], quote := "Secretary shall review the income and occupancy" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3/B/i", some 7⟩, rules := [{ kind := .duty, who := "public housing agency", what := "submit admissions policy designed to provide deconcentration of poverty", quote := "shall submit with its annual public housing agency" },
+        { kind := .prohibition, who := "public housing agency", what := "not construe clause to require specific income or racial quotas", quote := "may not be construed to impose or require" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3/B/ii", some 8⟩, rules := [{ kind := .permission, who := "public housing agency", what := "offer incentives and provide occupancy to deconcentrate poverty", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/3/B/i", some 7⟩], quote := "may offer incentives for eligible families" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/3/B/iii", some 9⟩, rules := [{ kind := .permission, who := "public housing agency", what := "make incentives available allowing family sole discretion to accept", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/3/B/ii", some 8⟩], quote := "may be made available by a public housing" },
+        { kind := .prohibition, who := "public housing agency", what := "not take adverse action against family rejecting incentive", refs := [⟨UsLaw.Usc.T42.«s1437d», "s", some 180⟩], quote := "may not take any adverse action" },
+        { kind := .duty, who := "public housing agency", what := "implement policy without preventing site-based waiting lists", refs := [⟨UsLaw.Usc.T42.«s1437d», "s", some 180⟩], quote := "shall implement the policy in a manner" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/A", some 11⟩, rules := [{ kind := .effect, who := "public housing agency", what := "reduce required public housing units by credit number", exc := ["fungibility floor under a/4/D applies"], refs := [⟨UsLaw.Usc.T42.«s1437n», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/4/B", some 12⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/4/D", some 20⟩], quote := "shall be reduced by the credit number" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/B", some 12⟩, rules := [{ kind := .effect, who := "credit number", what := "amount qualified families provided voucher assistance exceeds requirement", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/4/C", some 15⟩, ⟨UsLaw.Usc.T42.«s1437n», "b/1", some 37⟩], quote := "credit number under this subparagraph for a public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/B/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/B/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/C", some 15⟩, rules := [{ kind := .prohibition, who := "credit number", what := "not exceed lesser of 10 percent vouchers or census-tract units", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/4/B", some 12⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/i", some 16⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/ii", some 17⟩], quote := "may not in any case exceed the lesser" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/ii/I", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/C/ii/II", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/D", some 20⟩, rules := [{ kind := .duty, who := "public housing agency", what := "ensure at least 30 percent units occupied by families <= 30% AMI", amt := ">= 30%", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/4/A", some 11⟩], quote := "not less than 30 percent shall be occupied" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/4/E", some 21⟩, rules := [{ kind := .definition, who := "qualified family", what := "family having an income described in subsection (b)(1)", refs := [⟨UsLaw.Usc.T42.«s1437n», "b/1", some 37⟩], quote := "“qualified family” means a family having an income" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i", some 24⟩, rules := [{ kind := .duty, who := "public housing agency", what := "charge over-income family rent equal to greater of FMR or subsidy", cond := ["income exceeds limit for two consecutive years"], exc := ["family occupies unit under a/5/D"], refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i/I", some 25⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i/II", some 26⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/C", some 29⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/D", some 30⟩], quote := "charge such family as monthly rent" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i/I", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i/II", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/A/ii", some 27⟩, rules := [{ kind := .duty, who := "public housing agency", what := "terminate tenancy not later than 6 months after income determination", cond := ["income exceeds limit for two consecutive years", "agency chooses not to charge rent under clause (i)"], exc := ["family occupies unit under a/5/D"], when := "within 6 months after determination", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/A/i", some 24⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/C", some 29⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/D", some 30⟩], quote := "terminate the tenancy of such family" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/B", some 28⟩, rules := [{ kind := .duty, who := "public housing agency", what := "provide written notice of over-income requirements to family", cond := ["family income exceeds limit for a year"], when := "upon conclusion of year", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/A", some 23⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/C", some 29⟩], quote := "shall provide written notice to such family" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/C", some 29⟩, rules := [{ kind := .effect, who := "income limitation", what := "120 percent of area median income, subject to Secretary adjustments", amt := "120% AMI", quote := "shall be 120 percent of the median income" },
+        { kind := .power, who := "Secretary", what := "establish income limitations higher or lower than 120 percent", amt := "!= 120% AMI", quote := "Secretary may establish income limitations higher or lower" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/D", some 30⟩, rules := [{ kind := .exemption, who := "family occupying unit under referenced law", what := "subparagraph (A) limitations do not apply", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/A", some 23⟩], quote := "Subparagraph (A) shall not apply to a family" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/E", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i", some 32⟩, rules := [{ kind := .duty, who := "public housing agency", what := "submit annual report on over-income families and waiting lists", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i/I", some 33⟩, ⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i/II", some 34⟩], quote := "submit a report annually, in a format required" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i/I", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i/II", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "a/5/E/ii", some 35⟩, rules := [{ kind := .duty, who := "public housing agency", what := "make over-income and waiting list reports publicly available", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/5/E/i", some 32⟩], quote := "make the information reported pursuant to clause (i)" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "b", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "b/1", some 37⟩, rules := [{ kind := .duty, who := "public housing agency", what := "ensure at least 75 percent voucher recipients are extremely low-income", amt := ">= 75%", quote := "not less than 75 percent shall be extremely" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "b/2", some 38⟩, rules := [{ kind := .effect, who := "multiple public housing agencies", what := "treat agencies serving identical area as single agency", refs := [⟨UsLaw.Usc.T42.«s1437n», "b/1", some 37⟩], quote := "shall be treated as a single public housing agency" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/1", some 40⟩, rules := [{ kind := .duty, who := "project owner", what := "ensure not over 25 percent pre-1981 units leased to non-very-low-income", amt := "<= 25%", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/5", some 44⟩], quote := "Not more than 25 percent of the dwelling" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/2", some 41⟩, rules := [{ kind := .duty, who := "project owner", what := "ensure not over 15 percent post-1981 units leased to non-very-low-income", amt := "<= 15%", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/5", some 44⟩], quote := "Not more than 15 percent of the dwelling" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/3", some 42⟩, rules := [{ kind := .duty, who := "project owner", what := "ensure at least 40 percent available project units leased to ELI", amt := ">= 40%", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/5", some 44⟩], quote := "not less than 40 percent shall be available" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/4", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "prohibit project owners from skipping on waiting list for higher income", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/1", some 40⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/2", some 41⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/3", some 42⟩], quote := "Secretary shall prohibit project owners from selecting" },
+        { kind := .permission, who := "project owner", what := "establish preference for occupancy for families containing employed member", quote := "establishing a preference for occupancy in such housing" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/5", some 44⟩, rules := [{ kind := .exemption, who := "displacement units", what := "limitations in paragraphs (1), (2), and (3) do not apply", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/1", some 40⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/2", some 41⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/3", some 42⟩], quote := "limitations established in paragraphs (1), (2), and (3)" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6", some 45⟩, rules := [{ kind := .definition, who := "project-based assistance", what := "assistance under programs specified in subparagraphs (A) through (G)", refs := [⟨UsLaw.Usc.T42.«s1437n», "c/6/A", some 46⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/B", some 47⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/C", some 48⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/D", some 49⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/E", some 50⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/F", some 51⟩, ⟨UsLaw.Usc.T42.«s1437n», "c/6/G", some 52⟩], quote := "“project-based assistance” means assistance under any of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/A", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/B", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/C", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/D", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/E", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/F", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "c/6/G", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "d", some 53⟩, rules := [{ kind := .power, who := "public housing agency", what := "establish different admission standard with Secretary approval for good cause", refs := [⟨UsLaw.Usc.T42.«s1437n», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1437n», "b/1", some 37⟩], quote := "public housing agency may for good cause establish" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1", some 55⟩, rules := [{ kind := .prohibition, who := "public housing agency or owner", what := "not rent unit or provide assistance to noncomplying family", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/A", some 56⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/3", some 71⟩], quote := "dwelling unit assisted under this chapter may not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1/A", some 56⟩, rules := [{ kind := .effect, who := "ineligible family", what := "family whose net family assets exceed $100,000 adjusted for inflation", amt := "> $100,000", quote := "whose net family assets exceed $100,000" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩, rules := [{ kind := .effect, who := "ineligible family", what := "family owning suitable real property with legal right and authority", exc := ["assisted under ref", "victim of domestic violence", "property listed"], refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/B/i", some 58⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/1/B/ii", some 59⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/1/B/iii", some 60⟩], quote := "who has a present ownership interest in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1/B/i", some 58⟩, rules := [{ kind := .exemption, who := "family assisted under ref", what := "prohibition under subparagraph (B) does not apply", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩], quote := "property for which the family is receiving assistance" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1/B/ii", some 59⟩, rules := [{ kind := .exemption, who := "victim of domestic violence", what := "prohibition under subparagraph (B) does not apply", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩], quote := "any person that is a victim of domestic" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/1/B/iii", some 60⟩, rules := [{ kind := .exemption, who := "family offering property for sale", what := "prohibition under subparagraph (B) does not apply", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩], quote := "any family that is offering such property for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩, rules := [{ kind := .definition, who := "net family assets", what := "net cash value of all household assets deducting disposal costs", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/B", some 63⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/2/C", some 70⟩], quote := "“net family assets” means, for all members" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/i", some 64⟩, rules := [{ kind := .exemption, who := "personal property", what := "excluded from net family assets unless item of significant value", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "value of personal property, except for items" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/ii", some 65⟩, rules := [{ kind := .exemption, who := "retirement account", what := "value of retirement account excluded from net family assets", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "value of any retirement account" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/iii", some 66⟩, rules := [{ kind := .exemption, who := "unsold real property", what := "real property lacking effective legal authority to sell excluded", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "real property for which the family does not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/iv", some 67⟩, rules := [{ kind := .exemption, who := "negligence or malpractice recovery", what := "civil recovery resulting in family member disability excluded", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "amounts recovered in any civil action or settlement" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/v", some 68⟩, rules := [{ kind := .exemption, who := "Coverdell or section 529 account", what := "education savings accounts excluded from net family assets", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "Coverdell education savings account under [ref] or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/B/vi", some 69⟩, rules := [{ kind := .power, who := "Secretary", what := "establish additional exclusions from net family assets", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "such other exclusions as the Secretary may establish" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/2/C", some 70⟩, rules := [{ kind := .effect, who := "irrevocable trust fund", what := "value not family asset; distributed income considered family income", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/2/A", some 62⟩], quote := "value of the trust fund shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/3", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/3/A", some 72⟩, rules := [{ kind := .permission, who := "public housing agency or owner", what := "determine net family assets based on family self-certification under $50,000", amt := "<= $50,000", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/A", some 56⟩], quote := "may determine the net assets of a family" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/3/B", some 73⟩, rules := [{ kind := .permission, who := "public housing agency or owner", what := "determine real property compliance based on family self-certification", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1/B", some 57⟩], quote := "may determine compliance with paragraph (1)(B) based" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/3/C", some 74⟩, rules := [{ kind := .power, who := "Secretary", what := "develop standardized forms for asset and real property certifications", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/3/A", some 72⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/3/B", some 73⟩], quote := "Secretary may develop standardized forms for the certifications" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/4", some 75⟩, rules := [{ kind := .permission, who := "public housing agency", what := "choose not to enforce asset limitation when recertifying public housing", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1", some 55⟩], quote := "choose not to enforce the limitation under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/5", some 76⟩, rules := [{ kind := .permission, who := "public housing agency or owner", what := "choose not to enforce asset limit or establish exceptions", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1", some 55⟩], quote := "choose not to enforce the limitation under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/6", some 77⟩, rules := [{ kind := .permission, who := "public housing agency or project owner", what := "delay eviction or termination for asset noncompliance up to 6 months", when := "<= 6 months", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/1", some 55⟩], quote := "delay eviction or termination of the family based" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩, rules := [{ kind := .duty, who := "Secretary", what := "require agencies to require financial records authorization from benefit applicants", when := "beginning in fiscal year 2018", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/B", some 80⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/7/C", some 84⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/7/D", some 89⟩], quote := "Beginning in fiscal year 2018, the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/B", some 80⟩, rules := [{ kind := .effect, who := "financial record authorization", what := "remains effective until adverse decision, benefit cessation, or written revocation", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/B/i", some 81⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/7/B/ii", some 82⟩, ⟨UsLaw.Usc.T42.«s1437n», "e/7/B/iii", some 83⟩], quote := "authorization provided by an applicant or recipient" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/B/i", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/B/ii", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/B/iii", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/C/i", some 85⟩, rules := [{ kind := .effect, who := "financial authorization", what := "meets Right to Financial Privacy Act requirements without furnishing institution", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩], quote := "considered to meet the requirements of the Right" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/C/ii", some 86⟩, rules := [{ kind := .exemption, who := "financial records request", what := "certification requirements of section 1103(b) do not apply to requests", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩], quote := "certification requirements of section 1103(b) of the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/C/iii", some 87⟩, rules := [{ kind := .effect, who := "financial records request", what := "deemed to meet requirements of section 1104(a)(3) and section 1102", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩], quote := "deemed to meet the requirements of section 1104(a)(3)" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/C/iv", some 88⟩, rules := [{ kind := .duty, who := "public housing agency", what := "inform person providing authorization of duration and scope", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩], quote := "public housing agency shall inform any person who" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "e/7/D", some 89⟩, rules := [{ kind := .permission, who := "public housing agency", what := "determine applicant or recipient refusing or revoking authorization ineligible", refs := [⟨UsLaw.Usc.T42.«s1437n», "e/7/A", some 79⟩], quote := "may, on that basis, determine that the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "f", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "f/1", some 91⟩, rules := [{ kind := .duty, who := "public housing agency", what := "establish standard permanently prohibiting assistance for convicted methamphetamine producers", quote := "permanently prohibit occupancy in any public housing dwelling" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437n», "f/2", some 92⟩, rules := [{ kind := .duty, who := "public housing agency", what := "establish standard immediately terminating tenancy for convicted methamphetamine producers", quote := "immediately and permanently terminate the tenancy in any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92] }
+
+noncomputable def c_s1437p : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1437p»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve public housing demolition or disposition application", cond := ["public housing agency certifies requisite statutory matters"], exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T42.«s1437p», "b", some 37⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/2", some 6⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/3", some 15⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/4", some 16⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/5", some 31⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/6", some 36⟩], quote := "the Secretary shall approve the application" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/1/A/i", some 3⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify project is obsolete making it unsuitable for housing", quote := "the project or portion of the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/1/A/ii", some 4⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify no reasonable program of modifications is cost-effective", quote := "no reasonable program of modifications is" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/1/B", some 5⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify partial demolition helps ensure remaining project viability", quote := "demolition will help to ensure the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/A", some 7⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify retention not in best interests of residents or agency", quote := "retention of the property is not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/A/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/A/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/B", some 10⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify disposition determined appropriate for specified statutory reasons", quote := "public housing agency has otherwise determined" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/B/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/B/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/B/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/2/C", some 14⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify non-dwelling property is excess or disposition is incidental", quote := "for property other than dwelling units" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/3", some 15⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify demolition or disposition authorized in agency plan", quote := "specifically authorized the demolition or disposition" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A", some 17⟩, rules := [{ kind := .duty, who := "public housing agency", what := "notify each resident family 90 days before displacement", exc := ["cases of imminent threat to health"], refs := [⟨UsLaw.Usc.T42.«s1437p», "a/4/A/i", some 18⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/ii", some 19⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii", some 20⟩], quote := "will notify each family residing in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/I", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/II", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/III", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/III/aa", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/III/bb", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/A/iii/III/cc", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/B", some 27⟩, rules := [{ kind := .duty, who := "public housing agency", what := "pay actual reasonable relocation expenses of displaced residents", quote := "will provide for the payment of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/C", some 28⟩, rules := [{ kind := .duty, who := "public housing agency", what := "ensure each displaced resident is offered comparable housing", refs := [⟨UsLaw.Usc.T42.«s1437p», "a/4/A", some 17⟩], quote := "will ensure that each displaced resident" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/D", some 29⟩, rules := [{ kind := .duty, who := "public housing agency", what := "provide necessary counseling for displaced residents", quote := "will provide any necessary counseling for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/4/E", some 30⟩, rules := [{ kind := .prohibition, who := "public housing agency", what := "not commence demolition or complete disposition until residents relocated", quote := "will not commence demolition or complete" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/5", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/5/A", some 32⟩, rules := [{ kind := .duty, who := "public housing agency", what := "use disposition net proceeds to retire outstanding obligations", exc := ["waived by the Secretary"], refs := [⟨UsLaw.Usc.T42.«s1437p», "a/5/B", some 33⟩], quote := "unless waived by the Secretary, for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/5/B", some 33⟩, rules := [{ kind := .duty, who := "public housing agency", what := "use remaining net proceeds for low-income housing or commercial leveraging", refs := [⟨UsLaw.Usc.T42.«s1437p», "a/5/B/i", some 34⟩, ⟨UsLaw.Usc.T42.«s1437p», "a/5/B/ii", some 35⟩], quote := "to the extent that any proceeds" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/5/B/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/5/B/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "a/6", some 36⟩, rules := [{ kind := .effect, who := "public housing agency", what := "certify compliance with resident purchase opportunity requirements", refs := [⟨UsLaw.Usc.T42.«s1437p», "c", some 43⟩], quote := "public housing agency has complied with" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "disapprove demolition or disposition application", cond := ["certification is inconsistent or consultations not conducted"], refs := [⟨UsLaw.Usc.T42.«s1437p», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1437p», "b/1", some 38⟩, ⟨UsLaw.Usc.T42.«s1437p», "b/2", some 39⟩], quote := "Secretary shall disapprove an application submitted" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b/1", some 38⟩, rules := [{ kind := .effect, who := "Secretary", what := "determine certification clearly inconsistent with available or requested data", quote := "any certification made by the public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b/2", some 39⟩, rules := [{ kind := .effect, who := "Secretary", what := "determine application was not developed in consultation with specified entities", refs := [⟨UsLaw.Usc.T42.«s1437p», "b/2/A", some 40⟩, ⟨UsLaw.Usc.T42.«s1437p», "b/2/B", some 41⟩, ⟨UsLaw.Usc.T42.«s1437p», "b/2/C", some 42⟩], quote := "application was not developed in consultation" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b/2/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b/2/B", some 41⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "approve application", exc := ["developed in consultation with affected resident entities"], refs := [⟨UsLaw.Usc.T42.«s1437p», "a", some 0⟩], quote := "each resident advisory board and" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "b/2/C", some 42⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "approve application", exc := ["developed in consultation with government officials"], refs := [⟨UsLaw.Usc.T42.«s1437p», "a", some 0⟩], quote := "appropriate government officials." }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "c", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "c/1", some 44⟩, rules := [{ kind := .duty, who := "public housing agency", what := "offer property to eligible resident or nonprofit entity", cond := ["entity expressed timely written interest to purchase"], scope := "appropriate circumstances determined by Secretary", refs := [⟨UsLaw.Usc.T42.«s1437p», "c/2", some 45⟩], quote := "initially offer the property to any" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "c/2", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "c/2/A", some 46⟩, rules := [{ kind := .right, who := "eligible resident entity", what := "express interest to purchase within 30 days of notification", refs := [⟨UsLaw.Usc.T42.«s1437p», "c/1", some 44⟩], quote := "may express interest in purchasing property" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "c/2/B", some 47⟩, rules := [{ kind := .prohibition, who := "public housing agency", what := "not dispose property during 60-day period following written notice", exc := ["disposition to entity providing notice"], refs := [⟨UsLaw.Usc.T42.«s1437p», "c/2/A", some 46⟩], quote := "no disposition of the property shall" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "d", some 48⟩, rules := [{ kind := .permission, who := "public housing agency", what := "build replacement units at original location or neighborhood", cond := ["replacement units significantly fewer than demolished"], quote := "replacement public housing units for public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "e", some 49⟩, rules := [{ kind := .effect, who := "public housing agency", what := "may consolidate occupancy within or among buildings", quote := "Nothing in this section may be" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "f", some 50⟩, rules := [{ kind := .permission, who := "public housing agency", what := "demolish de minimis units without regular demolition requirements", cond := ["space meets resident needs or unit beyond repair"], amt := "<= lesser of 5 units or 5 percent per 5-year period", quote := "public housing agency may demolish not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "g", some 51⟩, rules := [{ kind := .exemption, who := "activities under section", what := "exempt from Uniform Relocation and Real Property Acquisition Policies Act", refs := [⟨UsLaw.Usc.T42.«s4601», "", none⟩], quote := "shall not apply to activities under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437p», "h", some 52⟩, rules := [{ kind := .permission, who := "Secretary", what := "use tenant-based assistance sums for relocation and replacement housing", quote := "Secretary may use such sums as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s1437q : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1437q»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1437q», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437q», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into annual contribution contracts for financing obligations", cond := ["obligations exempt from taxation as specified"], when := "on and after October 1, 1983", quote := "may only enter into contracts for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437q», "2", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "not enter periodic payment contracts to Federal Financing Bank", when := "on and after October 1, 1983", quote := "may not enter into contracts for" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1437r : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1437r»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "a", some 0⟩, rules := [{ kind := .definition, who := "public housing project", what := "one or more contiguous buildings or row houses approving corporation", scope := "this section", quote := "term “public housing project” includes one" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage resident management by permitting retention of excess revenues", quote := "permitting the retention, and use for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "encourage resident management by providing technical assistance funding", quote := "providing funding, from amounts otherwise available" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b/1", some 4⟩, rules := [{ kind := .duty, who := "elected resident council", what := "approve establishment of resident management corporation for program", quote := "elected resident council of a public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b/2", some 5⟩, rules := [{ kind := .duty, who := "resident council", what := "select qualified public housing management specialist in cooperation with agency", quote := "select a qualified public housing management" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b/3", some 6⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "provide fidelity bonding and insurance before assuming management responsibility", quote := "resident management corporation shall provide fidelity" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b/4", some 7⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "enter management contract with public housing agency", cond := ["qualified and supplying sufficient insurance and bonding"], quote := "shall enter into a contract with" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "b/5", some 8⟩, rules := [{ kind := .duty, who := "certified public accountant", what := "audit books of resident management corporation annually", quote := "shall be audited annually by a" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "c/1", some 10⟩, rules := [{ kind := .duty, who := "contract parties", what := "provide portion of Capital and Operating Fund assistance to corporation", refs := [⟨UsLaw.Usc.T42.«s1437r», "e", some 18⟩], quote := "public housing agency to provide a" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "c/2", some 11⟩, rules := [{ kind := .duty, who := "contract parties", what := "specify expected project-derived income", quote := "amount of income expected to be" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "c/3", some 12⟩, rules := [{ kind := .duty, who := "contract parties", what := "specify income provided from other agency income sources", quote := "amount of income to be provided" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "c/4", some 13⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "use excess project income for specified eligible statutory activities", refs := [⟨UsLaw.Usc.T42.«s1437g», "d/1", some 10⟩, ⟨UsLaw.Usc.T42.«s1437g», "e/1", some 35⟩], quote := "any income generated by a resident" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "d/1", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "waive regulatory requirements unnecessarily increasing costs or restricting income", cond := ["requested and after notice and comment"], quote := "Secretary may waive (for both the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "d/2", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "permit residents to volunteer portion of labor", cond := ["requested by corporation", "subject to collective bargaining"], quote := "permit residents of such project to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "d/3", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "not waive specified income eligibility, rental payment, or employee rights", refs := [⟨UsLaw.Usc.T42.«s1437r», "d", some 14⟩], quote := "Secretary may not waive under this" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "directly provide Operating and Capital Funds to resident management corporation", cond := ["corporation petitions", "contract assigns primary management", "corporation capable"], refs := [⟨UsLaw.Usc.T42.«s1437r», "e/1/A", some 20⟩, ⟨UsLaw.Usc.T42.«s1437r», "e/1/B", some 21⟩, ⟨UsLaw.Usc.T42.«s1437r», "e/1/C", some 22⟩], quote := "Secretary shall directly provide assistance from" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/1/A", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide assistance directly", cond := ["corporation petitions for release of funds", "e/1/B", "e/1/C"], refs := [⟨UsLaw.Usc.T42.«s1437r», "e/1/B", some 21⟩, ⟨UsLaw.Usc.T42.«s1437r», "e/1/C", some 22⟩, ⟨UsLaw.Usc.T42.«s1437g», "", none⟩], quote := "resident management corporation petitions the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/1/B", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide assistance directly", cond := ["contract provides corporation assumes management", "e/1/A", "e/1/C"], refs := [⟨UsLaw.Usc.T42.«s1437r», "e/1/A", some 20⟩, ⟨UsLaw.Usc.T42.«s1437r», "e/1/C", some 22⟩, ⟨UsLaw.Usc.T42.«s1437g», "", none⟩], quote := "contract provides for the resident" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/1/C", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide assistance directly", cond := ["Secretary determines corporation has capability", "e/1/A", "e/1/B"], refs := [⟨UsLaw.Usc.T42.«s1437r», "e/1/A", some 20⟩, ⟨UsLaw.Usc.T42.«s1437r», "e/1/B", some 21⟩, ⟨UsLaw.Usc.T42.«s1437g», "", none⟩], quote := "Secretary determines that the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/2", some 23⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "use direct assistance for operating developments and contract-eligible activities", quote := "shall be used for purposes of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/3", some 24⟩, rules := [{ kind := .effect, who := "public housing agency", what := "not responsible for actions of resident management corporation", cond := ["direct funding provided under subsection (e)"], refs := [⟨UsLaw.Usc.T42.«s1437r», "e", some 18⟩], quote := "public housing agency shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/4", some 25⟩, rules := [{ kind := .effect, who := "public housing agency", what := "allocated Operating Fund portion shall meet minimum per-unit monthly amount", exc := ["paragraph (3) exception applies"], quote := "shall not be less than the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/5", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/5/A", some 27⟩, rules := [{ kind := .prohibition, who := "public housing agency", what := "not reduce project funds during 3-year period", exc := ["subject to subparagraph (B)"], when := "3 years from Feb 5, 1988 or establishment", refs := [⟨UsLaw.Usc.T42.«s1437r», "e/5/B", some 28⟩], quote := "may not be reduced during the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/5/B", some 28⟩, rules := [{ kind := .effect, who := "public housing agency", what := "adjust corporation income proportionately to changes in total agency income", exc := ["Operating Fund reduction results from agency fraud, waste, mismanagement"], quote := "income provided by the public housing" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/6", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/6/A", some 30⟩, rules := [{ kind := .effect, who := "public housing agency", what := "exclude excess revenues from subsequent Operating Fund and allocation calculations", refs := [⟨UsLaw.Usc.T42.«s1437r», "e/6/B", some 31⟩], quote := "Any income generated by a resident" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "e/6/B", some 31⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "use retained revenues for project maintenance, business enterprises, or units", refs := [⟨UsLaw.Usc.T42.«s1437r», "e/6/A", some 30⟩], quote := "Any revenues retained by a resident" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "f", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437r», "h", some 33⟩, rules := [{ kind := .effect, who := "management contract", what := "subject to this section and implementing regulations", when := "entered into after November 7, 1988", quote := "shall be subject to this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s1437s : Coverage :=
+  { sec := UsLaw.Usc.T42.«s1437s»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a", some 0⟩, rules := [{ kind := .right, who := "low-income families", what := "opportunity to purchase dwelling units in project through resident management corporation", quote := "shall be provided with the opportunity" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "adult residents of public housing project", what := "form resident management corporation under regulations and prescribed requirements", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "shall have formed a resident management" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "enter contract with public housing agency establishing management rights and responsibilities", quote := "shall have entered into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "demonstrate ability to manage public housing effectively for at least 3 years", amt := "3 years", quote := "shall have demonstrated its ability to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/2/A", some 6⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide assistance from Capital Fund to public housing project with homeownership activities", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "may provide assistance from the Capital" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/2/B", some 7⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide financial assistance for training, technical assistance, and educational assistance", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "may provide financial assistance to public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/2/C", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "provide financial assistance under subparagraph (B)", exc := ["assistance necessary for program initiated before November 28, 1990"], when := "after February 4, 1991", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/2/B", some 7⟩], quote := "may not provide financial assistance under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A", some 10⟩, rules := [{ kind := .permission, who := "resident management corporation", what := "purchase from public housing agency multifamily buildings in project", cond := ["Secretary makes required determinations"], refs := [⟨UsLaw.Usc.T42.«s1437s», "a/3/A/i", some 11⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/ii", some 12⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iii", some 13⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iv", some 14⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/v", some 17⟩], quote := "may purchase from a public housing" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/i", some 11⟩, rules := [{ kind := .procedure, who := "Secretary", what := "determine resident management corporation met conditions of paragraph (1)", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/1", some 1⟩], quote := "has met the conditions of paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/ii", some 12⟩, rules := [{ kind := .procedure, who := "Secretary", what := "determine resident management corporation applied and prepared for ownership, management, and maintenance", quote := "has applied for and is prepared" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iii", some 13⟩, rules := [{ kind := .procedure, who := "public housing agency", what := "certify after public hearings that purchase meets non-interference and community criteria", quote := "has held one or more public" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iv/I", some 15⟩, rules := [{ kind := .procedure, who := "public housing agency", what := "certify implementation of plan to replace 100 percent of units sold", when := "within 30 months of sale", amt := "100 percent", quote := "production, acquisition, or rehabilitation of vacant" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/iv/II", some 16⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "operate acquired nonpublicly owned affordable housing units as rental housing", quote := "shall operate as rental housing subject" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/A/v", some 17⟩, rules := [{ kind := .procedure, who := "Secretary", what := "determine buildings meet housing quality standards and permit affordable homeownership", quote := "meet the housing quality standards applicable" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/B", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve purchase price taking into account specified valuation and affordability factors", quote := "price of a building purchased under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/3/C", some 19⟩, rules := [{ kind := .effect, who := "resident management corporation authority", what := "terminate purchase authority for multifamily buildings", exc := ["purchase necessary for program initiated before November 28, 1990"], when := "after February 4, 1991", quote := "shall terminate after such date, unless" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/i", some 22⟩, rules := [{ kind := .permission, who := "resident management corporation", what := "sell dwelling unit or rights only to qualifying lower income family", cond := ["Secretary makes non-interference and affordability determinations"], quote := "may sell a dwelling unit or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii", some 23⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "sell dwelling units to families according to specified priority order", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/I", some 24⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/II", some 25⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/III", some 26⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/IV", some 27⟩], quote := "shall be made to families in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/I", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/II", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/III", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii/IV", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/A/iii", some 28⟩, rules := [{ kind := .duty, who := "resident management corporation", what := "provide notice of purchase eligibility to each family in priority order", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/4/A/ii", some 23⟩], quote := "shall provide each family described in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B", some 29⟩, rules := [{ kind := .permission, who := "purchaser", what := "purchase under subparagraph (A) through specified ownership arrangements", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/4/A", some 21⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/i", some 30⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/ii", some 31⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/iii", some 32⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/iv", some 33⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/v", some 34⟩], quote := "may be made under any of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/iv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/B/v", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/C", some 35⟩, rules := [{ kind := .prohibition, who := "owner", what := "resell property except to resident management corporation, qualifying lower income family, or PHA", quote := "shall be resold only to the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/D", some 36⟩, rules := [{ kind := .prohibition, who := "owner", what := "receive consideration for property interest exceeding equity, improvements, and inflation allowance", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/4/D/i", some 37⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/D/ii", some 38⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4/D/iii", some 39⟩], quote := "In no case may the owner" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/D/i", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/D/ii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/D/iii", some 39⟩, rules := [{ kind := .permission, who := "resident management corporation or public housing agency", what := "enter agreement with owner setting maximum appreciation amount at initial sale", quote := "may, at the time of initial" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/4/E", some 40⟩, rules := [{ kind := .duty, who := "resident management corporation or public housing agency", what := "ensure subsequent owners bound by resale limitations and equity appreciation restrictions", when := "upon sale", quote := "shall ensure that subsequent owners are" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/5", some 41⟩, rules := [{ kind := .duty, who := "public housing agency", what := "retain and use proceeds of sales and recaptured amounts solely for public housing units", refs := [⟨UsLaw.Usc.T42.«s1437s», "a/3", some 9⟩, ⟨UsLaw.Usc.T42.«s1437s», "a/4", some 20⟩], quote := "shall be retained and used by" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/6", some 42⟩, rules := [{ kind := .permission, who := "public housing agency", what := "make loan on security of property at rate not lower than 70 percent market rate", cond := ["financing not otherwise available"], amt := ">= 70% market rate", quote := "may make a loan on the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/7", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "continue assistance under referenced section not exceeding project allocation", refs := [⟨UsLaw.Usc.T42.«s1437g», "", none⟩], quote := "shall continue to provide assistance under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "a/8", some 44⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "provide Operating Fund amounts with respect to building after date of sale", when := "after date of sale", quote := "shall not be available with respect" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/1", some 46⟩, rules := [{ kind := .prohibition, who := "anyone", what := "evict family residing in project by reason of sale to resident management corporation", quote := "No family residing in a dwelling" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/2", some 47⟩, rules := [{ kind := .right, who := "renting families", what := "rights provided to public housing tenants", quote := "shall have all rights provided to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/3", some 48⟩, rules := [{ kind := .duty, who := "Secretary", what := "offer tenant-based assistance to nonpurchasing family residing in purchased building", quote := "shall offer to provide to the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/4", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/4/A", some 50⟩, rules := [{ kind := .duty, who := "Secretary", what := "offer to assist relocation to comparable unit in other project and reimburse costs", quote := "to assist the family in relocating" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "b/4/B", some 51⟩, rules := [{ kind := .duty, who := "Secretary", what := "offer financial assistance to stay or move to comparable unit with limited rent", quote := "to provide to the family the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "c", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide financial assistance necessary for public housing agencies to carry out section", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "shall provide to public housing agencies" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "d", some 53⟩, rules := [{ kind := .exemption, who := "section /us/usc/t42/s1437s", what := "turnkey III, mutual help, or specified preexisting homeownership programs", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "This section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "e", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations necessary to carry out section", refs := [⟨UsLaw.Usc.T42.«s1437s», "", none⟩], quote := "shall issue such regulations as may" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "f", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s1437s», "g", some 56⟩, rules := [{ kind := .effect, who := "Secretary financial assistance authority", what := "effective only to extent or amounts provided in advance in appropriation Acts", quote := "shall be effective only to such" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
+
 noncomputable def c_s1437t : Coverage :=
   { sec := UsLaw.Usc.T42.«s1437t»,
     items := [
@@ -975,8 +1244,8 @@ noncomputable def c_s1472 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/A/ii", some 43⟩, rules := [{ kind := .power, who := "Secretary", what := "may accept prepayment or request refinancing", cond := ["180 days pass without bona fide offer"], when := "funds available for transfer", amt := "180 days", refs := [⟨UsLaw.Usc.T42.«s1472», "b/3", some 18⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/A/i", some 42⟩], quote := "Secretary may accept the offer to prepay" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i", some 45⟩, rules := [{ kind := .right, who := "local nonprofit or public agency", what := "may purchase housing", cond := ["capable of managing", "enters affordability agreement"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/I", some 46⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/II", some 47⟩], quote := "may purchase housing and related facilities" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/I", some 46⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/II", some 47⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/I", some 46⟩, rules := [{ kind := .permission, who := "local nonprofit organization or public agency", what := "purchase housing and related facilities", cond := ["Secretary determines capable of managing useful life", "c/5/B/i/II"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/II", some 47⟩], quote := "organization or agency is determined" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/II", some 47⟩, rules := [{ kind := .permission, who := "local nonprofit organization or public agency", what := "purchase housing and related facilities", cond := ["agreement maintains affordability for useful life", "c/5/B/i/I"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/i/I", some 46⟩], quote := "organization or agency has entered" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/ii", some 48⟩, rules := [{ kind := .duty, who := "Secretary", what := "must require offer to national or regional nonprofit", cond := ["no qualified local nonprofit or agency"], quote := "Secretary shall require the borrower to offer" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/B/iii", some 49⟩, rules := [{ kind := .duty, who := "Secretary", what := "must promulgate selection regulations with specified priorities", quote := "Secretary shall promulgate regulations that establish" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/C", some 50⟩, rules := [] },
@@ -986,8 +1255,8 @@ noncomputable def c_s1472 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/C/iv", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "must provide loan enabling purchase", quote := "provide a loan under [ref]" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/D", some 55⟩, rules := [{ kind := .duty, who := "Secretary", what := "must provide financial assistance to limit tenant rent", quote := "Secretary shall, to the extent provided" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/E", some 56⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not approve subsequent transfer during useful life", exc := ["furthers housing", "no longer needed"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/ii", some 48⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/E/i", some 57⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/E/ii", some 58⟩], quote := "Secretary may not approve the transfer" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/E/i", some 57⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/E/ii", some 58⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/E/i", some 57⟩, rules := [{ kind := .permission, who := "Secretary", what := "approve transfer of housing and facilities", cond := ["transfer furthers housing for low-income persons"], exc := ["c/5/B/ii"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/ii", some 48⟩], quote := "transfer will further the provision" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/E/ii", some 58⟩, rules := [{ kind := .permission, who := "Secretary", what := "approve transfer of housing and facilities", cond := ["no longer need for low-income persons"], exc := ["c/5/B/ii"], refs := [⟨UsLaw.Usc.T42.«s1472», "c/5/B/ii", some 48⟩], quote := "there is no longer a" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/F", some 59⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not accept prepayment after annual transfer limit", exc := ["15 months pass without budget authority", "c/5/G applies"], refs := [⟨UsLaw.Usc.T42.«s1472», "b/3", some 18⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/G", some 60⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/H/i", some 68⟩], quote := "Secretary may not accept in such fiscal" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/G", some 60⟩, rules := [{ kind := .exemption, who := "paragraph (5)", what := "does not apply to prepayment or refinancing", cond := ["borrower agrees to extend use", "minority opportunities unaffected"], refs := [⟨UsLaw.Usc.T42.«s1472», "b/3", some 18⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/G/i", some 61⟩, ⟨UsLaw.Usc.T42.«s1472», "c/5/G/ii", some 64⟩], quote := "This paragraph shall not apply to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "c/5/G/i", some 61⟩, rules := [] },
@@ -1051,7 +1320,7 @@ noncomputable def c_s1472 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7", some 119⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/A", some 120⟩, rules := [{ kind := .duty, who := "guaranteed loan", what := "must have term not exceeding 30 years", amt := "up to 30 years", quote := "made for a term not to exceed" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/B", some 121⟩, rules := [{ kind := .duty, who := "guaranteed loan", what := "must have fixed interest rate within statutory limits", quote := "involve a rate of interest that is" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/C", some 122⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/C", some 122⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/C/i", some 123⟩, rules := [{ kind := .duty, who := "guaranteed loan", what := "principal obligation limited for first-time homebuyer", refs := [⟨UsLaw.Usc.T42.«s1472», "h/8", some 125⟩], quote := "for a first-time homebuyer, in any" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/7/C/ii", some 124⟩, rules := [{ kind := .duty, who := "guaranteed loan", what := "principal obligation limited for non-first-time homebuyer", refs := [⟨UsLaw.Usc.T42.«s1472», "h/8", some 125⟩], quote := "for any borrower other than a first-time" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1472», "h/8", some 125⟩, rules := [] },
@@ -1223,7 +1492,7 @@ noncomputable def c_s1479 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1479», "f/3", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1479», "f/3/A", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "publicize availability of grants and loans to targeted underserved areas", quote := "shall publicize the availability to targeted" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1479», "f/3/B", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "review designations and preferences and report to Congress after 1990 census", quote := "shall conduct a review of any designations" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1479», "f/4", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1479», "f/4", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1479», "f/4/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "set aside 5.0 percent of specified lending authority for underserved areas", amt := "5.0 percent", quote := "shall set aside and reserve for assistance" },
         { kind := .duty, who := "Secretary", what := "set aside appropriate amount from specified assistance for sections 1484 and 1485", quote := "shall set aside from amounts available" },
         { kind := .duty, who := "Secretary", what := "establish procedure to reallocate unexpended set-aside assistance", quote := "shall establish a procedure to reallocate" }] },
@@ -1430,7 +1699,7 @@ noncomputable def c_s1485 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1485», "l/2/A", some 45⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate market exists for eligible persons", quote := "market exists for persons and families" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "l/2/B", some 46⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate assistance period of not less than five years", quote := "program of assistance will provide rental" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "l/2/C", some 47⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate State or locality makes amounts available annually", quote := "State or political subdivision shall make" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1485», "m", some 48⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1485», "m", some 48⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "m/1", some 49⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish standards for rehabilitated or repaired housing", quote := "Secretary shall establish standards for housing" },
         { kind := .duty, who := "Secretary", what := "ensure standards provide decent, safe, and sanitary housing", quote := "Secretary shall ensure that standards prescribed" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "m/2", some 50⟩, rules := [{ kind := .duty, who := "project owner", what := "install carbon monoxide alarms meeting specified standards", quote := "shall contain installed carbon monoxide alarms" }] },
@@ -1448,7 +1717,7 @@ noncomputable def c_s1485 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1485», "m/3/B/ii/II", some 63⟩, rules := [{ kind := .effect, who := "smoke alarm", what := "hardwired requirement for units built after December 29, 2022", quote := "built or substantially rehabilitated after December" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "n", some 64⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "deny assistance because project is on multiple sites", quote := "Secretary may not deny assistance under" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "o", some 65⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "deny assistance or prohibit occupancy due to rental assistance", quote := "Secretary may not (1) deny assistance" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1485», "p", some 66⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1485», "p", some 66⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "p/1", some 67⟩, rules := [{ kind := .prohibition, who := "project owner", what := "exceed 25 percent low-income non-very-low occupancy", when := "prior to November 30, 1983", amt := "25%", quote := "not more than 25 per centum" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "p/2", some 68⟩, rules := [{ kind := .prohibition, who := "project owner", what := "exceed 5 percent low-income non-very-low occupancy", when := "on or after November 30, 1983", amt := "5%", quote := "not more than 5 per centum" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1485», "p/3", some 69⟩, rules := [{ kind := .prohibition, who := "project owner", what := "lease to non-very-low-income if assistance authority available", when := "after November 30, 1983", quote := "shall not be available for occupancy" }] },
@@ -1545,7 +1814,7 @@ noncomputable def c_s1486 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1486», "f", some 13⟩, rules := [{ kind := .duty, who := "contractors or subcontractors", what := "pay laborers and mechanics prevailing wage rates", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T40.«s3142», "", none⟩, ⟨UsLaw.Usc.T40.«s3143», "", none⟩, ⟨UsLaw.Usc.T40.«s3144», "", none⟩, ⟨UsLaw.Usc.T40.«s3146», "", none⟩, ⟨UsLaw.Usc.T40.«s3147», "", none⟩], quote := "shall be paid wages at rates" },
         { kind := .prohibition, who := "Secretary", what := "extend financial assistance without adequate labor standards assurance", exc := ["waived for voluntary uncompensated labor"], quote := "shall not extend any financial assistance" },
         { kind := .power, who := "Secretary of Labor", what := "exercise authority and functions for specified labor standards", quote := "shall have, with respect to the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1486», "g", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1486», "g", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1486», "g/1", some 15⟩, rules := [{ kind := .definition, who := "low-rent housing", what := "rental housing within financial reach of low income families", quote := "“low-rent housing” means rental housing" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1486», "g/2", some 16⟩, rules := [{ kind := .definition, who := "related facilities and domestic farm labor", what := "meanings assigned in referenced section", quote := "shall have the meaning assigned to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1486», "g/3", some 17⟩, rules := [{ kind := .definition, who := "development cost", what := "meaning assigned in section 1485(d)(4) of this title", quote := "shall have the meaning assigned to" }] },
@@ -1848,7 +2117,7 @@ noncomputable def c_s1490l : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "prioritize applications for projects serving high-need persons", exc := ["c"], refs := [⟨UsLaw.Usc.T42.«s1490l», "c", some 5⟩], quote := "applicants applying for assistance for projects" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "prioritize applications from applicants residing in most rural areas", exc := ["c"], refs := [⟨UsLaw.Usc.T42.«s1490l», "c", some 5⟩], quote := "applicants residing in areas which are the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "reserve assistance preliminarily upon initial project approval", quote := "the Secretary shall process and approve requests" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1490l», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1490l», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "identify and designate high-need counties and communities", quote := "The Secretary shall make assistance under" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "c/2", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1490l», "c/2/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "use incidence of poverty as objective measure", refs := [⟨UsLaw.Usc.T42.«s1490l», "c/1", some 6⟩], quote := "The incidence of poverty." }] },
@@ -1946,7 +2215,7 @@ noncomputable def c_s1490o : Coverage :=
 noncomputable def c_s1490p : Coverage :=
   { sec := UsLaw.Usc.T42.«s1490p»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1490p», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1490p», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s1490p», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of assistance availability in Federal Register", quote := "Secretary shall publish in the Federal Register" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490p», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish application form, procedures, and deadlines in Federal Register", quote := "Secretary shall publish in the Federal Register a description" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490p», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish selection criteria in Federal Register at least 30 days pre-deadline", when := "not less than 30 days before deadline", quote := "Secretary shall publish in the Federal Register the criteria" }] },
@@ -2192,35 +2461,53 @@ noncomputable def c_s1490v : Coverage :=
   { sec := UsLaw.Usc.T42.«s1490v»,
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s1490v», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit and publish annual report on rural housing", refs := [⟨UsLaw.Usc.T42.«s1490v», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s1490v», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1490v», "a/3", some 3⟩], quote := "Secretary shall submit to the appropriate committees" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report containing raw performance data", quote := "raw data sortable by programs" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report containing housing stock data", quote := "housing stock of those programs," }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1490v», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report containing risk ratings", quote := "risk ratings for properties assisted" }] },
       { loc := ⟨UsLaw.Usc.T42.«s1490v», "b", some 4⟩, rules := [{ kind := .permission, who := "Secretary", what := "aggregate or anonymize data in report", refs := [⟨UsLaw.Usc.T42.«s1490v», "a", some 0⟩], quote := "data included in each report required under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s1501 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1501»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1501», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1501», "", none⟩, rules := [{ kind := .power, who := "military departments and Secretary", what := "cooperate to make housing available", quote := "authorized to cooperate in making" },
+        { kind := .definition, who := "persons engaged in national defense activities", what := "specified enlisted personnel, officers, employees, workers", quote := "“Persons engaged in national defense activities”" },
+        { kind := .prohibition, who := "any person", what := "develop or assist project", exc := ["approved by President upon acute shortage"], quote := "No project shall be developed" }] }],
     worded := [none] }
 
 noncomputable def c_s1502 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1502»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1502», "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s1502», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1502», "a", some 0⟩, rules := [{ kind := .power, who := "Department of the Navy, Army, or Air Force", what := "initiate projects near military installations", quote := "Projects may be initiated under" },
+        { kind := .power, who := "President", what := "determine whether military department or Secretary develops", quote := "whichever the President determines is" },
+        { kind := .power, who := "Secretary", what := "furnish technical assistance and transfer funds", cond := ["development undertaken by military department"], quote := "authorized to aid the development" },
+        { kind := .duty, who := "Secretary", what := "lease developed project to military department", quote := "Any project developed for the" },
+        { kind := .effect, who := "Secretary", what := "hold title until development costs repaid", quote := "shall have title to such" },
+        { kind := .effect, who := "military department", what := "have same jurisdiction over project as reservation", quote := "Department leasing a project shall" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s1502», "b", some 1⟩, rules := [{ kind := .power, who := "military department or Secretary", what := "acquire real or personal property", quote := "may acquire real or personal" },
+        { kind := .exemption, who := "military department and Secretary", what := "40 U.S.C. 3111 and 3112 do not apply", refs := [⟨UsLaw.Usc.T40.«s3111», "", none⟩, ⟨UsLaw.Usc.T40.«s3112», "", none⟩], quote := "sections 3111 and 3112 of" },
+        { kind := .procedure, who := "Secretary", what := "institute condemnation proceedings in own name", refs := [⟨UsLaw.Usc.T40.«s3114», "", none⟩, ⟨UsLaw.Usc.T40.«s3115», "", none⟩, ⟨UsLaw.Usc.T40.«s3116», "", none⟩, ⟨UsLaw.Usc.T40.«s3118», "", none⟩], quote := "Condemnation proceedings instituted by the" },
+        { kind := .power, who := "Secretary", what := "convey acquired land to housing agency", amt := "cost of the land", quote := "Secretary may convey such land" },
+        { kind := .power, who := "military department and Secretary", what := "negotiate and fix reasonable service fees", quote := "negotiate, contract and fix such" },
+        { kind := .power, who := "military secretaries", what := "make land available to Secretary", quote := "authorized to make available to" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s1503 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1503»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1503», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1503», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "develop and administer projects", cond := ["President determines acute shortage impedes defense"], quote := "Secretary of Housing and Urban Development may undertake" },
+        { kind := .power, who := "Secretary", what := "extend financial assistance to public housing agencies", cond := ["President determines acute shortage impedes defense"], refs := [⟨UsLaw.Usc.T42.«s1437», "", none⟩], quote := "extend financial assistance of public" }] }],
     worded := [none] }
 
 noncomputable def c_s1504 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1504»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1504», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1504», "", none⟩, rules := [{ kind := .power, who := "contracting parties", what := "revise assistance contracts for defense housing", refs := [⟨UsLaw.Usc.T42.«s1437», "", none⟩], quote := "Any contract made for financial" },
+        { kind := .duty, who := "military department and Secretary", what := "fix rentals within financial reach", quote := "shall fix rentals for persons" },
+        { kind := .duty, who := "Secretary", what := "require rental limits in contracts and leases", quote := "shall require the fixing of" },
+        { kind := .exemption, who := "projects developed or assisted", what := "exempt from elimination and local contribution requirements", refs := [⟨UsLaw.Usc.T42.«s1437g», "", none⟩], quote := "shall not be subject to" },
+        { kind := .effect, who := "funds expended", what := "excluded from state expenditure determinations", quote := "Funds expended for the purposes" },
+        { kind := .effect, who := "projects and dwellings", what := "exempt from certain requirements and deemed low-rent", when := "President determines acute housing need", refs := [⟨UsLaw.Usc.T42.«s1437», "", none⟩], quote := "during such period such projects" }] }],
     worded := [none] }
 
 noncomputable def c_s1505 : Coverage :=
@@ -2242,13 +2529,21 @@ noncomputable def c_s1506 : Coverage :=
 noncomputable def c_s1522 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1522»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1522», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1522», "", none⟩, rules := [{ kind := .definition, who := "persons engaged in national-defense activities", what := "enlisted men, employees, workers, and officers", scope := "subchapters II to VII", quote := "“persons engaged in national-defense activities”" },
+        { kind := .procedure, who := "Secretary", what := "bring possession recovery proceedings in state court", quote := "proceedings for the recovery of" },
+        { kind := .definition, who := "Federal agency", what := "executive department, independent establishment, or government corporation", scope := "subchapters II to VII", quote := "“Federal agency” means any executive" }] }],
     worded := [none] }
 
 noncomputable def c_s1524 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1524»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1524», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1524», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "further national defense by providing housing", quote := "policy of this subchapter to further" },
+        { kind := .permission, who := "Secretary of Housing and Urban Development", what := "sell and dispose of housing as expeditiously as possible", quote := "such housing may be sold and disposed" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "consider full market value in disposing of housing", quote := "consideration shall be given to its full" },
+        { kind := .prohibition, who := "Secretary of Housing and Urban Development", what := "convey housing to slum clearance or low-income subsidized housing agency", exc := ["specifically authorized by Congress"], quote := "shall not, unless specifically authorized by Congress" },
+        { kind := .power, who := "Secretary of Housing and Urban Development", what := "transfer permanently useful housing to Army, Air Force, or Navy", when := "upon request of service Secretaries", quote := "transfer to the jurisdiction of the Army" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "sell eligible permanent structure to veteran occupant at lesser of costs", when := "selling on an individual basis", quote := "sell any such house or structure" },
+        { kind := .effect, who := "specified public law housing", what := "deem housing constructed or acquired under subchapters II to VII", scope := "/us/usc/t42/s1524", quote := "shall be deemed to be housing constructed" }] }],
     worded := [none] }
 
 noncomputable def c_s1542 : Coverage :=
@@ -2260,31 +2555,43 @@ noncomputable def c_s1542 : Coverage :=
 noncomputable def c_s1544 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1544»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1544», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1544», "", none⟩, rules := [{ kind := .power, who := "Secretary of Housing and Urban Development", what := "manage, maintain, operate, administer, insure, collect claims, and convey property", quote := "is authorized by means of Government personnel" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "make transactions on terms deemed in public interest", quote := "shall be upon such terms, including" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "fix fair rentals based on value", quote := "shall fix fair rentals, on projects" },
+        { kind := .power, who := "Secretary of Housing and Urban Development", what := "adjust rent to income of persons housed", when := "during the emergency in exceptional cases", quote := "power during the emergency, in exceptional" },
+        { kind := .duty, who := "Departments of the Army, Air Force, and Navy", what := "fix rentals charged for service personnel", quote := "rentals to be charged for Army" },
+        { kind := .exemption, who := "lease authorized hereunder", what := "exempt from specified provisions of law", quote := "shall not be subject to the provisions" },
+        { kind := .definition, who := "local municipalities", what := "includes the District of Columbia", scope := "/us/usc/t42/s1544", quote := "“local municipalities” shall include the District" }] }],
     worded := [none] }
 
 noncomputable def c_s1546 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1546»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1546», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1546», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "pay annual sums in lieu of taxes to State or subdivision", quote := "shall pay from rentals annual sums" },
+        { kind := .effect, who := "payment amount", what := "approximate taxes payable without exemption less appropriate public service allowance", quote := "approximate the taxes which would be paid" },
+        { kind := .definition, who := "State", what := "includes the District of Columbia", scope := "/us/usc/t42/s1546", quote := "“State” shall include the District of Columbia" }] }],
     worded := [none] }
 
 noncomputable def c_s1547 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1547»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1547», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1547», "", none⟩, rules := [{ kind := .effect, who := "real property acquisition", what := "not deprive State or subdivision of jurisdiction or impair civil rights", quote := "shall not deprive any State or political" }] }],
     worded := [none] }
 
 noncomputable def c_s1548 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1548»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1548», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1548», "", none⟩, rules := [{ kind := .power, who := "Secretary of Housing and Urban Development", what := "make rules and regulations to carry out subchapters II to VII", quote := "authorized to make such rules and regulations" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "establish reasonable standards of safety, convenience, and health", quote := "shall establish reasonable standards of safety" }] }],
     worded := [none] }
 
 noncomputable def c_s1549 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1549»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1549», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1549», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "compute wages on basic day rate of eight hours per day", quote := "wages of every laborer and mechanic employed" },
+        { kind := .permission, who := "employer", what := "permit work over eight hours per day at overtime rate", amt := ">= 1.5 times basic rate", quote := "work in excess of eight hours" },
+        { kind := .duty, who := "employer", what := "pay not less than prevailing wages in defense housing construction", quote := "Not less than the prevailing wages shall" },
+        { kind := .duty, who := "employer", what := "give employment preference to qualified local residents", quote := "Preference in such employment shall be given" }] }],
     worded := [none] }
 
 noncomputable def c_s1550 : Coverage :=
@@ -2296,19 +2603,23 @@ noncomputable def c_s1550 : Coverage :=
 noncomputable def c_s1552 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1552»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1552», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1552», "", none⟩, rules := [{ kind := .power, who := "designated agency", what := "exercise same temporary shelter management powers as Secretary under section 1544", refs := [⟨UsLaw.Usc.T42.«s1544», "", none⟩], quote := "shall have the same powers with respect" },
+        { kind := .effect, who := "specified statutory provisions", what := "apply to temporary shelter projects and occupants", quote := "provisions of [ref] shall apply" }] }],
     worded := [none] }
 
 noncomputable def c_s1553 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1553»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1553», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1553», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "remove all temporary housing under Secretary's jurisdiction", exc := ["urgently needed because of acute housing shortage"], when := "by July 1, 1954 or extension", quote := "remove (by demolition or otherwise) all housing" },
+        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "reexamine shortage exceptions annually and report them to Congress", quote := "all such exceptions shall be reexamined" },
+        { kind := .effect, who := "Federal statute or regulation", what := "not restrict action to recover possession of housing accommodations", refs := [⟨UsLaw.Usc.T42.«s1553», "", none⟩], quote := "no Federal statute, or regulation thereunder" }] }],
     worded := [none] }
 
 noncomputable def c_s1564 : Coverage :=
   { sec := UsLaw.Usc.T42.«s1564»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1564», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T42.«s1564», "", none⟩, rules := [{ kind := .definition, who := "Federal Works Administrator, Administrator, or Federal Works Agency", what := "refers to Housing and Home Finance Administrator or Agency for housing", scope := "subchapters II to VII", quote := "deemed to refer to the Housing" },
+        { kind := .definition, who := "Federal Works Administrator or Federal Works Agency", what := "refers to Federal Works Administrator or Agency for public works", scope := "subchapters II to VII", quote := "deemed to refer to the Federal" }] }],
     worded := [none] }
 
 noncomputable def c_s1581 : Coverage :=
@@ -2639,58 +2950,13 @@ noncomputable def c_s1592i : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s1592i», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "prescribe labor standards, regulations, and procedures for subchapter", quote := "Secretary of Labor shall prescribe appropriate standards" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1592j : Coverage :=
-  { sec := UsLaw.Usc.T42.«s1592j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1592j», "", none⟩, rules := [{ kind := .effect, who := "moneys from rentals, operation, or disposition", what := "be available for expenses of operation, maintenance, and disposition", quote := "shall be available for expenses of operation" },
-        { kind := .permission, who := "Secretary of Housing and Urban Development", what := "deposit moneys from property in common fund account in Treasury", quote := "moneys derived from rentals, operation, or disposition" },
-        { kind := .duty, who := "Secretary of Housing and Urban Development", what := "cover common fund moneys in excess of $5,000,000 into miscellaneous receipts", amt := "<= $5,000,000", quote := "shall not exceed $5,000,000 at any time" }] }],
-    worded := [none] }
-
-noncomputable def c_s1592k : Coverage :=
-  { sec := UsLaw.Usc.T42.«s1592k»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1592k», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "fix fair rentals charged for housing accommodations operated under subchapter", quote := "Secretary of Housing and Urban Development shall" },
-        { kind := .power, who := "Secretary of Housing and Urban Development", what := "prescribe eligible occupants, rental preferences, priorities, and occupancy terms", quote := "may prescribe the class or classes of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1592l : Coverage :=
-  { sec := UsLaw.Usc.T42.«s1592l»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1592l», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592l», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized up to $100,000,000 for community facilities and services", amt := "<= $100,000,000", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592l», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized up to $100,000,000 for critical defense housing", amt := "<= $100,000,000", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1592m : Coverage :=
-  { sec := UsLaw.Usc.T42.«s1592m»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1592m», "", none⟩, rules := [{ kind := .power, who := "President", what := "transfer recreational, day-care, or service functions to other agency", cond := ["transfer assists national defense"], quote := "President may transfer to such other officer" },
-        { kind := .power, who := "President", what := "transfer appropriated funds determined by OMB Director upon function transfer", quote := "funds in such amount as the Director" },
-        { kind := .power, who := "President", what := "direct coordination of community facility construction assistance functions", quote := "President, by Executive Order or otherwise, may" }] }],
-    worded := [none] }
-
-noncomputable def c_s1592n : Coverage :=
-  { sec := UsLaw.Usc.T42.«s1592n»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "a", some 0⟩, rules := [{ kind := .definition, who := "State", what := "several States, District of Columbia, Territories, and possessions of US", quote := "“State” shall mean the several States" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "b", some 1⟩, rules := [{ kind := .definition, who := "Federal agency", what := "executive department, officer, independent establishment, commission, board, or corporation", quote := "“Federal agency” shall mean any executive" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "c", some 2⟩, rules := [{ kind := .definition, who := "Community facility", what := "waterworks, sewers, disposal, police, fire, libraries, hospitals, streets, day-care", quote := "“Community facility” shall mean waterworks, sewers" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "d", some 3⟩, rules := [{ kind := .definition, who := "Community service", what := "maintenance and operation of health, sanitation, recreation, day-care, fire-protection", quote := "“Community service” shall mean the maintenance" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "e", some 4⟩, rules := [{ kind := .definition, who := "National defense", what := "operations of armed forces, AEC, Mutual Defense, or relocated towns", quote := "“National defense” shall mean (1) the operations" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "f", some 5⟩, rules := [{ kind := .definition, who := "Nonprofit agency", what := "agency with no net earnings inuring to private individuals", quote := "“Nonprofit agency” shall mean any agency" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "g", some 6⟩, rules := [{ kind := .definition, who := "Project", what := "housing or community facilities acquired or constructed under subchapter", quote := "“Project” shall mean housing or community facilities" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s1592n», "h", some 7⟩, rules := [{ kind := .definition, who := "Veteran", what := "person or family of person serving during specified wartime periods", quote := "“Veteran” shall mean a person, or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def all : List Coverage := [c_s1437t, c_s1437u, c_s1437v, c_s1437w, c_s1437x, c_s1437y, c_s1437z, c_s1437z_1, c_s1437z_10, c_s1437z_2, c_s1437z_3, c_s1437z_4, c_s1437z_5, c_s1437z_6, c_s1437z_7, c_s1437z_8, c_s1437z_9, c_s1439, c_s1440, c_s1441, c_s1441a, c_s1441b, c_s1443, c_s1444, c_s1452c, c_s1453a, c_s1471, c_s1471a, c_s1472, c_s1473, c_s1474, c_s1474a, c_s1475, c_s1476, c_s1477, c_s1478, c_s1479, c_s1480, c_s1481, c_s1483, c_s1484, c_s1485, c_s1486, c_s1487, c_s1489, c_s1490, c_s1490a, c_s1490b, c_s1490c, c_s1490d, c_s1490e, c_s1490f, c_s1490h, c_s1490j, c_s1490k, c_s1490l, c_s1490m, c_s1490n, c_s1490o, c_s1490p, c_s1490p_1, c_s1490p_2, c_s1490q, c_s1490r, c_s1490s, c_s1490t, c_s1490u, c_s1490v, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1506, c_s1522, c_s1524, c_s1542, c_s1544, c_s1546, c_s1547, c_s1548, c_s1549, c_s1550, c_s1552, c_s1553, c_s1564, c_s1581, c_s1582, c_s1583, c_s1584, c_s1585, c_s1586, c_s1587, c_s1588, c_s1589, c_s1589a, c_s1589b, c_s1589c, c_s1589d, c_s1590, c_s1591, c_s1591a, c_s1591b, c_s1591c, c_s1591d, c_s1592, c_s1592a, c_s1592b, c_s1592c, c_s1592d, c_s1592e, c_s1592f, c_s1592g, c_s1592h, c_s1592i, c_s1592j, c_s1592k, c_s1592l, c_s1592m, c_s1592n]
+noncomputable def all : List Coverage := [c_s1437n, c_s1437p, c_s1437q, c_s1437r, c_s1437s, c_s1437t, c_s1437u, c_s1437v, c_s1437w, c_s1437x, c_s1437y, c_s1437z, c_s1437z_1, c_s1437z_10, c_s1437z_2, c_s1437z_3, c_s1437z_4, c_s1437z_5, c_s1437z_6, c_s1437z_7, c_s1437z_8, c_s1437z_9, c_s1439, c_s1440, c_s1441, c_s1441a, c_s1441b, c_s1443, c_s1444, c_s1452c, c_s1453a, c_s1471, c_s1471a, c_s1472, c_s1473, c_s1474, c_s1474a, c_s1475, c_s1476, c_s1477, c_s1478, c_s1479, c_s1480, c_s1481, c_s1483, c_s1484, c_s1485, c_s1486, c_s1487, c_s1489, c_s1490, c_s1490a, c_s1490b, c_s1490c, c_s1490d, c_s1490e, c_s1490f, c_s1490h, c_s1490j, c_s1490k, c_s1490l, c_s1490m, c_s1490n, c_s1490o, c_s1490p, c_s1490p_1, c_s1490p_2, c_s1490q, c_s1490r, c_s1490s, c_s1490t, c_s1490u, c_s1490v, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1506, c_s1522, c_s1524, c_s1542, c_s1544, c_s1546, c_s1547, c_s1548, c_s1549, c_s1550, c_s1552, c_s1553, c_s1564, c_s1581, c_s1582, c_s1583, c_s1584, c_s1585, c_s1586, c_s1587, c_s1588, c_s1589, c_s1589a, c_s1589b, c_s1589c, c_s1589d, c_s1590, c_s1591, c_s1591a, c_s1591b, c_s1591c, c_s1591d, c_s1592, c_s1592a, c_s1592b, c_s1592c, c_s1592d, c_s1592e, c_s1592f, c_s1592g, c_s1592h, c_s1592i]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1437t, c_s1437u, c_s1437v, c_s1437w].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1437x, c_s1437y, c_s1437z, c_s1437z_1, c_s1437z_10, c_s1437z_2, c_s1437z_3, c_s1437z_4, c_s1437z_5, c_s1437z_6, c_s1437z_7, c_s1437z_8, c_s1437z_9, c_s1439, c_s1440].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1441, c_s1441a, c_s1441b, c_s1443, c_s1444, c_s1452c, c_s1453a, c_s1471, c_s1471a, c_s1472, c_s1473, c_s1474, c_s1474a, c_s1475, c_s1476, c_s1477, c_s1478, c_s1479].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1480, c_s1481, c_s1483, c_s1484, c_s1485, c_s1486].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1437n, c_s1437p, c_s1437q, c_s1437r, c_s1437s, c_s1437t, c_s1437u].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1437v, c_s1437w, c_s1437x, c_s1437y, c_s1437z, c_s1437z_1, c_s1437z_10, c_s1437z_2, c_s1437z_3, c_s1437z_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1437z_5, c_s1437z_6, c_s1437z_7, c_s1437z_8, c_s1437z_9, c_s1439, c_s1440, c_s1441, c_s1441a, c_s1441b, c_s1443, c_s1444, c_s1452c, c_s1453a, c_s1471, c_s1471a, c_s1472].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1473, c_s1474, c_s1474a, c_s1475, c_s1476, c_s1477, c_s1478, c_s1479, c_s1480, c_s1481, c_s1483, c_s1484, c_s1485, c_s1486].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s1487, c_s1489, c_s1490, c_s1490a, c_s1490b, c_s1490c, c_s1490d, c_s1490e, c_s1490f, c_s1490h, c_s1490j, c_s1490k, c_s1490l, c_s1490m, c_s1490n, c_s1490o, c_s1490p, c_s1490p_1, c_s1490p_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1490q, c_s1490r, c_s1490s, c_s1490t, c_s1490u, c_s1490v, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1506, c_s1522, c_s1524, c_s1542, c_s1544, c_s1546, c_s1547, c_s1548, c_s1549, c_s1550, c_s1552, c_s1553, c_s1564, c_s1581, c_s1582, c_s1583, c_s1584, c_s1585, c_s1586, c_s1587, c_s1588, c_s1589, c_s1589a, c_s1589b, c_s1589c, c_s1589d, c_s1590, c_s1591, c_s1591a, c_s1591b, c_s1591c, c_s1591d, c_s1592, c_s1592a, c_s1592b, c_s1592c, c_s1592d, c_s1592e, c_s1592f, c_s1592g, c_s1592h, c_s1592i, c_s1592j, c_s1592k, c_s1592l, c_s1592m, c_s1592n].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s1490q, c_s1490r, c_s1490s, c_s1490t, c_s1490u, c_s1490v, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1506, c_s1522, c_s1524, c_s1542, c_s1544, c_s1546, c_s1547, c_s1548, c_s1549, c_s1550, c_s1552, c_s1553, c_s1564, c_s1581, c_s1582, c_s1583, c_s1584, c_s1585, c_s1586, c_s1587, c_s1588, c_s1589, c_s1589a, c_s1589b, c_s1589c, c_s1589d, c_s1590, c_s1591, c_s1591a, c_s1591b, c_s1591c, c_s1591d, c_s1592, c_s1592a, c_s1592b, c_s1592c, c_s1592d, c_s1592e, c_s1592f, c_s1592g, c_s1592h, c_s1592i].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N51

@@ -22,7 +22,7 @@ noncomputable def c_s5754 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5754», "a/3", some 8⟩, rules := [{ kind := .definition, who := "\"employee\"", what := "employee under section 2105 including subsection (c) employee", refs := [⟨UsLaw.Usc.T5.«s2105», "", none⟩], quote := "term “employee” has the meaning given" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩, rules := [{ kind := .power, who := "OPM", what := "authorize agency head to pay retention bonus to employee", refs := [⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩, ⟨UsLaw.Usc.T5.«s5754», "b/2", some 11⟩], quote := "may authorize the head of an agency" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩, rules := [{ kind := .other, who := "employee", what := "qualification or special need makes retention essential", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "unusually high or unique qualifications of the employee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2/A", some 12⟩, rules := [{ kind := .other, who := "agency", what := "determine employee likely to leave Federal service", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "agency determines that, in the absence" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2/B", some 13⟩, rules := [{ kind := .other, who := "agency", what := "determine employee likely to leave for different Federal position", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "for a different position in the Federal service" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5754», "c", some 14⟩, rules := [{ kind := .power, who := "OPM", what := "authorize group retention bonuses in categories and areas", cond := ["high risk significant portion would leave"], refs := [⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩], quote := "authorize the head of an agency to pay" }] },
@@ -323,8 +323,8 @@ noncomputable def c_s5941 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5941», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5941», "b", some 4⟩, rules := [{ kind := .other, who := "section 5941", what := "applies only to designated COLA areas as of December 31, 2009", quote := "apply only to areas that are" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5941», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Government", what := "adjust cost-of-living allowance rate", when := "beginning January 1, 2010 and upon locality adjustments", quote := "cost-of-living allowance rate payable under" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5941», "c/1/A", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T5.«s5941», "c/1/B", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s5941», "c/1/A", some 7⟩, rules := [{ kind := .procedure, who := "Office of Personnel Management", what := "adjust allowance rate on first applicable pay period", when := "beginning on or after January 1, 2010", quote := "January 1, 2010; and" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5941», "c/1/B", some 8⟩, rules := [{ kind := .procedure, who := "Office of Personnel Management", what := "adjust allowance rate when comparability adjustment takes effect", when := "January 1 of each calendar year", quote := "January 1 of each calendar year in" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5941», "c/2/A", some 10⟩, rules := [{ kind := .definition, who := "applicable locality-based comparability pay percentage", what := "applicable percentage under Non-Foreign Area Retirement Equity Assurance Act s. 1914", quote := "“applicable locality-based comparability pay percentage”" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5941», "c/2/B", some 11⟩, rules := [{ kind := .effect, who := "Government", what := "compute adjusted COLA rate by formula", refs := [⟨UsLaw.Usc.T5.«s5941», "c/1", some 6⟩], quote := "adjusted cost-of-living allowance rate under" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5941», "c/2/B/i", some 12⟩, rules := [] },
@@ -477,7 +477,7 @@ noncomputable def c_s6103 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s6103», "b/3", some 6⟩, rules := [{ kind := .effect, who := "first workday of workweek", what := "deemed legal public holiday", cond := ["holiday on Monday, duty post outside US, non-M-F workweek, Monday is workday"], quote := "legal public holiday is the first" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6103», "c", some 7⟩, rules := [{ kind := .effect, who := "Inauguration Day (January 20 quadrennially)", what := "legal public holiday for pay and leave in DC metro area", quote := "Inauguration Day, is a legal public" },
         { kind := .effect, who := "day selected for public observance", what := "legal public holiday when January 20 falls on Sunday", quote := "next succeeding day selected for the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s6103», "d/1", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6103», "d/1", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6103», "d/1/A", some 10⟩, rules := [{ kind := .definition, who := "compressed schedule", what := "meaning given by section 6121(5)", scope := "subsection (d)", refs := [⟨UsLaw.Usc.T5.«s6121», "5", some 4⟩], quote := "“compressed schedule” has the meaning given" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6103», "d/1/B", some 11⟩, rules := [{ kind := .definition, who := "adverse agency impact", what := "meaning given by section 6131(b)", scope := "subsection (d)", refs := [⟨UsLaw.Usc.T5.«s6131», "b", some 3⟩], quote := "“adverse agency impact” has the meaning" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6103», "d/2", some 12⟩, rules := [{ kind := .power, who := "agency", what := "prescribe rules requiring employees on compressed schedule to observe holiday on alternative workday", cond := ["head determines necessary to prevent adverse agency impact"], refs := [⟨UsLaw.Usc.T5.«s6103», "b", some 1⟩], quote := "An agency may prescribe rules under" }] }],
@@ -615,7 +615,7 @@ noncomputable def c_s6130 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s6130», "a/1", some 1⟩, rules := [{ kind := .effect, who := "schedule or establishment or termination", what := "subject to subchapter and collective bargaining agreement", cond := ["unit represented by exclusive representative"], scope := "/us/usc/t5/ch61/schII", quote := "shall be subject to the provisions" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6130», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employees", what := "not included in program unless CBA expressly provides", cond := ["unit represented by exclusive representative"], scope := "/us/usc/t5/ch61/schII", quote := "shall not be included within any" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s6130», "b", some 3⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T5.«s6130», "b", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "participate in schedule program with inconsistent premium pay", refs := [⟨UsLaw.Usc.T5.«s6123», "", none⟩, ⟨UsLaw.Usc.T5.«s6128», "", none⟩], quote := "An agency may not participate in a flexible" }] }],
     worded := [some 1, some 2, some 3] }
 
 noncomputable def c_s6131 : Coverage :=
@@ -1050,7 +1050,7 @@ noncomputable def c_s6329b : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/2", some 70⟩, rules := [{ kind := .duty, who := "agency", what := "limit additional investigative leave under c/1", amt := "not exceeding 90 work days", refs := [⟨UsLaw.Usc.T5.«s6329b», "c/1", some 69⟩], quote := "under paragraph (1) may not exceed 90 work days" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/3", some 71⟩, rules := [{ kind := .duty, who := "Chief Human Capital Officers Council", what := "issue guidance on delegation of extension approval authority", when := "within 270 days after enactment", refs := [⟨UsLaw.Usc.T5.«s6329b», "c/1", some 69⟩], quote := "Chief Human Capital Officers Council shall issue guidance" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4/A", some 73⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4/A", some 73⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4/A/i", some 74⟩, rules := [{ kind := .duty, who := "Inspector General or designee", what := "approve extension of investigative leave for OIG employee", exc := ["head of agency designates official under clause (ii)"], refs := [⟨UsLaw.Usc.T5.«s6329b», "c/1", some 69⟩, ⟨UsLaw.Usc.T5.«s6329b», "c/4/A/ii", some 75⟩], quote := "shall approve an extension of a period" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4/A/ii", some 75⟩, rules := [{ kind := .power, who := "head of agency", what := "designate agency official to approve OIG employee extension", cond := ["requested by Inspector General"], refs := [⟨UsLaw.Usc.T5.«s6329b», "c/1", some 69⟩], quote := "head of the agency within which the Office" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6329b», "c/4/B", some 76⟩, rules := [{ kind := .duty, who := "Council of the Inspectors General on Integrity and Efficiency", what := "issue guidance on delegation of OIG extension authority", when := "within 270 days after enactment", refs := [⟨UsLaw.Usc.T5.«s6329b», "c/4/A", some 73⟩], quote := "Council of the Inspectors General on Integrity and Efficiency shall issue guidance" }] },
@@ -1230,7 +1230,7 @@ noncomputable def c_s6336 : Coverage :=
 noncomputable def c_s6337 : Coverage :=
   { sec := UsLaw.Usc.T5.«s6337»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s6337», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6337», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6337», "a/1", some 1⟩, rules := [{ kind := .definition, who := "paid leave status under subchapter I", what := "administrative status while using accrued leave under subchapter I", refs := [⟨UsLaw.Usc.T5.«s6337», "", none⟩], quote := "paid leave status under subchapter I" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6337», "a/2", some 2⟩, rules := [{ kind := .definition, who := "transferred leave status", what := "administrative status while using transferred leave under subchapter", refs := [⟨UsLaw.Usc.T5.«s6337», "", none⟩], quote := "transferred leave status" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6337», "b/1", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "accrued annual and sick leave at normal rate", cond := ["employee is in transferred leave status"], refs := [⟨UsLaw.Usc.T5.«s6337», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s6337», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s6337», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T5.«s6337», "b/1/B", some 6⟩], quote := "annual leave and sick leave shall accrue" }] },
@@ -1528,11 +1528,11 @@ noncomputable def c_s6383 : Coverage :=
 noncomputable def c_s6384 : Coverage :=
   { sec := UsLaw.Usc.T5.«s6384»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s6384», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6384», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee", what := "restoration by agency to prior position upon return from leave", refs := [⟨UsLaw.Usc.T5.«s6382», "", none⟩, ⟨UsLaw.Usc.T5.«s6384», "c", some 4⟩], quote := "to be restored by the employing" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "a/2", some 2⟩, rules := [{ kind := .right, who := "employee", what := "restoration to equivalent position with equivalent pay, benefits, and status", refs := [⟨UsLaw.Usc.T5.«s6382», "", none⟩, ⟨UsLaw.Usc.T5.«s6384», "c", some 4⟩], quote := "to be restored to an equivalent" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "b", some 3⟩, rules := [{ kind := .effect, who := "taking leave", what := "does not result in loss of previously accrued employment benefit", refs := [⟨UsLaw.Usc.T5.«s6382», "", none⟩], quote := "shall not result in the loss" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s6384», "c", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6384», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "c/1", some 5⟩, rules := [{ kind := .effect, who := "restored employee", what := "not entitled to accrual of benefits during leave period", exc := ["otherwise provided by law"], quote := "the accrual of any employment benefits" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "c/2", some 6⟩, rules := [{ kind := .effect, who := "restored employee", what := "not entitled to rights or benefits beyond unexercised leave baseline", exc := ["otherwise provided by law"], quote := "any right, benefit, or position" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6384», "d", some 7⟩, rules := [{ kind := .permission, who := "employing agency", what := "require uniformly applied medical certification of ability to resume work", refs := [⟨UsLaw.Usc.T5.«s6384», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s6382», "a/1/D", some 5⟩], quote := "may have a uniformly applied practice" }] },
@@ -1543,7 +1543,7 @@ noncomputable def c_s6385 : Coverage :=
   { sec := UsLaw.Usc.T5.«s6385»,
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s6385», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee", what := "coerce another employee to interfere with rights under this subchapter", scope := "/us/usc/t5/ptIII/subptE/ch63/subchV", quote := "shall not directly or indirectly intimidate," }] },
-      { loc := ⟨UsLaw.Usc.T5.«s6385», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6385», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6385», "b/1", some 2⟩, rules := [{ kind := .definition, who := "intimidate, threaten, or coerce", what := "includes promising benefits or threatening reprisals", scope := "/us/usc/t5/s6385", quote := "includes promising to confer or conferring" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6385», "b/2", some 3⟩, rules := [{ kind := .definition, who := "employee", what := "any employee as defined by section 2105", scope := "/us/usc/t5/s6385", refs := [⟨UsLaw.Usc.T5.«s2105», "", none⟩], quote := "means any “employee”, as defined" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1563,7 +1563,7 @@ noncomputable def c_s6387 : Coverage :=
 noncomputable def c_s6391 : Coverage :=
   { sec := UsLaw.Usc.T5.«s6391»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s6391», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s6391», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s6391», "a/1", some 1⟩, rules := [{ kind := .definition, who := "employee", what := "employee as defined in section 6331(1)", scope := "/us/usc/t5/s6391", refs := [⟨UsLaw.Usc.T5.«s6331», "1", some 0⟩], quote := "means an employee as defined in" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6391», "a/2", some 2⟩, rules := [{ kind := .definition, who := "agency", what := "Executive agency", scope := "/us/usc/t5/s6391", quote := "means an Executive agency" }] },
       { loc := ⟨UsLaw.Usc.T5.«s6391», "b", some 3⟩, rules := [{ kind := .power, who := "President", what := "direct OPM to establish emergency leave transfer program", cond := ["disaster or emergency causes severe adverse effects"], refs := [⟨UsLaw.Usc.T5.«s6391», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s6391», "a/2", some 2⟩], quote := "the President may direct the Office" }] },

@@ -90,7 +90,7 @@ noncomputable def c_s3652 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s3652», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Panama Canal Employment System", what := "conform to competitive service policies, principles, and standards", refs := [⟨UsLaw.Usc.T22.«s3652», "a", some 0⟩], quote := "conform, to the extent practicable" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3652», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Panama Canal Employment System", what := "provide interchange between System and competitive service for US citizens", refs := [⟨UsLaw.Usc.T22.«s3652», "a", some 0⟩], quote := "provide for the appropriate interchange" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3652», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Panama Canal Employment System", what := "not be subject to title 5 unless specifically made applicable", refs := [⟨UsLaw.Usc.T22.«s3652», "a", some 0⟩], quote := "not be subject to the provisions" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s3652», "b", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s3652», "b", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s3652», "b/1", some 7⟩, rules := [{ kind := .power, who := "head of Executive agency or Smithsonian", what := "elect to apply Panama Canal Employment System to agency personnel in Panama", quote := "may elect to have the Panama" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3652», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Executive agency or Smithsonian", what := "conduct employment and pay practices per System to extent of election", refs := [⟨UsLaw.Usc.T22.«s3652», "b/1", some 7⟩], quote := "shall conduct its employment and pay" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3652», "b/3", some 9⟩, rules := [{ kind := .effect, who := "this subpart as in effect September 22, 1996", what := "continue to apply to electing Executive agency or Smithsonian", refs := [⟨UsLaw.Usc.T22.«s3652», "b/1", some 7⟩], quote := "this subpart, as in effect on" }] },
@@ -696,7 +696,7 @@ noncomputable def c_s3783 : Coverage :=
 noncomputable def c_s3784 : Coverage :=
   { sec := UsLaw.Usc.T22.«s3784»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s3784», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s3784», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s3784», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "convey Panama Railroad and specified property to Panama", when := "on October 1, 1979", quote := "convey to the Republic of Panama" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3784», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of State", what := "include non-housing facilities retained under Treaty", refs := [⟨UsLaw.Usc.T22.«s3784», "a/1", some 1⟩], quote := "Property transferred pursuant to paragraph (1)" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3784», "b", some 3⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "convey other treaty property to Panama", cond := ["President submits report to Congress", "compliance with Treaty"], refs := [⟨UsLaw.Usc.T22.«s3784», "b/1", some 4⟩, ⟨UsLaw.Usc.T22.«s3784», "b/2", some 5⟩, ⟨UsLaw.Usc.T22.«s3784», "b/3", some 6⟩], quote := "convey such property from time to" }] },
@@ -801,7 +801,7 @@ noncomputable def c_s3861 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s3861», "b", some 6⟩, rules := [{ kind := .duty, who := "Panama Canal Commission", what := "develop Supplement identifying applicable and waived Federal laws", refs := [⟨UsLaw.Usc.T22.«s3861», "c", some 7⟩], quote := "develop a Supplement to the Regulation" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3861», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s3861», "c/1", some 8⟩, rules := [{ kind := .power, who := "Panama Canal Commission", what := "determine and waive procurement laws for Regulation", refs := [⟨UsLaw.Usc.T22.«s3861», "c/2", some 9⟩], quote := "waive those laws for purposes of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s3861», "c/2", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s3861», "c/2", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s3861», "c/2/A", some 10⟩, rules := [{ kind := .prohibition, who := "Panama Canal Commission", what := "waive chapter 21 of title 41", refs := [⟨UsLaw.Usc.T22.«s3861», "c/1", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3861», "c/2/B", some 11⟩, rules := [{ kind := .prohibition, who := "Panama Canal Commission", what := "waive chapter 71 of title 41", refs := [⟨UsLaw.Usc.T22.«s3861», "c/1", some 8⟩], quote := "chapter 71 of title 41" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3861», "c/2/C", some 12⟩, rules := [{ kind := .prohibition, who := "Panama Canal Commission", what := "waive civil rights, environmental, or labor laws", refs := [⟨UsLaw.Usc.T22.«s3861», "c/1", some 8⟩], quote := "civil rights, environmental, or labor" }] },
@@ -1316,7 +1316,7 @@ noncomputable def c_s3951 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s3951», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint abroad family members of government employees or local residents", quote := "may appoint United States citizens, who" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3951», "b", some 1⟩, rules := [{ kind := .duty, who := "appointing authority", what := "treat family nexus as affirmative factor in employment", quote := "shall be considered an affirmative factor" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s3951», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s3951», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s3951», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay employed non-family members under local compensation plans", quote := "shall be paid in accordance with" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3951», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay employed family members under Foreign Service Schedule or rates", quote := "Family members employed under this section" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3951», "c/3", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay non-family members under Schedule if national interest served", cond := ["exceptional circumstances exist"], quote := "non-family members may be paid" }] },
@@ -1403,8 +1403,8 @@ noncomputable def c_s3966 : Coverage :=
   { sec := UsLaw.Usc.T22.«s3966»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s3966», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "advance member to next higher step upon completing service period", cond := ["a/1", "a/2"], exc := ["performance falls below salary class standards"], refs := [⟨UsLaw.Usc.T22.«s3966», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s3966», "a/2", some 2⟩], quote := "shall be advanced to the next" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s3966», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s3966», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s3966», "a/1", some 1⟩, rules := [{ kind := .effect, who := "member of the Service", what := "advance to next higher salary step after 52 weeks service", exc := ["performance found below standards"], when := "completion of 52 calendar weeks", quote := "52 calendar weeks of service in" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s3966», "a/2", some 2⟩, rules := [{ kind := .effect, who := "member of the Service", what := "advance to next higher salary step after 104 weeks service", exc := ["performance found below standards"], when := "completion of 104 calendar weeks", quote := "104 calendar weeks of service in" }] },
       { loc := ⟨UsLaw.Usc.T22.«s3966», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "grant additional salary increase for especially meritorious service", quote := "Secretary may grant, on the" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 

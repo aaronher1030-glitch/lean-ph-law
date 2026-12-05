@@ -564,7 +564,7 @@ noncomputable def c_s42 : Coverage :=
 noncomputable def c_s5 : Coverage :=
   { sec := UsLaw.Usc.T35.«s5»,
     items := [
-      { loc := ⟨UsLaw.Usc.T35.«s5», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T35.«s5», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T35.«s5», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Patent Public Advisory Committee and Trademark Public Advisory Committee", what := "each having nine voting members appointed by Secretary", quote := "Office shall have a Patent Public Advisory" },
         { kind := .duty, who := "Secretary of Commerce", what := "appoint 3 members to each Advisory Committee annually", when := "terms begin December 1 each year", quote := "In each year, 3 members shall" },
         { kind := .duty, who := "Secretary of Commerce", what := "fill Advisory Committee vacancy within 90 days", quote := "vacancy on an Advisory Committee shall be" }] },

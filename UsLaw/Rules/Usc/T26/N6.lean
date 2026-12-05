@@ -11,6 +11,23 @@ import UsLaw.Usc.T26.S6
 namespace UsLaw.Rules.Usc.T26.N6
 open UsLaw
 
+noncomputable def c_s912 : Coverage :=
+  { sec := UsLaw.Usc.T26.«s912»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T26.«s912», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "1", some 0⟩, rules := [{ kind := .exemption, who := "civilian US officer or employee", what := "allowances under specified foreign service/intelligence statutes exempt from tax", exc := ["post differentials"], refs := [⟨UsLaw.Usc.T26.«s912», "1/A", some 1⟩, ⟨UsLaw.Usc.T26.«s912», "1/B", some 2⟩, ⟨UsLaw.Usc.T26.«s912», "1/C", some 3⟩, ⟨UsLaw.Usc.T26.«s912», "1/D", some 4⟩], quote := "amounts received as allowances or otherwise" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "1/C", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "1/D", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "2", some 5⟩, rules := [{ kind := .exemption, who := "civilian US officer or employee", what := "non-foreign cost-of-living allowances exempt from tax", exc := ["title II Overseas Differentials amounts"], scope := "stationed outside continental US (except Alaska)", quote := "amounts (other than amounts received under" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "3", some 6⟩, rules := [{ kind := .exemption, who := "Peace Corps volunteer or leader", what := "Peace Corps allowances exempt from tax", exc := ["termination, leave, US family, or basic compensation"], refs := [⟨UsLaw.Usc.T26.«s912», "3/A", some 7⟩, ⟨UsLaw.Usc.T26.«s912», "3/B", some 8⟩, ⟨UsLaw.Usc.T26.«s912», "3/C", some 9⟩, ⟨UsLaw.Usc.T26.«s912», "3/D", some 10⟩], quote := "amounts received as allowances under section" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "3/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "3/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "3/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s912», "3/D", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s931 : Coverage :=
   { sec := UsLaw.Usc.T26.«s931»,
     items := [
@@ -201,7 +218,7 @@ noncomputable def c_s952 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/iv/II", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/v", some 27⟩, rules := [{ kind := .definition, who := "qualified insurance company", what := "CFC predominantly actively engaged in insurance business in current and deficit years", quote := "the term “qualified insurance company” means" }] },
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/vi", some 28⟩, rules := [{ kind := .definition, who := "qualified financial institution", what := "CFC predominantly actively engaged in banking or financing in current and deficit years", quote := "term “qualified financial institution” means any" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/vii", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/vii", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/vii/I", some 30⟩, rules := [{ kind := .right, who := "controlled foreign corporation", what := "elect to apply section 953(a) without same country exception", refs := [⟨UsLaw.Usc.T26.«s953», "a", some 0⟩], quote := "An election may be made under this" }] },
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/B/vii/II", some 31⟩, rules := [{ kind := .prohibition, who := "affiliated group member", what := "cannot elect under subclause (I) unless all same-country group members elect", refs := [⟨UsLaw.Usc.T26.«s1504», "", none⟩, ⟨UsLaw.Usc.T26.«s952», "c/1/B/vii/I", some 30⟩, ⟨UsLaw.Usc.T26.«s952», "c/1/B/v", some 27⟩], quote := "no election may be made under subclause" }] },
       { loc := ⟨UsLaw.Usc.T26.«s952», "c/1/C", some 32⟩, rules := [] },
@@ -820,7 +837,7 @@ noncomputable def c_s965 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s965», "e/1/B", some 82⟩, rules := [{ kind := .effect, who := "specified foreign corporation", what := "foreign corporation with one or more domestic corporate US shareholders", quote := "any foreign corporation with respect to which one or more domestic corporations" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "e/2", some 83⟩, rules := [{ kind := .effect, who := "foreign corporation", what := "treated as CFC solely to include subpart F income under subsection (a)", refs := [⟨UsLaw.Usc.T26.«s965», "e/1/B", some 82⟩, ⟨UsLaw.Usc.T26.«s965», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s965», "f", some 85⟩, ⟨UsLaw.Usc.T26.«s951», "", none⟩, ⟨UsLaw.Usc.T26.«s961», "", none⟩], quote := "treated as a controlled foreign corporation solely for purposes" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "e/3", some 84⟩, rules := [{ kind := .exemption, who := "passive foreign investment company", what := "excluded from specified foreign corporation unless a controlled foreign corporation", refs := [⟨UsLaw.Usc.T26.«s1297», "", none⟩], quote := "Such term shall not include any corporation which is a passive foreign investment company" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s965», "f", some 85⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s965», "f", some 85⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "f/1", some 86⟩, rules := [{ kind := .procedure, who := "United States shareholder", what := "determine pro rata share under rules similar to section 951(a)(2)", refs := [⟨UsLaw.Usc.T26.«s951», "a/2", some 4⟩], quote := "determined under rules similar to the rules of section 951(a)(2)" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "f/2", some 87⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "f/2/A", some 88⟩, rules := [{ kind := .effect, who := "United States shareholder", what := "inclusion equal to subsection (c) deduction treated as tax-exempt income", refs := [⟨UsLaw.Usc.T26.«s965», "c", some 41⟩, ⟨UsLaw.Usc.T26.«s965», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s705», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T26.«s1367», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T26.«s951», "a/1", some 1⟩], quote := "treated as income exempt from tax for purposes of sections 705(a)(1)(B) and 1367(a)(1)(A)" }] },
@@ -850,14 +867,14 @@ noncomputable def c_s965 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/3", some 112⟩, rules := [{ kind := .effect, who := "taxpayer", what := "accelerate remaining installments upon default, liquidation, cessation, or bankruptcy petition", refs := [⟨UsLaw.Usc.T26.«s965», "h/1", some 106⟩], quote := "unpaid portion of all remaining installments shall be due" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/4", some 113⟩, rules := [{ kind := .procedure, who := "Secretary", what := "prorate net tax liability deficiency among installments unless due to negligence or fraud", refs := [⟨UsLaw.Usc.T26.«s965», "h/1", some 106⟩], quote := "deficiency shall be prorated to the installments payable" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/5", some 114⟩, rules := [{ kind := .procedure, who := "United States shareholder", what := "elect installments not later than tax return due date as Secretary provides | power: Secretary", refs := [⟨UsLaw.Usc.T26.«s965», "h/1", some 106⟩, ⟨UsLaw.Usc.T26.«s965», "a", some 0⟩], quote := "Any election under paragraph (1) shall be made" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s965», "h/6", some 115⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s965», "h/6", some 115⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/A", some 116⟩, rules := [{ kind := .definition, who := "net tax liability under this section", what := "excess of net income tax with inclusion over net tax without section", refs := [⟨UsLaw.Usc.T26.«s965», "h/6/A/i", some 117⟩, ⟨UsLaw.Usc.T26.«s965», "h/6/A/ii", some 118⟩, ⟨UsLaw.Usc.T26.«s951», "a/1", some 1⟩], quote := "The net tax liability under this section with respect to" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/A/i", some 117⟩, rules := [{ kind := .effect, who := "net tax liability under this section", what := "net income tax for taxable year with section inclusion", refs := [⟨UsLaw.Usc.T26.«s951», "a/1", some 1⟩], quote := "net income tax for the taxable year in which" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/A/ii", some 118⟩, rules := [{ kind := .effect, who := "net tax liability under this section", what := "net income tax determined without section and without dividend income or deductions", refs := [⟨UsLaw.Usc.T26.«s965», "h/6/A/ii/I", some 119⟩, ⟨UsLaw.Usc.T26.«s965», "h/6/A/ii/II", some 120⟩], quote := "net income tax for such taxable year determined" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/A/ii/I", some 119⟩, rules := [{ kind := .effect, who := "net tax liability under this section", what := "determined without regard to section 965", quote := "without regard to this section" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/A/ii/II", some 120⟩, rules := [{ kind := .effect, who := "net tax liability under this section", what := "determined without regard to dividend income/deductions from deferred corporations", quote := "without regard to any income or deduction properly attributable" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "h/6/B", some 121⟩, rules := [{ kind := .definition, who := "net income tax", what := "regular tax liability reduced by specified subparts A, B, and D credits", quote := "The term “net income tax” means" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s965», "i", some 122⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s965», "i", some 122⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "i/1", some 123⟩, rules := [{ kind := .permission, who := "shareholder of S corporation", what := "elect to defer section 965 net tax liability until triggering event year", refs := [⟨UsLaw.Usc.T26.«s965», "i/2", some 124⟩], quote := "may elect to defer payment of such shareholder’s net tax liability" }] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "i/2", some 124⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s965», "i/2/A", some 125⟩, rules := [{ kind := .definition, who := "triggering event", what := "first occurrence of S status loss, liquidation/cessation, or stock transfer", refs := [⟨UsLaw.Usc.T26.«s965», "i/2/A/i", some 126⟩, ⟨UsLaw.Usc.T26.«s965», "i/2/A/ii", some 127⟩, ⟨UsLaw.Usc.T26.«s965», "i/2/A/iii", some 128⟩], quote := "triggering event with respect to such liability is whichever" }] },
@@ -2090,8 +2107,8 @@ noncomputable def c_s2032A : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/1/B/i", some 153⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/1/B/ii", some 154⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2", some 155⟩, rules := [{ kind := .effect, who := "replacement property", what := "treated as converted property; recapture extended; partial disposition treated", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩, ⟨UsLaw.Usc.T26.«s2032A», "c/1", some 35⟩, ⟨UsLaw.Usc.T26.«s2032A», "c/6", some 57⟩, ⟨UsLaw.Usc.T26.«s2032A», "h/2/A", some 156⟩, ⟨UsLaw.Usc.T26.«s2032A», "h/2/B", some 157⟩, ⟨UsLaw.Usc.T26.«s2032A», "h/2/C", some 158⟩, ⟨UsLaw.Usc.T26.«s1033», "a/2/B/i", some 7⟩], quote := "any qualified replacement property shall be treated" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/A", some 156⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/B", some 157⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/A", some 156⟩, rules := [{ kind := .effect, who := "qualified replacement property", what := "treated as portion of converted qualified real property", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩, ⟨UsLaw.Usc.T26.«s2032A», "c/1", some 35⟩, ⟨UsLaw.Usc.T26.«s1033», "a/2/B/i", some 7⟩], quote := "any qualified replacement property shall be treated" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/B", some 157⟩, rules := [{ kind := .effect, who := "tax imposed by subsection (c)", what := "treated as tax imposed on partial disposition", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩], quote := "any tax imposed by subsection (c) on" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/C", some 158⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/C/i", some 159⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "h/2/C/ii", some 160⟩, rules := [] },
@@ -2108,9 +2125,9 @@ noncomputable def c_s2032A : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/1/B/i", some 171⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/1/B/ii", some 172⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2", some 173⟩, rules := [{ kind := .effect, who := "qualified exchange property", what := "treated as original property; recapture and participation carry over", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩, ⟨UsLaw.Usc.T26.«s2032A», "c/6", some 57⟩, ⟨UsLaw.Usc.T26.«s2032A», "i/2/A", some 174⟩, ⟨UsLaw.Usc.T26.«s2032A», "i/2/B", some 175⟩, ⟨UsLaw.Usc.T26.«s2032A», "i/2/C", some 176⟩], quote := "interest in qualified exchange property shall be" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/A", some 174⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/B", some 175⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/C", some 176⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/A", some 174⟩, rules := [{ kind := .effect, who := "qualified exchange property interest", what := "treated as portion of exchanged qualified real property", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩], quote := "any interest in qualified exchange property shall" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/B", some 175⟩, rules := [{ kind := .effect, who := "tax imposed by subsection (c)", what := "treated as tax imposed on partial disposition", refs := [⟨UsLaw.Usc.T26.«s2032A», "c", some 34⟩], quote := "any tax imposed by subsection (c) by" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/2/C", some 176⟩, rules := [{ kind := .effect, who := "subsection (c)(6)", what := "applied treating participation in exchanged property as exchange property", refs := [⟨UsLaw.Usc.T26.«s2032A», "c/6", some 57⟩], quote := "paragraph (6) of subsection (c) shall" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2032A», "i/3", some 177⟩, rules := [{ kind := .definition, who := "qualified exchange property", what := "real property used for same qualified use as exchanged", refs := [⟨UsLaw.Usc.T26.«s2032A», "b/2", some 18⟩, ⟨UsLaw.Usc.T26.«s2032A», "a", some 0⟩], quote := "term “qualified exchange property” means real" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177] }
 
@@ -2352,7 +2369,7 @@ noncomputable def c_s2055 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/3/J", some 39⟩, rules := [{ kind := .permission, who := "trustee", what := "void ab initio or reform trust failing section 664(d)(1)(D) or (2)(D)", refs := [⟨UsLaw.Usc.T26.«s2055», "e/3/B", some 16⟩, ⟨UsLaw.Usc.T26.«s664», "d", some 12⟩, ⟨UsLaw.Usc.T26.«s2055», "e/3/C/iii", some 27⟩, ⟨UsLaw.Usc.T26.«s2055», "e/3/J/i", some 40⟩, ⟨UsLaw.Usc.T26.«s2055», "e/3/J/ii", some 41⟩], quote := "trust may be— pursuant to a proceeding" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/3/J/i", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/3/J/ii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s2055», "e/4", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2055», "e/4", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/4/A", some 43⟩, rules := [{ kind := .effect, who := "work of art and copyright", what := "treated as separate properties for paragraph (2)", cond := ["qualified contribution"], refs := [⟨UsLaw.Usc.T26.«s2055», "e/2", some 11⟩, ⟨UsLaw.Usc.T26.«s2055», "e/4/B", some 44⟩, ⟨UsLaw.Usc.T26.«s2055», "e/4/C", some 45⟩], quote := "treated as separate properties for purposes of paragraph" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/4/B", some 44⟩, rules := [{ kind := .definition, who := "work of art", what := "tangible personal property with federal copyright", quote := "term “work of art” means any tangible" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2055», "e/4/C", some 45⟩, rules := [{ kind := .definition, who := "qualified contribution", what := "transfer to qualified organization for exempt purpose use", refs := [⟨UsLaw.Usc.T26.«s2055», "e/4/D", some 46⟩, ⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "term “qualified contribution” means any transfer" }] },
@@ -2404,7 +2421,8 @@ noncomputable def c_s2056 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/A", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/A/i", some 21⟩, rules := [{ kind := .effect, who := "qualified terminable interest property", what := "treated as passing to the surviving spouse", refs := [⟨UsLaw.Usc.T26.«s2056», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s2056», "b/7/B", some 23⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/A/ii", some 22⟩, rules := [{ kind := .effect, who := "qualified terminable interest property", what := "no part treated as passing to another person", refs := [⟨UsLaw.Usc.T26.«s2056», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T26.«s2056», "b/7/B", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/B", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/B", some 23⟩, rules := [{ kind := .effect, who := "subclause (II)", what := "does not apply to power exercisable only at death", refs := [⟨UsLaw.Usc.T26.«s2056», "b/7", some 19⟩], quote := "Subclause (II) shall not apply to a" },
+        { kind := .effect, who := "annuity", what := "treated similarly to income interest in property to extent in regulations", refs := [⟨UsLaw.Usc.T26.«s2056», "b/7", some 19⟩], quote := "an annuity shall be treated in a" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/B/i", some 24⟩, rules := [{ kind := .definition, who := "qualified terminable interest property", what := "property passing with qualifying income interest and election", refs := [⟨UsLaw.Usc.T26.«s2056», "b/7/B/i/I", some 25⟩, ⟨UsLaw.Usc.T26.«s2056», "b/7/B/i/II", some 26⟩, ⟨UsLaw.Usc.T26.«s2056», "b/7/B/i/III", some 27⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/B/i/I", some 25⟩, rules := [{ kind := .effect, who := "qualified terminable interest property", what := "property passes from the decedent", refs := [⟨UsLaw.Usc.T26.«s2056», "b/7/B/i", some 24⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2056», "b/7/B/i/II", some 26⟩, rules := [{ kind := .effect, who := "qualified terminable interest property", what := "surviving spouse has qualifying income interest for life", refs := [⟨UsLaw.Usc.T26.«s2056», "b/7/B/i", some 24⟩, ⟨UsLaw.Usc.T26.«s2056», "b/7/B/ii", some 28⟩], quote := "" }] },
@@ -2801,7 +2819,7 @@ noncomputable def c_s2503 : Coverage :=
   { sec := UsLaw.Usc.T26.«s2503»,
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s2503», "a", some 0⟩, rules := [{ kind := .definition, who := "taxable gifts", what := "total gifts during calendar year less subchapter C deductions", refs := [⟨UsLaw.Usc.T26.«s2522», "", none⟩], quote := "term “taxable gifts” means the total amount of gifts" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2503», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2503», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "b/1", some 2⟩, rules := [{ kind := .effect, who := "gifts", what := "exclude first $10,000 per donee per year", exc := ["gifts of future interests"], amt := "$10,000", quote := "first $10,000 of such gifts to such person shall not" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "b/2", some 3⟩, rules := [{ kind := .effect, who := "$10,000 exclusion amount", what := "adjusted for inflation and rounded to next lowest $1,000", when := "calendar year after 1998", refs := [⟨UsLaw.Usc.T26.«s2503», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s2503», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T26.«s2503», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T26.«s1», "f/3", some 17⟩], quote := "$10,000 amount contained in paragraph (1) shall be increased" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "b/2/A", some 4⟩, rules := [] },
@@ -2818,7 +2836,7 @@ noncomputable def c_s2503 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2503», "e/2/A", some 15⟩, rules := [{ kind := .definition, who := "qualified transfer", what := "tuition paid on behalf of individual to educational organization", refs := [⟨UsLaw.Usc.T26.«s170», "b/1/A/ii", some 10⟩], quote := "tuition to an educational organization described" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "e/2/B", some 16⟩, rules := [{ kind := .definition, who := "qualified transfer", what := "medical care payment to provider on behalf of individual", refs := [⟨UsLaw.Usc.T26.«s213», "d", some 7⟩], quote := "person who provides medical care (as defined in section 213(d))" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "f", some 17⟩, rules := [{ kind := .exemption, who := "individual", what := "waiver of survivor benefit not treated as gift transfer", refs := [⟨UsLaw.Usc.T26.«s401», "a/11", some 107⟩, ⟨UsLaw.Usc.T26.«s417», "", none⟩], quote := "waiver shall not be treated as a transfer of property by gift" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2503», "g", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2503», "g", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "g/1", some 19⟩, rules := [{ kind := .exemption, who := "lender", what := "loan of qualified work of art not treated as transfer", cond := ["loan to section 501(c)(3) organization and use related to purpose"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s2503», "g/1/A", some 20⟩, ⟨UsLaw.Usc.T26.«s2503», "g/1/B", some 21⟩], quote := "loan of a qualified work of art shall not be treated as a transfer" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "g/1/A", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2503», "g/1/B", some 21⟩, rules := [] },
@@ -2873,7 +2891,7 @@ noncomputable def c_s2512 : Coverage :=
 noncomputable def c_s2513 : Coverage :=
   { sec := UsLaw.Usc.T26.«s2513»,
     items := [
-      { loc := ⟨UsLaw.Usc.T26.«s2513», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2513», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2513», "a/1", some 1⟩, rules := [{ kind := .effect, who := "gift by spouse to third party", what := "considered made one-half by each spouse", cond := ["both spouses citizens or residents and both consent"], exc := ["donor creates general power of appointment in spouse"], refs := [⟨UsLaw.Usc.T26.«s2514», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s2513», "a/2", some 2⟩], quote := "considered as made one-half by him and one-half by his spouse" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2513», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "spouses", what := "both must signify consent under regulations", refs := [⟨UsLaw.Usc.T26.«s2513», "b", some 3⟩], quote := "both spouses have signified (under the regulations provided for in subsection (b)) their consent" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2513», "b", some 3⟩, rules := [] },
@@ -3147,24 +3165,16 @@ noncomputable def c_s2623 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2623», "", none⟩, rules := [{ kind := .effect, who := "taxable amount for direct skip", what := "value of property received by transferee", quote := "taxable amount in the case of a" }] }],
     worded := [none] }
 
-noncomputable def c_s2624 : Coverage :=
-  { sec := UsLaw.Usc.T26.«s2624»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T26.«s2624», "a", some 0⟩, rules := [{ kind := .effect, who := "property", what := "valued as of time of generation-skipping transfer", exc := ["otherwise provided in chapter"], quote := "valued as of the time of the" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2624», "b", some 1⟩, rules := [{ kind := .effect, who := "direct skip property in gross estate", what := "value determined under chapter 11 including sections 2032/2032A", refs := [⟨UsLaw.Usc.T26.«s2032», "", none⟩, ⟨UsLaw.Usc.T26.«s2032A», "", none⟩], quote := "value of such property for purposes of" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2624», "c", some 2⟩, rules := [{ kind := .permission, who := "taxpayer", what := "elect section 2032 valuation for taxable terminations at death", refs := [⟨UsLaw.Usc.T26.«s2032», "", none⟩], quote := "election may be made to value all" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2624», "d", some 3⟩, rules := [{ kind := .effect, who := "value of transferred property", what := "reduced by consideration provided by transferee", quote := "reduced by the amount of any consideration" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s931, c_s932, c_s933, c_s934, c_s937, c_s951, c_s951A, c_s951B, c_s952, c_s953, c_s954, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s964, c_s965, c_s970, c_s971, c_s982, c_s985, c_s986, c_s987, c_s988, c_s989, c_s991, c_s992, c_s993, c_s994, c_s995, c_s996, c_s997, c_s999, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1552, c_s1561, c_s1563, c_s2001, c_s2002, c_s2010, c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2031, c_s2032, c_s2032A, c_s2033, c_s2034, c_s2035, c_s2036, c_s2037, c_s2038, c_s2039, c_s2040, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2046, c_s2051, c_s2053, c_s2054, c_s2055, c_s2056, c_s2056A, c_s2058, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2201, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2207A, c_s2207B, c_s2208, c_s2209, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2518, c_s2519, c_s2522, c_s2523, c_s2524, c_s2601, c_s2602, c_s2603, c_s2611, c_s2612, c_s2613, c_s2621, c_s2622, c_s2623, c_s2624]
+noncomputable def all : List Coverage := [c_s912, c_s931, c_s932, c_s933, c_s934, c_s937, c_s951, c_s951A, c_s951B, c_s952, c_s953, c_s954, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s964, c_s965, c_s970, c_s971, c_s982, c_s985, c_s986, c_s987, c_s988, c_s989, c_s991, c_s992, c_s993, c_s994, c_s995, c_s996, c_s997, c_s999, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1552, c_s1561, c_s1563, c_s2001, c_s2002, c_s2010, c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2031, c_s2032, c_s2032A, c_s2033, c_s2034, c_s2035, c_s2036, c_s2037, c_s2038, c_s2039, c_s2040, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2046, c_s2051, c_s2053, c_s2054, c_s2055, c_s2056, c_s2056A, c_s2058, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2201, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2207A, c_s2207B, c_s2208, c_s2209, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2518, c_s2519, c_s2522, c_s2523, c_s2524, c_s2601, c_s2602, c_s2603, c_s2611, c_s2612, c_s2613, c_s2621, c_s2622, c_s2623]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s931, c_s932, c_s933, c_s934, c_s937, c_s951, c_s951A, c_s951B, c_s952, c_s953, c_s954].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962, c_s964, c_s965].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s970, c_s971, c_s982, c_s985, c_s986, c_s987, c_s988, c_s989, c_s991, c_s992, c_s993].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s994, c_s995, c_s996, c_s997, c_s999, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1552, c_s1561, c_s1563].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s2001, c_s2002, c_s2010, c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2031, c_s2032, c_s2032A].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s2033, c_s2034, c_s2035, c_s2036, c_s2037, c_s2038, c_s2039, c_s2040, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2046, c_s2051, c_s2053, c_s2054, c_s2055, c_s2056, c_s2056A, c_s2058].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2201, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2207A, c_s2207B, c_s2208, c_s2209, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2518, c_s2519, c_s2522].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s2523, c_s2524, c_s2601, c_s2602, c_s2603, c_s2611, c_s2612, c_s2613, c_s2621, c_s2622, c_s2623, c_s2624].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s912, c_s931, c_s932, c_s933, c_s934, c_s937, c_s951, c_s951A, c_s951B, c_s952, c_s953].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s954, c_s956, c_s957, c_s958, c_s959, c_s960, c_s961, c_s962].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s964, c_s965, c_s970, c_s971, c_s982, c_s985, c_s986].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s987, c_s988, c_s989, c_s991, c_s992, c_s993, c_s994, c_s995].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s996, c_s997, c_s999, c_s1501, c_s1502, c_s1503, c_s1504, c_s1505, c_s1552, c_s1561, c_s1563, c_s2001, c_s2002, c_s2010].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2031, c_s2032, c_s2032A, c_s2033, c_s2034, c_s2035].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s2036, c_s2037, c_s2038, c_s2039, c_s2040, c_s2041, c_s2042, c_s2043, c_s2044, c_s2045, c_s2046, c_s2051, c_s2053, c_s2054, c_s2055, c_s2056, c_s2056A, c_s2058, c_s2101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok7 : [c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2201, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2207A, c_s2207B, c_s2208, c_s2209, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2511, c_s2512, c_s2513, c_s2514, c_s2515, c_s2516, c_s2518, c_s2519, c_s2522, c_s2523].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok8 : [c_s2524, c_s2601, c_s2602, c_s2603, c_s2611, c_s2612, c_s2613, c_s2621, c_s2622, c_s2623].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T26.N6

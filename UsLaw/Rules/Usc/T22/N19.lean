@@ -200,7 +200,7 @@ noncomputable def c_s4006 : Coverage :=
 noncomputable def c_s4007 : Coverage :=
   { sec := UsLaw.Usc.T22.«s4007»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s4007», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4007», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4007», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "establish maximum time in class limitations by regulation", refs := [⟨UsLaw.Usc.T22.«s4007», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s4007», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T22.«s4007», "a/1/C", some 4⟩], quote := "Secretary shall, by regulation, establish" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4007», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4007», "a/1/B", some 3⟩, rules := [] },
@@ -304,7 +304,7 @@ noncomputable def c_s4012 : Coverage :=
   { sec := UsLaw.Usc.T22.«s4012»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s4012», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of State", what := "terminate appointment of consular agent", quote := "Secretary of State may terminate at" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s4012», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T22.«s4012», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate appointment of any foreign national employee", quote := "Secretary may terminate at any time" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s4012a : Coverage :=
@@ -954,7 +954,7 @@ noncomputable def c_s4056 : Coverage :=
         { kind := .duty, who := "participant's employing office in Congress", what := "make matching contribution to Fund from salary appropriation or fund", quote := "shall make a matching contribution (from the" },
         { kind := .effect, who := "participant", what := "full-contribution Congressional service counted as creditable service for this part", quote := "All periods of service for which full" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4056», "i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s4056», "i/1", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4056», "i/1", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4056», "i/1/A", some 24⟩, rules := [{ kind := .effect, who := "participant", what := "service credited for former spouse despite missing leave without pay election", refs := [⟨UsLaw.Usc.T22.«s4056», "c/1", some 9⟩, ⟨UsLaw.Usc.T22.«s4056», "c/2", some 10⟩], quote := "under subsection (c)(1) or (2) but" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4056», "i/1/B", some 25⟩, rules := [{ kind := .effect, who := "participant", what := "service credited for former spouse despite unrepaid refund", exc := ["former spouse received portion of lump sum"], refs := [⟨UsLaw.Usc.T22.«s4056», "d", some 11⟩], quote := "under subsection (d) but for the" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4056», "i/2", some 26⟩, rules := [{ kind := .prohibition, who := "former spouse", what := "not considered married for periods assumed creditable service under cited provisions", refs := [⟨UsLaw.Usc.T22.«s4056», "i/2", some 26⟩], quote := "shall not be considered as married to" }] },
@@ -1145,7 +1145,7 @@ noncomputable def c_s4069_1 : Coverage :=
   { sec := UsLaw.Usc.T22.«s4069–1»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s4069–1», "a", some 0⟩, rules := [{ kind := .effect, who := "22 U.S.C. 4067", what := "apply to specified civil service spouse equity provisions", refs := [⟨UsLaw.Usc.T22.«s4067», "", none⟩], quote := "shall apply with respect to section" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s4069–1», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4069–1», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4069–1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "pay participant payments to other person as court order provides", cond := ["expressly provided in court order or spousal agreement"], quote := "shall be paid (in whole or" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4069–1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "b/1", what := "applies only to payments made after written notice received", refs := [⟨UsLaw.Usc.T22.«s4069–1», "b/1", some 2⟩], quote := "Paragraph (1) shall only apply to" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4069–1», "c", some 4⟩, rules := [{ kind := .definition, who := "qualified former wife or husband", what := "former spouse married at least 9 months but at most 10 years", cond := ["individual performed at least 18 months civilian service"], refs := [⟨UsLaw.Usc.T22.«s4069–1», "c/1", some 5⟩, ⟨UsLaw.Usc.T22.«s4069–1», "c/2", some 6⟩], quote := "“qualified former wife or husband” means" }] },
@@ -1492,7 +1492,7 @@ noncomputable def c_s4071j : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "a/7", some 19⟩, rules := [{ kind := .effect, who := "maximum amount payable to former spouse", what := "50% of participant benefits minus aggregate payable to all others", refs := [⟨UsLaw.Usc.T22.«s4071j», "a", some 0⟩], quote := "maximum amount payable to any former" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "b", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/1", some 21⟩, rules := [{ kind := .right, who := "former spouse married for required period", what := "share of survivor benefits payable to surviving spouse", exc := ["expressly provided otherwise by agreement or court order"], refs := [⟨UsLaw.Usc.T22.«s4071j», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T22.«s4071j», "b/2", some 22⟩], quote := "entitled to a share, determined under" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/2", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/2", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/2/A", some 23⟩, rules := [{ kind := .effect, who := "former spouse's survivor share", what := "100 percent", cond := ["married throughout entire creditable service"], refs := [⟨UsLaw.Usc.T22.«s4071j», "b/1", some 21⟩], quote := "100 percent if such former spouse" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/2/B", some 24⟩, rules := [{ kind := .effect, who := "former spouse's survivor share", what := "pro rata share of 100 percent", cond := ["not married throughout entire creditable service"], refs := [⟨UsLaw.Usc.T22.«s4071j», "b/1", some 21⟩], quote := "a pro rata share of 100" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4071j», "b/3", some 25⟩, rules := [{ kind := .prohibition, who := "former spouse", what := "receiving benefit under subsection (b)", cond := ["remarries before age 55 before commencement of benefit"], refs := [⟨UsLaw.Usc.T22.«s4071j», "b", some 20⟩], quote := "former spouse shall not be qualified" }] },
@@ -1874,7 +1874,7 @@ noncomputable def c_s4111 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s4111», "c", some 6⟩, rules := [{ kind := .right, who := "labor organization", what := "intervene regarding petition and be placed on election ballot", cond := ["designated by 10 percent of unit or exclusive representative"], refs := [⟨UsLaw.Usc.T22.«s4111», "c/1", some 7⟩, ⟨UsLaw.Usc.T22.«s4111», "c/2", some 8⟩], quote := "may intervene with respect to a petition" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4111», "c/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4111», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s4111», "d", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4111», "d", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4111», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "determine voter eligibility and establish regulations governing election", refs := [⟨UsLaw.Usc.T22.«s4111», "d/1/A", some 11⟩, ⟨UsLaw.Usc.T22.«s4111», "d/1/B", some 12⟩], quote := "The Board shall determine who is eligible" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4111», "d/1/A", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4111», "d/1/B", some 12⟩, rules := [] },
@@ -1924,7 +1924,7 @@ noncomputable def c_s4113 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s4113», "e/4/C", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4113», "e/5", some 20⟩, rules := [{ kind := .duty, who := "Department and exclusive representative", what := "negotiate jointly regarding multi-agency conditions of employment", refs := [⟨UsLaw.Usc.T22.«s4113», "e", some 12⟩], quote := "negotiate jointly with respect to conditions of" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4113», "e/6", some 21⟩, rules := [{ kind := .duty, who := "Department and exclusive representative", what := "execute written agreement and implement upon agreement", when := "if agreement reached and requested", refs := [⟨UsLaw.Usc.T22.«s4113», "e", some 12⟩], quote := "execute, upon the request of any party" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s4113», "f", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4113», "f", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4113», "f/1", some 23⟩, rules := [{ kind := .effect, who := "agreement between Department and exclusive representative", what := "subject to approval by Secretary", quote := "subject to approval by the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4113», "f/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve agreement within 30 days unless contrary to law", when := "within 30 days after date of agreement", quote := "Secretary shall approve the agreement within 30" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4113», "f/3", some 25⟩, rules := [{ kind := .effect, who := "agreement", what := "takes effect after 30 days and becomes binding", exc := ["Secretary disapproves by finding under paragraph (2)"], when := "after 30 days from execution", refs := [⟨UsLaw.Usc.T22.«s4113», "f/2", some 24⟩], quote := "agreement shall take effect after 30" }] },
@@ -2105,7 +2105,7 @@ noncomputable def c_s4133 : Coverage :=
   { sec := UsLaw.Usc.T22.«s4133»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s4133», "a", some 0⟩, rules := [{ kind := .right, who := "grievant, witness, labor organization, or involved person", what := "free from restraint, interference, coercion, harassment, discrimination, reprisal", quote := "shall be free from any restraint" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s4133», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s4133», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s4133», "b/1", some 2⟩, rules := [{ kind := .right, who := "grievant", what := "representative of own choosing at every stage", quote := "right to a representative of his or" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4133», "b/2", some 3⟩, rules := [{ kind := .right, who := "exclusive representative", what := "appear during grievance proceedings of bargaining unit member", cond := ["member not represented by exclusive representative"], quote := "exclusive representative shall have the right to" }] },
       { loc := ⟨UsLaw.Usc.T22.«s4133», "b/3", some 4⟩, rules := [{ kind := .right, who := "grievant and representative", what := "reasonable administrative leave to prepare, present, and attend", cond := ["representative is Service member or Department employee"], quote := "shall be granted reasonable periods of administrative" }] },

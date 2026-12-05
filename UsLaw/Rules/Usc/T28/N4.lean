@@ -479,8 +479,8 @@ noncomputable def c_s655 : Coverage :=
       { loc := ⟨UsLaw.Usc.T28.«s655», "a/2", some 2⟩, rules := [{ kind := .power, who := "arbitrator", what := "administer oaths and affirmations", scope := "within judicial district", refs := [⟨UsLaw.Usc.T28.«s654», "", none⟩], quote := "administer oaths and affirmations" }] },
       { loc := ⟨UsLaw.Usc.T28.«s655», "a/3", some 3⟩, rules := [{ kind := .power, who := "arbitrator", what := "make awards", scope := "within judicial district", refs := [⟨UsLaw.Usc.T28.«s654», "", none⟩], quote := "make awards" }] },
       { loc := ⟨UsLaw.Usc.T28.«s655», "b", some 4⟩, rules := [{ kind := .duty, who := "each district court", what := "establish certification standards and certify arbitrators", refs := [⟨UsLaw.Usc.T28.«s655», "b/1", some 5⟩, ⟨UsLaw.Usc.T28.«s655», "b/2", some 6⟩], quote := "establish standards for the certification of" }] },
-      { loc := ⟨UsLaw.Usc.T28.«s655», "b/1", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T28.«s655», "b/2", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T28.«s655», "b/1", some 5⟩, rules := [{ kind := .duty, who := "arbitrator", what := "take oath or affirmation described in section 453", refs := [⟨UsLaw.Usc.T28.«s453», "", none⟩], quote := "shall take the oath or affirmation" }] },
+      { loc := ⟨UsLaw.Usc.T28.«s655», "b/2", some 6⟩, rules := [{ kind := .effect, who := "arbitrator", what := "subject to disqualification rules under section 455", refs := [⟨UsLaw.Usc.T28.«s455», "", none⟩], quote := "shall be subject to the disqualification" }] },
       { loc := ⟨UsLaw.Usc.T28.«s655», "c", some 7⟩, rules := [{ kind := .right, who := "individual serving as arbitrator", what := "entitled to quasi-judicial immunities and protections", quote := "entitled to the immunities and protections" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 

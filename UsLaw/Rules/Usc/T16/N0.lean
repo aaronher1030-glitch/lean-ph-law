@@ -221,7 +221,7 @@ noncomputable def c_s17j_2 : Coverage :=
 noncomputable def c_s1a_7b : Coverage :=
   { sec := UsLaw.Usc.T16.«s1a–7b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s1a–7b», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s1a–7b», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s1a–7b», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Second Amendment protects right to bear arms", quote := "The 2d amendment to the Constitution" }] },
       { loc := ⟨UsLaw.Usc.T16.«s1a–7b», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds regulation restricts firearms in national wildlife refuges", quote := "Section 27.42 of title 50," }] },
       { loc := ⟨UsLaw.Usc.T16.«s1a–7b», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds regulations prevent exercise of Second Amendment rights", quote := "The regulations described in paragraph (2)" }] },

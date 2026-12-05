@@ -745,7 +745,7 @@ noncomputable def c_s701n : Coverage :=
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/3/A", some 23⟩, rules := [{ kind := .duty, who := "farmer, rancher, or subdivision", what := "repay reasonable construction cost with interest within thirty years", amt := "max 30 years", refs := [⟨UsLaw.Usc.T33.«s701n», "b/1", some 20⟩], quote := "shall require the farmer, rancher" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/3/B", some 24⟩, rules := [{ kind := .prohibition, who := "Secretary of the Army", what := "construct well without necessary State and local permits obtained", refs := [⟨UsLaw.Usc.T33.«s701n», "b/1", some 20⟩], quote := "Secretary shall not construct any" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/4", some 25⟩, rules := [{ kind := .effect, who := "Federal share", what := "federal share for water transportation shall be 100 per centum", amt := "100%", refs := [⟨UsLaw.Usc.T33.«s701n», "b/2", some 21⟩], quote := "Federal share for the transportation" }] },
-      { loc := ⟨UsLaw.Usc.T33.«s701n», "b/5", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T33.«s701n», "b/5", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/5/A", some 27⟩, rules := [{ kind := .definition, who := "construction", what := "construction, reconstruction, or repair", scope := "/us/usc/t33/s701n/b", quote := "“construction” includes construction, reconstruction" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/5/B", some 28⟩, rules := [{ kind := .definition, who := "distressed area", what := "area with drought-caused inadequate water supply threatening health or property", scope := "/us/usc/t33/s701n/b", quote := "“distressed area” means an area" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701n», "b/5/C", some 29⟩, rules := [{ kind := .definition, who := "political subdivision", what := "public body created under State law with water supply jurisdiction", scope := "/us/usc/t33/s701n/b", quote := "“political subdivision” means a city" }] },
@@ -854,7 +854,8 @@ noncomputable def c_s701q_1 : Coverage :=
 noncomputable def c_s701r : Coverage :=
   { sec := UsLaw.Usc.T33.«s701r»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s701r», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s701r», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "allot funds for emergency streambank and shoreline protection works", amt := "max $50,000,000 per year; max $15,000,000 per locality", quote := "Secretary of the Army is authorized to allot" },
+        { kind := .duty, who := "non-Federal interest", what := "cover project costs exceeding the allotted Federal cost share amount", cond := ["Federal cost share exceeds the allotted amount"], quote := "non-Federal interest shall be responsible" }] }],
     worded := [none] }
 
 noncomputable def c_s701r_1 : Coverage :=
@@ -865,38 +866,59 @@ noncomputable def c_s701r_1 : Coverage :=
       { loc := ⟨UsLaw.Usc.T33.«s701r–1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "head of the Agency concerned", what := "Chief of Engineers or Commissioner, Bureau of Reclamation", quote := "“head of the Agency concerned” means" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701r–1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "water resources projects to be constructed in the future", what := "future projects and uncompleted road relocations on existing projects", quote := "“water resources projects to be constructed in the future”" }] },
       { loc := ⟨UsLaw.Usc.T33.«s701r–1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "time of the taking", what := "date of relocation agreement, condemnation filing, or agreed date", quote := "“time of the taking” is" }] },
-      { loc := ⟨UsLaw.Usc.T33.«s701r–1», "b", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T33.«s701r–1», "c", some 6⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s701r–1», "b", some 5⟩, rules := [{ kind := .power, who := "head of the Agency concerned", what := "improve, reconstruct, and maintain public roads used for project access", cond := ["in public interest", "saving in Federal cost", "restoration agreed"], quote := "Agency may improve, reconstruct, and maintain" },
+        { kind := .power, who := "head of the Agency concerned", what := "contract with local authority to improve, reconstruct, and maintain roads", quote := "may contract with the local authority" },
+        { kind := .effect, who := "head of the Agency concerned", what := "responsibility for road improvement, reconstruction, and maintenance ceases", when := "at completion of construction", quote := "responsibility of the Agency for improvement, reconstruction" }] },
+      { loc := ⟨UsLaw.Usc.T33.«s701r–1», "c", some 6⟩, rules := [{ kind := .duty, who := "Federal Government", what := "provide substitute road serving similarly and reasonably as well", cond := ["taking of existing public road necessitates replacement"], quote := "substitute provided will, as nearly as practicable" },
+        { kind := .power, who := "head of the agency concerned", what := "construct substitute roads to State or local new road design standards", quote := "authorized to construct such substitute roads" },
+        { kind := .power, who := "head of the agency concerned", what := "construct substitute road to higher standard", cond := ["State requests and pays additional costs before construction"], quote := "authorized to construct such road to such higher standard" },
+        { kind := .effect, who := "Federal costs under this subsection", what := "be part of nonreimbursable project costs", quote := "Federal costs under the provisions of this subsection" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s701s : Coverage :=
   { sec := UsLaw.Usc.T33.«s701s»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s701s», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s701s», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "allot funds for small structural and nonstructural flood control projects", amt := "max $90,000,000 per fiscal year; max $15,000,000 per locality", refs := [⟨UsLaw.Usc.T33.«s701a», "", none⟩], quote := "Secretary of the Army is authorized to allot" },
+        { kind := .duty, who := "Secretary of the Army", what := "allot amount sufficient to complete Federal participation in the project", quote := "amount allotted for a project shall be sufficient" },
+        { kind := .duty, who := "United States", what := "ensure work is complete in itself and not committed to additions", exc := ["normal procedure for preliminary examination and survey"], quote := "work shall be complete in itself" }] }],
     worded := [none] }
 
 noncomputable def c_s701t : Coverage :=
   { sec := UsLaw.Usc.T33.«s701t»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s701t», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s701t», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize emergency fund for flood control works repair and restoration", amt := "$25,000,000", quote := "sum of $25,000,000 is authorized" },
+        { kind := .duty, who := "local interests", what := "provide lands, easements, rights of way and maintain completed works", quote := "local interests shall provide without cost" },
+        { kind := .power, who := "Secretary of the Army", what := "allot existing flood-control appropriations pending emergency fund appropriation", quote := "Secretary of the Army may allot" },
+        { kind := .prohibition, who := "Secretary of the Army", what := "divert unobligated funds from Flood control, general for specific purposes", quote := "funds allotted under this authority shall not be diverted" }] }],
     worded := [none] }
 
 noncomputable def c_s701u : Coverage :=
   { sec := UsLaw.Usc.T33.«s701u»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s701u», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s701u», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "allot funds for expenses attending foreign international engineering conferences", quote := "Secretary of the Army is authorized to allot" },
+        { kind := .prohibition, who := "Corps of Engineers", what := "send more than ten representatives to any one conference", quote := "not more than ten representatives of the Corps" }] }],
     worded := [none] }
 
 noncomputable def c_s702 : Coverage :=
   { sec := UsLaw.Usc.T33.«s702»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "carry on continuously Mississippi River Commission flood control plans", scope := "Head of Passes to mouth of Ohio River", quote := "Secretary of the Army is empowered, authorized, and directed" },
+        { kind := .power, who := "Mississippi River Commission", what := "allot funds for improvements to watercourses connected with Mississippi River", quote := "may, in the discretion of said commission, receive allotments" },
+        { kind := .duty, who := "Secretary of the Army", what := "turn over completed flood control levee to protected levee district", when := "upon completion of any levee", quote := "said levee shall be turned over" }] }],
     worded := [none] }
 
 noncomputable def c_s702a : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a», "", none⟩, rules := [{ kind := .effect, who := "Mississippi River 1927 project", what := "be adopted and authorized under Secretary direction and Chief supervision", quote := "project for the flood control of the Mississippi River" },
+        { kind := .establishment, who := "President", what := "board to consider engineering differences between project and Commission plans", quote := "board to consist of the Chief of Engineers" },
+        { kind := .duty, who := "President", what := "make decisions on board recommendations to be followed in project execution", quote := "decision of the President upon all recommendations" },
+        { kind := .prohibition, who := "board", what := "exercise power or authority beyond provided study and recommendations", quote := "board shall not have any power or authority" },
+        { kind := .duty, who := "board", what := "make surveys between Baton Rouge and Cape Girardeau before non-levee works", quote := "Such surveys shall be made between Baton Rouge" },
+        { kind := .duty, who := "United States", what := "build diversion works and outlets to amply protect adjacent lands", refs := [⟨UsLaw.Usc.T33.«s702a», "", none⟩, ⟨UsLaw.Usc.T33.«s702b», "", none⟩, ⟨UsLaw.Usc.T33.«s702c», "", none⟩, ⟨UsLaw.Usc.T33.«s702d», "", none⟩, ⟨UsLaw.Usc.T33.«s702e», "", none⟩, ⟨UsLaw.Usc.T33.«s702f», "", none⟩, ⟨UsLaw.Usc.T33.«s702g», "", none⟩, ⟨UsLaw.Usc.T33.«s702h», "", none⟩, ⟨UsLaw.Usc.T33.«s702i», "", none⟩, ⟨UsLaw.Usc.T33.«s702j», "", none⟩, ⟨UsLaw.Usc.T33.«s702k», "", none⟩, ⟨UsLaw.Usc.T33.«s702l», "", none⟩, ⟨UsLaw.Usc.T33.«s702m», "", none⟩, ⟨UsLaw.Usc.T33.«s704», "", none⟩], quote := "all diversion works and outlets constructed under" },
+        { kind := .duty, who := "United States", what := "protect areas within pending floodways equal to contiguous west side levees", when := "pending completion of any floodway, spillway, or diversion", quote := "areas within the same shall be given the same" },
+        { kind := .appropriation, who := "Congress", what := "authorize appropriations for flood control of the Mississippi River project", amt := "$325,000,000", quote := "sum of $325,000,000 is authorized" },
+        { kind := .effect, who := "unexpended balances of pre-May 15, 1928 appropriations", what := "be available for expenditure under specified Mississippi River flood control sections", refs := [⟨UsLaw.Usc.T33.«s702a», "", none⟩, ⟨UsLaw.Usc.T33.«s702b», "", none⟩, ⟨UsLaw.Usc.T33.«s702c», "", none⟩, ⟨UsLaw.Usc.T33.«s702d», "", none⟩, ⟨UsLaw.Usc.T33.«s702e», "", none⟩, ⟨UsLaw.Usc.T33.«s702f», "", none⟩, ⟨UsLaw.Usc.T33.«s702g», "", none⟩, ⟨UsLaw.Usc.T33.«s702h», "", none⟩, ⟨UsLaw.Usc.T33.«s702i», "", none⟩, ⟨UsLaw.Usc.T33.«s702j», "", none⟩, ⟨UsLaw.Usc.T33.«s702k», "", none⟩, ⟨UsLaw.Usc.T33.«s702l», "", none⟩, ⟨UsLaw.Usc.T33.«s702m», "", none⟩], quote := "unexpended balances of appropriations prior to May 15, 1928" }] }],
     worded := [none] }
 
 noncomputable def c_s702a_1 : Coverage :=
@@ -970,7 +992,8 @@ noncomputable def c_s702a_12 : Coverage :=
 noncomputable def c_s702a_1a : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a–1a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a–1a», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a–1a», "", none⟩, rules := [{ kind := .effect, who := "Lower Mississippi River flood control project", what := "be modified and adopted in accordance with April 6, 1937 report", refs := [⟨UsLaw.Usc.T33.«s642a», "", none⟩, ⟨UsLaw.Usc.T33.«s702a», "", none⟩, ⟨UsLaw.Usc.T33.«s702a–1», "", none⟩, ⟨UsLaw.Usc.T33.«s702a–2», "", none⟩, ⟨UsLaw.Usc.T33.«s702d», "", none⟩, ⟨UsLaw.Usc.T33.«s702e», "", none⟩, ⟨UsLaw.Usc.T33.«s702h», "", none⟩, ⟨UsLaw.Usc.T33.«s702i», "", none⟩, ⟨UsLaw.Usc.T33.«s702m», "", none⟩, ⟨UsLaw.Usc.T33.«s704», "", none⟩], quote := "project for flood control of the Lower Mississippi River" },
+        { kind := .appropriation, who := "Congress", what := "authorize additional appropriations for modified Lower Mississippi River project", amt := "$40,000,000", quote := "authorized to be appropriated in addition to the sums" }] }],
     worded := [none] }
 
 noncomputable def c_s702a_1b : Coverage :=
@@ -994,13 +1017,18 @@ noncomputable def c_s702a_3 : Coverage :=
 noncomputable def c_s702a_4 : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a–4»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a–4», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a–4», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "construct Boeuf and Tensas fuse-plug levees to 1914 grade, 1928 section", when := "after Eudora Floodway constructed and ready for operation", quote := "fuse-plug levees now at the head of the Boeuf" },
+        { kind := .duty, who := "United States", what := "construct Atchafalaya Basin west side fuse-plug levees to specified standards", quote := "fuse-plug levees at the head of the Atchafalaya Basin on the west side" },
+        { kind := .duty, who := "United States", what := "construct and raise Atchafalaya Basin east side fuse-plug levees", refs := [⟨UsLaw.Usc.T33.«s702a–3», "", none⟩], quote := "fuse-plug levees at the head of the Atchafalaya Basin on the east side" },
+        { kind := .duty, who := "United States", what := "reconstruct and maintain remaining fuse-plug levee stretches", refs := [⟨UsLaw.Usc.T33.«s702a–3», "", none⟩], quote := "stretches of said levees which are left" },
+        { kind := .power, who := "United States", what := "expend funds appropriated under sections 702g-1 and 702k-1 for fuse-plug levees", refs := [⟨UsLaw.Usc.T33.«s702g–1», "", none⟩, ⟨UsLaw.Usc.T33.«s702k–1», "", none⟩], quote := "Any funds appropriated under authority of sections" }] }],
     worded := [none] }
 
 noncomputable def c_s702a_5 : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a–5»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a–5», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a–5», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "construct back-protection levee north of Eudora Floodway to specified standards", quote := "back-protection levee north of the Eudora Floodway shall be constructed" },
+        { kind := .duty, who := "United States", what := "leave openings in back levee north of Eudora Floodway for flood waters | until: Eudora Floodway is in operative condition", quote := "there shall be left in this back levee" }] }],
     worded := [none] }
 
 noncomputable def c_s702a_6 : Coverage :=
@@ -1012,7 +1040,7 @@ noncomputable def c_s702a_6 : Coverage :=
 noncomputable def c_s702a_7 : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a–7»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a–7», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a–7», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "construct specified railroad and highway crossings over floodways at own cost", cond := ["equitable agreements made", "agencies maintain crossings", "railroads waive damages"], refs := [⟨UsLaw.Usc.T33.«s702a–6», "", none⟩], quote := "United States shall construct, at its own cost" }] }],
     worded := [none] }
 
 noncomputable def c_s702a_8 : Coverage :=
@@ -1024,7 +1052,12 @@ noncomputable def c_s702a_8 : Coverage :=
 noncomputable def c_s702a_9 : Coverage :=
   { sec := UsLaw.Usc.T33.«s702a–9»,
     items := [
-      { loc := ⟨UsLaw.Usc.T33.«s702a–9», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T33.«s702a–9», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "expend appropriated funds on reservoir project", exc := ["assurances satisfactory to Secretary given"], refs := [⟨UsLaw.Usc.T33.«s702g–1», "", none⟩, ⟨UsLaw.Usc.T33.«s702k–1», "", none⟩], quote := "No money appropriated under sections 702g–1" },
+        { kind := .permission, who := "United States", what := "undertake construction of dam without delay", cond := ["dam site acquired", "assurances furnished"], quote := "construction of any dam authorized herein may" },
+        { kind := .permission, who := "local agency", what := "be reimbursed one-half excess expenditures", cond := ["expenditures exceed present estimated construction cost"], amt := "1/2 excess expenditures", quote := "local agency concerned may be reimbursed" },
+        { kind := .power, who := "Secretary of the Army", what := "acquire necessary lands easements and rights-of-way", cond := ["benefits accrue outside State", "local contribution received"], quote := "Secretary of the Army may acquire" },
+        { kind := .duty, who := "Secretary of the Army", what := "determine proportion of estimated cost each entity contributes", quote := "Secretary of the Army shall determine" },
+        { kind := .effect, who := "provision (c)", what := "not apply to project", cond := ["not less than 75% benefits accrue outside State"], quote := "provision (c) of this section shall not" }] }],
     worded := [none] }
 
 noncomputable def c_s702b : Coverage :=

@@ -1,18 +1,115 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T13.S0
 import UsLaw.Usc.T16.S11
+import UsLaw.Usc.T2.S3
 import UsLaw.Usc.T25.S7
 import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T42.S10
 import UsLaw.Usc.T42.S8
 import UsLaw.Usc.T42.S9
 import UsLaw.Usc.T44.S1
+import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T50.S2
 
 namespace UsLaw.Rules.Usc.T42.N55
 open UsLaw
+
+noncomputable def c_s2000e_16b : Coverage :=
+  { sec := UsLaw.Usc.T42.«s2000e–16b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "covered employers", what := "discrimination against Presidential appointees or State employees", refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s1219», "", none⟩], quote := "shall be made free from any discrimination" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/1", some 5⟩, rules := [{ kind := .effect, who := "remedies under section 1219(a)(1) and section 2000e–16c(a)", what := "include specified Title VII and Section 1981 remedies", cond := ["violation of subsection (a)(1) or (a)(3)"], refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16b», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s1981», "", none⟩, ⟨UsLaw.Usc.T42.«s1981a», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–5», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–16», "d", some 8⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "may include, in the case of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/2", some 6⟩, rules := [{ kind := .effect, who := "remedies under section 1219(a)(1) and section 2000e–16c(a)", what := "include remedies appropriate under [ref]", cond := ["violation of subsection (a)(2)"], refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "may include, in the case of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16b», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "adjudicator", what := "award punitive damages", refs := [⟨UsLaw.Usc.T42.«s2000e–16b», "b", some 4⟩], quote := "may not include punitive damages" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2000e_16c : Coverage :=
+  { sec := UsLaw.Usc.T42.«s2000e–16c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩, rules := [{ kind := .effect, who := "rights, protections, and remedies under [ref]", what := "apply to specified employees of State elected officials", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "a/3", some 3⟩], quote := "shall apply with respect to employment" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/1", some 5⟩, rules := [{ kind := .right, who := "individual referred to in subsection (a)", what := "file complaint with EEOC", when := "not later than 180 days after violation", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "may file a complaint alleging a" },
+        { kind := .duty, who := "Equal Employment Opportunity Commission", what := "determine violation and set relief by final order", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "shall determine whether a violation has" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/A", some 7⟩, rules := [{ kind := .effect, who := "[ref]", what := "apply to any proceeding under this section", quote := "shall apply with respect to any proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/B", some 8⟩, rules := [{ kind := .definition, who := "any charge filed by a member of Commission...", what := "complaint filed under this section", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b/2/A", some 7⟩], quote := "means a complaint filed under this section" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "c", some 9⟩, rules := [{ kind := .right, who := "party aggrieved by final order", what := "obtain review under chapter 158 of title 28", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩], quote := "may obtain a review of such order" },
+        { kind := .definition, who := "agency", what := "Equal Employment Opportunity Commission for review under chapter 158", quote := "shall be an “agency” as that" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d", some 10⟩, rules := [{ kind := .duty, who := "reviewing court", what := "set aside final order under subsection (b)", cond := ["arbitrary, unprocedural, or unsupported by evidence"], refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "b", some 4⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/1", some 11⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/2", some 12⟩, ⟨UsLaw.Usc.T42.«s2000e–16c», "d/3", some 13⟩], quote := "court shall set aside a final" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "d/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–16c», "e", some 14⟩, rules := [{ kind := .power, who := "court", what := "allow attorney's fees to prevailing individual", refs := [⟨UsLaw.Usc.T42.«s2000e–16c», "a", some 0⟩], quote := "attorney’s fees may be allowed by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s2000e_17 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s2000e–17»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–17», "", none⟩, rules := [{ kind := .prohibition, who := "agency or officer of United States", what := "deny, withhold, terminate, or suspend Government contract", exc := ["prior hearing and adjudication under [ref]"], quote := "No Government contract, or portion thereof" },
+        { kind := .effect, who := "affirmative action plan", what := "deemed accepted when compliance agency accepts without OFCC disapproval", when := "unless OFCC disapproves within 45 days", refs := [⟨UsLaw.Usc.T42.«s2000e–17», "", none⟩], quote := "deemed to have been accepted by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2000e_2 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s2000e–2»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employer", what := "not fail to hire, discharge, or discriminate based on protected traits", quote := "fail or refuse to hire or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employer", what := "not limit, segregate, or classify employees or applicants discriminatorily", quote := "limit, segregate, or classify his employees" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "b", some 3⟩, rules := [{ kind := .prohibition, who := "employment agency", what := "not fail to refer, classify, or discriminate based on protected traits", quote := "fail or refuse to refer for" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not exclude, expel, or discriminate based on protected traits", quote := "exclude or to expel from its" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not limit, segregate, classify, or fail to refer individuals discriminatorily", quote := "limit, segregate, or classify its membership" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "labor organization", what := "not cause or attempt to cause employer discrimination", quote := "cause or attempt to cause an" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "d", some 8⟩, rules := [{ kind := .prohibition, who := "employer, labor organization, or training committee", what := "not discriminate in training or apprenticeship programs", quote := "discriminate against any individual because of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "e", some 9⟩, rules := [{ kind := .exemption, who := "employer, agency, union, training committee, or school", what := "act on religion, sex, national origin if BFOQ or religious school", quote := "bona fide occupational qualification reasonably necessary" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "f", some 10⟩, rules := [{ kind := .exemption, who := "employer, labor organization, committee, or agency", what := "act with respect to Communist Party or registered organization member", quote := "phrase “unlawful employment practice” shall not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g", some 11⟩, rules := [{ kind := .exemption, who := "employer, employment agency, or labor organization", what := "fail to hire, discharge, or refuse referral for unfulfilled security requirements", cond := ["position has national security requirement", "individual has not fulfilled requirement"], refs := [⟨UsLaw.Usc.T42.«s2000e–2», "g/1", some 12⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "g/2", some 13⟩], quote := "not fulfilled or has ceased to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "g/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "h", some 14⟩, rules := [{ kind := .exemption, who := "employer", what := "apply bona fide seniority, merit, production, or location systems, or authorized wage differentials", quote := "bona fide seniority or merit system" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "i", some 15⟩, rules := [{ kind := .exemption, who := "business or enterprise", what := "give preferential treatment to Indians living on or near reservation", scope := "on or near Indian reservation", quote := "preferential treatment is given to any" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "j", some 16⟩, rules := [{ kind := .effect, who := "subchapter", what := "not require preferential treatment to correct numeric or percentage imbalances", quote := "Nothing contained in this subchapter shall" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A/i", some 20⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish disparate impact practice by showing practice causes impact and no business necessity", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/i", some 23⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/ii", some 24⟩], quote := "practice that causes a disparate impact" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/A/ii", some 21⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish disparate impact practice by showing alternative practice refused by respondent", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "k/1/C", some 25⟩], quote := "complaining party makes the demonstration" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/i", some 23⟩, rules := [{ kind := .duty, who := "complaining party", what := "demonstrate each challenged practice causes disparate impact unless inseparable", quote := "each particular challenged employment practice causes" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/B/ii", some 24⟩, rules := [{ kind := .exemption, who := "respondent", what := "not demonstrate business necessity if practice does not cause disparate impact", cond := ["respondent demonstrates practice causes no impact"], quote := "not be required to demonstrate that" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/1/C", some 25⟩, rules := [{ kind := .procedure, who := "complaining party", what := "demonstrate alternative employment practice in accordance with law on June 4, 1989", quote := "in accordance with the law as" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/2", some 26⟩, rules := [{ kind := .prohibition, who := "respondent", what := "not use business necessity defense against intentional discrimination claim", quote := "may not be used as a" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "k/3", some 27⟩, rules := [{ kind := .effect, who := "rule barring illegal drug users", what := "considered unlawful practice only if adopted with discriminatory intent", quote := "considered an unlawful employment practice under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "l", some 28⟩, rules := [{ kind := .prohibition, who := "respondent", what := "not alter or use different cutoff scores on employment tests discriminatorily", quote := "adjust the scores of, use different" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "m", some 29⟩, rules := [{ kind := .effect, who := "complaining party", what := "establish unlawful practice by demonstrating protected trait was motivating factor", quote := "was a motivating factor for any" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/A", some 32⟩, rules := [{ kind := .prohibition, who := "person", what := "not challenge employment practice implementing litigated or consent judgment under specified circumstances", exc := ["n/2"], refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B", some 33⟩], quote := "may not be challenged under the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i", some 34⟩, rules := [{ kind := .effect, who := "person with prior notice and opportunity to object", what := "barred from challenging litigated or consent judgment or order", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/I", some 35⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/II", some 36⟩], quote := "actual notice of the proposed judgment" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/I", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/i/II", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/1/B/ii", some 37⟩, rules := [{ kind := .effect, who := "adequately represented person", what := "barred from challenging litigated or consent judgment or order", exc := ["intervening change in law or fact"], quote := "whose interests were adequately represented by" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/A", some 39⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not alter intervention standards or rights of successful intervenors", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "alter the standards for intervention under" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/B", some 40⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not apply to rights of parties, class members, or Federal group", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "apply to the rights of parties" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/C", some 41⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not prevent challenges based on collusion, fraud, transparent invalidity, or jurisdiction", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "prevent challenges to a litigated or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/2/D", some 42⟩, rules := [{ kind := .effect, who := "subsection (n)", what := "not authorize denial of constitutional due process", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n", some 30⟩], quote := "authorize or permit the denial to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–2», "n/3", some 43⟩, rules := [{ kind := .procedure, who := "challenger of consent judgment or order", what := "bring action in court and before judge entering judgment", refs := [⟨UsLaw.Usc.T42.«s2000e–2», "n/1", some 31⟩], quote := "brought in the court, and if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
+
+noncomputable def c_s2000e_3 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s2000e–3»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employer, employment agency, joint committee, or labor organization", what := "not discriminate against individual for opposing unlawful practice or participating in proceeding", quote := "discriminate against any of his employees" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000e–3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employer, labor organization, agency, or joint committee", what := "not publish discriminatory notice or advertisement unless BFOQ applies", quote := "print or publish or cause to" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s2000e_4 : Coverage :=
   { sec := UsLaw.Usc.T42.«s2000e–4»,
@@ -227,7 +324,7 @@ noncomputable def c_s2000ee : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/1/C", some 51⟩, rules := [{ kind := .power, who := "Board", what := "request information or assistance from State, tribal, or local government", cond := ["determined necessary by Board"], quote := "request information or assistance from" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/1/D", some 52⟩, rules := [{ kind := .power, who := "Board", what := "request Attorney General require production of evidence by subpoena", cond := ["determined necessary by Board", "directed by majority of members"], quote := "submit a written request to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2/A", some 54⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2/A", some 54⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2/A/i", some 55⟩, rules := [{ kind := .duty, who := "Attorney General", what := "issue subpoena as requested", when := "within 30 days of receipt", refs := [⟨UsLaw.Usc.T42.«s2000ee», "g/1/D", some 52⟩], quote := "issue the subpoena as requested;" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2/A/ii", some 56⟩, rules := [{ kind := .duty, who := "Attorney General", what := "provide written explanation of grounds for modifying or denying subpoena", when := "within 30 days of receipt", refs := [⟨UsLaw.Usc.T42.«s2000ee», "g/1/D", some 52⟩], quote := "provide the Board, in writing," }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "g/2/B", some 57⟩, rules := [{ kind := .duty, who := "Attorney General", what := "notify Senate and House Judiciary Committees of modification or denial", when := "within 30 days of modification or denial", refs := [⟨UsLaw.Usc.T42.«s2000ee», "g/2/A/ii", some 56⟩], quote := "notify the Committee on the" }] },
@@ -245,8 +342,8 @@ noncomputable def c_s2000ee : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/B", some 67⟩, rules := [{ kind := .permission, who := "member of Board", what := "be reappointed to one or more additional terms", quote := "reappointed to one or more" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/C", some 68⟩, rules := [{ kind := .procedure, who := "President", what := "fill vacancy in manner of original appointment", quote := "filled in the manner in" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/D", some 69⟩, rules := [{ kind := .permission, who := "member of Board", what := "continue to serve up to one year after expiration", amt := "up to one year", refs := [⟨UsLaw.Usc.T42.«s2000ee», "h/4/B", some 67⟩], quote := "continue to serve for up" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/D/i", some 70⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/D/ii", some 71⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/D/i", some 70⟩, rules := [{ kind := .permission, who := "member", what := "serve up to one year extension", when := "preceding reappointment", amt := "up to one year", refs := [⟨UsLaw.Usc.T42.«s2000ee», "h/4/B", some 67⟩], quote := "during the period preceding the reappointment" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/4/D/ii", some 71⟩, rules := [{ kind := .permission, who := "member", what := "serve until successor is qualified", amt := "up to one year", quote := "until the member’s successor has been" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "h/5", some 72⟩, rules := [{ kind := .procedure, who := "Board", what := "meet upon call of chairman or majority of members", quote := "meet upon the call of" },
         { kind := .effect, who := "Board", what := "three members constitute a quorum", amt := "3 members", quote := "Three members of the Board" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ee», "i", some 73⟩, rules := [] },
@@ -431,7 +528,7 @@ noncomputable def c_s2000ff : Coverage :=
 noncomputable def c_s2000ff_1 : Coverage :=
   { sec := UsLaw.Usc.T42.«s2000ff–1»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000ff–1», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000ff–1», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–1», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employer", what := "discriminate against employee regarding employment because of genetic information", quote := "fail or refuse to hire, or" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–1», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employer", what := "limit, segregate, or classify employees based on genetic information", quote := "limit, segregate, or classify the employees" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–1», "b", some 3⟩, rules := [{ kind := .prohibition, who := "employer", what := "request, require, or purchase genetic information regarding employee or family", exc := ["b/1", "b/2", "b/3", "b/4", "b/5", "b/6"], quote := "It shall be an unlawful employment" }] },
@@ -471,7 +568,7 @@ noncomputable def c_s2000ff_11 : Coverage :=
 noncomputable def c_s2000ff_2 : Coverage :=
   { sec := UsLaw.Usc.T42.«s2000ff–2»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000ff–2», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000ff–2», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employment agency", what := "fail or refuse to refer or discriminate based on genetic information", quote := "fail or refuse to refer for" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employment agency", what := "classify or fail to refer individuals based on genetic information", quote := "limit, segregate, or classify individuals" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000ff–2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "employment agency", what := "cause employer to discriminate in violation of chapter", quote := "cause or attempt to cause an" }] },
@@ -720,7 +817,7 @@ noncomputable def c_s2000gg : Coverage :=
 noncomputable def c_s2000gg_1 : Coverage :=
   { sec := UsLaw.Usc.T42.«s2000gg–1»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2000gg–1», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2000gg–1», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2000gg–1», "1", some 0⟩, rules := [{ kind := .prohibition, who := "covered entity", what := "must not fail to accommodate known pregnancy limitations", exc := ["accommodation imposes undue hardship"], quote := "not make reasonable accommodations to the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000gg–1», "2", some 1⟩, rules := [{ kind := .prohibition, who := "covered entity", what := "must not require employee to accept non-interactive accommodation", refs := [⟨UsLaw.Usc.T42.«s2000gg», "7", some 20⟩], quote := "require a qualified employee affected by" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2000gg–1», "3", some 2⟩, rules := [{ kind := .prohibition, who := "covered entity", what := "must not deny employment opportunities based on accommodation need", quote := "deny employment opportunities to a qualified" }] },
@@ -1125,7 +1222,7 @@ noncomputable def c_s2021 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2021», "g", some 23⟩, rules := [{ kind := .duty, who := "Commission", what := "cooperate with States in formulating compatible radiation standards", quote := "cooperate with the States in" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021», "h", some 24⟩, rules := [{ kind := .duty, who := "Administrator of EPA", what := "consult scientists and advise President on radiation matters", quote := "Administrator of the Environmental Protection" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021», "i", some 25⟩, rules := [{ kind := .power, who := "Commission", what := "enter agreements with States for inspections and training", refs := [⟨UsLaw.Usc.T42.«s2021», "b", some 7⟩], quote := "enter into agreements with any" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2021», "j", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2021», "j", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2021», "j/1", some 27⟩, rules := [{ kind := .power, who := "Commission", what := "terminate or suspend agreement and reassert regulatory authority", quote := "terminate or suspend all or" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021», "j/2", some 28⟩, rules := [{ kind := .power, who := "Commission", what := "temporarily suspend agreement without notice or hearing", cond := ["/us/usc/t42/s2021/j/2/A", "/us/usc/t42/s2021/j/2/B"], quote := "temporarily suspend all or part" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021», "j/2/A", some 29⟩, rules := [{ kind := .definition, who := "emergency condition", what := "emergency danger requiring immediate action for health safety", quote := "emergency situation exists with respect" }] },
@@ -1158,10 +1255,10 @@ noncomputable def c_s2021a : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2021a», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "submit nuclear waste state participation report to Congress", when := "on or before March 1, 1979", quote := "Commission shall submit the report" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s2000e_4, c_s2000e_5, c_s2000e_6, c_s2000e_7, c_s2000e_8, c_s2000e_9, c_s2000ee, c_s2000ee_1, c_s2000ee_2, c_s2000ee_3, c_s2000f, c_s2000ff, c_s2000ff_1, c_s2000ff_10, c_s2000ff_11, c_s2000ff_2, c_s2000ff_3, c_s2000ff_4, c_s2000ff_5, c_s2000ff_6, c_s2000ff_7, c_s2000ff_8, c_s2000ff_9, c_s2000g, c_s2000g_1, c_s2000g_2, c_s2000g_3, c_s2000gg, c_s2000gg_1, c_s2000gg_2, c_s2000gg_3, c_s2000gg_4, c_s2000gg_5, c_s2000gg_6, c_s2000h, c_s2000h_1, c_s2000h_2, c_s2000h_3, c_s2000h_4, c_s2000h_5, c_s2000h_6, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2005, c_s2005a, c_s2005b, c_s2005c, c_s2005d, c_s2005e, c_s2005f, c_s2011, c_s2012, c_s2013, c_s2014, c_s2015, c_s2015a, c_s2015b, c_s2015c, c_s2017, c_s2018, c_s2019, c_s2020, c_s2021, c_s2021a]
+noncomputable def all : List Coverage := [c_s2000e_16b, c_s2000e_16c, c_s2000e_17, c_s2000e_2, c_s2000e_3, c_s2000e_4, c_s2000e_5, c_s2000e_6, c_s2000e_7, c_s2000e_8, c_s2000e_9, c_s2000ee, c_s2000ee_1, c_s2000ee_2, c_s2000ee_3, c_s2000f, c_s2000ff, c_s2000ff_1, c_s2000ff_10, c_s2000ff_11, c_s2000ff_2, c_s2000ff_3, c_s2000ff_4, c_s2000ff_5, c_s2000ff_6, c_s2000ff_7, c_s2000ff_8, c_s2000ff_9, c_s2000g, c_s2000g_1, c_s2000g_2, c_s2000g_3, c_s2000gg, c_s2000gg_1, c_s2000gg_2, c_s2000gg_3, c_s2000gg_4, c_s2000gg_5, c_s2000gg_6, c_s2000h, c_s2000h_1, c_s2000h_2, c_s2000h_3, c_s2000h_4, c_s2000h_5, c_s2000h_6, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2005, c_s2005a, c_s2005b, c_s2005c, c_s2005d, c_s2005e, c_s2005f, c_s2011, c_s2012, c_s2013, c_s2014, c_s2015, c_s2015a, c_s2015b, c_s2015c, c_s2017, c_s2018, c_s2019, c_s2020, c_s2021, c_s2021a]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2000e_4, c_s2000e_5, c_s2000e_6, c_s2000e_7, c_s2000e_8, c_s2000e_9, c_s2000ee, c_s2000ee_1, c_s2000ee_2, c_s2000ee_3, c_s2000f, c_s2000ff, c_s2000ff_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2000ff_10, c_s2000ff_11, c_s2000ff_2, c_s2000ff_3, c_s2000ff_4, c_s2000ff_5, c_s2000ff_6, c_s2000ff_7, c_s2000ff_8, c_s2000ff_9, c_s2000g, c_s2000g_1, c_s2000g_2, c_s2000g_3, c_s2000gg, c_s2000gg_1, c_s2000gg_2, c_s2000gg_3, c_s2000gg_4, c_s2000gg_5, c_s2000gg_6, c_s2000h, c_s2000h_1, c_s2000h_2, c_s2000h_3, c_s2000h_4, c_s2000h_5, c_s2000h_6, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2005, c_s2005a, c_s2005b, c_s2005c, c_s2005d, c_s2005e, c_s2005f, c_s2011, c_s2012, c_s2013, c_s2014].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2015, c_s2015a, c_s2015b, c_s2015c, c_s2017, c_s2018, c_s2019, c_s2020, c_s2021, c_s2021a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2000e_16b, c_s2000e_16c, c_s2000e_17, c_s2000e_2, c_s2000e_3, c_s2000e_4, c_s2000e_5, c_s2000e_6, c_s2000e_7, c_s2000e_8, c_s2000e_9, c_s2000ee, c_s2000ee_1, c_s2000ee_2, c_s2000ee_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2000f, c_s2000ff, c_s2000ff_1, c_s2000ff_10, c_s2000ff_11, c_s2000ff_2, c_s2000ff_3, c_s2000ff_4, c_s2000ff_5, c_s2000ff_6, c_s2000ff_7, c_s2000ff_8, c_s2000ff_9, c_s2000g, c_s2000g_1, c_s2000g_2, c_s2000g_3, c_s2000gg, c_s2000gg_1, c_s2000gg_2, c_s2000gg_3, c_s2000gg_4, c_s2000gg_5, c_s2000gg_6, c_s2000h, c_s2000h_1, c_s2000h_2, c_s2000h_3, c_s2000h_4, c_s2000h_5, c_s2000h_6, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2005, c_s2005a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2005b, c_s2005c, c_s2005d, c_s2005e, c_s2005f, c_s2011, c_s2012, c_s2013, c_s2014, c_s2015, c_s2015a, c_s2015b, c_s2015c, c_s2017, c_s2018, c_s2019, c_s2020, c_s2021, c_s2021a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N55

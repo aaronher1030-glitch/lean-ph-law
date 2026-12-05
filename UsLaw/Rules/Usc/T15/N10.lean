@@ -15,6 +15,13 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Usc.T15.N10
 open UsLaw
 
+noncomputable def c_s1639f : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1639f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1639f», "a", some 0⟩, rules := [{ kind := .prohibition, who := "servicer", what := "fail to credit payment as of date of receipt", exc := ["/us/usc/t15/s1639f/b"], quote := "no servicer shall fail to credit" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1639f», "b", some 1⟩, rules := [{ kind := .duty, who := "servicer", what := "credit nonconforming payment as of 5 days after receipt", quote := "servicer shall credit the payment as" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s1639g : Coverage :=
   { sec := UsLaw.Usc.T15.«s1639g»,
     items := [
@@ -68,7 +75,7 @@ noncomputable def c_s1640 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1640», "f", some 17⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from liability for good faith compliance with Bureau/Fed rules", quote := "apply to any act done or omitted" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "g", some 18⟩, rules := [{ kind := .effect, who := "person", what := "single recovery for multiple failures to disclose on single extension", exc := ["continued failure after recovery granted"], quote := "entitle the person to a single recovery" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "h", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "offset potential creditor liability under subsection (a)(2) without court judgment", refs := [⟨UsLaw.Usc.T15.«s1640», "a/2/A/i", some 4⟩, ⟨UsLaw.Usc.T15.«s1640», "a/2/B", some 5⟩], quote := "may not take any action to offset" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1640», "i", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1640», "i", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "i/1", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "i/1/A", some 22⟩, rules := [{ kind := .prohibition, who := "court", what := "enter order certifying class action during moratorium period", when := "during period beginning May 18, 1995, ending October 1, 1995", refs := [⟨UsLaw.Usc.T15.«s1640», "i/1/B", some 23⟩], quote := "no court may enter any order certifying" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "i/1/B", some 23⟩, rules := [] },
@@ -81,7 +88,7 @@ noncomputable def c_s1640 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1640», "i/2/B/i", some 30⟩, rules := [{ kind := .exemption, who := "class action plaintiff", what := "class moratorium inapplicable where no notice of rescission rights provided", refs := [⟨UsLaw.Usc.T15.«s1640», "i/1/B/iii", some 26⟩], quote := "no notice relating to rescission rights under" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "i/2/B/ii", some 31⟩, rules := [{ kind := .exemption, who := "class action plaintiff", what := "class moratorium inapplicable where rescission notice improper for other reasons", refs := [⟨UsLaw.Usc.T15.«s1640», "i/1/B/iii", some 26⟩], quote := "proper notice was not provided for any" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "j", some 32⟩, rules := [{ kind := .exemption, who := "private educational lender", what := "exempt from liability for failure to comply with referenced section", quote := "has no liability under this section for" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1640», "k", some 33⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1640», "k", some 33⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "k/1", some 34⟩, rules := [{ kind := .right, who := "consumer", what := "assert designated disclosure violations as defense by recoupment in foreclosure", refs := [⟨UsLaw.Usc.T15.«s1640», "e", some 11⟩], quote := "assert a violation by a creditor of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "k/2", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1640», "k/2/A", some 36⟩, rules := [{ kind := .effect, who := "recoupment or setoff amount", what := "equals subsection (a) damages plus consumer costs and reasonable attorney's fee", refs := [⟨UsLaw.Usc.T15.«s1640», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1640», "k/1", some 34⟩], quote := "equal the amount to which the consumer" }] },
@@ -872,7 +879,7 @@ noncomputable def c_s1679h : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "b/2", some 3⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "use all FTC Act powers to enforce subchapter", refs := [⟨UsLaw.Usc.T15.«s1679h», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T15.«s1679h», "b/2/B", some 5⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "b/2/A", some 4⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "b/2/B", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1679h», "c", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1679h», "c", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "c/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "c/1/A", some 8⟩, rules := [{ kind := .power, who := "State", what := "bring action to enjoin violation of subchapter", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1679h», "c/1/B", some 9⟩, rules := [{ kind := .power, who := "State", what := "bring action on behalf of residents for damages", quote := "" }] },
@@ -1080,9 +1087,9 @@ noncomputable def c_s1681b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/1/B", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/A", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "procure consumer report for employment purposes", exc := ["clear written disclosure provided and consumer authorizes in writing"], refs := [⟨UsLaw.Usc.T15.«s1681b», "b/2/B", some 29⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/i", some 27⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/ii", some 28⟩], quote := "may not procure a consumer report" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/i", some 27⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/ii", some 28⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/B", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/i", some 27⟩, rules := [{ kind := .duty, who := "person", what := "make clear written disclosure before procuring consumer report", quote := "clear and conspicuous disclosure has been" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/A/ii", some 28⟩, rules := [{ kind := .duty, who := "person", what := "obtain consumer written authorization before procuring report", quote := "consumer has authorized in writing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/B", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/B/i", some 30⟩, rules := [{ kind := .duty, who := "person", what := "provide notice and summary of rights", cond := ["consumer applied by mail, phone, computer, or similar"], when := "before consumer report is procured", refs := [⟨UsLaw.Usc.T15.«s1681b», "b/2/C", some 32⟩], quote := "shall provide to the consumer, by oral" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/B/ii", some 31⟩, rules := [{ kind := .duty, who := "consumer", what := "consent to procurement of consumer report", cond := ["applying by mail, phone, computer, or similar"], refs := [⟨UsLaw.Usc.T15.«s1681b», "b/2/C", some 32⟩], quote := "shall have consented, orally, in writing" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/C", some 32⟩, rules := [] },
@@ -1090,8 +1097,8 @@ noncomputable def c_s1681b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/2/C/ii", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/A", some 36⟩, rules := [{ kind := .duty, who := "person", what := "provide report copy and rights description to consumer", exc := ["transportation application exceptions apply"], when := "before taking adverse action based on report", refs := [⟨UsLaw.Usc.T15.«s1681b», "b/3/B", some 39⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/i", some 37⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/ii", some 38⟩], quote := "provide to the consumer to whom the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/i", some 37⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/ii", some 38⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/i", some 37⟩, rules := [{ kind := .duty, who := "person", what := "provide copy of consumer report before adverse action", quote := "copy of the report; and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/A/ii", some 38⟩, rules := [{ kind := .duty, who := "person", what := "provide written description of consumer rights before adverse action", quote := "description in writing of the rights" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/B", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i", some 40⟩, rules := [{ kind := .duty, who := "person", what := "provide adverse action notification to consumer", cond := ["applicant applied remotely for covered transportation position"], when := "within 3 business days of action", refs := [⟨UsLaw.Usc.T15.«s1681b», "b/3/C", some 46⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i/I", some 41⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i/II", some 42⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i/III", some 43⟩, ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i/IV", some 44⟩], quote := "must provide to the consumer to whom" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "b/3/B/i/I", some 41⟩, rules := [] },
@@ -1134,7 +1141,7 @@ noncomputable def c_s1681b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/2/C", some 79⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/3", some 80⟩, rules := [{ kind := .prohibition, who := "consumer reporting agency", what := "furnish inquiry record for uninitiated credit or insurance transaction", quote := "shall not furnish to any person a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4/A", some 82⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4/A", some 82⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4/A/i", some 83⟩, rules := [{ kind := .definition, who := "credit union", what := "Federal or State credit union under Federal Credit Union Act", quote := "The term “credit union” means a Federal" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4/A/ii", some 84⟩, rules := [{ kind := .definition, who := "insured depository institution", what := "insured depository institution under section 3 of FDI Act", quote := "The term “insured depository institution” has the meaning" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "c/4/A/iii", some 85⟩, rules := [{ kind := .definition, who := "residential mortgage loan", what := "term as defined in cross-referenced law", quote := "The term “residential mortgage loan” has the" }] },
@@ -1153,7 +1160,7 @@ noncomputable def c_s1681b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/2", some 100⟩, rules := [{ kind := .procedure, who := "consumer", what := "notify consumer reporting agency via system or signed election form", refs := [⟨UsLaw.Usc.T15.«s1681b», "e/1", some 99⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/2/A", some 101⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/2/B", some 102⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/5", some 113⟩], quote := "shall notify a consumer reporting agency under" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/2/A", some 101⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/2/B", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/3", some 103⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/3", some 103⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/3/A", some 104⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "inform consumer election effective for 5 years without signed form", when := "upon notification through system", refs := [⟨UsLaw.Usc.T15.«s1681b», "e/1", some 99⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/2/B", some 102⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/5", some 113⟩], quote := "inform the consumer that the election is" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/3/B", some 105⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "provide requested election form to consumer", when := "within 5 business days after notification", refs := [⟨UsLaw.Usc.T15.«s1681b», "e/1", some 99⟩, ⟨UsLaw.Usc.T15.«s1681b», "e/5", some 113⟩], quote := "provide to the consumer a notice of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681b», "e/4", some 106⟩, rules := [] },
@@ -1206,7 +1213,7 @@ noncomputable def c_s1681c : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "a/6/B", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "a/7", some 9⟩, rules := [{ kind := .prohibition, who := "consumer reporting agency", what := "exclude veteran medical debt if care rendered less than 1 year", cond := ["CRA has actual knowledge", "CRA complies with section 302(c)(5)"], exc := ["authorized under subsection (b)"], refs := [⟨UsLaw.Usc.T15.«s1681c», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩], quote := "no consumer reporting agency may make" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "a/8", some 10⟩, rules := [{ kind := .prohibition, who := "consumer reporting agency", what := "exclude fully paid or settled veteran medical debt formerly delinquent", cond := ["CRA has actual knowledge", "CRA complies with section 302(c)(5)"], exc := ["authorized under subsection (b)"], refs := [⟨UsLaw.Usc.T15.«s1681c», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩], quote := "no consumer reporting agency may make" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "b/1", some 12⟩, rules := [{ kind := .exemption, who := "consumer credit report", what := "paragraph (a)(1) through (5) exclusions do not apply", cond := ["credit transaction principal amount equals $150,000 or more"], amt := "$150,000", refs := [⟨UsLaw.Usc.T15.«s1681c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/4", some 4⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/5", some 5⟩, ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩], quote := "not applicable in the case of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "b/2", some 13⟩, rules := [{ kind := .exemption, who := "consumer credit report", what := "paragraph (a)(1) through (5) exclusions do not apply", cond := ["life insurance underwriting face amount equals $150,000 or more"], amt := "$150,000", refs := [⟨UsLaw.Usc.T15.«s1681c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/4", some 4⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/5", some 5⟩, ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩], quote := "not applicable in the case of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "b/3", some 14⟩, rules := [{ kind := .exemption, who := "consumer credit report", what := "paragraph (a)(1) through (5) exclusions do not apply", cond := ["employment at annual salary expected to equal $75,000 or more"], amt := "$75,000", refs := [⟨UsLaw.Usc.T15.«s1681c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/4", some 4⟩, ⟨UsLaw.Usc.T15.«s1681c», "a/5", some 5⟩, ⟨UsLaw.Usc.T15.«s1681c», "b", some 11⟩], quote := "not applicable in the case of" }] },
@@ -1221,7 +1228,7 @@ noncomputable def c_s1681c : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "g", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/1", some 24⟩, rules := [{ kind := .prohibition, who := "person accepting cards", what := "print at most last 5 digits of card number and omit expiration date", exc := ["handwriting or imprint/copy sole means of recording"], refs := [⟨UsLaw.Usc.T15.«s1681c», "g/1", some 24⟩, ⟨UsLaw.Usc.T15.«s1681c», "g/2", some 25⟩], quote := "no person that accepts credit cards" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/2", some 25⟩, rules := [{ kind := .exemption, who := "person accepting cards", what := "subsection (g) applies only to electronically printed receipts", refs := [⟨UsLaw.Usc.T15.«s1681c», "g/1", some 24⟩], quote := "This subsection shall apply only to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/3", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/3", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/3/A", some 27⟩, rules := [{ kind := .effect, who := "subsection (g)", what := "effective 3 years after December 4, 2003 for machines in use pre-2005", when := "3 years after December 4, 2003", refs := [⟨UsLaw.Usc.T15.«s1681c», "g/1", some 24⟩], quote := "This subsection shall become effective" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "g/3/B", some 28⟩, rules := [{ kind := .effect, who := "subsection (g)", what := "effective 1 year after December 4, 2003 for machines post-2005", when := "1 year after December 4, 2003", refs := [⟨UsLaw.Usc.T15.«s1681c», "g/1", some 24⟩], quote := "This subsection shall become effective" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681c», "h", some 29⟩, rules := [] },
@@ -1423,7 +1430,7 @@ noncomputable def c_s1681h : Coverage :=
 noncomputable def c_s1681i : Coverage :=
   { sec := UsLaw.Usc.T15.«s1681i»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s1681i», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681i», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "reinvestigate disputed info free of charge or delete item", cond := ["consumer disputes info directly or via reseller"], exc := ["f", "g"], when := "within 30 days after receiving notice", refs := [⟨UsLaw.Usc.T15.«s1681i», "f", some 55⟩, ⟨UsLaw.Usc.T15.«s1681i», "g", some 66⟩, ⟨UsLaw.Usc.T15.«s1681i», "a/5", some 15⟩], quote := "the agency shall, free of charge" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "30-day period", what := "extended for up to 15 additional days", cond := ["consumer provides relevant information during period"], exc := ["a/1/C"], refs := [⟨UsLaw.Usc.T15.«s1681i», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s1681i», "a/1/C", some 4⟩], quote := "may be extended for not more than" }] },
@@ -1468,7 +1475,7 @@ noncomputable def c_s1681i : Coverage :=
         { kind := .power, who := "consumer reporting agency", what := "limit dispute statement to 100 words with assistance", amt := "100 words", quote := "may limit such statements to not" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "c", some 42⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "note dispute and include statement or summary in report", cond := ["statement of dispute filed"], exc := ["reasonable grounds believe frivolous or irrelevant"], refs := [⟨UsLaw.Usc.T15.«s1681i», "b", some 41⟩], quote := "shall, in any subsequent consumer report" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "d", some 43⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "notify designated prior recipients of deletion or dispute statement", cond := ["consumer requests"], when := "within 2 years (employment) or 6 months (other)", refs := [⟨UsLaw.Usc.T15.«s1681i», "b", some 41⟩, ⟨UsLaw.Usc.T15.«s1681i», "c", some 42⟩], quote := "shall, at the request of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681i», "e", some 44⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681i», "e", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/1", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/1/A", some 46⟩, rules := [{ kind := .duty, who := "Bureau", what := "compile complaints regarding inaccurate or incomplete files", refs := [⟨UsLaw.Usc.T15.«s1681a», "p", some 74⟩, ⟨UsLaw.Usc.T15.«s1681i», "a", some 0⟩], quote := "compile all complaints that it receives" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/1/B", some 47⟩, rules := [{ kind := .duty, who := "Bureau", what := "transmit each complaint to each consumer reporting agency involved", refs := [⟨UsLaw.Usc.T15.«s1681i», "e/1/A", some 46⟩], quote := "transmit each such complaint to each" }] },
@@ -1479,7 +1486,7 @@ noncomputable def c_s1681i : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/3/C", some 52⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "maintain records on complaint disposition to demonstrate compliance", refs := [⟨UsLaw.Usc.T15.«s1681i», "e", some 44⟩], quote := "maintain, for a reasonable time period" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/4", some 53⟩, rules := [{ kind := .power, who := "Bureau", what := "prescribe regulations to implement subsection", refs := [⟨UsLaw.Usc.T15.«s1681i», "e", some 44⟩], quote := "may prescribe regulations, as appropriate" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "e/5", some 54⟩, rules := [{ kind := .duty, who := "Bureau", what := "submit annual report on complaints to congressional committees", refs := [⟨UsLaw.Usc.T15.«s1681i», "e", some 44⟩], quote := "shall submit to the Committee on" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681i», "f", some 55⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681i», "f", some 55⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/1", some 56⟩, rules := [{ kind := .exemption, who := "reseller", what := "exempt from requirements of section", exc := ["f/2"], refs := [⟨UsLaw.Usc.T15.«s1681i», "", none⟩, ⟨UsLaw.Usc.T15.«s1681i», "f/2", some 57⟩], quote := "a reseller shall be exempt from" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/2", some 57⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/2/A", some 58⟩, rules := [{ kind := .duty, who := "reseller", what := "determine whether inaccurate info resulted from its act or omission", when := "within 5 business days of notice", quote := "determine whether the item of information" }] },
@@ -1490,7 +1497,7 @@ noncomputable def c_s1681i : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/3/A", some 63⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "provide reinvestigation notices under (a)(6)-(8) to reseller", refs := [⟨UsLaw.Usc.T15.«s1681i», "a/6", some 28⟩, ⟨UsLaw.Usc.T15.«s1681i», "a/7", some 36⟩, ⟨UsLaw.Usc.T15.«s1681i», "a/8", some 37⟩, ⟨UsLaw.Usc.T15.«s1681i», "f/2", some 57⟩], quote := "shall be provided to the reseller" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/3/B", some 64⟩, rules := [{ kind := .duty, who := "reseller", what := "immediately reconvey reinvestigation notices to consumer", refs := [⟨UsLaw.Usc.T15.«s1681i», "a/8/A", some 38⟩, ⟨UsLaw.Usc.T15.«s1681i», "f/3/A", some 63⟩], quote := "reseller shall immediately reconvey such notice" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "f/4", some 65⟩, rules := [{ kind := .effect, who := "subsection (f)", what := "does not prohibit reseller from directly conducting reinvestigation", refs := [⟨UsLaw.Usc.T15.«s1681i», "f", some 55⟩], quote := "No provision of this subsection shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681i», "g", some 66⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681i», "g", some 66⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "g/1", some 67⟩, rules := [{ kind := .right, who := "veteran", what := "submit notice, proof, or documentation disputing medical debt", refs := [⟨UsLaw.Usc.T15.«s1681i», "g/2", some 68⟩], quote := "the veteran may submit a notice" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "g/2", some 68⟩, rules := [{ kind := .duty, who := "Department of Veterans Affairs", what := "submit notice to veteran of assumed liability for debt", refs := [⟨UsLaw.Usc.T15.«s1681i», "g/1", some 67⟩], quote := "shall submit to a veteran a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681i», "g/3", some 69⟩, rules := [{ kind := .duty, who := "consumer reporting agency", what := "delete veteran medical debt and notify furnisher and veteran", cond := ["notice, proof, or documentation received under (1)"], refs := [⟨UsLaw.Usc.T15.«s1681i», "g/1", some 67⟩], quote := "shall delete all information relating to" }] }],
@@ -1736,8 +1743,8 @@ noncomputable def c_s1681s : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/4", some 34⟩, rules := [{ kind := .prohibition, who := "State", what := "bring action against defendant named in pending Federal complaint for alleged violations", when := "during pendency of Federal civil or section 8 administrative action", refs := [⟨UsLaw.Usc.T15.«s1681s», "c/1", some 21⟩], quote := "no State may, during the pendency" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/A", some 36⟩, rules := [{ kind := .prohibition, who := "State", what := "bring action under paragraph (1)(B) for specified violations", exc := ["person violated injunction obtained by State under paragraph (1)(A)"], refs := [⟨UsLaw.Usc.T15.«s1681s», "c/1/A", some 22⟩, ⟨UsLaw.Usc.T15.«s1681s», "c/1/B", some 23⟩], quote := "State may not bring an action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/A/i", some 37⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/A/ii", some 38⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/A/i", some 37⟩, rules := [{ kind := .effect, who := "State", what := "action barred unless person enjoined under paragraph (1)(A)", refs := [⟨UsLaw.Usc.T15.«s1681s», "c/1/A", some 22⟩, ⟨UsLaw.Usc.T15.«s1681s», "c/1/B", some 23⟩], quote := "person has been enjoined from committing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/A/ii", some 38⟩, rules := [{ kind := .effect, who := "State", what := "action barred unless person violated the injunction", refs := [⟨UsLaw.Usc.T15.«s1681s», "c/1/B", some 23⟩], quote := "person has violated the injunction" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681s», "c/5/B", some 39⟩, rules := [{ kind := .prohibition, who := "State", what := "recover damages incurred before date of violation of injunction", refs := [⟨UsLaw.Usc.T15.«s1681s», "c/1/B", some 23⟩], quote := "State may not recover any damages" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681s», "d", some 40⟩, rules := [{ kind := .effect, who := "violation of requirement under this subchapter", what := "deemed violation of requirement under Act referred to in subsection (b)", refs := [⟨UsLaw.Usc.T15.«s1681s», "b", some 6⟩], quote := "shall be deemed to be a" },
         { kind := .power, who := "agency referred to in subsection (b)", what := "exercise any other authority conferred by law to enforce compliance", refs := [⟨UsLaw.Usc.T15.«s1681s», "b", some 6⟩], quote := "may exercise, for the purpose of" }] },
@@ -1985,13 +1992,13 @@ noncomputable def c_s1681u : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩, rules := [{ kind := .prohibition, who := "consumer reporting agency, officer, employee, or agent", what := "disclose FBI sought or obtained records", cond := ["certification issued and notice of review provided"], refs := [⟨UsLaw.Usc.T15.«s1681u», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1681u», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1681u», "c", some 2⟩, ⟨UsLaw.Usc.T15.«s1681u», "d/1/B", some 6⟩, ⟨UsLaw.Usc.T15.«s1681u», "e", some 19⟩], quote := "shall disclose or specify in any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B/i", some 7⟩, rules := [{ kind := .power, who := "FBI Director or designee", what := "certify absence of disclosure ban risks national security", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "Director of the Federal Bureau of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B/ii", some 8⟩, rules := [{ kind := .power, who := "FBI Director or designee", what := "certify absence of disclosure ban risks investigation interference", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "interference with a criminal, counterterrorism, or" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B/iii", some 9⟩, rules := [{ kind := .power, who := "FBI Director or designee", what := "certify absence of disclosure ban risks diplomatic relations", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "interference with diplomatic relations; or" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/1/B/iv", some 10⟩, rules := [{ kind := .power, who := "FBI Director or designee", what := "certify absence of disclosure ban risks life or safety", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "danger to the life or physical" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2/A", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2/A", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2/A/i", some 13⟩, rules := [{ kind := .permission, who := "recipient of FBI request or order", what := "disclose info necessary to comply with request", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "those persons to whom disclosure is" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2/A/ii", some 14⟩, rules := [{ kind := .permission, who := "recipient of FBI request or order", what := "disclose info to attorney for legal advice", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "an attorney in order to obtain" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1681u», "d/2/A/iii", some 15⟩, rules := [{ kind := .permission, who := "recipient of FBI request or order", what := "disclose info to persons permitted by FBI", refs := [⟨UsLaw.Usc.T15.«s1681u», "d/1/A", some 5⟩], quote := "other persons as permitted by the" }] },
@@ -2514,20 +2521,13 @@ noncomputable def c_s1692p : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1692p», "c/3", some 27⟩, rules := [{ kind := .definition, who := "bad check violation", what := "violation of State criminal law relating to dishonored checks", quote := "bad check violation” means a violation of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s1693 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s1693»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s1693», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "electronic fund transfer systems leave rights and liabilities undefined", quote := "application of existing consumer protection legislation is" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1693», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide basic framework for rights, liabilities, and consumer protections", quote := "purpose of this subchapter to provide a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s1639g, c_s1639h, c_s1640, c_s1641, c_s1642, c_s1643, c_s1644, c_s1645, c_s1646, c_s1647, c_s1648, c_s1649, c_s1650, c_s1651, c_s1661, c_s1662, c_s1663, c_s1664, c_s1665, c_s1665a, c_s1665b, c_s1665c, c_s1665d, c_s1665e, c_s1666, c_s1666a, c_s1666b, c_s1666c, c_s1666d, c_s1666e, c_s1666f, c_s1666g, c_s1666h, c_s1666i, c_s1666i_1, c_s1666i_2, c_s1666j, c_s1667, c_s1667a, c_s1667b, c_s1667c, c_s1667d, c_s1667e, c_s1667f, c_s1671, c_s1672, c_s1673, c_s1674, c_s1675, c_s1676, c_s1677, c_s1679, c_s1679a, c_s1679b, c_s1679c, c_s1679d, c_s1679e, c_s1679f, c_s1679g, c_s1679h, c_s1679i, c_s1679j, c_s1681, c_s1681a, c_s1681b, c_s1681c, c_s1681c_1, c_s1681c_2, c_s1681c_3, c_s1681d, c_s1681e, c_s1681f, c_s1681g, c_s1681h, c_s1681i, c_s1681j, c_s1681k, c_s1681l, c_s1681m, c_s1681n, c_s1681o, c_s1681p, c_s1681q, c_s1681r, c_s1681s, c_s1681s_1, c_s1681s_2, c_s1681s_3, c_s1681t, c_s1681u, c_s1681v, c_s1681w, c_s1681x, c_s1691, c_s1691a, c_s1691b, c_s1691c, c_s1691c_1, c_s1691c_2, c_s1691d, c_s1691e, c_s1691f, c_s1692, c_s1692a, c_s1692b, c_s1692c, c_s1692d, c_s1692e, c_s1692f, c_s1692g, c_s1692h, c_s1692i, c_s1692j, c_s1692k, c_s1692l, c_s1692m, c_s1692n, c_s1692o, c_s1692p, c_s1693]
+noncomputable def all : List Coverage := [c_s1639f, c_s1639g, c_s1639h, c_s1640, c_s1641, c_s1642, c_s1643, c_s1644, c_s1645, c_s1646, c_s1647, c_s1648, c_s1649, c_s1650, c_s1651, c_s1661, c_s1662, c_s1663, c_s1664, c_s1665, c_s1665a, c_s1665b, c_s1665c, c_s1665d, c_s1665e, c_s1666, c_s1666a, c_s1666b, c_s1666c, c_s1666d, c_s1666e, c_s1666f, c_s1666g, c_s1666h, c_s1666i, c_s1666i_1, c_s1666i_2, c_s1666j, c_s1667, c_s1667a, c_s1667b, c_s1667c, c_s1667d, c_s1667e, c_s1667f, c_s1671, c_s1672, c_s1673, c_s1674, c_s1675, c_s1676, c_s1677, c_s1679, c_s1679a, c_s1679b, c_s1679c, c_s1679d, c_s1679e, c_s1679f, c_s1679g, c_s1679h, c_s1679i, c_s1679j, c_s1681, c_s1681a, c_s1681b, c_s1681c, c_s1681c_1, c_s1681c_2, c_s1681c_3, c_s1681d, c_s1681e, c_s1681f, c_s1681g, c_s1681h, c_s1681i, c_s1681j, c_s1681k, c_s1681l, c_s1681m, c_s1681n, c_s1681o, c_s1681p, c_s1681q, c_s1681r, c_s1681s, c_s1681s_1, c_s1681s_2, c_s1681s_3, c_s1681t, c_s1681u, c_s1681v, c_s1681w, c_s1681x, c_s1691, c_s1691a, c_s1691b, c_s1691c, c_s1691c_1, c_s1691c_2, c_s1691d, c_s1691e, c_s1691f, c_s1692, c_s1692a, c_s1692b, c_s1692c, c_s1692d, c_s1692e, c_s1692f, c_s1692g, c_s1692h, c_s1692i, c_s1692j, c_s1692k, c_s1692l, c_s1692m, c_s1692n, c_s1692o, c_s1692p]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1639g, c_s1639h, c_s1640, c_s1641, c_s1642, c_s1643, c_s1644, c_s1645, c_s1646, c_s1647, c_s1648, c_s1649, c_s1650, c_s1651, c_s1661, c_s1662, c_s1663, c_s1664, c_s1665, c_s1665a, c_s1665b, c_s1665c, c_s1665d, c_s1665e, c_s1666].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1639f, c_s1639g, c_s1639h, c_s1640, c_s1641, c_s1642, c_s1643, c_s1644, c_s1645, c_s1646, c_s1647, c_s1648, c_s1649, c_s1650, c_s1651, c_s1661, c_s1662, c_s1663, c_s1664, c_s1665, c_s1665a, c_s1665b, c_s1665c, c_s1665d, c_s1665e, c_s1666].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1666a, c_s1666b, c_s1666c, c_s1666d, c_s1666e, c_s1666f, c_s1666g, c_s1666h, c_s1666i, c_s1666i_1, c_s1666i_2, c_s1666j, c_s1667, c_s1667a, c_s1667b, c_s1667c, c_s1667d, c_s1667e, c_s1667f, c_s1671, c_s1672, c_s1673, c_s1674, c_s1675, c_s1676, c_s1677, c_s1679, c_s1679a, c_s1679b, c_s1679c, c_s1679d, c_s1679e, c_s1679f, c_s1679g, c_s1679h, c_s1679i, c_s1679j, c_s1681, c_s1681a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1681b, c_s1681c, c_s1681c_1, c_s1681c_2, c_s1681c_3, c_s1681d, c_s1681e, c_s1681f, c_s1681g, c_s1681h, c_s1681i].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s1681j, c_s1681k, c_s1681l, c_s1681m, c_s1681n, c_s1681o, c_s1681p, c_s1681q, c_s1681r, c_s1681s, c_s1681s_1, c_s1681s_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s1681s_3, c_s1681t, c_s1681u, c_s1681v, c_s1681w, c_s1681x, c_s1691, c_s1691a, c_s1691b, c_s1691c, c_s1691c_1, c_s1691c_2, c_s1691d, c_s1691e, c_s1691f, c_s1692, c_s1692a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1692b, c_s1692c, c_s1692d, c_s1692e, c_s1692f, c_s1692g, c_s1692h, c_s1692i, c_s1692j, c_s1692k, c_s1692l, c_s1692m, c_s1692n, c_s1692o, c_s1692p, c_s1693].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s1692b, c_s1692c, c_s1692d, c_s1692e, c_s1692f, c_s1692g, c_s1692h, c_s1692i, c_s1692j, c_s1692k, c_s1692l, c_s1692m, c_s1692n, c_s1692o, c_s1692p].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N10

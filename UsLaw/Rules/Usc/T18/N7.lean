@@ -988,8 +988,8 @@ noncomputable def c_s2704 : Coverage :=
       { loc := ⟨UsLaw.Usc.T18.«s2704», "a/3/A", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2704», "a/3/B", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2704», "a/4", some 6⟩, rules := [{ kind := .permission, who := "service provider", what := "release backup copy to governmental entity no sooner than 14 days", cond := ["no notice of customer challenge and provider has not challenged"], when := "no sooner than fourteen days after notice", amt := "14 days", refs := [⟨UsLaw.Usc.T18.«s2704», "a/4/A", some 7⟩, ⟨UsLaw.Usc.T18.«s2704», "a/4/B", some 8⟩], quote := "shall release such backup copy to" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s2704», "a/4/A", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T18.«s2704», "a/4/B", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s2704», "a/4/A", some 7⟩, rules := [{ kind := .duty, who := "service provider", what := "release backup copy no sooner than 14 days after notice", cond := ["no notice of challenge received from customer"], when := "no sooner than 14 days", refs := [⟨UsLaw.Usc.T18.«s2704», "a/4/A", some 7⟩], quote := "has not received notice from the subscriber" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s2704», "a/4/B", some 8⟩, rules := [{ kind := .duty, who := "service provider", what := "release backup copy no sooner than 14 days after notice", cond := ["service provider has not initiated challenge proceedings"], when := "no sooner than 14 days", refs := [⟨UsLaw.Usc.T18.«s2704», "a/4/B", some 8⟩], quote := "has not initiated proceedings to challenge" }] },
       { loc := ⟨UsLaw.Usc.T18.«s2704», "a/5", some 9⟩, rules := [{ kind := .power, who := "governmental entity", what := "seek backup creation if notification may result in evidence destruction", quote := "A governmental entity may seek to" }] },
       { loc := ⟨UsLaw.Usc.T18.«s2704», "b", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2704», "b/1", some 11⟩, rules := [{ kind := .right, who := "subscriber or customer", what := "file motion to quash subpoena or vacate court order within 14 days", when := "Within fourteen days after notice", refs := [⟨UsLaw.Usc.T18.«s2704», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s2704», "b/1/A", some 12⟩, ⟨UsLaw.Usc.T18.«s2704», "b/1/B", some 13⟩], quote := "may file a motion to quash" }] },
@@ -1888,7 +1888,7 @@ noncomputable def c_s3126 : Coverage :=
 noncomputable def c_s3127 : Coverage :=
   { sec := UsLaw.Usc.T18.«s3127»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s3127», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s3127», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s3127», "1", some 0⟩, rules := [{ kind := .definition, who := "wire communication electronic communication electronic communication service contents", what := "meanings set forth in section 2510", quote := "meanings set forth for such terms" }] },
       { loc := ⟨UsLaw.Usc.T18.«s3127», "2", some 1⟩, rules := [{ kind := .definition, who := "court of competent jurisdiction", what := "specified federal district or appellate court or State court", refs := [⟨UsLaw.Usc.T18.«s3127», "2/A", some 2⟩, ⟨UsLaw.Usc.T18.«s3127», "2/B", some 7⟩], quote := "term “court of competent jurisdiction” means" }] },
       { loc := ⟨UsLaw.Usc.T18.«s3127», "2/A", some 2⟩, rules := [] },

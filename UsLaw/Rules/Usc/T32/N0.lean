@@ -166,8 +166,8 @@ noncomputable def c_s112 : Coverage :=
       { loc := ⟨UsLaw.Usc.T32.«s112», "d/3/B", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s112», "e", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s112», "e/1", some 32⟩, rules := [{ kind := .prohibition, who := "National Guard", what := "have over 4000 members on specified drug duty at fiscal year end", exc := ["Secretary increases end strength under paragraph (2)"], when := "at end of fiscal year", amt := "4000 members", refs := [⟨UsLaw.Usc.T32.«s112», "e/2", some 35⟩, ⟨UsLaw.Usc.T32.«s112», "a/1", some 1⟩], quote := "there may not be more than" }] },
-      { loc := ⟨UsLaw.Usc.T32.«s112», "e/1/A", some 33⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T32.«s112», "e/1/B", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T32.«s112», "e/1/A", some 33⟩, rules := [{ kind := .prohibition, who := "National Guard", what := "end strength exceeding 4000 on full-time duty", when := "end of fiscal year", amt := "<= 4000 members", quote := "on full-time National Guard duty under" }] },
+      { loc := ⟨UsLaw.Usc.T32.«s112», "e/1/B", some 34⟩, rules := [{ kind := .prohibition, who := "National Guard", what := "end strength exceeding 4000 on reimbursable State duty", when := "end of fiscal year", amt := "<= 4000 members", refs := [⟨UsLaw.Usc.T32.«s112», "a/1", some 1⟩], quote := "on duty under State authority to" }] },
       { loc := ⟨UsLaw.Usc.T32.«s112», "e/2", some 35⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "increase end strength limit by up to 20 percent for fiscal year", amt := "20 percent", refs := [⟨UsLaw.Usc.T32.«s112», "e/1", some 32⟩], quote := "Secretary of Defense may increase the" }] },
       { loc := ⟨UsLaw.Usc.T32.«s112», "f", some 36⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report to Congress on assistance and activities", quote := "Secretary of Defense shall submit to" }] },
       { loc := ⟨UsLaw.Usc.T32.«s112», "f/1", some 37⟩, rules := [] },
@@ -602,7 +602,7 @@ noncomputable def c_s509 : Coverage :=
       { loc := ⟨UsLaw.Usc.T32.«s509», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out Program using nondefense funds from other agencies", quote := "nondefense funds made available or transferred" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "b/3", some 6⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "expend transferred nondefense funds exceeding paragraph 2 A limitation", refs := [⟨UsLaw.Usc.T32.«s509», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T32.«s509», "b/2/B", some 5⟩], quote := "may be expended for the Program in excess" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "remain executive agent to carry out Program", quote := "Secretary of Defense shall remain the executive agent" }] },
-      { loc := ⟨UsLaw.Usc.T32.«s509», "c", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T32.«s509», "c", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "enter agreement with Governor or commanding general for Program", quote := "Secretary of Defense shall enter into an agreement" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "c/2", some 10⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "provide funds to State for civilian personnel costs", quote := "agreement may provide for the Secretary to provide" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "d", some 11⟩, rules := [] },
@@ -610,7 +610,7 @@ noncomputable def c_s509 : Coverage :=
       { loc := ⟨UsLaw.Usc.T32.«s509», "d/2", some 13⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "paragraph 1 limitation does not limit non-DoD assistance", refs := [⟨UsLaw.Usc.T32.«s509», "d/1", some 12⟩], quote := "limitation in paragraph (1) may not be construed" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "e", some 14⟩, rules := [{ kind := .right, who := "school dropout", what := "participate in Program", refs := [⟨UsLaw.Usc.T32.«s509», "l/2", some 48⟩], quote := "school dropout from secondary school shall be eligible" },
         { kind := .power, who := "Secretary of Defense", what := "prescribe standards and procedures for selecting participants", quote := "Secretary of Defense shall prescribe the standards and procedures" }] },
-      { loc := ⟨UsLaw.Usc.T32.«s509», "f", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T32.«s509», "f", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "f/1", some 16⟩, rules := [{ kind := .permission, who := "Program participant", what := "receive authorized benefits in connection with training", refs := [⟨UsLaw.Usc.T32.«s509», "c", some 8⟩], quote := "person selected for training in the Program may receive" }] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "f/1/A", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s509», "f/1/B", some 18⟩, rules := [] },
@@ -872,7 +872,7 @@ noncomputable def c_s716 : Coverage :=
 noncomputable def c_s901 : Coverage :=
   { sec := UsLaw.Usc.T32.«s901»,
     items := [
-      { loc := ⟨UsLaw.Usc.T32.«s901», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T32.«s901», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T32.«s901», "1", some 0⟩, rules := [{ kind := .definition, who := "homeland defense activity", what := "activity for military protection of US territory, population, or critical infrastructure", quote := "The term “homeland defense activity”" }] },
       { loc := ⟨UsLaw.Usc.T32.«s901», "2", some 1⟩, rules := [{ kind := .definition, who := "State", what := "several States, District of Columbia, Puerto Rico, or US territory or possession", quote := "The term “State” means each" }] }],
     worded := [none, some 0, some 1] }

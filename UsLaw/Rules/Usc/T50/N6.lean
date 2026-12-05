@@ -7,6 +7,35 @@ import UsLaw.Usc.T50.S6
 namespace UsLaw.Rules.Usc.T50.N6
 open UsLaw
 
+noncomputable def c_s3931 : Coverage :=
+  { sec := UsLaw.Usc.T50.«s3931»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to civil actions where defendant does not appear", quote := "applies to any civil action or proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file affidavit stating whether defendant is in military service", when := "before court enters judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "stating whether or not the defendant" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file affidavit stating unable to determine military status", cond := ["unable to determine defendant's military status"], when := "before court enters judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "stating that the plaintiff is unable" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "court", what := "not enter judgment until attorney appointed to represent defendant", cond := ["defendant appears to be in military service"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "may not enter a judgment until" },
+        { kind := .effect, who := "servicemember", what := "actions by appointed attorney do not waive defense", cond := ["appointed attorney cannot locate servicemember"], quote := "actions by the attorney in the case" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩, rules := [{ kind := .power, who := "court", what := "require plaintiff to file bond before entering judgment", cond := ["unable to determine military status from affidavits"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "may require the plaintiff to file" },
+        { kind := .right, who := "defendant", what := "indemnification from bond for loss or damage", cond := ["defendant later found in military service"], refs := [⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩], quote := "bond shall be available to indemnify" },
+        { kind := .effect, who := "bond", what := "remains in effect until appeal or set-aside time expires", refs := [⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩], quote := "The bond shall remain in effect until" },
+        { kind := .power, who := "court", what := "issue orders or judgments necessary to protect defendant", quote := "may issue such orders or enter such" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/4", some 7⟩, rules := [{ kind := .effect, who := "affidavit under paragraph (1)", what := "satisfied by signed declaration under penalty of perjury", refs := [⟨UsLaw.Usc.T50.«s3931», "b/1", some 2⟩], quote := "satisfied by a statement, declaration, verification" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "c", some 8⟩, rules := [{ kind := .penalty, who := "person who makes or uses false affidavit", what := "fine under title 18, imprisonment up to one year, or both", refs := [⟨UsLaw.Usc.T50.«s3931», "b", some 1⟩, ⟨UsLaw.Usc.T50.«s3931», "b/4", some 7⟩], quote := "fined as provided in title 18" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "d", some 9⟩, rules := [{ kind := .duty, who := "court", what := "grant stay of proceedings for minimum of 90 days", cond := ["defendant in service", "condition (1) or (2) met"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3931», "d/1", some 10⟩, ⟨UsLaw.Usc.T50.«s3931», "d/2", some 11⟩], quote := "the court shall grant a stay" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "e", some 12⟩, rules := [{ kind := .exemption, who := "stay of proceedings under subsection (d)", what := "not controlled by section 3932 procedures", refs := [⟨UsLaw.Usc.T50.«s3931», "d", some 9⟩, ⟨UsLaw.Usc.T50.«s3932», "", none⟩], quote := "shall not be controlled by procedures" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "f", some 13⟩, rules := [{ kind := .permission, who := "servicemember", what := "request stay of proceeding under section 3932", cond := ["receives actual notice of covered action"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3932», "", none⟩], quote := "may request a stay of proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "g", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩, rules := [{ kind := .duty, who := "court", what := "reopen judgment upon application to allow defense", cond := ["default entered during service or 60 days after", "conditions met"], when := "upon application by or for servicemember", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3931», "g/1/A", some 16⟩, ⟨UsLaw.Usc.T50.«s3931», "g/1/B", some 17⟩, ⟨UsLaw.Usc.T50.«s3931», "g/2", some 18⟩], quote := "shall, upon application by or on behalf" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/2", some 18⟩, rules := [{ kind := .procedure, who := "servicemember", what := "file application to reopen default judgment within 90 days", when := "within 90 days after service ends", refs := [⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩], quote := "must be filed not later than 90" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3931», "h", some 19⟩, rules := [{ kind := .effect, who := "bona fide purchaser for value", what := "right or title not impaired by vacating default judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩], quote := "shall not impair a right or title" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
 noncomputable def c_s3932 : Coverage :=
   { sec := UsLaw.Usc.T50.«s3932»,
     items := [
@@ -68,7 +97,7 @@ noncomputable def c_s3937 : Coverage :=
   { sec := UsLaw.Usc.T50.«s3937»,
     items := [
       { loc := ⟨UsLaw.Usc.T50.«s3937», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3937», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3937», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "creditor", what := "interest on mortgage debt not exceed 6 percent per year", when := "during military service and one year thereafter", amt := "max 6 percent per year", quote := "shall not bear interest at a rate" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "creditor", what := "interest on non-mortgage debt not exceed 6 percent per year", when := "during military service", amt := "max 6 percent per year", quote := "during the period of military service, in" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "a/2", some 4⟩, rules := [{ kind := .effect, who := "excess interest", what := "forgiven", amt := "excess over 6 percent", refs := [⟨UsLaw.Usc.T50.«s3937», "a/1", some 1⟩], quote := "that would otherwise be incurred but for" }] },
@@ -78,7 +107,7 @@ noncomputable def c_s3937 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/A", some 8⟩, rules := [{ kind := .procedure, who := "servicemember", what := "provide creditor written notice and proof of service within 180 days", when := "not later than 180 days after release", refs := [⟨UsLaw.Usc.T50.«s3937», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/A/i", some 9⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/A/ii", some 10⟩], quote := "servicemember shall provide to the creditor" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/A/i", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/A/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/B", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/B", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/B/i", some 12⟩, rules := [{ kind := .permission, who := "creditor", what := "verify active duty using Defense Manpower Data Center", refs := [⟨UsLaw.Usc.T50.«s3937», "b/1/A", some 8⟩], quote := "A creditor may use, in lieu" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/B/ii", some 13⟩, rules := [{ kind := .effect, who := "creditor", what := "deemed compliant with interest rate cap if safe harbor met", refs := [⟨UsLaw.Usc.T50.«s3937», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/B/i", some 12⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/B/ii/I", some 14⟩, ⟨UsLaw.Usc.T50.«s3937», "b/1/B/ii/II", some 15⟩], quote := "has not failed to treat the debt" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3937», "b/1/B/ii/I", some 14⟩, rules := [] },
@@ -119,7 +148,7 @@ noncomputable def c_s3951 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/1/A/i", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/1/A/ii", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/1/B", some 5⟩, rules := [{ kind := .prohibition, who := "landlord or paramount titleholder", what := "not subject residential premises to distress without court order", when := "during military service", refs := [⟨UsLaw.Usc.T50.«s3951», "a/1/A/i", some 3⟩, ⟨UsLaw.Usc.T50.«s3951», "a/1/A/ii", some 4⟩], quote := "subject such premises to a distress during" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3951», "a/2", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3951», "a/2", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/2/A", some 7⟩, rules := [{ kind := .effect, who := "rent ceiling", what := "increased annually by housing price inflation adjustment", when := "beginning 2004", refs := [⟨UsLaw.Usc.T50.«s3951», "a/1/A/ii", some 4⟩, ⟨UsLaw.Usc.T50.«s3951», "a/2/B", some 8⟩], quote := "amount in effect under paragraph (1)(A)(ii)" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/2/B", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3951», "a/2/B/i", some 9⟩, rules := [{ kind := .effect, who := "housing price inflation adjustment", what := "percentage change of November preceding CPI over November 1984 CPI", refs := [⟨UsLaw.Usc.T50.«s3951», "a/2/B/i/I", some 10⟩, ⟨UsLaw.Usc.T50.«s3951», "a/2/B/i/II", some 11⟩, ⟨UsLaw.Usc.T50.«s3951», "a/2/B/ii", some 12⟩], quote := "percentage change (if any) by which" }] },
@@ -142,7 +171,7 @@ noncomputable def c_s3951 : Coverage :=
 noncomputable def c_s3952 : Coverage :=
   { sec := UsLaw.Usc.T50.«s3952»,
     items := [
-      { loc := ⟨UsLaw.Usc.T50.«s3952», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3952», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3952», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "seller or lessor", what := "not rescind, terminate, or repossess under installment contract without order", cond := ["deposit or installment paid before service"], when := "after servicemember enters military service", refs := [⟨UsLaw.Usc.T50.«s3952», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T50.«s3952», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T50.«s3952», "a/2", some 4⟩], quote := "may not be rescinded or terminated" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3952», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3952», "a/1/B", some 3⟩, rules := [] },
@@ -196,7 +225,7 @@ noncomputable def c_s3955 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3955», "a/4/B", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3955», "a/4/B/i", some 12⟩, rules := [{ kind := .definition, who := "catastrophic injury or illness", what := "meaning given in referenced law", quote := "The term “catastrophic injury or illness”" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3955», "a/4/B/ii", some 13⟩, rules := [{ kind := .definition, who := "covered service", what := "full-time National Guard active Guard Reserve inactive-duty training", quote := "The term “covered service” means" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3955», "b", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3955», "b", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3955», "b/1", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "apply to specified premises leases", refs := [⟨UsLaw.Usc.T50.«s3955», "b/1/A", some 16⟩, ⟨UsLaw.Usc.T50.«s3955», "b/1/B", some 17⟩, ⟨UsLaw.Usc.T50.«s3955», "b/1/C", some 18⟩], quote := "A lease of premises occupied" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3955», "b/1/A", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3955», "b/1/B", some 17⟩, rules := [] },
@@ -496,6 +525,15 @@ noncomputable def c_s3999 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3999», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "issue regulations to carry out subchapter", quote := "Secretary of the Interior may issue" }] }],
     worded := [none] }
 
+noncomputable def c_s4000 : Coverage :=
+  { sec := UsLaw.Usc.T50.«s4000»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T50.«s4000», "a", some 0⟩, rules := [{ kind := .effect, who := "collection of income tax on income of servicemember", what := "be deferred", cond := ["notice given", "ability to pay materially affected by military service"], when := "not more than 180 days after termination", quote := "collection of income tax on the income" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4000», "b", some 1⟩, rules := [{ kind := .prohibition, who := "tax authority", what := "accrue interest or penalty for deferment period for nonpayment", refs := [⟨UsLaw.Usc.T50.«s4000», "a", some 0⟩], quote := "No interest or penalty shall accrue" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4000», "c", some 2⟩, rules := [{ kind := .effect, who := "statute of limitations against collection of deferred tax", what := "be suspended for military service period plus 270 days", refs := [⟨UsLaw.Usc.T50.«s4000», "a", some 0⟩], quote := "running of a statute of limitations" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4000», "d", some 3⟩, rules := [{ kind := .exemption, who := "tax imposed on employees by [ref]", what := "exempt from this section", refs := [⟨UsLaw.Usc.T50.«s4000», "", none⟩], quote := "This section shall not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s4001 : Coverage :=
   { sec := UsLaw.Usc.T50.«s4001»,
     items := [
@@ -710,8 +748,8 @@ noncomputable def c_s4041 : Coverage :=
   { sec := UsLaw.Usc.T50.«s4041»,
     items := [
       { loc := ⟨UsLaw.Usc.T50.«s4041», "a", some 0⟩, rules := [{ kind := .power, who := "Attorney General", what := "commence civil action against person violating chapter", cond := ["pattern or practice or issue of significant public importance"], quote := "Attorney General may commence a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4041», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4041», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4041», "a/1", some 1⟩, rules := [{ kind := .power, who := "Attorney General", what := "commence civil action against person violating chapter", cond := ["person engages in pattern or practice of violations"], quote := "engages in a pattern or practice" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4041», "a/2", some 2⟩, rules := [{ kind := .power, who := "Attorney General", what := "commence civil action against person violating chapter", cond := ["violation raises issue of significant public importance"], quote := "engages in a violation of this" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4041», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4041», "b/1", some 4⟩, rules := [{ kind := .power, who := "court", what := "grant appropriate equitable or declaratory relief", refs := [⟨UsLaw.Usc.T50.«s4041», "a", some 0⟩], quote := "grant any appropriate equitable or declaratory relief" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4041», "b/2", some 5⟩, rules := [{ kind := .power, who := "court", what := "award other appropriate relief, including monetary damages, to person aggrieved", refs := [⟨UsLaw.Usc.T50.«s4041», "a", some 0⟩], quote := "award all other appropriate relief, including monetary damages" }] },
@@ -785,15 +823,15 @@ noncomputable def c_s4104 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s4104», "a", some 0⟩, rules := [{ kind := .definition, who := "civilian American citizen", what := "captured or hiding citizen meeting criteria, excluding collaborators and military", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "receive, adjudicate, and provide payment of detention benefit claims", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "c", some 2⟩, rules := [{ kind := .effect, who := "detention benefit", what := "$60/month if at least 18, $25/month if under 18", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "d", some 3⟩, rules := [{ kind := .right, who := "person entitled", what := "receive detention benefits under subsection (b)", exc := ["deceased"], refs := [⟨UsLaw.Usc.T50.«s4104», "b", some 1⟩], quote := "detention benefits allowed under subsection (b)" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "d/1", some 4⟩, rules := [{ kind := .right, who := "widow or husband", what := "full detention benefits", cond := ["no child of deceased"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "d/2", some 5⟩, rules := [{ kind := .right, who := "widow or husband and children", what := "half to spouse, half to children equally", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "d/3", some 6⟩, rules := [{ kind := .right, who := "children", what := "full detention benefits in equal shares", cond := ["no widow or husband"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "d/4", some 7⟩, rules := [{ kind := .right, who := "parents", what := "full detention benefits in equal shares", cond := ["no husband or child"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay certified claims out of war claims funds", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "f", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "f", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/1", some 10⟩, rules := [{ kind := .effect, who := "civilian American citizen", what := "extended specified injury, disability, and death benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "f/2", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "f/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/2/A", some 12⟩, rules := [{ kind := .effect, who := "average weekly wage", what := "deemed to have been $37.50", amt := "$37.50", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/2/B", some 13⟩, rules := [{ kind := .effect, who := "Act of Dec 2, 1942", what := "applicable whether or not the civilian citizen was employed", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/2/C", some 14⟩, rules := [{ kind := .exemption, who := "claimant", what := "notice of injury or death not required", quote := "" }] },
@@ -807,37 +845,37 @@ noncomputable def c_s4104 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/9", some 22⟩, rules := [{ kind := .effect, who := "subsection (f)", what := "take effect December 7, 1941", when := "December 7, 1941", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/10", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "accrue benefits if entitled under Act of Dec 2, 1942", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "f/11", some 24⟩, rules := [{ kind := .prohibition, who := "person", what := "accrue benefits if paid under Federal Employees' Compensation Act", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "g", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "g", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/1", some 26⟩, rules := [{ kind := .definition, who := "civilian American citizens", what := "citizen captured or hiding in Korea June 25, 1950–August 21, 1954", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/2", some 27⟩, rules := [{ kind := .power, who := "Commission", what := "adjudicate and provide payment for Korea detention claims", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/3", some 28⟩, rules := [{ kind := .effect, who := "detention benefit", what := "$60/month if at least 18, $25/month if under 18", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/4", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/4", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/4/A", some 30⟩, rules := [{ kind := .right, who := "widow or husband", what := "full detention benefits", cond := ["no child of deceased"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/4/B", some 31⟩, rules := [{ kind := .right, who := "widow or dependent husband and children", what := "half to spouse, half to children equally", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/4/C", some 32⟩, rules := [{ kind := .right, who := "children", what := "full detention benefits in equal shares", cond := ["no widow or dependent husband"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/5", some 33⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay certified claims out of appropriated funds", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6", some 34⟩, rules := [{ kind := .procedure, who := "claimant and Commission", what := "file claim within 1 year; Commission decide within 1 year", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/A", some 35⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/B", some 36⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/C", some 37⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/A", some 35⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within one year", refs := [⟨UsLaw.Usc.T50.«s4104», "g", some 25⟩], quote := "August 21, 1954" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/B", some 36⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within one year from return date", refs := [⟨UsLaw.Usc.T50.«s4104», "g", some 25⟩], quote := "returned to the jurisdiction of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "g/6/C", some 37⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within one year from death determination", refs := [⟨UsLaw.Usc.T50.«s4104», "g", some 25⟩], quote := "makes a determination that the civilian American citizen" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/7/A", some 39⟩, rules := [{ kind := .appropriation, who := "Congress", what := "funds necessary to carry out subsection (g)", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "g/7/B", some 40⟩, rules := [{ kind := .power, who := "Commission", what := "determine administrative expenses under subsection and adjust accounts conclusively", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "h", some 41⟩, rules := [{ kind := .right, who := "Guamanian killed or captured at Wake Island", what := "benefits under subsections (a) through (f)", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i", some 42⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/1", some 43⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/1", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/1/A", some 44⟩, rules := [{ kind := .definition, who := "Vietnam conflict", what := "period beginning February 28, 1961, ending by Proclamation/resolution", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/1/B", some 45⟩, rules := [{ kind := .definition, who := "civilian American citizen", what := "citizen captured or hiding in Southeast Asia during Vietnam conflict", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/2", some 46⟩, rules := [{ kind := .power, who := "Commission", what := "adjudicate and provide payment for Southeast Asia detention claims", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/3", some 47⟩, rules := [{ kind := .effect, who := "detention benefits", what := "rate of $150 for each calendar month", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/4", some 48⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/4", some 48⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/4/A", some 49⟩, rules := [{ kind := .right, who := "widow or husband", what := "full detention benefits", cond := ["no child of deceased"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/4/B", some 50⟩, rules := [{ kind := .right, who := "widow or dependent husband and children", what := "half to spouse, half to children equally", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/4/C", some 51⟩, rules := [{ kind := .right, who := "children", what := "full detention benefits in equal shares", cond := ["no widow or dependent husband"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/5", some 52⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay certified claims out of appropriated funds", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6", some 53⟩, rules := [{ kind := .procedure, who := "claimant and Commission", what := "file claim within 3 years; Commission decide within 1 year", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/A", some 54⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/B", some 55⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/C", some 56⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/A", some 54⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within three years", refs := [⟨UsLaw.Usc.T50.«s4104», "i", some 42⟩], quote := "June 24, 1970" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/B", some 55⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within three years from return date", refs := [⟨UsLaw.Usc.T50.«s4104», "i", some 42⟩], quote := "returned to the jurisdiction of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4104», "i/6/C", some 56⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within three years from death determination", refs := [⟨UsLaw.Usc.T50.«s4104», "i", some 42⟩], quote := "makes a determination that the civilian American citizen" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4104», "i/7", some 57⟩, rules := [{ kind := .appropriation, who := "Congress", what := "funds necessary to carry out subsection (i)", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57] }
 
@@ -1450,8 +1488,8 @@ noncomputable def c_s4237 : Coverage :=
         { kind := .duty, who := "Secretary", what := "notify Corporation of acreage determination results", quote := "The Secretary shall promptly notify the Corporation" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4237», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4237», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine value of Attu Island acreage", when := "not later than 120 days after August 10, 1988", amt := "$350-$500 per acre; <= $15,000,000", refs := [⟨UsLaw.Usc.T50.«s4237», "b", some 1⟩], quote := "determine the value of the Attu" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s4237», "c/1/A", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s4237», "c/1/B", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s4237», "c/1/A", some 4⟩, rules := [{ kind := .effect, who := "Attu Island acreage", what := "value limited between $350 and $500 per acre", amt := "$350 to $500 per acre", refs := [⟨UsLaw.Usc.T50.«s4237», "b", some 1⟩], quote := "valued at less than $350 per acre" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s4237», "c/1/B", some 5⟩, rules := [{ kind := .effect, who := "Attu Island acreage", what := "total valuation may not exceed $15,000,000", amt := "$15,000,000", quote := "total valuation of all such acreage may not exceed" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4237», "c/2", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s4237», "c/2/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider fair market value in determining acreage value", refs := [⟨UsLaw.Usc.T50.«s4237», "c/1", some 3⟩], quote := "fair market value;" }] },
       { loc := ⟨UsLaw.Usc.T50.«s4237», "c/2/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider environmental and public interest value", refs := [⟨UsLaw.Usc.T50.«s4237», "c/1", some 3⟩], quote := "environmental and public interest value;" }] },
@@ -1796,27 +1834,11 @@ noncomputable def c_s4315 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s4315», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "United States", what := "prosecute, try, or punish person for subsection (a) offense", exc := ["indictment or information instituted within 10 years"], amt := "10 years", refs := [⟨UsLaw.Usc.T50.«s4315», "a", some 0⟩], quote := "No person shall be prosecuted, tried" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s4316 : Coverage :=
-  { sec := UsLaw.Usc.T50.«s4316»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T50.«s4316», "", none⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "enter rules, orders, decrees, and process to enforce chapter", quote := "jurisdiction to make and enter all" },
-        { kind := .right, who := "party", what := "appeal final order or decree of district court", quote := "right of appeal from the final" }] }],
-    worded := [none] }
-
-noncomputable def c_s4317 : Coverage :=
-  { sec := UsLaw.Usc.T50.«s4317»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T50.«s4317», "", none⟩, rules := [{ kind := .prohibition, who := "officer or agency of the United States", what := "not return property or make payment or award judgment", exc := ["satisfactory evidence furnished aggregate fees <= 10%"], quote := "No property or interest or proceeds shall" },
-        { kind := .permission, who := "agent, attorney, or representative", what := "petition district court for fees in excess of 10%", cond := ["believing aggregate fees should exceed 10%"], quote := "petition the district court of the United" },
-        { kind := .power, who := "court hearing petition or awarding judgment", what := "approve aggregate fees in excess of 10%", cond := ["finding special circumstances of unusual hardship exist"], quote := "shall approve an aggregate of fees" },
-        { kind := .penalty, who := "person accepting or retaining excess fee", what := "guilty of a violation of this chapter", cond := ["fee exceeds amount approved hereunder"], quote := "shall be guilty of a violation" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3938a, c_s3951, c_s3952, c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s3958, c_s3959, c_s3971, c_s3972, c_s3973, c_s3974, c_s3975, c_s3976, c_s3977, c_s3978, c_s3979, c_s3991, c_s3992, c_s3993, c_s3994, c_s3995, c_s3996, c_s3997, c_s3998, c_s3999, c_s4001, c_s4011, c_s4012, c_s4013, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4025a, c_s4026, c_s4027, c_s4041, c_s4042, c_s4043, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4131, c_s4132, c_s4133, c_s4134, c_s4135, c_s4136, c_s4137, c_s4138, c_s4139, c_s4140, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4211, c_s4212, c_s4213, c_s4214, c_s4215, c_s4216, c_s4217, c_s4218, c_s4219, c_s4220, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4251, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310, c_s4311, c_s4312, c_s4313, c_s4314, c_s4315, c_s4316, c_s4317]
+noncomputable def all : List Coverage := [c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3938a, c_s3951, c_s3952, c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s3958, c_s3959, c_s3971, c_s3972, c_s3973, c_s3974, c_s3975, c_s3976, c_s3977, c_s3978, c_s3979, c_s3991, c_s3992, c_s3993, c_s3994, c_s3995, c_s3996, c_s3997, c_s3998, c_s3999, c_s4000, c_s4001, c_s4011, c_s4012, c_s4013, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4025a, c_s4026, c_s4027, c_s4041, c_s4042, c_s4043, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4131, c_s4132, c_s4133, c_s4134, c_s4135, c_s4136, c_s4137, c_s4138, c_s4139, c_s4140, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4211, c_s4212, c_s4213, c_s4214, c_s4215, c_s4216, c_s4217, c_s4218, c_s4219, c_s4220, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4251, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310, c_s4311, c_s4312, c_s4313, c_s4314, c_s4315]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3938a, c_s3951, c_s3952, c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s3958, c_s3959, c_s3971, c_s3972, c_s3973, c_s3974, c_s3975, c_s3976, c_s3977, c_s3978, c_s3979, c_s3991, c_s3992, c_s3993, c_s3994, c_s3995, c_s3996, c_s3997, c_s3998, c_s3999, c_s4001].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s4011, c_s4012, c_s4013, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4025a, c_s4026, c_s4027, c_s4041, c_s4042, c_s4043, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s4131, c_s4132, c_s4133, c_s4134, c_s4135, c_s4136, c_s4137, c_s4138, c_s4139, c_s4140, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4211, c_s4212, c_s4213, c_s4214, c_s4215, c_s4216, c_s4217, c_s4218, c_s4219, c_s4220, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4251, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s4311, c_s4312, c_s4313, c_s4314, c_s4315, c_s4316, c_s4317].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3938a, c_s3951, c_s3952, c_s3953, c_s3954, c_s3955, c_s3956, c_s3957, c_s3958, c_s3959, c_s3971, c_s3972, c_s3973, c_s3974, c_s3975, c_s3976, c_s3977, c_s3978, c_s3979, c_s3991, c_s3992, c_s3993, c_s3994, c_s3995, c_s3996].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s3997, c_s3998, c_s3999, c_s4000, c_s4001, c_s4011, c_s4012, c_s4013, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4025a, c_s4026, c_s4027, c_s4041, c_s4042, c_s4043, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4131, c_s4132, c_s4133, c_s4134, c_s4135, c_s4136, c_s4137, c_s4138, c_s4139, c_s4140, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4211, c_s4212, c_s4213, c_s4214, c_s4215, c_s4216, c_s4217, c_s4218, c_s4219, c_s4220, c_s4231, c_s4232, c_s4233, c_s4234, c_s4235, c_s4236, c_s4237, c_s4238, c_s4239, c_s4251, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s4310, c_s4311, c_s4312, c_s4313, c_s4314, c_s4315].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T50.N6

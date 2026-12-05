@@ -504,7 +504,7 @@ noncomputable def c_s50913 : Coverage :=
   { sec := UsLaw.Usc.T51.«s50913»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s50913», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T51.«s50913», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s50913», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s50913», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "facilitate and encourage acquisition of excess government launch property", quote := "facilitate and encourage the acquisition by" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50913», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "facilitate and encourage acquisition of unneeded government launch services", quote := "launch services and reentry services, including" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50913», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consider commercial availability of equivalent property or services from domestic source", refs := [⟨UsLaw.Usc.T51.«s50913», "a/1", some 1⟩], quote := "Secretary shall consider the commercial availability" }] },
@@ -525,7 +525,7 @@ noncomputable def c_s50914 : Coverage :=
   { sec := UsLaw.Usc.T51.«s50914»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s50914», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T51.«s50914», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s50914», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s50914», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "licensee or transferee", what := "obtain liability insurance or demonstrate financial responsibility for third-party claims", when := "license is issued or transferred", quote := "licensee or transferee shall obtain liability" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50914», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "licensee or transferee", what := "obtain liability insurance or demonstrate financial responsibility for government property claims", when := "license is issued or transferred", quote := "United States Government against a person" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50914», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "determine required insurance or financial responsibility amounts", refs := [⟨UsLaw.Usc.T51.«s50914», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T51.«s50914», "a/1/B", some 3⟩], quote := "Secretary of Transportation shall determine the" }] },
@@ -628,7 +628,7 @@ noncomputable def c_s50917 : Coverage :=
       { loc := ⟨UsLaw.Usc.T51.«s50917», "b/2", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate enforcement duty or power to another executive agency employee", quote := "delegate a duty or power under" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50917», "c", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s50917», "c/1", some 11⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "civil penalty of not more than $100,000 per day", amt := "$100,000", refs := [⟨UsLaw.Usc.T51.«s50917», "a", some 0⟩], quote := "liable to the United States Government" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s50917», "c/2", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s50917», "c/2", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s50917», "c/2/A", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "subpena witnesses and records", quote := "subpena witnesses and records; and" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50917», "c/2/B", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "enforce subpena in appropriate district court", quote := "enforce a subpena in an appropriate" }] },
       { loc := ⟨UsLaw.Usc.T51.«s50917», "c/3", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "impose civil penalty by written notice", quote := "Secretary shall impose the civil penalty" }] },
@@ -775,7 +775,7 @@ noncomputable def c_s51103 : Coverage :=
   { sec := UsLaw.Usc.T51.«s51103»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s51103», "a", some 0⟩, rules := [{ kind := .right, who := "sponsor", what := "submit application for project grant", quote := "sponsor may submit to the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s51103», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s51103», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s51103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consider listed factors in selecting proposed projects", quote := "Secretary of Transportation shall consider" }] },
       { loc := ⟨UsLaw.Usc.T51.«s51103», "b/1/A", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s51103», "b/1/B", some 4⟩, rules := [] },
@@ -1144,7 +1144,7 @@ noncomputable def c_s60147 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s60147», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary and Landsat Program Management", what := "consult with Secretary of Defense on national security matters", quote := "shall consult with the Secretary of" },
         { kind := .duty, who := "Secretary of Defense", what := "determine national security conditions and promptly notify Secretary and Management", quote := "Secretary of Defense shall be responsible" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s60147», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s60147», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s60147», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary and Landsat Program Management", what := "consult with Secretary of State on international obligation matters", quote := "shall consult with the Secretary of" },
         { kind := .duty, who := "Secretary of State", what := "determine international obligation conditions and promptly notify Secretary and Management", quote := "Secretary of State shall be responsible" }] },
       { loc := ⟨UsLaw.Usc.T51.«s60147», "b/2", some 3⟩, rules := [{ kind := .permission, who := "appropriate United States Government agencies", what := "provide remote sensing data, technology, and training to developing nations", quote := "authorized and encouraged to provide remote" }] },
@@ -1562,7 +1562,7 @@ noncomputable def c_s70702 : Coverage :=
       { loc := ⟨UsLaw.Usc.T51.«s70702», "a/2", some 2⟩, rules := [{ kind := .other, who := "incident", what := "incident resulting in loss of ISS or its operational viability", quote := "the International Space Station or its" }] },
       { loc := ⟨UsLaw.Usc.T51.«s70702», "a/3", some 3⟩, rules := [{ kind := .other, who := "incident", what := "incident resulting in loss of specified human space vehicle", refs := [⟨UsLaw.Usc.T51.«s70702», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T51.«s70702», "a/3/B", some 5⟩], quote := "any other orbital or suborbital space" }] },
       { loc := ⟨UsLaw.Usc.T51.«s70702», "a/3/A", some 4⟩, rules := [{ kind := .other, who := "human space vehicle", what := "owned by Federal Government", quote := "owned by the Federal Government; or" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s70702», "a/3/B", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s70702», "a/3/B", some 5⟩, rules := [{ kind := .duty, who := "President", what := "establish commission to investigate loss of orbital or suborbital vehicle", cond := ["carrying government astronaut or funded researcher under contract"], refs := [⟨UsLaw.Usc.T51.«s70702», "a", some 0⟩], quote := "used pursuant to a contract or Space Act Agreement" }] },
       { loc := ⟨UsLaw.Usc.T51.«s70702», "a/4", some 6⟩, rules := [{ kind := .other, who := "incident", what := "incident resulting in loss of crew member or passenger", refs := [⟨UsLaw.Usc.T51.«s70702», "a", some 0⟩], quote := "a crew member or passenger of" }] },
       { loc := ⟨UsLaw.Usc.T51.«s70702», "b", some 7⟩, rules := [{ kind := .duty, who := "President", what := "establish Commission within 7 days after specified incident", when := "within 7 days after incident", refs := [⟨UsLaw.Usc.T51.«s70702», "a", some 0⟩], quote := "shall establish a Commission within 7" }] },
       { loc := ⟨UsLaw.Usc.T51.«s70702», "c", some 8⟩, rules := [] },

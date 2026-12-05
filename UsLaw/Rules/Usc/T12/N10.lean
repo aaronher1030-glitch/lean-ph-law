@@ -14,6 +14,13 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Usc.T12.N10
 open UsLaw
 
+noncomputable def c_s3903 : Coverage :=
+  { sec := UsLaw.Usc.T12.«s3903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T12.«s3903», "a", some 0⟩, rules := [{ kind := .duty, who := "each appropriate Federal banking agency", what := "evaluate banking institution foreign country exposure and transfer risk", quote := "evaluate banking institution foreign country exposure" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s3903», "b", some 1⟩, rules := [{ kind := .duty, who := "each appropriate Federal banking agency", what := "establish procedures taking exposure and risk into account for capital adequacy", quote := "establish examination and supervisory procedures to" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s3904 : Coverage :=
   { sec := UsLaw.Usc.T12.«s3904»,
     items := [
@@ -268,7 +275,7 @@ noncomputable def c_s4003 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4003», "b/1", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "b/2", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "b/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s4003», "c", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4003», "c", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "c/1", some 15⟩, rules := [{ kind := .exemption, who := "check deposited at depository institution", what := "availability rules do not apply if reasonable cause to believe uncollectible", refs := [⟨UsLaw.Usc.T12.«s4002», "", none⟩, ⟨UsLaw.Usc.T12.«s4003», "f", some 38⟩], quote := "subsections (a)(2), (b), (c), and" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "c/2", some 16⟩, rules := [{ kind := .prohibition, who := "depository institution", what := "not base uncollectible determination on class of checks or persons", quote := "No determination under this subsection" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "c/3", some 17⟩, rules := [{ kind := .prohibition, who := "receiving depository institution", what := "not assess overdraft fee if notice omitted, overdraft caused, collected", cond := ["c/3/A", "c/3/B", "c/3/C"], refs := [⟨UsLaw.Usc.T12.«s4003», "c/1", some 15⟩, ⟨UsLaw.Usc.T12.«s4003», "f", some 38⟩], quote := "shall not assess any fee" }] },
@@ -281,7 +288,7 @@ noncomputable def c_s4003 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4003», "d/2", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "d/3", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s4003», "e", some 27⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4003», "e", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/1", some 28⟩, rules := [{ kind := .power, who := "Board and CFPB Director", what := "suspend chapter applicability to check classifications for fraud losses", quote := "suspend the applicability of this" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/1/A", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/1/B", some 30⟩, rules := [] },
@@ -292,7 +299,7 @@ noncomputable def c_s4003 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/3/B/i", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/3/B/ii", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "e/3/B/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s4003», "f", some 38⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4003», "f", some 38⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "f/1", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "f/1/A", some 40⟩, rules := [{ kind := .duty, who := "depository institution", what := "provide notice of availability period and exception reason", refs := [⟨UsLaw.Usc.T12.«s4003», "f/2", some 44⟩], quote := "depository institution shall provide notice" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4003», "f/1/A/i", some 41⟩, rules := [] },
@@ -426,7 +433,7 @@ noncomputable def c_s4009 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4009», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "FDIC Board", what := "enforce chapter for nonmember insured banks and insured state branches", quote := "by the Board of Directors" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4009», "a/2", some 5⟩, rules := [{ kind := .power, who := "Director of OTS", what := "enforce chapter for insured savings associations under section 8 FDIA", quote := "by the Director of the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4009», "a/3", some 6⟩, rules := [{ kind := .power, who := "NCUA Board", what := "enforce chapter for Federal or insured credit unions", quote := "by the National Credit Union" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4009», "b", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4009», "b", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4009», "b/1", some 8⟩, rules := [{ kind := .effect, who := "violation of chapter", what := "deemed violation of requirement imposed under specified regulatory Acts", refs := [⟨UsLaw.Usc.T12.«s4009», "a", some 0⟩], quote := "deemed to be a violation" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4009», "b/2", some 9⟩, rules := [{ kind := .power, who := "agency referred to in subsection (a)", what := "exercise any other authority conferred by law to enforce chapter", refs := [⟨UsLaw.Usc.T12.«s4009», "a", some 0⟩], quote := "exercise, for purposes of enforcing" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4009», "c", some 10⟩, rules := [] },
@@ -443,7 +450,7 @@ noncomputable def c_s4010 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a", some 0⟩, rules := [{ kind := .effect, who := "depository institution failing to comply", what := "liable to non-depository person for damages, statutory amounts, and fees", exc := ["c/1", "e"], refs := [⟨UsLaw.Usc.T12.«s4010», "a/1", some 1⟩, ⟨UsLaw.Usc.T12.«s4010», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T12.«s4010», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T12.«s4010», "a/3", some 7⟩], quote := "liable to such person in" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recovery", what := "includes actual damage sustained from failure", quote := "any actual damage sustained by" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "individual recovery", what := "includes additional amount court allows", amt := "$100 to $1,000", quote := "not be less than $100" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4010», "a/2/B", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4010», "a/2/B", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a/2/B/i", some 5⟩, rules := [{ kind := .effect, who := "class action recovery", what := "has no applicable minimum recovery per class member", quote := "no minimum recovery shall be" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a/2/B/ii", some 6⟩, rules := [{ kind := .effect, who := "total class recovery", what := "limited to lesser of $500,000 or 1 percent net worth", amt := "<= min($500000, 1% net worth)", quote := "not be more than the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4010», "a/3", some 7⟩, rules := [{ kind := .effect, who := "successful plaintiff", what := "entitled to costs of action and reasonable attorney's fee", quote := "costs of the action, together" }] },
@@ -691,7 +698,7 @@ noncomputable def c_s4112 : Coverage :=
         { kind := .effect, who := "useful life expiration determination", what := "Secretary shall presume useful life has not expired", quote := "Secretary shall presume that the useful life" },
         { kind := .prohibition, who := "Secretary", what := "determine useful life expired if resulting primarily from maintenance failures", quote := "Secretary may not determine that the useful" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "c/4", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide comment and appeal opportunities on useful life petitions", refs := [⟨UsLaw.Usc.T12.«s4112», "c/3", some 24⟩], quote := "Secretary shall provide for comment by tenants" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4112», "d", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4112», "d", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "d/1", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish physical condition standards for projects receiving incentives", quote := "Secretary shall, by regulation, establish standards" },
         { kind := .duty, who := "Secretary", what := "inspect each project not less than annually", quote := "Secretary shall inspect each such project not" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "d/2", some 28⟩, rules := [] },
@@ -706,10 +713,10 @@ noncomputable def c_s4112 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4112», "d/2/C/iv", some 37⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend payments under or terminate project-based rental assistance contract", cond := ["project fails standards for 2 consecutive years"], quote := "Suspend payments under or terminate any contract" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "d/2/C/v", some 38⟩, rules := [{ kind := .power, who := "Secretary", what := "take other authorized actions to bring housing into compliance", cond := ["project fails standards for 2 consecutive years"], quote := "Take any other action authorized by law" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s4112», "e/1", some 40⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4112», "e/1", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e/1/A", some 41⟩, rules := [{ kind := .right, who := "owner", what := "distribute annually all surplus cash generated by property", cond := ["owner in material compliance with use agreement", "after 2015-12-04"], when := "after December 4, 2015", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e/1/B", some 42⟩, rules := [{ kind := .right, who := "owner", what := "distribute residual receipts account funds", cond := ["owner materially complies and completes or funds capital repairs", "after 2015-12-04"], when := "after December 4, 2015", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4112», "e/2", some 43⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4112», "e/2", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e/2/A", some 44⟩, rules := [{ kind := .duty, who := "owner", what := "operate property under use agreement affordability provisions", cond := ["owner distributes amounts under paragraph (1)"], refs := [⟨UsLaw.Usc.T12.«s4112», "e/1", some 40⟩], quote := "continue to operate the property in accordance" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e/2/B", some 45⟩, rules := [{ kind := .duty, who := "owner", what := "continue to renew or extend project-based contract for >=20 years", cond := ["owner distributes amounts under paragraph (1)"], refs := [⟨UsLaw.Usc.T12.«s4112», "e/1", some 40⟩], quote := "continue to renew or extend any project-based" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4112», "e/2/C", some 46⟩, rules := [{ kind := .right, who := "owner", what := "extend existing multi-year contract under 20 years to 20 years", cond := ["owner distributes amounts under paragraph (1)"], refs := [⟨UsLaw.Usc.T12.«s4112», "e/1", some 40⟩], quote := "have the option to extend the contract" }] }],
@@ -726,7 +733,7 @@ noncomputable def c_s4113 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4113», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "c/1", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "allow tenants to remain for 3 years at existing rents", cond := ["subsection applies under paragraph (3)"], refs := [⟨UsLaw.Usc.T12.«s4113», "c/3", some 5⟩], quote := "allow the tenants occupying units in such" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "c/2", some 4⟩, rules := [{ kind := .permission, who := "owner", what := "fulfill 3-year occupancy duty by assisting relocation to comparable unit", cond := ["tenant freely agrees to waive right to unit"], refs := [⟨UsLaw.Usc.T12.«s4113», "c/1", some 3⟩], quote := "owner may fulfill the requirements of such" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4113», "c/3", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4113», "c/3", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "c/3/A", some 6⟩, rules := [{ kind := .effect, who := "/us/usc/t12/s4113/c", what := "applies to housing located in low-vacancy areas", scope := "low-vacancy areas", quote := "eligible low income housing located in a" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "c/3/B", some 7⟩, rules := [{ kind := .effect, who := "/us/usc/t12/s4113/c", what := "applies to tenants with special needs restricting relocation ability", quote := "tenants in any eligible low-income housing in" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "d", some 8⟩, rules := [{ kind := .prohibition, who := "owner", what := "discriminate against or deny rental to person receiving section 1437f assistance", cond := ["owner prepays or terminates insurance and maintains rental occupancy"], quote := "may not refuse to rent, refuse to" }] },
@@ -734,8 +741,8 @@ noncomputable def c_s4113 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4113», "f", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "f/1", some 11⟩, rules := [{ kind := .right, who := "family", what := "receive offer of enhanced voucher assistance under section 1437f", cond := ["family described in paragraph (2)", "appropriated amounts available"], refs := [⟨UsLaw.Usc.T12.«s4113», "f/2", some 12⟩], quote := "each family described in paragraph (2) shall" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2", some 12⟩, rules := [{ kind := .definition, who := "family described in this paragraph", what := "low-income or qualifying moderate-income family residing on prepayment date", refs := [⟨UsLaw.Usc.T12.«s4113», "f/2/A/i", some 14⟩, ⟨UsLaw.Usc.T12.«s4113», "f/2/A/ii", some 15⟩, ⟨UsLaw.Usc.T12.«s4113», "f/2/B", some 16⟩], quote := "family described in this paragraph is a" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2/A/i", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2/A/ii", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2/A/i", some 14⟩, rules := [{ kind := .definition, who := "eligible family", what := "low-income family", quote := "a low-income family" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2/A/ii", some 15⟩, rules := [{ kind := .definition, who := "eligible family", what := "moderate-income family elderly, disabled, or low-vacancy", quote := "a moderate-income family that is" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4113», "f/2/B", some 16⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
 
@@ -808,7 +815,7 @@ noncomputable def c_s4116 : Coverage :=
         { kind := .duty, who := "payor", what := "pay net proceeds to State HOME Fund if nonparticipating", cond := ["local government is not participating jurisdiction"], quote := "paid to the HOME Investment Trust Fund for the State" },
         { kind := .duty, who := "Secretary", what := "ensure transferred proceeds immediately available for affordable housing", refs := [⟨UsLaw.Usc.T12.«s4116», "b/5/D", some 27⟩], quote := "ensure that the proceeds shall be immediately" },
         { kind := .duty, who := "Secretary", what := "require maintenance of records to calculate payments", refs := [⟨UsLaw.Usc.T12.«s4116», "b/5/D", some 27⟩], quote := "require the maintenance of any records necessary" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4116», "b/6", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4116», "b/6", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/6/A", some 29⟩, rules := [{ kind := .prohibition, who := "anyone", what := "evict tenant by reason of approved homeownership program", quote := "No tenant residing in a dwelling unit" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/6/B", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure rental assistance is available for nonpurchasing tenant", quote := "ensure that rental assistance under [ref] is" },
         { kind := .exemption, who := "nonpurchasing families", what := "Section 1437f preference systems do not apply", refs := [⟨UsLaw.Usc.T42.«s1437f», "d/1/A", some 24⟩, ⟨UsLaw.Usc.T42.«s1437f», "o/6/A", some 110⟩], quote := "Any system for preferences established under section" }] },
@@ -817,7 +824,7 @@ noncomputable def c_s4116 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/8", some 33⟩, rules := [{ kind := .duty, who := "resident council", what := "transfer property ownership to tenants within reasonable period", exc := ["limited equity cooperatives"], quote := "transfer ownership of the property to tenants" },
         { kind := .duty, who := "resident council", what := "use approved written tenant selection policies during interim period", quote := "utilize written tenant selection policies and criteria" },
         { kind := .duty, who := "resident council", what := "promptly notify rejected applicant in writing of grounds", quote := "promptly notify in writing any rejected applicant" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4116», "b/9", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4116», "b/9", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/9/A", some 35⟩, rules := [{ kind := .duty, who := "resident council", what := "keep records disclosing assistance proceeds disposition and costs", refs := [⟨UsLaw.Usc.T12.«s4116», "b/4", some 16⟩, ⟨UsLaw.Usc.T12.«s4116», "b/5/D", some 27⟩], quote := "keep such records as may be reasonably" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/9/B", some 36⟩, rules := [{ kind := .right, who := "Secretary", what := "access resident council records for audit and examination", refs := [⟨UsLaw.Usc.T12.«s4116», "b/9/A", some 35⟩], quote := "have access for the purpose of audit" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4116», "b/9/C", some 37⟩, rules := [{ kind := .right, who := "Comptroller General", what := "access resident council records for audit and examination", refs := [⟨UsLaw.Usc.T12.«s4116», "b/9/A", some 35⟩], quote := "also have access for the purpose of" }] },
@@ -960,10 +967,10 @@ noncomputable def c_s4143 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4143», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "allocate 30 percent for capacity grants and remainder for predevelopment", amt := "30%", refs := [⟨UsLaw.Usc.T12.«s4143», "d", some 3⟩, ⟨UsLaw.Usc.T12.«s4143», "e", some 6⟩], quote := "30 percent of the assistance made available" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "c", some 2⟩, rules := [{ kind := .effect, who := "resident capacity grant", what := "not exceed $30,000 per project exclusive of intermediary fees", amt := "$30,000", refs := [⟨UsLaw.Usc.T12.«s4143», "d", some 3⟩], quote := "may not exceed $30,000 per project" },
         { kind := .effect, who := "predevelopment grant", what := "not exceed $200,000 per project exclusive of intermediary fees", amt := "$200,000", refs := [⟨UsLaw.Usc.T12.«s4143», "e", some 6⟩], quote := "may not exceed $200,000 per project" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4143», "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4143», "d", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "d/1", some 4⟩, rules := [{ kind := .permission, who := "eligible applicant", what := "use capacity grant for resident outreach, incorporation, training, and technical assistance", quote := "shall be available to eligible applicants" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "d/2", some 5⟩, rules := [{ kind := .permission, who := "Secretary of Housing and Urban Development", what := "provide capacity grants for housing with filed notice of intent", quote := "Grants under this subsection may be provided" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4143», "e", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4143», "e", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "make predevelopment grants available for organizing and acquisition costs", quote := "Predevelopment grants under this subsection shall be made available" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "e/2", some 8⟩, rules := [{ kind := .permission, who := "Secretary of Housing and Urban Development", what := "make predevelopment grants available only for projects with notice of intent", refs := [⟨UsLaw.Usc.T12.«s4110», "", none⟩], quote := "may only be made available with respect to" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4143», "e/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "make grant payments in phases based on performance benchmarks", refs := [⟨UsLaw.Usc.T12.«s4145», "", none⟩], quote := "Grant payments under this subsection shall be made in phases" }] },
@@ -984,7 +991,7 @@ noncomputable def c_s4145 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s4145», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "approve and disburse assistance through eligible intermediaries", refs := [⟨UsLaw.Usc.T12.«s4145», "b", some 1⟩, ⟨UsLaw.Usc.T12.«s4143», "", none⟩], quote := "The Secretary shall approve and disburse" },
         { kind := .duty, who := "Secretary of Housing and Urban Development", what := "directly administer program in State lacking acceptable intermediary proposal", cond := ["Secretary does not receive acceptable proposal"], quote := "Secretary shall administer the program in such State directly" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4145», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4145», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4145», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "develop criteria to select eligible intermediaries competitively", quote := "Secretary shall develop criteria to select" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4145», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Housing and Urban Development", what := "prioritize intermediaries with preservation expertise in criteria", refs := [⟨UsLaw.Usc.T12.«s4143», "", none⟩], quote := "criteria shall give priority to applications" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4145», "b/3", some 4⟩, rules := [] },
@@ -1055,7 +1062,7 @@ noncomputable def c_s4203 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4203», "a/1", some 1⟩, rules := [{ kind := .effect, who := "declarant", what := "confidentiality lifted upon notice that action will not be pursued", refs := [⟨UsLaw.Usc.T12.«s4206», "b", some 1⟩], quote := "receives notice that the Attorney General" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4203», "a/2", some 2⟩, rules := [{ kind := .effect, who := "declarant", what := "confidentiality lifted upon notice of award", refs := [⟨UsLaw.Usc.T12.«s4206», "c/1", some 3⟩], quote := "declarant receives notice of an award" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4203», "a/3", some 3⟩, rules := [{ kind := .effect, who := "declarant", what := "confidentiality lifted upon grant of contract to pursue action", refs := [⟨UsLaw.Usc.T12.«s4205», "b", some 1⟩, ⟨UsLaw.Usc.T12.«s4207», "", none⟩], quote := "declarant is granted a contract to pursue" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4203», "b", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4203», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4203», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "declarant", what := "disclose contents if disclosure would prejudice investigation or case", exc := ["required by legal process"], quote := "contents of a declaration shall not be disclosed" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4203», "b/2", some 6⟩, rules := [{ kind := .power, who := "Attorney General", what := "notify declarant that continued confidentiality is required to prevent prejudice", refs := [⟨UsLaw.Usc.T12.«s4203», "b/1", some 5⟩, ⟨UsLaw.Usc.T12.«s4203», "a/1", some 1⟩, ⟨UsLaw.Usc.T12.«s4203», "a/2", some 2⟩], quote := "Attorney General may in a circumstance described" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4203», "c", some 7⟩, rules := [{ kind := .penalty, who := "declarant", what := "lose all rights under subchapter upon unauthorized disclosure", quote := "immediately lose all rights under this subchapter" }] }],
@@ -1080,7 +1087,7 @@ noncomputable def c_s4205 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s4205», "a", some 0⟩, rules := [{ kind := .right, who := "qualifying declarant", what := "exercise rights stated in this section", refs := [⟨UsLaw.Usc.T12.«s4201», "", none⟩, ⟨UsLaw.Usc.T12.«s4202», "", none⟩, ⟨UsLaw.Usc.T12.«s4203», "", none⟩, ⟨UsLaw.Usc.T12.«s4204», "", none⟩], quote := "shall have the rights stated in this section" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4205», "b", some 1⟩, rules := [{ kind := .right, who := "declarant", what := "select private counsel to prosecute referred action after consultation", refs := [⟨UsLaw.Usc.T12.«s1833a», "", none⟩], quote := "shall have the right to select counsel" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4205», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4205», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4205», "c/1", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "pay reward to declarant upon criminal conviction based on declaration", refs := [⟨UsLaw.Usc.T12.«s4201», "", none⟩], quote := "Attorney General may, in his discretion, pay" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4205», "c/2", some 4⟩, rules := [{ kind := .power, who := "Attorney General", what := "consider appropriate factors in determining size of criminal conviction award", refs := [⟨UsLaw.Usc.T12.«s4205», "c/1", some 3⟩], quote := "may, in the Attorney General’s discretion, consider" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4205», "c/2/A", some 5⟩, rules := [] },
@@ -1848,7 +1855,7 @@ noncomputable def c_s4513b : Coverage :=
 noncomputable def c_s4514 : Coverage :=
   { sec := UsLaw.Usc.T12.«s4514»,
     items := [
-      { loc := ⟨UsLaw.Usc.T12.«s4514», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4514», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4514», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director", what := "order regulated entity to submit regular condition, management, or operations reports", quote := "Director may require, by general or" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4514», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director", what := "order regulated entity to submit special reports", cond := ["necessary to carry out chapter purposes"], quote := "Director may also require, by general" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4514», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Director", what := "require report information not reasonably obtainable by regulated entity", refs := [⟨UsLaw.Usc.T12.«s4514», "a/1", some 1⟩, ⟨UsLaw.Usc.T12.«s4514», "a/2", some 2⟩], quote := "Director may not require the inclusion" }] },
@@ -1919,7 +1926,7 @@ noncomputable def c_s4516 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4516», "c/3", some 16⟩, rules := [{ kind := .power, who := "Director", what := "collect immediate assessment for deficiencies, deducting remaining amounts", refs := [⟨UsLaw.Usc.T12.«s4516», "b", some 5⟩], quote := "the Director may make and collect from" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4516», "d", some 17⟩, rules := [{ kind := .effect, who := "enterprise assessment surplus", what := "credit remaining annual assessment to following year", exc := ["collected pursuant to subsection (a)(3)"], refs := [⟨UsLaw.Usc.T12.«s4516», "a/3", some 3⟩], quote := "such amount shall be credited to the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4516», "e", some 18⟩, rules := [{ kind := .duty, who := "Director", what := "remit excess working capital fund amounts annually", refs := [⟨UsLaw.Usc.T12.«s4516», "a/3", some 3⟩], quote := "the Director shall remit to each regulated" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s4516», "f", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s4516», "f", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s4516», "f/1", some 20⟩, rules := [{ kind := .permission, who := "Director", what := "deposit assessment amounts under specified manner", quote := "Amounts received by the Director from assessments" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4516», "f/2", some 21⟩, rules := [{ kind := .effect, who := "assessment amounts", what := "are not Government or public funds or appropriations", quote := "shall not be construed to be Government" }] },
       { loc := ⟨UsLaw.Usc.T12.«s4516», "f/3", some 22⟩, rules := [{ kind := .exemption, who := "assessment amounts", what := "not subject to apportionment under title 31", quote := "shall not be subject to apportionment for" }] },
@@ -2096,19 +2103,12 @@ noncomputable def c_s4523 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s4523», "", none⟩, rules := [{ kind := .prohibition, who := "Director or former highly compensated Agency employee", what := "not accept compensation from enterprise", when := "during 2-year period after separation from Agency", quote := "may accept compensation from an enterprise" }] }],
     worded := [none] }
 
-noncomputable def c_s4524 : Coverage :=
-  { sec := UsLaw.Usc.T12.«s4524»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T12.«s4524», "", none⟩, rules := [{ kind := .power, who := "Comptroller General", what := "audit operations of Agency in accordance with Government auditing standards", quote := "The Comptroller General may audit the" },
-        { kind := .duty, who := "Agency", what := "make all books, records, accounts, files, and property available to GAO", quote := "All books, records, accounts, reports," }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s3904, c_s3904a, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008, c_s4009, c_s4010, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4115, c_s4116, c_s4117, c_s4118, c_s4119, c_s4120, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4203, c_s4204, c_s4205, c_s4206, c_s4207, c_s4208, c_s4210, c_s4212, c_s4213, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4241, c_s4242, c_s4243, c_s4244, c_s4245, c_s4246, c_s4247, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4311, c_s4312, c_s4313, c_s4401, c_s4402, c_s4403, c_s4404, c_s4405, c_s4406, c_s4406a, c_s4407, c_s4501, c_s4502, c_s4503, c_s4511, c_s4512, c_s4513, c_s4513a, c_s4513b, c_s4514, c_s4514a, c_s4515, c_s4516, c_s4517, c_s4518, c_s4518a, c_s4519, c_s4520, c_s4521, c_s4522, c_s4523, c_s4524]
+noncomputable def all : List Coverage := [c_s3903, c_s3904, c_s3904a, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008, c_s4009, c_s4010, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4115, c_s4116, c_s4117, c_s4118, c_s4119, c_s4120, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4203, c_s4204, c_s4205, c_s4206, c_s4207, c_s4208, c_s4210, c_s4212, c_s4213, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4241, c_s4242, c_s4243, c_s4244, c_s4245, c_s4246, c_s4247, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4311, c_s4312, c_s4313, c_s4401, c_s4402, c_s4403, c_s4404, c_s4405, c_s4406, c_s4406a, c_s4407, c_s4501, c_s4502, c_s4503, c_s4511, c_s4512, c_s4513, c_s4513a, c_s4513b, c_s4514, c_s4514a, c_s4515, c_s4516, c_s4517, c_s4518, c_s4518a, c_s4519, c_s4520, c_s4521, c_s4522, c_s4523]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3904, c_s3904a, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3903, c_s3904, c_s3904a, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4006, c_s4007, c_s4008].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s4009, c_s4010, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4106, c_s4107, c_s4108, c_s4109, c_s4110, c_s4111, c_s4112, c_s4113, c_s4114, c_s4115, c_s4116, c_s4117].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s4118, c_s4119, c_s4120, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4141, c_s4142, c_s4143, c_s4144, c_s4145, c_s4146, c_s4147, c_s4201, c_s4202, c_s4203, c_s4204, c_s4205, c_s4206, c_s4207, c_s4208, c_s4210, c_s4212, c_s4213, c_s4221, c_s4222, c_s4223, c_s4224, c_s4225, c_s4226, c_s4227, c_s4228, c_s4229, c_s4230, c_s4241, c_s4242, c_s4243, c_s4244, c_s4245, c_s4246, c_s4247, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s4308, c_s4309, c_s4311, c_s4312, c_s4313, c_s4401, c_s4402, c_s4403, c_s4404, c_s4405, c_s4406, c_s4406a, c_s4407, c_s4501, c_s4502, c_s4503, c_s4511, c_s4512, c_s4513, c_s4513a, c_s4513b].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s4514, c_s4514a, c_s4515, c_s4516, c_s4517, c_s4518, c_s4518a, c_s4519, c_s4520, c_s4521, c_s4522, c_s4523, c_s4524].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s4514, c_s4514a, c_s4515, c_s4516, c_s4517, c_s4518, c_s4518a, c_s4519, c_s4520, c_s4521, c_s4522, c_s4523].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T12.N10

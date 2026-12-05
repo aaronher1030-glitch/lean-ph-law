@@ -9,6 +9,13 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Usc.T34.N5
 open UsLaw
 
+noncomputable def c_s21902 : Coverage :=
+  { sec := UsLaw.Usc.T34.«s21902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T34.«s21902», "a", some 0⟩, rules := [{ kind := .duty, who := "Attorney General", what := "establish national Ashanti Alert communications network within OJP", cond := ["appropriations are available"], quote := "shall, subject to the availability of appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s21902», "b", some 1⟩, rules := [{ kind := .duty, who := "Attorney General", what := "coordinate with existing missing person alert systems when advisable", when := "when establishing network", refs := [⟨UsLaw.Usc.T34.«s21902», "a", some 0⟩], quote := "shall coordinate, when advisable, with missing" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s21903 : Coverage :=
   { sec := UsLaw.Usc.T34.«s21903»,
     items := [
@@ -37,15 +44,15 @@ noncomputable def c_s21903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s21903», "b/5/B/ii", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "b/5/B/iii", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "b/6", some 24⟩, rules := [{ kind := .duty, who := "Coordinator", what := "act as nationwide point of contact for network development and alerts", quote := "act as the nationwide point of contact" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s21903», "b/6/A", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s21903», "b/6/B", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s21903», "b/6/A", some 25⟩, rules := [{ kind := .duty, who := "Coordinator", what := "act as nationwide contact for development of Ashanti Alert network", quote := "act as the nationwide point of" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s21903», "b/6/B", some 26⟩, rules := [{ kind := .duty, who := "Coordinator", what := "act as nationwide contact for regional coordination of alerts", quote := "act as the nationwide point of" }] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "c", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "c/1", some 28⟩, rules := [{ kind := .duty, who := "Coordinator", what := "coordinate and consult with specified Federal entities", quote := "shall coordinate and consult with the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "c/2", some 29⟩, rules := [{ kind := .duty, who := "Coordinator", what := "consult with local broadcasters and law enforcement agencies", quote := "shall consult with local broadcasters and" }] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "d", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "d/1", some 31⟩, rules := [{ kind := .duty, who := "Coordinator", what := "submit annual report to Congress on activities and plan status", when := "not later than 1 year after December 31, 2018, and annually thereafter", quote := "shall submit to Congress a report on" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s21903», "d/1/A", some 32⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s21903», "d/1/B", some 33⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s21903», "d/1/A", some 32⟩, rules := [{ kind := .duty, who := "Coordinator", what := "submit annual report to Congress on Coordinator's activities", when := "annually after December 31, 2019", quote := "Coordinator shall submit to Congress a" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s21903», "d/1/B", some 33⟩, rules := [{ kind := .duty, who := "Coordinator", what := "submit report on State and Tribal Ashanti Alert plans", when := "annually after December 31, 2019", quote := "Coordinator shall submit to Congress a" }] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "d/2", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "d/2/A", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s21903», "d/2/B", some 36⟩, rules := [] },
@@ -282,10 +289,10 @@ noncomputable def c_s30107 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/C/ii", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "assure public comment opportunity was provided before submission", refs := [⟨UsLaw.Usc.T34.«s30107», "c/1", some 8⟩], quote := "opportunity to comment on the application" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/D", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "assure maintenance and reporting of required programmatic and financial data", refs := [⟨UsLaw.Usc.T34.«s30107», "c/1", some 8⟩], quote := "applicant shall maintain and report such" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E", some 16⟩, rules := [{ kind := .duty, who := "chief executive officer", what := "certify program requirements, correctness, coordination, and legal compliance", refs := [⟨UsLaw.Usc.T34.«s30107», "c/1", some 8⟩], quote := "certification, made in a form acceptable" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/i", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/ii", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/iii", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/iv", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/i", some 17⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify that funded programs meet all statutory requirements", quote := "programs to be funded by the" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/ii", some 18⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify that all application information is correct", quote := "all the information contained in the" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/iii", some 19⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify that appropriate coordination with affected agencies occurred", quote := "there has been appropriate coordination with" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/E/iv", some 20⟩, rules := [{ kind := .procedure, who := "applicant", what := "certify compliance with this section and applicable Federal laws", quote := "applicant will comply with all provisions" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/F", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "certify relevant jurisdiction has laws prohibiting cybercrimes against individuals", refs := [⟨UsLaw.Usc.T34.«s30107», "c/1", some 8⟩], quote := "certification that the State, Tribe, or" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30107», "c/2/G", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "certify purchased equipment will be used primarily for cybercrimes", refs := [⟨UsLaw.Usc.T34.«s30107», "c/1", some 8⟩, ⟨UsLaw.Usc.T34.«s30107», "d/8", some 45⟩], quote := "certification that any equipment described in" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30107», "d", some 23⟩, rules := [] },
@@ -578,7 +585,7 @@ noncomputable def c_s30306 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s30306», "b/4", some 10⟩, rules := [{ kind := .effect, who := "member of the Commission", what := "appointed for life of Commission", quote := "Each member shall be appointed for" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30306», "b/5", some 11⟩, rules := [{ kind := .duty, who := "appointing authorities", what := "make initial appointments", when := "not later than 60 days after September 4, 2003", refs := [⟨UsLaw.Usc.T34.«s30306», "b/1", some 2⟩], quote := "appointment of the members shall be" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30306», "b/6", some 12⟩, rules := [{ kind := .duty, who := "appointing authorities", what := "fill vacancy in manner of original appointment", when := "within 60 days after vacancy", refs := [⟨UsLaw.Usc.T34.«s30306», "b/1", some 2⟩], quote := "vacancy in the Commission shall be" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s30306», "c", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s30306», "c", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s30306», "c/1", some 14⟩, rules := [{ kind := .duty, who := "President", what := "appoint chairperson from members", when := "within 15 days after all appointments", quote := "President shall appoint a chairperson for" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30306», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "meet at call of chairperson", quote := "Commission shall meet at the call" },
         { kind := .duty, who := "Commission", what := "hold initial meeting", when := "within 30 days after initial appointments", quote := "initial meeting of the Commission shall" }] },
@@ -897,12 +904,12 @@ noncomputable def c_s30507 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/A", some 13⟩, rules := [{ kind := .definition, who := "priority agency", what := "local law enforcement agency serving at least 100000 population", quote := "serves a population of not less" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/B", some 14⟩, rules := [{ kind := .definition, who := "priority agency", what := "agency serving 50000-100000 reporting no hate crimes", quote := "serves a population of not less" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/B/i", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/B/ii", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/B/i", some 15⟩, rules := [{ kind := .definition, who := "priority agency", what := "local law enforcement agency serving population between 50,000 and 100,000", quote := "serves a population of not less" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/2/B/ii", some 16⟩, rules := [{ kind := .definition, who := "priority agency", what := "local agency reporting zero hate crimes in 3 recent years", quote := "has reported no hate crimes through" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/3", some 17⟩, rules := [{ kind := .definition, who := "State", what := "term defined in cited reference", quote := "has the meaning given the term" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/4", some 18⟩, rules := [{ kind := .definition, who := "Uniform Crime Reports", what := "nationwide criminal statistics reports administered by FBI", quote := "“Uniform Crime Reports” means the reports" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/4/A", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/4/B", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/4/A", some 19⟩, rules := [{ kind := .definition, who := "Uniform Crime Reports", what := "FBI reports compiling nationwide criminal statistics for law enforcement administration", quote := "compile nationwide criminal statistics for use" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s30507», "c/4/B", some 20⟩, rules := [{ kind := .definition, who := "Uniform Crime Reports", what := "FBI reports compiling nationwide criminal statistics to assess crime nature", quote := "compile nationwide criminal statistics for use" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "c/5", some 21⟩, rules := [{ kind := .definition, who := "unit of local government", what := "term defined in cited reference", quote := "has the meaning given the term" }] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "d", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s30507», "d/1", some 23⟩, rules := [] },
@@ -1851,13 +1858,13 @@ noncomputable def c_s40901 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/G/ii/IV", some 42⟩, rules := [{ kind := .procedure, who := "head of Federal department or agency", what := "include estimated full compliance date in implementation plan", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/C", some 22⟩, ⟨UsLaw.Usc.T34.«s40901», "e/1/G/i", some 37⟩], quote := "estimated date by which the Federal" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/G/iii", some 43⟩, rules := [{ kind := .duty, who := "Attorney General", what := "determine annually whether department or agency achieved substantial compliance with benchmarks", when := "<= end of each fiscal year", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/G/i", some 37⟩, ⟨UsLaw.Usc.T34.«s40901», "e/1/G/ii", some 38⟩], quote := "determine whether the applicable Federal department" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H", some 44⟩, rules := [{ kind := .duty, who := "Attorney General", what := "publish and submit semiannual NICS compliance accountability report to congressional committees", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/F", some 27⟩, ⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "publish, including on the website of" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/i", some 45⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/ii", some 46⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/iii", some 47⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/iv", some 48⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/v", some 49⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/vi", some 50⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/vii", some 51⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/i", some 45⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose in semiannual report agencies failing to submit certification", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/F", some 27⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/ii", some 46⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose agencies submitting certification but failing record submission compliance", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/C", some 22⟩, ⟨UsLaw.Usc.T34.«s40901», "e/1/F", some 27⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/iii", some 47⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose in semiannual report agencies failing to submit implementation plan", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/iv", some 48⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose agencies not in substantial compliance with implementation plan", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/v", some 49⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose detailed summary of certification data by agency", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/F", some 27⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/vi", some 50⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose detailed summary of implementation plans' contents and status", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "Attorney General shall publish, including on" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/H/vii", some 51⟩, rules := [{ kind := .duty, who := "Attorney General", what := "disclose reasons agency is not in substantial compliance with plan", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "Attorney General shall publish, including on" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/I", some 52⟩, rules := [{ kind := .penalty, who := "political appointee", what := "ineligible for bonus pay until agency certifies compliance or substantial compliance", when := "fiscal years 2019 through 2022", refs := [⟨UsLaw.Usc.T34.«s40901», "e/1/C", some 22⟩, ⟨UsLaw.Usc.T34.«s40901», "e/1/G", some 36⟩], quote := "shall not be eligible for the" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/I/i", some 53⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "e/1/I/ii", some 54⟩, rules := [] },
@@ -1881,7 +1888,7 @@ noncomputable def c_s40901 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s40901», "j/2", some 68⟩, rules := [{ kind := .definition, who := "firearm, handgun, licensed importer, licensed manufacturer, licensed dealer", what := "meanings stated in referenced section", quote := "terms “firearm”, “handgun”, “licensed importer”," }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "k", some 69⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes such sums as necessary to carry out section", quote := "authorized to be appropriated such sums" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "l", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T34.«s40901», "l/1", some 71⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s40901», "l/1", some 71⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "l/1/A", some 72⟩, rules := [{ kind := .duty, who := "national instant criminal background check system", what := "immediately contact State repository or juvenile justice system regarding transferee under 21", when := "immediately upon inquiry", refs := [⟨UsLaw.Usc.T34.«s40901», "l", some 70⟩], quote := "criminal history repository or juvenile justice" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "l/1/B", some 73⟩, rules := [{ kind := .duty, who := "national instant criminal background check system", what := "immediately contact State mental health adjudication records custodian regarding transferee under 21", when := "immediately upon inquiry", refs := [⟨UsLaw.Usc.T34.«s40901», "l", some 70⟩], quote := "State custodian of mental health adjudication" }] },
       { loc := ⟨UsLaw.Usc.T34.«s40901», "l/1/C", some 74⟩, rules := [{ kind := .duty, who := "national instant criminal background check system", what := "immediately contact local law enforcement agency regarding transferee under 21", when := "immediately upon inquiry", refs := [⟨UsLaw.Usc.T34.«s40901», "l", some 70⟩], quote := "local law enforcement agency of the" }] },
@@ -2419,7 +2426,7 @@ noncomputable def c_s41502 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s41502», "c/6", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s41502», "c/7", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s41502», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T34.«s41502», "d", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s41502», "d", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s41502», "d/1", some 12⟩, rules := [{ kind := .power, who := "Director of the Federal Bureau of Investigation", what := "appoint CASMIRC members and participating State and local personnel", quote := "shall appoint the members of the CASMIRC" }] },
       { loc := ⟨UsLaw.Usc.T34.«s41502», "d/2", some 13⟩, rules := [{ kind := .effect, who := "member of the CASMIRC", what := "remains employee of respective agency on nonreimbursable basis with exceptions", quote := "shall remain as an employee of that member’s" }] },
       { loc := ⟨UsLaw.Usc.T34.«s41502», "d/3", some 14⟩, rules := [{ kind := .duty, who := "CASMIRC personnel", what := "develop specialized training courses for members and State and local personnel", quote := "shall develop a specialized course of instruction" }] },
@@ -2605,19 +2612,13 @@ noncomputable def c_s50109 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s50109», "", none⟩, rules := [{ kind := .permission, who := "Director of Bureau of Justice Assistance", what := "assist Attorney General and coordinate activities under chapter", quote := "may assist the Attorney General in" }] }],
     worded := [none] }
 
-noncomputable def c_s50110 : Coverage :=
-  { sec := UsLaw.Usc.T34.«s50110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T34.«s50110», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "use assistance for civil justice matters", exc := ["directly, substantially, or inextricably intertwined with criminal matters"], quote := "may not be used with respect" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s21903, c_s21904, c_s21905, c_s21906, c_s21907, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30107, c_s30108, c_s30109, c_s30110, c_s30111, c_s30301, c_s30302, c_s30303, c_s30304, c_s30305, c_s30306, c_s30307, c_s30308, c_s30309, c_s30501, c_s30502, c_s30503, c_s30504, c_s30505, c_s30506, c_s30507, c_s40101, c_s40102, c_s40103, c_s40104, c_s40301, c_s40302, c_s40311, c_s40312, c_s40313, c_s40314, c_s40315, c_s40316, c_s40501, c_s40502, c_s40503, c_s40504, c_s40505, c_s40506, c_s40507, c_s40508, c_s40701, c_s40702, c_s40703, c_s40704, c_s40705, c_s40706, c_s40721, c_s40722, c_s40723, c_s40724, c_s40725, c_s40726, c_s40727, c_s40728, c_s40741, c_s40742, c_s40743, c_s40744, c_s40901, c_s40902, c_s40903, c_s40911, c_s40912, c_s40913, c_s40914, c_s40915, c_s40916, c_s40917, c_s40931, c_s40941, c_s41101, c_s41102, c_s41103, c_s41104, c_s41105, c_s41106, c_s41107, c_s41301, c_s41302, c_s41303, c_s41304, c_s41305, c_s41306, c_s41307, c_s41308, c_s41309, c_s41310, c_s41311, c_s41312, c_s41313, c_s41501, c_s41502, c_s41503, c_s41504, c_s41505, c_s41506, c_s41507, c_s41508, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109, c_s50110]
+noncomputable def all : List Coverage := [c_s21902, c_s21903, c_s21904, c_s21905, c_s21906, c_s21907, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30107, c_s30108, c_s30109, c_s30110, c_s30111, c_s30301, c_s30302, c_s30303, c_s30304, c_s30305, c_s30306, c_s30307, c_s30308, c_s30309, c_s30501, c_s30502, c_s30503, c_s30504, c_s30505, c_s30506, c_s30507, c_s40101, c_s40102, c_s40103, c_s40104, c_s40301, c_s40302, c_s40311, c_s40312, c_s40313, c_s40314, c_s40315, c_s40316, c_s40501, c_s40502, c_s40503, c_s40504, c_s40505, c_s40506, c_s40507, c_s40508, c_s40701, c_s40702, c_s40703, c_s40704, c_s40705, c_s40706, c_s40721, c_s40722, c_s40723, c_s40724, c_s40725, c_s40726, c_s40727, c_s40728, c_s40741, c_s40742, c_s40743, c_s40744, c_s40901, c_s40902, c_s40903, c_s40911, c_s40912, c_s40913, c_s40914, c_s40915, c_s40916, c_s40917, c_s40931, c_s40941, c_s41101, c_s41102, c_s41103, c_s41104, c_s41105, c_s41106, c_s41107, c_s41301, c_s41302, c_s41303, c_s41304, c_s41305, c_s41306, c_s41307, c_s41308, c_s41309, c_s41310, c_s41311, c_s41312, c_s41313, c_s41501, c_s41502, c_s41503, c_s41504, c_s41505, c_s41506, c_s41507, c_s41508, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s21903, c_s21904, c_s21905, c_s21906, c_s21907, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30107, c_s30108, c_s30109].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s21902, c_s21903, c_s21904, c_s21905, c_s21906, c_s21907, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30107, c_s30108, c_s30109].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s30110, c_s30111, c_s30301, c_s30302, c_s30303, c_s30304, c_s30305, c_s30306, c_s30307].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s30308, c_s30309, c_s30501, c_s30502, c_s30503, c_s30504, c_s30505, c_s30506, c_s30507, c_s40101, c_s40102, c_s40103, c_s40104, c_s40301].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s40302, c_s40311, c_s40312, c_s40313, c_s40314, c_s40315, c_s40316, c_s40501, c_s40502, c_s40503, c_s40504, c_s40505, c_s40506, c_s40507, c_s40508, c_s40701, c_s40702, c_s40703, c_s40704, c_s40705, c_s40706, c_s40721, c_s40722, c_s40723].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s40724, c_s40725, c_s40726, c_s40727, c_s40728, c_s40741, c_s40742, c_s40743, c_s40744, c_s40901, c_s40902, c_s40903, c_s40911, c_s40912, c_s40913, c_s40914, c_s40915, c_s40916, c_s40917, c_s40931, c_s40941, c_s41101, c_s41102, c_s41103, c_s41104, c_s41105, c_s41106].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s41107, c_s41301, c_s41302, c_s41303, c_s41304, c_s41305, c_s41306, c_s41307, c_s41308, c_s41309, c_s41310, c_s41311, c_s41312, c_s41313, c_s41501, c_s41502, c_s41503, c_s41504, c_s41505, c_s41506, c_s41507, c_s41508, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109, c_s50110].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s41107, c_s41301, c_s41302, c_s41303, c_s41304, c_s41305, c_s41306, c_s41307, c_s41308, c_s41309, c_s41310, c_s41311, c_s41312, c_s41313, c_s41501, c_s41502, c_s41503, c_s41504, c_s41505, c_s41506, c_s41507, c_s41508, c_s50101, c_s50102, c_s50103, c_s50104, c_s50105, c_s50106, c_s50107, c_s50108, c_s50109].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T34.N5

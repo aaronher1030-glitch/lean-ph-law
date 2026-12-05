@@ -10,6 +10,55 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Usc.T16.N16
 open UsLaw
 
+noncomputable def c_s4729 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s4729»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/A", some 1⟩, rules := [{ kind := .definition, who := "coastal zone", what := "term given in referenced section", quote := "has the meaning given the term" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B/i", some 3⟩, rules := [{ kind := .definition, who := "eligible entity", what := "State", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B/ii", some 4⟩, rules := [{ kind := .definition, who := "eligible entity", what := "unit of local government", quote := "a unit of local government" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B/iii", some 5⟩, rules := [{ kind := .definition, who := "eligible entity", what := "Indian Tribe", quote := "an Indian Tribe" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B/iv", some 6⟩, rules := [{ kind := .definition, who := "eligible entity", what := "nongovernmental organization", quote := "a nongovernmental organization" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/B/v", some 7⟩, rules := [{ kind := .definition, who := "eligible entity", what := "institution of higher education", quote := "an institution of higher education" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/C", some 8⟩, rules := [{ kind := .definition, who := "Exclusive Economic Zone", what := "Exclusive Economic Zone of the United States under Proclamation 5030", quote := "means the Exclusive Economic Zone of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/D", some 9⟩, rules := [{ kind := .definition, who := "Foundation", what := "National Fish and Wildlife Foundation", quote := "means the National Fish and Wildlife" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/E", some 10⟩, rules := [{ kind := .definition, who := "Fund", what := "Coastal Aquatic Invasive Species Mitigation Fund", refs := [⟨UsLaw.Usc.T16.«s4729», "3/A", some 39⟩], quote := "means the Coastal Aquatic Invasive Species" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/F", some 11⟩, rules := [{ kind := .definition, who := "Program", what := "Coastal Aquatic Invasive Species Mitigation Grant Program", refs := [⟨UsLaw.Usc.T16.«s4729», "2/A", some 14⟩], quote := "means the Coastal Aquatic Invasive Species" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "1/G", some 12⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce", quote := "means the Secretary of Commerce" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/A", some 14⟩, rules := [{ kind := .establishment, who := "Secretary and Foundation", what := "Coastal Aquatic Invasive Species Mitigation Grant Program", quote := "shall establish a program, to be" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B/i/I", some 17⟩, rules := [{ kind := .purpose, who := "Program", what := "improve understanding, prevention, mitigation, response in coastal zone", quote := "to improve the understanding, prevention, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B/i/II", some 18⟩, rules := [{ kind := .purpose, who := "Program", what := "improve understanding, prevention, mitigation, response in Exclusive Economic Zone", quote := "to improve the understanding, prevention, and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B/ii", some 19⟩, rules := [{ kind := .purpose, who := "Program", what := "support prevention and mitigation of impacts in coastal zone", quote := "to support the prevention and mitigation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/B/iii", some 20⟩, rules := [{ kind := .purpose, who := "Program", what := "support restoration of impacted habitats and environments", quote := "to support the restoration of Pacific" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i/I", some 23⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant to prevent, detect, control, and eradicate species", quote := "to develop and implement procedures and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i/II", some 24⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant to restore habitat impacted by invasive species", quote := "to restore habitat impacted by an" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i/III", some 25⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant to develop ballast water treatment technologies", quote := "to develop new shipboard and land-based" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i/IV", some 26⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant to develop living resource mitigation measures", quote := "to develop mitigation measures to protect" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/i/V", some 27⟩, rules := [{ kind := .permission, who := "grant recipient", what := "use grant to develop infrastructure mitigation measures", quote := "to develop mitigation measures to protect" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/C/ii", some 28⟩, rules := [{ kind := .prohibition, who := "grant recipient", what := "fund litigation in any matter", quote := "may not be used to fund" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/i", some 30⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish application and review procedures", when := "not later than 90 days after December 4, 2018", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/ii", some 31⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish approval procedures including required consultation", when := "not later than 90 days after December 4, 2018", quote := "Approval procedures for awarding grants under" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/ii/I", some 32⟩, rules := [{ kind := .duty, who := "Foundation", what := "require consultation with Secretary of Interior", when := "not later than March 4, 2019", quote := "the Secretary of the Interior; and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/ii/II", some 33⟩, rules := [{ kind := .duty, who := "Foundation", what := "require consultation with Administrator", when := "not later than March 4, 2019", quote := "the Administrator." }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/iii", some 34⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish performance accountability and monitoring measures", when := "not later than 90 days after December 4, 2018", quote := "Performance accountability and monitoring measures for" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/D/iv", some 35⟩, rules := [{ kind := .duty, who := "Foundation", what := "establish accounting, administration, and recordkeeping procedures", when := "not later than 90 days after December 4, 2018", quote := "Procedures and methods to ensure accurate" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/E", some 36⟩, rules := [{ kind := .duty, who := "eligible entity", what := "provide matching funds equal to at least 25 percent", amt := ">= 25%", quote := "shall provide, in cash or through" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "2/F", some 37⟩, rules := [{ kind := .power, who := "Secretary and Foundation", what := "use Fund amounts to award Program grants", refs := [⟨UsLaw.Usc.T16.«s4729», "3/A", some 39⟩], quote := "are authorized to use the amounts" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3/A", some 39⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "Coastal Aquatic Invasive Species Mitigation Fund", quote := "is established in the Treasury of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3/B", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3/B/i", some 41⟩, rules := [{ kind := .appropriation, who := "Fund", what := "penalties assessed under referenced subsection during preceding year", quote := "authorized to be appropriated from the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3/B/ii", some 42⟩, rules := [{ kind := .appropriation, who := "Fund", what := "$5,000,000 for each fiscal year", amt := "$5,000,000", quote := "authorized to be appropriated to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s4729», "3/C", some 43⟩, rules := [{ kind := .power, who := "Secretary and Foundation", what := "award Program grants using Fund amounts", cond := ["appropriated"], refs := [⟨UsLaw.Usc.T16.«s4729», "2/A", some 14⟩], quote := "shall be available to the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
+
 noncomputable def c_s4730 : Coverage :=
   { sec := UsLaw.Usc.T16.«s4730»,
     items := [
@@ -59,7 +108,7 @@ noncomputable def c_s4730 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s4730», "4", some 43⟩, rules := [{ kind := .duty, who := "Director", what := "collaborate with applicable agencies and other stakeholders", refs := [⟨UsLaw.Usc.T16.«s4730», "4/A", some 44⟩, ⟨UsLaw.Usc.T16.«s4730», "4/B", some 45⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4730», "4/A", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4730», "4/B", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s4730», "5", some 46⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s4730», "5", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4730», "5/A", some 47⟩, rules := [{ kind := .duty, who := "Director", what := "make Program data available on public website annually", quote := "make the data collected under the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4730», "5/B", some 48⟩, rules := [{ kind := .duty, who := "Director", what := "develop communication and notification protocols", refs := [⟨UsLaw.Usc.T16.«s4730», "4", some 43⟩], quote := "develop communication and notification protocols for" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4730», "6", some 49⟩, rules := [] },
@@ -191,7 +240,7 @@ noncomputable def c_s4905 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s4905», "a/3", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4905», "a/3/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "use best scientific information available", refs := [⟨UsLaw.Usc.T16.«s4905», "a", some 0⟩], quote := "use the best scientific information available; and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4905», "a/3/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider adequacy of regulatory and enforcement mechanisms", refs := [⟨UsLaw.Usc.T16.«s4905», "a", some 0⟩], quote := "consider the adequacy of regulatory and enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4905», "b", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s4905», "b", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4905», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "include species in approved list", cond := ["regularly captive-bred and no wild-caught birds traded"], refs := [⟨UsLaw.Usc.T16.«s4905», "a", some 0⟩], quote := "the species is regularly bred in captivity" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4905», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "include species in approved list", cond := ["species is bred in qualifying facility"], refs := [⟨UsLaw.Usc.T16.«s4905», "a", some 0⟩], quote := "the species is bred in a qualifying" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4905», "c", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include non-captive bred Convention Appendix species in approved list", cond := ["Convention effectively implemented for species"], refs := [⟨UsLaw.Usc.T16.«s4905», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s4905», "c/1", some 12⟩, ⟨UsLaw.Usc.T16.«s4905», "c/2", some 16⟩, ⟨UsLaw.Usc.T16.«s4905», "c/3", some 20⟩, ⟨UsLaw.Usc.T16.«s4905», "c/4", some 21⟩], quote := "The Secretary shall include in the list" }] },
@@ -305,7 +354,7 @@ noncomputable def c_s4913 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s4913», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "use Exotic Bird Conservation Fund for conservation projects", cond := ["appropriations available"], refs := [⟨UsLaw.Usc.T16.«s4913», "b", some 1⟩], quote := "shall use amounts in the Exotic Bird" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4913», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4913», "b/1", some 2⟩, rules := [{ kind := .establishment, who := "Treasury", what := "Exotic Bird Conservation Fund", quote := "There is established in the Treasury a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s4913», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s4913», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s4913», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "Exotic Bird Conservation Fund", what := "consists of penalties, fines, and forfeitures exceeding rewards", refs := [⟨UsLaw.Usc.T16.«s1540», "d", some 9⟩], quote := "all amounts received by the United States" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4913», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "Exotic Bird Conservation Fund", what := "consists of donations received for exotic bird conservation", quote := "donations received by the Secretary for exotic" }] },
       { loc := ⟨UsLaw.Usc.T16.«s4913», "b/2/C", some 6⟩, rules := [{ kind := .effect, who := "Exotic Bird Conservation Fund", what := "consists of amounts appropriated for conserving exotic birds", quote := "such amounts as are appropriated to the" }] },
@@ -490,7 +539,7 @@ noncomputable def c_s5012 : Coverage :=
 noncomputable def c_s5101 : Coverage :=
   { sec := UsLaw.Usc.T16.«s5101»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s5101», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s5101», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s5101», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "Atlantic coastal fishery resources across State/Federal boundaries have substantial importance", quote := "Coastal fishery resources that migrate, or" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5101», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "fishing pressure, pollution, and habitat loss severely reduced Atlantic coastal fishery resources", quote := "Increased fishing pressure, environmental pollution," }] },
       { loc := ⟨UsLaw.Usc.T16.«s5101», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "disparate and inconsistent State and Federal regulation harms coastal fishery resources", quote := "disparate, inconsistent, and intermittent State" }] },
@@ -995,7 +1044,7 @@ noncomputable def c_s5503 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s5503», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "vessel", what := "restriction in paragraph 1 does not apply", cond := ["ownership changed", "new owner demonstrated previous owner has no interest"], refs := [⟨UsLaw.Usc.T16.«s5503», "b/1", some 2⟩], quote := "The restriction in paragraph (1) does" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5503», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "vessel", what := "restriction in paragraph 1 does not apply", cond := ["Secretary determines permit would not subvert Agreement"], refs := [⟨UsLaw.Usc.T16.«s5503», "b/1", some 2⟩], quote := "The restriction in paragraph (1) does" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5503», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issue permit to vessel", exc := ["satisfied United States can exercise responsibilities effectively"], quote := "The Secretary may not issue a permit" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s5503», "c", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s5503», "c", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s5503», "c/1", some 9⟩, rules := [{ kind := .permission, who := "owner or operator", what := "apply for permit under this section", quote := "The owner or operator of a" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5503», "c/2", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s5503», "c/2/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include vessel name previous names numbers and port", quote := "the vessel’s name, previous names (if" }] },
@@ -1079,7 +1128,7 @@ noncomputable def c_s5506 : Coverage :=
 noncomputable def c_s5507 : Coverage :=
   { sec := UsLaw.Usc.T16.«s5507»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s5507», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s5507», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s5507», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "civil penalty", cond := ["found by Secretary after notice hearing"], amt := "<= $100,000 per violation per day", quote := "shall be liable to the United" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5507», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "compromise modify or remit civil penalty", quote := "The Secretary may compromise, modify, or" }] },
       { loc := ⟨UsLaw.Usc.T16.«s5507», "b", some 3⟩, rules := [] },
@@ -1598,7 +1647,7 @@ noncomputable def c_s6214 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s6214», "d/1", some 6⟩, rules := [{ kind := .effect, who := "base value", what := "equals value from approved second appraisal", cond := ["second appraisal was approved by Secretary"], quote := "value established by the second appraisal" }] },
       { loc := ⟨UsLaw.Usc.T16.«s6214», "d/2", some 7⟩, rules := [{ kind := .effect, who := "base value", what := "equals value from initial appraisal", cond := ["second appraisal not approved by Secretary"], quote := "value established by the initial appraisal" }] },
       { loc := ⟨UsLaw.Usc.T16.«s6214», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "make one-time adjustment to appraised lot values", when := "upon completing cycle, before assessing fee", refs := [⟨UsLaw.Usc.T16.«s6214», "f", some 9⟩], quote := "shall make a 1-time adjustment" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6214», "f", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s6214», "f", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s6214», "f/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "assess annual recreational residence fees per tiered structure", when := "after lot values adjusted", refs := [⟨UsLaw.Usc.T16.«s6214», "e", some 8⟩], quote := "annual fee assessed prospectively by the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s6214», "f/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "adjust annual fees by Gross Domestic Product deflator", refs := [⟨UsLaw.Usc.T16.«s6214», "f/1", some 10⟩], quote := "shall increase or decrease the annual" }] },
       { loc := ⟨UsLaw.Usc.T16.«s6214», "f/3", some 12⟩, rules := [] },
@@ -1807,34 +1856,11 @@ noncomputable def c_s6303 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s6303», "j/2", some 58⟩, rules := [{ kind := .effect, who := "Secretary", what := "authority to award annual grants is not precluded", refs := [⟨UsLaw.Usc.T16.«s6303», "j/1", some 57⟩], quote := "Nothing in this subsection precludes the Secretary" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
 
-noncomputable def c_s6304 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s6304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "a", some 0⟩, rules := [{ kind := .establishment, who := "Great Ape Conservation Fund", what := "separate account in Multinational Species Conservation Fund", refs := [⟨UsLaw.Usc.T16.«s6304», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s6304», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s6304», "a/3", some 3⟩, ⟨UsLaw.Usc.T16.«s6304», "c", some 7⟩, ⟨UsLaw.Usc.T16.«s6304», "e", some 17⟩], quote := "There is established in the Multinational Species" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "transfer requested amounts to Secretary from Fund", refs := [⟨UsLaw.Usc.T16.«s6303», "", none⟩], quote := "the Secretary of the Treasury shall transfer" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "b/2", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "expend up to 3 percent or $150,000 for administrative expenses", amt := "<= max(3%, $150,000)", quote := "the Secretary may expend not more than" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "invest unneeded Fund portion in US interest-bearing obligations", quote := "The Secretary of the Treasury shall invest" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/2/A", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "acquire obligations on original issue at issue price", refs := [⟨UsLaw.Usc.T16.«s6304», "c/1", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/2/B", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "acquire obligations by purchase at market price", refs := [⟨UsLaw.Usc.T16.«s6304», "c/1", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/3", some 12⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "sell Fund obligations at market price", quote := "Any obligation acquired by the Fund may" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "c/4", some 13⟩, rules := [{ kind := .effect, who := "Fund", what := "interest and proceeds credited to and form Fund part", refs := [⟨UsLaw.Usc.T16.«s6304», "", none⟩], quote := "shall be credited to and form a" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "transfer required amounts from general fund at least monthly", refs := [⟨UsLaw.Usc.T16.«s6304», "", none⟩], quote := "shall be transferred at least monthly from" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "make proper adjustments for prior transfer estimate errors", refs := [⟨UsLaw.Usc.T16.«s6304», "d/1", some 15⟩], quote := "Proper adjustment shall be made in amounts" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s6304», "e", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "accept and use donations to provide assistance", refs := [⟨UsLaw.Usc.T16.«s6303», "", none⟩], quote := "The Secretary may accept and use donations" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def all : List Coverage := [c_s4730, c_s4741, c_s4751, c_s4901, c_s4902, c_s4903, c_s4904, c_s4905, c_s4906, c_s4907, c_s4908, c_s4909, c_s4910, c_s4911, c_s4912, c_s4913, c_s4914, c_s4915, c_s4916, c_s5001, c_s5002, c_s5003, c_s5004, c_s5005, c_s5006, c_s5007, c_s5008, c_s5009, c_s5010, c_s5011, c_s5012, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5107a, c_s5107b, c_s5108, c_s5151, c_s5152, c_s5153, c_s5154, c_s5155, c_s5156, c_s5157, c_s5158, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305, c_s5305a, c_s5305b, c_s5305c, c_s5306, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5601, c_s5602, c_s5603, c_s5604, c_s5605, c_s5606, c_s5607, c_s5608, c_s5609, c_s5610, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5721, c_s5722, c_s5723, c_s5724, c_s5725, c_s5726, c_s5727, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6109, c_s6214, c_s6231, c_s6232, c_s6233, c_s6234, c_s6235, c_s6236, c_s6301, c_s6302, c_s6303, c_s6304]
+noncomputable def all : List Coverage := [c_s4729, c_s4730, c_s4741, c_s4751, c_s4901, c_s4902, c_s4903, c_s4904, c_s4905, c_s4906, c_s4907, c_s4908, c_s4909, c_s4910, c_s4911, c_s4912, c_s4913, c_s4914, c_s4915, c_s4916, c_s5001, c_s5002, c_s5003, c_s5004, c_s5005, c_s5006, c_s5007, c_s5008, c_s5009, c_s5010, c_s5011, c_s5012, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5107a, c_s5107b, c_s5108, c_s5151, c_s5152, c_s5153, c_s5154, c_s5155, c_s5156, c_s5157, c_s5158, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305, c_s5305a, c_s5305b, c_s5305c, c_s5306, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5601, c_s5602, c_s5603, c_s5604, c_s5605, c_s5606, c_s5607, c_s5608, c_s5609, c_s5610, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5721, c_s5722, c_s5723, c_s5724, c_s5725, c_s5726, c_s5727, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6109, c_s6214, c_s6231, c_s6232, c_s6233, c_s6234, c_s6235, c_s6236, c_s6301, c_s6302, c_s6303]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s4730, c_s4741, c_s4751, c_s4901, c_s4902, c_s4903, c_s4904, c_s4905, c_s4906, c_s4907, c_s4908, c_s4909, c_s4910, c_s4911, c_s4912, c_s4913, c_s4914, c_s4915, c_s4916, c_s5001, c_s5002, c_s5003, c_s5004, c_s5005, c_s5006, c_s5007, c_s5008].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5009, c_s5010, c_s5011, c_s5012, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5107a, c_s5107b, c_s5108, c_s5151, c_s5152, c_s5153, c_s5154, c_s5155, c_s5156, c_s5157, c_s5158, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5301, c_s5302, c_s5303, c_s5304, c_s5305, c_s5305a, c_s5305b, c_s5305c].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s5306, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5601, c_s5602, c_s5603, c_s5604, c_s5605, c_s5606, c_s5607, c_s5608, c_s5609, c_s5610, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5721].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s5722, c_s5723, c_s5724, c_s5725, c_s5726, c_s5727, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6109, c_s6214, c_s6231, c_s6232, c_s6233, c_s6234, c_s6235, c_s6236, c_s6301, c_s6302, c_s6303, c_s6304].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s4729, c_s4730, c_s4741, c_s4751, c_s4901, c_s4902, c_s4903, c_s4904, c_s4905, c_s4906, c_s4907, c_s4908, c_s4909, c_s4910, c_s4911, c_s4912, c_s4913, c_s4914, c_s4915, c_s4916, c_s5001, c_s5002].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s5003, c_s5004, c_s5005, c_s5006, c_s5007, c_s5008, c_s5009, c_s5010, c_s5011, c_s5012, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5107a, c_s5107b, c_s5108, c_s5151, c_s5152, c_s5153, c_s5154, c_s5155, c_s5156, c_s5157, c_s5158, c_s5201, c_s5202, c_s5203, c_s5204, c_s5205, c_s5206, c_s5207, c_s5301, c_s5302, c_s5303].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s5304, c_s5305, c_s5305a, c_s5305b, c_s5305c, c_s5306, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5601, c_s5602, c_s5603, c_s5604, c_s5605, c_s5606, c_s5607, c_s5608, c_s5609, c_s5610, c_s5701, c_s5702, c_s5703].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5721, c_s5722, c_s5723, c_s5724, c_s5725, c_s5726, c_s5727, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6109, c_s6214, c_s6231, c_s6232, c_s6233, c_s6234, c_s6235, c_s6236, c_s6301, c_s6302, c_s6303].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N16

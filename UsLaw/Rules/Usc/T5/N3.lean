@@ -7,6 +7,7 @@ import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T7.S0
 
 namespace UsLaw.Rules.Usc.T5.N3
 open UsLaw
@@ -275,8 +276,8 @@ noncomputable def c_s4504 : Coverage :=
   { sec := UsLaw.Usc.T5.«s4504»,
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s4504», "", none⟩, rules := [{ kind := .power, who := "President", what := "pay cash award and incur honorary recognition expense", refs := [⟨UsLaw.Usc.T5.«s4504», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s4504», "2", some 1⟩], quote := "The President may pay a cash" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s4504», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T5.«s4504», "2", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T5.«s4504», "1", some 0⟩, rules := [{ kind := .power, who := "President", what := "pay cash award and incur honorary recognition expense", quote := "contributes to the efficiency, economy, or other" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s4504», "2", some 1⟩, rules := [{ kind := .power, who := "President", what := "pay cash award and incur honorary recognition expense", quote := "performs an exceptionally meritorious special act or" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s4505 : Coverage :=
@@ -364,8 +365,8 @@ noncomputable def c_s4512 : Coverage :=
   { sec := UsLaw.Usc.T5.«s4512»,
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s4512», "a", some 0⟩, rules := [{ kind := .power, who := "Inspector General or designated agency employee", what := "pay cash award to employee whose cost savings disclosure saved costs", cond := ["disclosure resulted in agency cost savings"], amt := "<= lesser of $10,000 or 1% savings", refs := [⟨UsLaw.Usc.T5.«s4512», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s4512», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s4512», "b", some 3⟩], quote := "may pay a cash award to any employee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s4512», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T5.«s4512», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s4512», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cash award", what := "limited to maximum $10,000", amt := "$10,000", refs := [⟨UsLaw.Usc.T5.«s4512», "a", some 0⟩], quote := "$10,000; or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s4512», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cash award", what := "limited to 1 percent of cost savings", amt := "1% of cost savings", refs := [⟨UsLaw.Usc.T5.«s4512», "b", some 3⟩], quote := "an amount equal to 1 percent of" }] },
       { loc := ⟨UsLaw.Usc.T5.«s4512», "b", some 3⟩, rules := [{ kind := .duty, who := "head of agency without Inspector General", what := "designate agency employee with authority to determine and grant awards", cond := ["agency has no Inspector General"], quote := "head of the agency shall designate an agency" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
@@ -919,12 +920,12 @@ noncomputable def c_s5304 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/1/vi", some 76⟩, rules := [{ kind := .definition, who := "position", what := "excludes position in equivalent SES system", refs := [⟨UsLaw.Usc.T5.«s5304», "d", some 28⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/iv", some 74⟩], quote := "position in a system equivalent to the" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/1/vii", some 77⟩, rules := [{ kind := .definition, who := "position", what := "excludes senior-level position under section 5376", exc := ["h/1/C"], refs := [⟨UsLaw.Usc.T5.«s5376», "", none⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/C", some 69⟩], quote := "position to which section 5376 applies" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/A", some 79⟩, rules := [{ kind := .power, who := "President", what := "extend comparability payments to Executive agency position category", cond := ["requested by head of Executive agency"], refs := [⟨UsLaw.Usc.T5.«s5304», "c/4", some 25⟩, ⟨UsLaw.Usc.T5.«s5304», "h/2/B", some 80⟩, ⟨UsLaw.Usc.T5.«s5304», "h/3", some 84⟩], quote := "the President may provide that each employee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/B", some 80⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/B", some 80⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/B/i", some 81⟩, rules := [{ kind := .duty, who := "agency head or President", what := "cover all positions in (h)(1)(A)-(C) category", refs := [⟨UsLaw.Usc.T5.«s5304», "h/1/A", some 67⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/B", some 68⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/C", some 69⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/i", some 71⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/ii", some 72⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/iii", some 73⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/iv", some 74⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/v", some 75⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/vi", some 76⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/vii", some 77⟩], quote := "all positions described in the subparagraph or" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/B/ii", some 82⟩, rules := [{ kind := .duty, who := "agency head or President", what := "cover appropriate positions under (h)(1)(D)", refs := [⟨UsLaw.Usc.T5.«s5304», "h/1/D", some 70⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/i", some 71⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/ii", some 72⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/iii", some 73⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/iv", some 74⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/v", some 75⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/vi", some 76⟩, ⟨UsLaw.Usc.T5.«s5304», "h/1/vii", some 77⟩], quote := "with respect to positions under paragraph (1)(D)" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/2/C", some 83⟩, rules := [{ kind := .power, who := "President", what := "extend comparability payments to multi-agency category on own initiative", refs := [⟨UsLaw.Usc.T5.«s5304», "c/4", some 25⟩, ⟨UsLaw.Usc.T5.«s5304», "h/3", some 84⟩], quote := "President may, on his own initiative" },
         { kind := .duty, who := "President", what := "submit detailed report to Congress justifying extension", when := "no later than 30 days before receipt", refs := [⟨UsLaw.Usc.T5.«s5304», "h/2/C", some 83⟩], quote := "No later than 30 days before" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5304», "h/3", some 84⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s5304», "h/3", some 84⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/3/A", some 85⟩, rules := [{ kind := .effect, who := "comparability payments", what := "payable only when GS comparability payments payable in locality", quote := "may be paid only in any calendar" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/3/B", some 86⟩, rules := [{ kind := .effect, who := "comparability payments", what := "take effect on designated pay period and end year-end", quote := "shall take effect, within the locality involved" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5304», "h/3/C", some 87⟩, rules := [{ kind := .effect, who := "comparability payments", what := "computed using same percentage as GS in locality", quote := "computed using the same percentage as is" }] },
@@ -1567,7 +1568,8 @@ noncomputable def c_s5373 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5373», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5373», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5373», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5373», "a/4", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s5373», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "head of Executive agency or military department", what := "basic pay limitation does not impair section 4802", refs := [⟨UsLaw.Usc.T5.«s4802», "", none⟩], quote := "" },
+        { kind := .exemption, who := "head of Executive agency or military department", what := "basic pay limitation does not impair Commodity Exchange Act", refs := [⟨UsLaw.Usc.T7.«s2», "a/7", some 90⟩], quote := "section 2(a)(7) of the Commodity Exchange Act" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5373», "b", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense or military department", what := "fixing civilian NAF employee pay above Executive Schedule level III", amt := "at most level III Executive Schedule", quote := "may not be fixed at a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6] }
 

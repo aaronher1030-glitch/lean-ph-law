@@ -138,11 +138,11 @@ noncomputable def c_s4323 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s4323», "a/3/A", some 6⟩, rules := [{ kind := .permission, who := "person", what := "commence action for relief", cond := ["chosen not to apply to Secretary"], refs := [⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "A person may commence an action" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "a/3/B", some 7⟩, rules := [{ kind := .permission, who := "person", what := "commence action for relief", cond := ["chosen not to request referral"], refs := [⟨UsLaw.Usc.T38.«s4323», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "A person may commence an action" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "a/3/C", some 8⟩, rules := [{ kind := .permission, who := "person", what := "commence action for relief", cond := ["refused representation by Attorney General"], refs := [⟨UsLaw.Usc.T38.«s4323», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "A person may commence an action" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s4323», "b", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s4323», "b", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "b/1", some 10⟩, rules := [{ kind := .power, who := "United States district courts", what := "exercise jurisdiction over action commenced by United States", refs := [⟨UsLaw.Usc.T38.«s4323», "a/1", some 1⟩], quote := "district courts of the United States shall have jurisdiction" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "b/2", some 11⟩, rules := [{ kind := .permission, who := "person", what := "bring action against State in competent State court", refs := [⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "action may be brought in a State court" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "b/3", some 12⟩, rules := [{ kind := .power, who := "United States district courts", what := "exercise jurisdiction over action against private employer", refs := [⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "district courts of the United States shall have jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s4323», "c", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s4323», "c", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "c/1", some 14⟩, rules := [{ kind := .procedure, who := "United States", what := "proceed in district where State exercises authority or function", refs := [⟨UsLaw.Usc.T38.«s4323», "a/1", some 1⟩], quote := "action may proceed in the United States district court" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "proceed in district where private employer maintains business", refs := [⟨UsLaw.Usc.T38.«s4323», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s4323», "a/3", some 5⟩], quote := "action may proceed in the United States district court" }] },
       { loc := ⟨UsLaw.Usc.T38.«s4323», "d", some 16⟩, rules := [] },
@@ -315,7 +315,7 @@ noncomputable def c_s5101 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "file specific prescribed claim to obtain benefits", exc := ["/us/usc/t38/s5101/a/1/B"], quote := "must be filed in order" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/i", some 4⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay survivor benefits without formal claim", cond := ["record contains sufficient evidence"], refs := [⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii", some 5⟩], quote := "may pay benefits under chapters" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii/I", some 6⟩, rules := [{ kind := .effect, who := "application", what := "earlier receipt date is date survivor notifies death", refs := [⟨UsLaw.Usc.T38.«s5101», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii", some 5⟩], quote := "notifies the Secretary of the death" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii/II", some 7⟩, rules := [{ kind := .effect, who := "application", what := "earlier receipt date is date federal agency notifies death", refs := [⟨UsLaw.Usc.T38.«s5101», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii", some 5⟩], quote := "head of any other department" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5101», "a/1/B/iii", some 8⟩, rules := [{ kind := .permission, who := "survivor", what := "submit additional death documents without formal claim", refs := [⟨UsLaw.Usc.T38.«s5101», "a/1/B/ii/I", some 6⟩], quote := "may submit to the Secretary additional" }] },
@@ -384,7 +384,7 @@ noncomputable def c_s5103 : Coverage :=
 noncomputable def c_s5103A : Coverage :=
   { sec := UsLaw.Usc.T38.«s5103A»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s5103A», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5103A», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5103A», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make reasonable efforts to assist claimant in obtaining evidence", exc := ["/us/usc/t38/s5103A/a/2"], quote := "shall make reasonable efforts to assist" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5103A», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "Secretary", what := "assistance not required if no reasonable possibility it aids claim", refs := [⟨UsLaw.Usc.T38.«s5103A», "a/1", some 1⟩], quote := "not required to provide assistance to" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5103A», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "defer assistance pending submission of essential missing information", refs := [⟨UsLaw.Usc.T38.«s5103A», "a/1", some 1⟩], quote := "may defer providing assistance under this" }] },
@@ -511,7 +511,7 @@ noncomputable def c_s5108 : Coverage :=
   { sec := UsLaw.Usc.T38.«s5108»,
     items := [
       { loc := ⟨UsLaw.Usc.T38.«s5108», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "readjudicate supplemental claim considering all record evidence", cond := ["new and relevant evidence presented or secured"], quote := "shall readjudicate the claim taking into consideration" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s5108», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5108», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5108», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "assist claimant in obtaining identified existing records", cond := ["claimant reasonably identifies existing records"], quote := "assist the claimant in obtaining the records" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5108», "b/2", some 3⟩, rules := [{ kind := .effect, who := "assistance under paragraph (1)", what := "not predicated upon finding new and relevant evidence presented", refs := [⟨UsLaw.Usc.T38.«s5108», "b/1", some 2⟩], quote := "shall not be predicated upon a finding" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1253,8 +1253,8 @@ noncomputable def c_s5701 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s5701», "i/3/B/ii", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5701», "j", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "make disclosures in accordance with Privacy Act", exc := ["exception in subsection (i)(1) applies"], refs := [⟨UsLaw.Usc.T38.«s5701», "i/1", some 38⟩], quote := "any disclosure made pursuant to this" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/A", some 48⟩, rules := [{ kind := .power, who := "Secretary", what := "disclose name and address to organ procurement entities", cond := ["near death or deceased", "HIPAA disclosure permitted"], refs := [⟨UsLaw.Usc.T38.«s5701», "k/1/B", some 51⟩, ⟨UsLaw.Usc.T38.«s5701», "k/1/C", some 56⟩], quote := "disclose the name and address of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/A/i", some 49⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/A/ii", some 50⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/A/i", some 49⟩, rules := [{ kind := .effect, who := "organ donation disclosure", what := "allowed only if individual is deceased or near death", refs := [⟨UsLaw.Usc.T38.«s5701», "k/1/A", some 48⟩], quote := "the individual is near death (as" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/A/ii", some 50⟩, rules := [{ kind := .effect, who := "organ donation disclosure", what := "allowed only if permitted under HIPAA regulations", refs := [⟨UsLaw.Usc.T38.«s5701», "k/1/A", some 48⟩], quote := "disclosure is permitted under regulations promulgated" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/B", some 51⟩, rules := [{ kind := .definition, who := "entity described in this subparagraph", what := "organ procurement organization or similar entity determined by Secretary", refs := [⟨UsLaw.Usc.T38.«s5701», "k/1/B/i", some 52⟩, ⟨UsLaw.Usc.T38.«s5701», "k/1/B/ii", some 53⟩], quote := "An entity described in this subparagraph" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/B/i", some 52⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5701», "k/1/B/ii", some 53⟩, rules := [] },
@@ -1354,7 +1354,7 @@ noncomputable def c_s5706 : Coverage :=
 noncomputable def c_s5711 : Coverage :=
   { sec := UsLaw.Usc.T38.«s5711»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s5711», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5711», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5711», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary and delegated employees", what := "issue subpoenas and compel witness attendance within 100 miles", scope := "within 100 miles of hearing", quote := "issue subpoenas for and compel the attendance" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5711», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary and delegated employees", what := "require production of books, papers, documents, and other evidence", quote := "require the production of books, papers," }] },
       { loc := ⟨UsLaw.Usc.T38.«s5711», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary and delegated employees", what := "take affidavits and administer oaths and affirmations", quote := "take affidavits and administer oaths and affirmations;" }] },
@@ -1468,7 +1468,7 @@ noncomputable def c_s5723 : Coverage :=
 noncomputable def c_s5724 : Coverage :=
   { sec := UsLaw.Usc.T38.«s5724»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s5724», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5724», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure independent risk analysis conducted soon after data breach", cond := ["data breach with respect to sensitive personal information"], quote := "shall ensure that, as soon as" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide credit protection services", cond := ["reasonable risk determined under paragraph (1)"], refs := [⟨UsLaw.Usc.T38.«s5724», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s5724», "b", some 3⟩], quote := "shall provide credit protection services in" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe interim regulations for specified services", when := "not later than 180 days after enactment", refs := [⟨UsLaw.Usc.T38.«s5724», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s5724», "b/1", some 4⟩, ⟨UsLaw.Usc.T38.«s5724», "b/2", some 5⟩, ⟨UsLaw.Usc.T38.«s5724», "b/3", some 6⟩, ⟨UsLaw.Usc.T38.«s5724», "b/4", some 7⟩, ⟨UsLaw.Usc.T38.«s5724», "b/5", some 8⟩, ⟨UsLaw.Usc.T38.«s5724», "b/6", some 9⟩, ⟨UsLaw.Usc.T38.«s5724», "b/7", some 10⟩], quote := "shall prescribe interim regulations for the" }] },
@@ -1479,7 +1479,7 @@ noncomputable def c_s5724 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s5724», "b/5", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "b/6", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "b/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s5724», "c", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T38.«s5724», "c", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly submit data breach report to congressional Veterans' Affairs committees", refs := [⟨UsLaw.Usc.T38.«s5724», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s5724», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s5724», "b", some 3⟩], quote := "shall promptly submit to the Committees" }] },
       { loc := ⟨UsLaw.Usc.T38.«s5724», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit data breach report also to congressional Armed Services committees", cond := ["breach involves sensitive information of military or defense personnel"], refs := [⟨UsLaw.Usc.T38.«s5724», "c/1", some 12⟩], quote := "shall submit the report required under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }

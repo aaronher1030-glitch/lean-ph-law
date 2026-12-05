@@ -6,6 +6,16 @@ import UsLaw.Usc.T26.S5
 namespace UsLaw.Rules.Usc.T14.N3
 open UsLaw
 
+noncomputable def c_s2941 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2941»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "1", some 0⟩, rules := [{ kind := .definition, who := "construct", what := "to build, renovate, or improve military housing", quote := "term “construct” means to build, renovate," }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "2", some 1⟩, rules := [{ kind := .definition, who := "construction", what := "building, renovating, or improving military housing", quote := "term “construction” means building, renovating, or" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "3", some 2⟩, rules := [{ kind := .definition, who := "military unaccompanied housing", what := "military housing for members unaccompanied by dependents", quote := "“military unaccompanied housing” means military housing" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2941», "4", some 3⟩, rules := [{ kind := .definition, who := "United States", what := "includes Puerto Rico, Guam, Virgin Islands, DC", scope := "/us/usc/t14/ch29", quote := "“United States” includes the Commonwealth of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s2942 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2942»,
     items := [
@@ -37,7 +47,7 @@ noncomputable def c_s2945 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2945»,
     items := [
       { loc := ⟨UsLaw.Usc.T14.«s2945», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "convey Coast Guard real property at fair market value", quote := "Secretary may convey, at fair market" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2945», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2945», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2945», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "convey property by cash sale and deposit proceeds", refs := [⟨UsLaw.Usc.T14.«s2946», "", none⟩], quote := "conveyance of real property under this" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2945», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "diminish Coast Guard mission capacity through conveyance", quote := "conveyance of real property under this section shall not diminish" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2945», "c", some 4⟩, rules := [{ kind := .effect, who := "section 2945", what := "does not affect or limit environmental law compliance", refs := [⟨UsLaw.Usc.T14.«s2945», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2945», "b/1", some 2⟩, ⟨UsLaw.Usc.T14.«s2945», "b/2", some 3⟩], quote := "section does not affect or limit" }] }],
@@ -1027,9 +1037,9 @@ noncomputable def c_s5116 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s5116», "b/4", some 5⟩, rules := [{ kind := .effect, who := "report required under subsection (a)", what := "include name of responsible flag officer", refs := [⟨UsLaw.Usc.T14.«s5116», "a", some 0⟩], quote := "The name of the flag officer responsible" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s2942, c_s2943, c_s2944, c_s2945, c_s2946, c_s2947, c_s3701, c_s3702, c_s3703, c_s3704, c_s3705, c_s3706, c_s3707, c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3736, c_s3737, c_s3738, c_s3738a, c_s3739, c_s3740, c_s3741, c_s3742, c_s3743, c_s3744, c_s3745, c_s3746, c_s3747, c_s3748, c_s3749, c_s3750, c_s3751, c_s3752, c_s3753, c_s3754, c_s3755, c_s3756, c_s3757, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s3912, c_s3913, c_s4101, c_s4102, c_s4103, c_s4104, c_s4901, c_s4902, c_s4903, c_s4904, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116]
+noncomputable def all : List Coverage := [c_s2941, c_s2942, c_s2943, c_s2944, c_s2945, c_s2946, c_s2947, c_s3701, c_s3702, c_s3703, c_s3704, c_s3705, c_s3706, c_s3707, c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3736, c_s3737, c_s3738, c_s3738a, c_s3739, c_s3740, c_s3741, c_s3742, c_s3743, c_s3744, c_s3745, c_s3746, c_s3747, c_s3748, c_s3749, c_s3750, c_s3751, c_s3752, c_s3753, c_s3754, c_s3755, c_s3756, c_s3757, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s3912, c_s3913, c_s4101, c_s4102, c_s4103, c_s4104, c_s4901, c_s4902, c_s4903, c_s4904, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2942, c_s2943, c_s2944, c_s2945, c_s2946, c_s2947, c_s3701, c_s3702, c_s3703, c_s3704, c_s3705, c_s3706, c_s3707, c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3736, c_s3737, c_s3738, c_s3738a, c_s3739, c_s3740, c_s3741, c_s3742, c_s3743, c_s3744, c_s3745, c_s3746, c_s3747, c_s3748, c_s3749, c_s3750, c_s3751, c_s3752, c_s3753, c_s3754, c_s3755, c_s3756, c_s3757, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s3912, c_s3913, c_s4101, c_s4102, c_s4103, c_s4104, c_s4901, c_s4902].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2941, c_s2942, c_s2943, c_s2944, c_s2945, c_s2946, c_s2947, c_s3701, c_s3702, c_s3703, c_s3704, c_s3705, c_s3706, c_s3707, c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3736, c_s3737, c_s3738, c_s3738a, c_s3739, c_s3740, c_s3741, c_s3742, c_s3743, c_s3744, c_s3745, c_s3746, c_s3747, c_s3748, c_s3749, c_s3750, c_s3751, c_s3752, c_s3753, c_s3754, c_s3755, c_s3756, c_s3757, c_s3901, c_s3902, c_s3903, c_s3904, c_s3905, c_s3906, c_s3907, c_s3908, c_s3909, c_s3910, c_s3911, c_s3912, c_s3913, c_s4101, c_s4102, c_s4103, c_s4104, c_s4901, c_s4902].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s4903, c_s4904, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5115, c_s5116].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T14.N3

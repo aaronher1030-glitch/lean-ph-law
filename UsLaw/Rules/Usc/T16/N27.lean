@@ -7,6 +7,12 @@ import UsLaw.Usc.T18.S2
 namespace UsLaw.Rules.Usc.T16.N27
 open UsLaw
 
+noncomputable def c_s450oo_4 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s450oo–4»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s450oo–4», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "give qualified Minnesota Chippewa Tribe members first preference for employment", cond := ["practicable"], quote := "give first preference to employment of" }] }],
+    worded := [none] }
+
 noncomputable def c_s450oo_5 : Coverage :=
   { sec := UsLaw.Usc.T16.«s450oo–5»,
     items := [
@@ -905,7 +911,7 @@ noncomputable def c_s459h : Coverage :=
   { sec := UsLaw.Usc.T16.«s459h»,
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s459h», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "establish and administer Gulf Islands National Seashore", quote := "may establish and administer the Gulf" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s459h», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s459h», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s459h», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Gulf Islands National Seashore", what := "comprise areas described in paragraphs (2) and (3)", refs := [⟨UsLaw.Usc.T16.«s459h», "b/2", some 3⟩, ⟨UsLaw.Usc.T16.«s459h», "b/3", some 10⟩], quote := "seashore shall comprise the areas described" }] },
       { loc := ⟨UsLaw.Usc.T16.«s459h», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Gulf Islands National Seashore", what := "include designated gulf coast islands and mainland areas", quote := "areas described in this paragraph are" }] },
       { loc := ⟨UsLaw.Usc.T16.«s459h», "b/2/A", some 4⟩, rules := [] },
@@ -931,7 +937,7 @@ noncomputable def c_s459h_1 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s459h–1», "c", some 2⟩, rules := [{ kind := .definition, who := "improved residential property", what := "single-family year-round dwelling begun before 1967 with up to three acres", refs := [⟨UsLaw.Usc.T16.«s459h», "", none⟩, ⟨UsLaw.Usc.T16.«s459h–10», "", none⟩], quote := "“improved residential property” means a single-family" },
         { kind := .power, who := "Secretary", what := "exclude marsh, beach, waters, and adjoining access land from property", quote := "Secretary may exclude from improved residential" }] },
       { loc := ⟨UsLaw.Usc.T16.«s459h–1», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate inconsistent use and occupancy upon tendering unexpired fair market value", refs := [⟨UsLaw.Usc.T16.«s459h», "", none⟩, ⟨UsLaw.Usc.T16.«s459h–10», "", none⟩], quote := "Secretary may terminate a right of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s459h–1», "e", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s459h–1», "e", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s459h–1», "e/1", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire specified Cat Island parcels and buffer zone from willing seller", quote := "Secretary may acquire, from a willing" }] },
       { loc := ⟨UsLaw.Usc.T16.«s459h–1», "e/1/A", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s459h–1», "e/1/B", some 7⟩, rules := [] },
@@ -1085,15 +1091,9 @@ noncomputable def c_s459i_5 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s459i–5», "c/3", some 5⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s459i_6 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s459i–6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s459i–6», "", none⟩, rules := [{ kind := .effect, who := "State of Georgia and political subdivisions", what := "retain civil and criminal jurisdiction and taxing power", quote := "Nothing in sections 459i to 459i–9" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s450oo_5, c_s450oo_6, c_s450oo_7, c_s450oo_8, c_s450oo_9, c_s450p, c_s450pp, c_s450pp_1, c_s450pp_2, c_s450pp_3, c_s450q, c_s450r, c_s450rr, c_s450rr_1, c_s450rr_2, c_s450rr_3, c_s450rr_4, c_s450rr_5, c_s450rr_6, c_s450ss, c_s450ss_1, c_s450ss_2, c_s450ss_3, c_s450ss_5, c_s450t, c_s450y, c_s450y_1, c_s450y_2, c_s450y_3, c_s450y_4, c_s450y_5, c_s450y_6, c_s450y_7, c_s453, c_s459, c_s459a, c_s459a_1, c_s459a_10, c_s459a_2, c_s459a_3, c_s459a_5, c_s459a_5a, c_s459a_6, c_s459a_7, c_s459a_8, c_s459a_9, c_s459b, c_s459b_1, c_s459b_2, c_s459b_3, c_s459b_4, c_s459b_5, c_s459b_6, c_s459b_7, c_s459b_8, c_s459c, c_s459c_1, c_s459c_2, c_s459c_4, c_s459c_5, c_s459c_6, c_s459c_6a, c_s459c_6b, c_s459c_7, c_s459d, c_s459d_1, c_s459d_2, c_s459d_3, c_s459d_4, c_s459d_5, c_s459d_6, c_s459d_7, c_s459e, c_s459e_1, c_s459e_10, c_s459e_11, c_s459e_12, c_s459e_2, c_s459e_3, c_s459e_4, c_s459e_5, c_s459e_6, c_s459e_7, c_s459e_9, c_s459f, c_s459f_1, c_s459f_10, c_s459f_11, c_s459f_2, c_s459f_3, c_s459f_4, c_s459f_5, c_s459f_7, c_s459f_9, c_s459g, c_s459g_1, c_s459g_2, c_s459g_3, c_s459g_4, c_s459g_5, c_s459g_6, c_s459g_7, c_s459h, c_s459h_1, c_s459h_10, c_s459h_2, c_s459h_3, c_s459h_4, c_s459h_5, c_s459h_6, c_s459h_7, c_s459h_8, c_s459h_9, c_s459i, c_s459i_1, c_s459i_2, c_s459i_3, c_s459i_4, c_s459i_5, c_s459i_6]
+noncomputable def all : List Coverage := [c_s450oo_4, c_s450oo_5, c_s450oo_6, c_s450oo_7, c_s450oo_8, c_s450oo_9, c_s450p, c_s450pp, c_s450pp_1, c_s450pp_2, c_s450pp_3, c_s450q, c_s450r, c_s450rr, c_s450rr_1, c_s450rr_2, c_s450rr_3, c_s450rr_4, c_s450rr_5, c_s450rr_6, c_s450ss, c_s450ss_1, c_s450ss_2, c_s450ss_3, c_s450ss_5, c_s450t, c_s450y, c_s450y_1, c_s450y_2, c_s450y_3, c_s450y_4, c_s450y_5, c_s450y_6, c_s450y_7, c_s453, c_s459, c_s459a, c_s459a_1, c_s459a_10, c_s459a_2, c_s459a_3, c_s459a_5, c_s459a_5a, c_s459a_6, c_s459a_7, c_s459a_8, c_s459a_9, c_s459b, c_s459b_1, c_s459b_2, c_s459b_3, c_s459b_4, c_s459b_5, c_s459b_6, c_s459b_7, c_s459b_8, c_s459c, c_s459c_1, c_s459c_2, c_s459c_4, c_s459c_5, c_s459c_6, c_s459c_6a, c_s459c_6b, c_s459c_7, c_s459d, c_s459d_1, c_s459d_2, c_s459d_3, c_s459d_4, c_s459d_5, c_s459d_6, c_s459d_7, c_s459e, c_s459e_1, c_s459e_10, c_s459e_11, c_s459e_12, c_s459e_2, c_s459e_3, c_s459e_4, c_s459e_5, c_s459e_6, c_s459e_7, c_s459e_9, c_s459f, c_s459f_1, c_s459f_10, c_s459f_11, c_s459f_2, c_s459f_3, c_s459f_4, c_s459f_5, c_s459f_7, c_s459f_9, c_s459g, c_s459g_1, c_s459g_2, c_s459g_3, c_s459g_4, c_s459g_5, c_s459g_6, c_s459g_7, c_s459h, c_s459h_1, c_s459h_10, c_s459h_2, c_s459h_3, c_s459h_4, c_s459h_5, c_s459h_6, c_s459h_7, c_s459h_8, c_s459h_9, c_s459i, c_s459i_1, c_s459i_2, c_s459i_3, c_s459i_4, c_s459i_5]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s450oo_5, c_s450oo_6, c_s450oo_7, c_s450oo_8, c_s450oo_9, c_s450p, c_s450pp, c_s450pp_1, c_s450pp_2, c_s450pp_3, c_s450q, c_s450r, c_s450rr, c_s450rr_1, c_s450rr_2, c_s450rr_3, c_s450rr_4, c_s450rr_5, c_s450rr_6, c_s450ss, c_s450ss_1, c_s450ss_2, c_s450ss_3, c_s450ss_5, c_s450t, c_s450y, c_s450y_1, c_s450y_2, c_s450y_3, c_s450y_4, c_s450y_5, c_s450y_6, c_s450y_7, c_s453, c_s459, c_s459a, c_s459a_1, c_s459a_10, c_s459a_2, c_s459a_3, c_s459a_5, c_s459a_5a, c_s459a_6, c_s459a_7, c_s459a_8, c_s459a_9, c_s459b, c_s459b_1, c_s459b_2, c_s459b_3, c_s459b_4, c_s459b_5, c_s459b_6, c_s459b_7, c_s459b_8, c_s459c, c_s459c_1, c_s459c_2, c_s459c_4, c_s459c_5, c_s459c_6, c_s459c_6a, c_s459c_6b, c_s459c_7, c_s459d, c_s459d_1, c_s459d_2, c_s459d_3, c_s459d_4, c_s459d_5, c_s459d_6, c_s459d_7, c_s459e, c_s459e_1, c_s459e_10, c_s459e_11, c_s459e_12, c_s459e_2, c_s459e_3, c_s459e_4, c_s459e_5, c_s459e_6, c_s459e_7, c_s459e_9, c_s459f, c_s459f_1, c_s459f_10, c_s459f_11, c_s459f_2, c_s459f_3, c_s459f_4, c_s459f_5, c_s459f_7, c_s459f_9, c_s459g, c_s459g_1, c_s459g_2, c_s459g_3, c_s459g_4, c_s459g_5, c_s459g_6, c_s459g_7, c_s459h, c_s459h_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s459h_10, c_s459h_2, c_s459h_3, c_s459h_4, c_s459h_5, c_s459h_6, c_s459h_7, c_s459h_8, c_s459h_9, c_s459i, c_s459i_1, c_s459i_2, c_s459i_3, c_s459i_4, c_s459i_5, c_s459i_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s450oo_4, c_s450oo_5, c_s450oo_6, c_s450oo_7, c_s450oo_8, c_s450oo_9, c_s450p, c_s450pp, c_s450pp_1, c_s450pp_2, c_s450pp_3, c_s450q, c_s450r, c_s450rr, c_s450rr_1, c_s450rr_2, c_s450rr_3, c_s450rr_4, c_s450rr_5, c_s450rr_6, c_s450ss, c_s450ss_1, c_s450ss_2, c_s450ss_3, c_s450ss_5, c_s450t, c_s450y, c_s450y_1, c_s450y_2, c_s450y_3, c_s450y_4, c_s450y_5, c_s450y_6, c_s450y_7, c_s453, c_s459, c_s459a, c_s459a_1, c_s459a_10, c_s459a_2, c_s459a_3, c_s459a_5, c_s459a_5a, c_s459a_6, c_s459a_7, c_s459a_8, c_s459a_9, c_s459b, c_s459b_1, c_s459b_2, c_s459b_3, c_s459b_4, c_s459b_5, c_s459b_6, c_s459b_7, c_s459b_8, c_s459c, c_s459c_1, c_s459c_2, c_s459c_4, c_s459c_5, c_s459c_6, c_s459c_6a, c_s459c_6b, c_s459c_7, c_s459d, c_s459d_1, c_s459d_2, c_s459d_3, c_s459d_4, c_s459d_5, c_s459d_6, c_s459d_7, c_s459e, c_s459e_1, c_s459e_10, c_s459e_11, c_s459e_12, c_s459e_2, c_s459e_3, c_s459e_4, c_s459e_5, c_s459e_6, c_s459e_7, c_s459e_9, c_s459f, c_s459f_1, c_s459f_10, c_s459f_11, c_s459f_2, c_s459f_3, c_s459f_4, c_s459f_5, c_s459f_7, c_s459f_9, c_s459g, c_s459g_1, c_s459g_2, c_s459g_3, c_s459g_4, c_s459g_5, c_s459g_6, c_s459g_7, c_s459h, c_s459h_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s459h_10, c_s459h_2, c_s459h_3, c_s459h_4, c_s459h_5, c_s459h_6, c_s459h_7, c_s459h_8, c_s459h_9, c_s459i, c_s459i_1, c_s459i_2, c_s459i_3, c_s459i_4, c_s459i_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N27

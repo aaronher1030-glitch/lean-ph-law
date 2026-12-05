@@ -5,6 +5,7 @@ import UsLaw.Usc.T10.S6
 import UsLaw.Usc.T10.S7
 import UsLaw.Usc.T10.S8
 import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T41.S0
 import UsLaw.Usc.T5.S1
 
@@ -163,8 +164,8 @@ noncomputable def c_s3707 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s3707», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3707», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "contractor", what := "interest on overpayment from payment date until repayment", cond := ["overpayment due to defective cost or pricing data"], refs := [⟨UsLaw.Usc.T10.«s3707», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s3707», "a/1/B", some 3⟩], quote := "contractor shall be liable to the United" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3707», "a/1/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s3707», "a/1/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3707», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "contractor", what := "compute interest from overpayment date through repayment date", refs := [⟨UsLaw.Usc.T10.«s3707», "a", some 0⟩], quote := "for the period beginning on the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s3707», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "contractor", what := "compute interest at Treasury rate under tax code", refs := [⟨UsLaw.Usc.T10.«s3707», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6621», "", none⟩], quote := "at the current rate prescribed by" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3707», "a/2", some 4⟩, rules := [{ kind := .penalty, who := "contractor", what := "additional amount equal to overpayment", cond := ["submission of defective data was knowing"], quote := "for an additional amount equal to the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3707», "b", some 5⟩, rules := [{ kind := .effect, who := "contractor", what := "liability unaffected by refusal to submit required certification", refs := [⟨UsLaw.Usc.T10.«s3707», "", none⟩], quote := "liability under this section of a contractor" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -247,7 +248,7 @@ noncomputable def c_s3744 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3744», "a/16", some 18⟩, rules := [{ kind := .prohibition, who := "contractor", what := "employee compensation exceeding adjusted $625,000", exc := ["Secretary establishes exceptions for specified fields"], amt := "$625,000", scope := "covered contracts", quote := "" },
         { kind := .prohibition, who := "contractor", what := "employee compensation exceeding adjusted $487,000 per year", exc := ["agency head establishes exceptions for specialists"], amt := "$487,000", scope := "covered contracts", quote := "Costs of compensation of contractor and subcontractor" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3744», "a/17", some 20⟩, rules := [{ kind := .prohibition, who := "contractor", what := "costs of congressional investigation into proceeding resulting in adverse disposition", scope := "covered contracts", quote := "Costs incurred by a contractor in connection with a congressional investigation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3744», "b", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3744», "b", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3744», "b/1", some 22⟩, rules := [{ kind := .power, who := "head of an agency", what := "waive severance pay restrictions for foreign nationals under covered contract", cond := ["criteria (A), (B), and (C) met"], refs := [⟨UsLaw.Usc.T10.«s3744», "a/13", some 15⟩, ⟨UsLaw.Usc.T10.«s3744», "a/14", some 16⟩], quote := "may waive the application of the provisions" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3744», "b/1/A", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3744», "b/1/B", some 24⟩, rules := [] },
@@ -306,8 +307,8 @@ noncomputable def c_s3747 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s3747», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "include certification in proposal that indirect costs are allowable", scope := "covered contracts", quote := "shall include a certification by an official" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3747», "b", some 1⟩, rules := [{ kind := .power, who := "head of the agency or Secretary of military department", what := "waive certification requirement in exceptional case", cond := ["waiver in US interest and reasons stated in writing"], refs := [⟨UsLaw.Usc.T10.«s3747», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s3747», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s3747», "b/2", some 3⟩], quote := "may, in an exceptional case, waive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3747», "b/1", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s3747», "b/2", some 3⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s3747», "b/1", some 2⟩, rules := [{ kind := .power, who := "head of agency", what := "waive contractor certification requirement", refs := [⟨UsLaw.Usc.T10.«s3747», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s3747», "a", some 0⟩], quote := "determines in such case that it" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s3747», "b/2", some 3⟩, rules := [{ kind := .duty, who := "head of agency", what := "state reasons in writing and publish determination", refs := [⟨UsLaw.Usc.T10.«s3747», "b", some 1⟩], quote := "states in writing the reasons for" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s3748 : Coverage :=
@@ -346,7 +347,7 @@ noncomputable def c_s3750 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3750», "c/4/A", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3750», "c/4/B", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3750», "c/4/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s3750», "c/5", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3750», "c/5", some 21⟩, rules := [{ kind := .definition, who := "covered disposition", what := "disposition by consent or compromise potentially resulting in covered dispositions", refs := [⟨UsLaw.Usc.T10.«s3750», "b/2", some 12⟩, ⟨UsLaw.Usc.T10.«s3750», "c", some 13⟩], quote := "A disposition of the proceeding by" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3750», "d", some 22⟩, rules := [{ kind := .permission, who := "United States", what := "allow proceeding costs to extent specifically provided in settlement agreement", cond := ["resolved by consent or compromise"], refs := [⟨UsLaw.Usc.T10.«s3750», "b", some 10⟩], quote := "may be allowed to the extent" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3750», "e", some 23⟩, rules := [{ kind := .permission, who := "head of agency or military department Secretary", what := "allow contractor proceeding costs as reimbursable costs", cond := ["incurred from specific term or written instructions"], refs := [⟨UsLaw.Usc.T10.«s3750», "b", some 10⟩], quote := "may allow the costs incurred by" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3750», "f", some 24⟩, rules := [] },
@@ -368,7 +369,7 @@ noncomputable def c_s3761 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3761», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not pay defense contractor restructuring costs under subchapter I", exc := ["a/1", "a/2"], when := "after November 18, 1997", refs := [⟨UsLaw.Usc.T10.«s3761», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s3761», "a/2", some 2⟩], quote := "may not pay, under subchapter I," }] },
       { loc := ⟨UsLaw.Usc.T10.«s3761», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "may pay restructuring costs if projected savings at least double costs", refs := [⟨UsLaw.Usc.T10.«s3761», "a", some 0⟩], quote := "savings for the Department of Defense" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3761», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "may pay restructuring costs if savings exceed costs and critical capability preserved", refs := [⟨UsLaw.Usc.T10.«s3761», "a", some 0⟩], quote := "savings for the Department of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3761», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3761», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3761», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not delegate determination below Assistant Secretary of Defense", cond := ["restructuring costs expected to exceed $25,000,000 over 5-year period"], amt := "> $25,000,000", refs := [⟨UsLaw.Usc.T10.«s3761», "a", some 0⟩], quote := "below the level of an Assistant" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3761», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not delegate determination below DCMA Director", exc := ["costs expected to exceed $25,000,000 over 5-year period"], refs := [⟨UsLaw.Usc.T10.«s3761», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s3761», "b/1", some 4⟩], quote := "below the level of the Director" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3761», "c", some 6⟩, rules := [{ kind := .definition, who := "business combination", what := "includes a merger or acquisition", scope := "in this section", quote := "the term “business combination” includes a" }] }],
@@ -470,8 +471,8 @@ noncomputable def c_s3772 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/6/A", some 7⟩, rules := [{ kind := .duty, who := "regulations prescribed under ref", what := "require contractor to revise technical data for design changes", quote := "to revise any technical data delivered" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/6/B", some 8⟩, rules := [{ kind := .duty, who := "regulations prescribed under ref", what := "require contractor to deliver revised technical data", quote := "to deliver such revised technical data" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/7", some 9⟩, rules := [{ kind := .duty, who := "regulations prescribed under ref", what := "establish US remedies when technical data incomplete or nonconforming", quote := "establishing remedies to be available" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3772», "a/7/A", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s3772», "a/7/B", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3772», "a/7/A", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "establish contract remedies for incomplete technical data", refs := [⟨UsLaw.Usc.T10.«s3772», "a", some 0⟩], quote := "to be incomplete or inadequate; or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s3772», "a/7/B", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "establish contract remedies for nonconforming technical data", refs := [⟨UsLaw.Usc.T10.«s3772», "a", some 0⟩], quote := "to not satisfy the requirements of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/8", some 12⟩, rules := [{ kind := .duty, who := "regulations prescribed under ref", what := "authorize agency head to withhold payments or exercise remedies", quote := "authorizing the head of the agency" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/9", some 13⟩, rules := [{ kind := .duty, who := "regulations prescribed under ref", what := "authorize deferred delivery of technical data with cost compensation", cond := ["data needed for reprocurement or sustainment", "data federally funded or meets ref"], refs := [⟨UsLaw.Usc.T10.«s3772», "a/9/A", some 14⟩, ⟨UsLaw.Usc.T10.«s3772», "a/9/B", some 15⟩], quote := "providing that, in addition to technical" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3772», "a/9/A", some 14⟩, rules := [] },
@@ -545,7 +546,7 @@ noncomputable def c_s3782 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3782», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "challenge asserted use or release restriction on technical data", cond := ["reasonable grounds question validity", "restriction makes future competitive procurement impracticable"], refs := [⟨UsLaw.Usc.T10.«s3782», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s3782», "a/2", some 2⟩], quote := "Secretary of Defense may challenge a" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3782», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3782», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s3782», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3782», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3782», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "challenge restriction after six years from payment or delivery", exc := ["data publicly available", "data furnished unrestricted", "data otherwise available", "restriction asserted fraudulently"], refs := [⟨UsLaw.Usc.T10.«s3782», "b/2", some 9⟩], quote := "may not be made under subsection" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3782», "b/1/A", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3782», "b/1/B", some 6⟩, rules := [] },
@@ -1024,7 +1025,7 @@ noncomputable def c_s3905 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s3905», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure DOD does not purchase product or service unless determined comparable", refs := [⟨UsLaw.Usc.T10.«s3905», "d", some 9⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3905», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure Federal Prison Industries performs contractual obligations like other contractors", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3905», "d", some 9⟩, rules := [{ kind := .effect, who := "determination by contracting officer", what := "not subject to review pursuant to cited authority", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s3905», "e", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s3905», "e", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3905», "e/1", some 11⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "require contractor or potential contractor to use Federal Prison Industries", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s3905», "e/1/A", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s3905», "e/1/B", some 13⟩, rules := [] },
@@ -1150,8 +1151,8 @@ noncomputable def c_s4021 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/A", some 17⟩, rules := [{ kind := .effect, who := "information", what := "protected from disclosure under paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s4021», "i/1", some 15⟩, ⟨UsLaw.Usc.T10.«s4021», "i/2/B", some 18⟩, ⟨UsLaw.Usc.T10.«s4021», "a", some 0⟩], quote := "Paragraph (1) applies to information described" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B/i", some 19⟩, rules := [{ kind := .effect, who := "proposal, abstract, supporting documents", what := "subject to disclosure protection", refs := [⟨UsLaw.Usc.T10.«s4021», "i/2/A", some 17⟩], quote := "A proposal, proposal abstract, and supporting" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B/ii", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B/iii", some 21⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B/ii", some 20⟩, rules := [{ kind := .definition, who := "protected information", what := "business plan submitted on confidential basis", refs := [⟨UsLaw.Usc.T10.«s4021», "i/2/A", some 17⟩], quote := "A business plan submitted on a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s4021», "i/2/B/iii", some 21⟩, rules := [{ kind := .definition, who := "protected information", what := "technical information submitted on confidential basis", refs := [⟨UsLaw.Usc.T10.«s4021», "i/2/A", some 17⟩], quote := "Technical information submitted on a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s4022 : Coverage :=
@@ -1217,8 +1218,8 @@ noncomputable def c_s4022 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f", some 59⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f/1", some 60⟩, rules := [{ kind := .power, who := "Department of Defense", what := "provide for follow-on production contract or transaction award", quote := "may provide for the award of a" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f/2", some 61⟩, rules := [{ kind := .power, who := "Department of Defense", what := "award follow-on production noncompetitively", cond := ["competitive initial selection", "prototype project successfully completed"], refs := [⟨UsLaw.Usc.T10.«s4022», "f/1", some 60⟩], quote := "may be awarded to the participants in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s4022», "f/2/A", some 62⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s4022», "f/2/B", some 63⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s4022», "f/2/A", some 62⟩, rules := [{ kind := .power, who := "Department of Defense", what := "award noncompetitive follow-on contracts or transactions", refs := [⟨UsLaw.Usc.T10.«s4022», "f/2", some 61⟩], quote := "competitive procedures were used for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s4022», "f/2/B", some 63⟩, rules := [{ kind := .power, who := "Department of Defense", what := "award noncompetitive follow-on contracts or transactions", refs := [⟨UsLaw.Usc.T10.«s4022», "f/2", some 61⟩], quote := "the participants in the transaction successfully" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f/3", some 64⟩, rules := [{ kind := .power, who := "Department of Defense", what := "award follow-on production upon consortium subproject completion", refs := [⟨UsLaw.Usc.T10.«s4022», "f/1", some 60⟩], quote := "may be awarded, pursuant to this subsection" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f/4", some 65⟩, rules := [{ kind := .effect, who := "follow-on production award", what := "not contingent on completion of all consortium activities", refs := [⟨UsLaw.Usc.T10.«s4022», "f/3", some 64⟩], quote := "not contingent upon the successful completion of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4022», "f/5", some 66⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "award contracts or transactions under stated authorities or regulations", refs := [⟨UsLaw.Usc.T10.«s4022», "a", some 0⟩], quote := "may be awarded using the authority in" }] },
@@ -1611,7 +1612,7 @@ noncomputable def c_s4121 : Coverage :=
 noncomputable def c_s4123 : Coverage :=
   { sec := UsLaw.Usc.T10.«s4123»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s4123», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s4123», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4123», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish mechanisms for lab directors to use 2 to 4 percent of funds", amt := "2 percent to 4 percent", refs := [⟨UsLaw.Usc.T10.«s4123», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s4123», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s4123», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T10.«s4123», "a/1/D", some 5⟩], quote := "Secretary of Defense, in consultation with the Secretaries" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4123», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4123», "a/1/B", some 3⟩, rules := [] },
@@ -1775,7 +1776,7 @@ noncomputable def c_s4127 : Coverage :=
 noncomputable def c_s4128 : Coverage :=
   { sec := UsLaw.Usc.T10.«s4128»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s4128», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s4128», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4128», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish panels and direct panels to review, support, and assess STRLs", refs := [⟨UsLaw.Usc.T10.«s4128», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s4128», "a/1/B", some 6⟩, ⟨UsLaw.Usc.T10.«s4128», "a/1/C", some 7⟩, ⟨UsLaw.Usc.T10.«s4128», "b", some 9⟩], quote := "shall carry out a program under which" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4128», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4128», "a/1/A/i", some 3⟩, rules := [] },
@@ -1895,7 +1896,7 @@ noncomputable def c_s4143 : Coverage :=
 noncomputable def c_s4144 : Coverage :=
   { sec := UsLaw.Usc.T10.«s4144»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s4144», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s4144», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out program providing assistance to covered educational institutions", refs := [⟨UsLaw.Usc.T10.«s4144», "f", some 19⟩], quote := "shall carry out a program" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "delegate or transfer programming or budgeting authority outside OSD", quote := "may not delegate or transfer" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "b", some 3⟩, rules := [{ kind := .purpose, who := "program", what := "enhance defense-related research and education at covered institutions", refs := [⟨UsLaw.Usc.T10.«s4144», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s4144», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s4144», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s4144», "b/3", some 6⟩, ⟨UsLaw.Usc.T10.«s4144», "b/4", some 7⟩], quote := "The objective of the program" }] },
@@ -1908,7 +1909,7 @@ noncomputable def c_s4144 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s4144», "c/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide support to assist attraction and retention of faculty", refs := [⟨UsLaw.Usc.T10.«s4144», "a/1", some 1⟩], quote := "Support to assist in the" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "c/3", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish partnerships between covered institutions and defense laboratories or industry", refs := [⟨UsLaw.Usc.T10.«s4144», "a/1", some 1⟩], quote := "Establishing partnerships between such institutions" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "c/4", some 12⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide other non-monetary assistance to enhance defense-related activities", refs := [⟨UsLaw.Usc.T10.«s4144», "a/1", some 1⟩], quote := "Other such non-monetary assistance" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s4144», "d", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s4144», "d", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "develop incentives encouraging collaborations between covered and other institutions", quote := "may develop incentives to encourage" }] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "d/2", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s4144», "d/2/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish goals and incentives to assess covered institutions' capacity", refs := [⟨UsLaw.Usc.T10.«s4144», "d/2", some 15⟩], quote := "The Secretary of Defense shall establish goals and incentives" }] },

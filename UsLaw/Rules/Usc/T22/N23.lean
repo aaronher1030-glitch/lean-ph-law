@@ -749,7 +749,7 @@ noncomputable def c_s6533 : Coverage :=
   { sec := UsLaw.Usc.T22.«s6533»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s6533», "a", some 0⟩, rules := [{ kind := .effect, who := "Office of Inspector General of USIA", what := "abolished", quote := "The Office of Inspector General of" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s6533», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s6533», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s6533», "e", some 2⟩, rules := [{ kind := .effect, who := "Office of Inspector General of State and Foreign Service", what := "transferred functions exercised by USIA Inspector General", quote := "There are transferred to the Office" }] }],
     worded := [some 0, some 1, some 2] }
 
@@ -980,7 +980,7 @@ noncomputable def c_s6612 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s6612», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "receive transferred assets, liabilities, contracts, records, and unexpended funds", quote := "shall be transferred to the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T22.«s6612», "b", some 1⟩, rules := [{ kind := .duty, who := "transferee", what := "use unexpended and unobligated transferred funds only for original purposes", exc := ["c"], refs := [⟨UsLaw.Usc.T22.«s6612», "c", some 2⟩], quote := "shall be used only for the" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s6612», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s6612», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s6612», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary of State", what := "use transferred funds for reorganization after congressional notification", refs := [⟨UsLaw.Usc.T22.«s6612», "a", some 0⟩], quote := "Funds transferred pursuant to subsection (a)" }] },
       { loc := ⟨UsLaw.Usc.T22.«s6612», "c/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of State", what := "transfer funds between Department of State accounts for reorganization", when := "through September 30, 2000", quote := "Funds in any account appropriated to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }

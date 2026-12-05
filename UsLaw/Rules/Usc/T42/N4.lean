@@ -5,6 +5,12 @@ import UsLaw.Usc.T42.S10
 namespace UsLaw.Rules.Usc.T42.N4
 open UsLaw
 
+noncomputable def c_s285e_6 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s285e–6»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s285e–6», "", none⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "disseminate research results to appropriate professional entities and public", quote := "shall disseminate the results of research" }] }],
+    worded := [none] }
+
 noncomputable def c_s285e_7 : Coverage :=
   { sec := UsLaw.Usc.T42.«s285e–7»,
     items := [
@@ -146,7 +152,7 @@ noncomputable def c_s285g_4 : Coverage :=
         { kind := .duty, who := "Director of the Institute", what := "appoint qualified individual to serve as Director of Center", quote := "Director of the Institute shall appoint" },
         { kind := .duty, who := "Director of the Center", what := "report directly to the Director of the Institute", quote := "Director of the Center shall report" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "b", some 1⟩, rules := [{ kind := .purpose, who := "Center", what := "conduct, support, and coordinate medical rehabilitation research and dissemination", quote := "general purpose of the Center is" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "peer review group appointed under c/1/E", what := "5 USC Chapter 10 shall not apply to duration", refs := [⟨UsLaw.Usc.T42.«s285g–4», "c/1/E", some 8⟩], quote := "Chapter 10 of title 5 shall" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/1/A", some 4⟩, rules := [{ kind := .power, who := "Director of the Center", what := "provide for clinical trials regarding medical rehabilitation", quote := "provide for clinical trials regarding medical" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/1/B", some 5⟩, rules := [{ kind := .power, who := "Director of the Center", what := "provide for research regarding model systems of medical rehabilitation", quote := "provide for research regarding model systems" }] },
@@ -157,7 +163,7 @@ noncomputable def c_s285g_4 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/1/E/ii", some 10⟩, rules := [{ kind := .power, who := "Director of the Center", what := "appoint members of peer review groups established under subparagraph (E)", refs := [⟨UsLaw.Usc.T42.«s285g–4», "c/1/E/i", some 9⟩], quote := "appoint the members of peer review" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/1/F", some 11⟩, rules := [{ kind := .power, who := "Director of the Center", what := "support medical rehabilitation research and training centers", quote := "support medical rehabilitation research and training" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "c/2", some 12⟩, rules := [{ kind := .power, who := "Director of the Center", what := "make grants and enter into cooperative agreements and contracts", quote := "make grants and enter into cooperative" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d/1", some 14⟩, rules := [{ kind := .duty, who := "Director of the Center", what := "develop comprehensive Research Plan for medical rehabilitation research", refs := [⟨UsLaw.Usc.T42.«s285g–4», "d/1", some 14⟩, ⟨UsLaw.Usc.T42.«s285g–4», "e", some 24⟩, ⟨UsLaw.Usc.T42.«s285g–4», "f", some 29⟩], quote := "shall develop a comprehensive plan" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d/2", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d/2/A", some 16⟩, rules := [{ kind := .duty, who := "Research Plan", what := "identify current Federal research activities, opportunities, and priorities", quote := "identify current medical rehabilitation research activities" }] },
@@ -170,12 +176,12 @@ noncomputable def c_s285g_4 : Coverage :=
         { kind := .duty, who := "Director of the Center", what := "transmit revised and updated Research Plan to President and committees", when := "within 30 days after revision", quote := "transmit the revised and updated Research" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "d/5", some 23⟩, rules := [{ kind := .duty, who := "Director of the Center", what := "prepare progress report for coordinating committee and advisory board", when := "prior to revising Research Plan", refs := [⟨UsLaw.Usc.T42.«s285g–4», "d/2/C", some 18⟩, ⟨UsLaw.Usc.T42.«s285g–4», "e", some 24⟩, ⟨UsLaw.Usc.T42.«s285g–4», "f", some 29⟩], quote := "prepare a report for the coordinating" },
         { kind := .duty, who := "Director of the Center and Director of the Institute", what := "consult with Director of NIH in preparing report", quote := "consult with the Director of the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e/1", some 25⟩, rules := [{ kind := .duty, who := "Director of NIH", what := "establish Medical Rehabilitation Coordinating Committee", quote := "Director of NIH shall establish a" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e/2", some 26⟩, rules := [{ kind := .duty, who := "Coordinating Committee", what := "periodically host scientific conference and make recommendations", quote := "Coordinating Committee shall periodically host" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e/3", some 27⟩, rules := [{ kind := .effect, who := "Coordinating Committee", what := "composed of designated NIH and Federal agency officials", quote := "Coordinating Committee shall be composed of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "e/4", some 28⟩, rules := [{ kind := .effect, who := "Director of the Center", what := "chair the Coordinating Committee", quote := "Coordinating Committee shall be chaired by" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/1", some 30⟩, rules := [{ kind := .duty, who := "Director of NIH", what := "establish National Advisory Board on Medical Rehabilitation Research", when := "within 90 days after enactment", quote := "Director of NIH shall establish a" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/2", some 31⟩, rules := [{ kind := .duty, who := "Advisory Board", what := "review Federal priorities and advise Directors on Research Plan", quote := "Advisory Board shall review and assess" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/3/A", some 33⟩, rules := [{ kind := .duty, who := "Director of NIH", what := "appoint 18 public representatives to Advisory Board", amt := "18", quote := "Director of NIH shall appoint to" }] },
@@ -193,7 +199,7 @@ noncomputable def c_s285g_4 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/3/B/xi", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/3/B/xii", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "f/4", some 47⟩, rules := [{ kind := .duty, who := "Advisory Board members", what := "designate chair from among members appointed under paragraph (3)(A)", refs := [⟨UsLaw.Usc.T42.«s285g–4», "f/3/A", some 33⟩], quote := "designate an individual to serve as" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "g", some 48⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–4», "g", some 48⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "g/1", some 49⟩, rules := [{ kind := .duty, who := "Secretary and heads of Federal agencies", what := "jointly review research programs and enter agreements preventing duplication", quote := "Secretary and the heads of other" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "g/2", some 50⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter interagency agreements relating to coordination of research", quote := "Secretary shall, as appropriate, enter" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–4», "h", some 51⟩, rules := [{ kind := .definition, who := "medical rehabilitation research", what := "science of mechanisms and interventions preventing or restoring lost function", quote := "term “medical rehabilitation research” means" }] }],
@@ -204,7 +210,7 @@ noncomputable def c_s285g_5 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s285g–5», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "grant or contract for contraception and infertility research centers", quote := "Director of the Institute, after consultation" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–5», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "provide for three contraception centers and two infertility centers", cond := ["extent of amounts in appropriations Acts"], amt := "5", quote := "provide for the establishment of three" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–5», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–5», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–5», "c/1", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–5», "c/1/A", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–5», "c/1/A/i", some 5⟩, rules := [{ kind := .duty, who := "contraception centers", what := "conduct clinical trials of contraception drugs and devices", quote := "clinical trials of new or improved" }] },
@@ -248,7 +254,7 @@ noncomputable def c_s285g_9 : Coverage :=
   { sec := UsLaw.Usc.T42.«s285g–9»,
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s285g–9», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "expand, intensify, and coordinate fragile X research activities", quote := "expand, intensify, and coordinate the activities" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285g–9», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285g–9», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "grant or contract for fragile X research centers", quote := "Director of the Institute shall make" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–9», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285g–9», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Director of the Institute", what := "provide for establishment of at least three fragile X centers", cond := ["amounts are appropriated"], exc := ["peer review requirement unmet"], amt := "3", refs := [⟨UsLaw.Usc.T42.«s285g–9», "b/1", some 2⟩, ⟨UsLaw.Usc.T42.«s285g–9», "b/2/B", some 5⟩], quote := "provide for the establishment of at" }] },
@@ -276,10 +282,10 @@ noncomputable def c_s285i_1 : Coverage :=
   { sec := UsLaw.Usc.T42.«s285i–1»,
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩, rules := [{ kind := .permission, who := "Director of the Institute", what := "award clinical eye care and diabetes research grants", quote := "may award research grants to one" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/3", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/4", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director of the Institute", what := "award grants supporting comprehensive eye care services for diabetes patients", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "providing comprehensive eye care services for people" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director of the Institute", what := "award grants supporting patient care techniques through basic/clinical research", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "developing new and improved techniques of patient" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of the Institute", what := "award grants supporting translation of research advances into clinical practice", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "assisting in translation of the latest research" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s285i–1», "a/4", some 4⟩, rules := [{ kind := .power, who := "Director of the Institute", what := "award grants supporting expansion of knowledge of eye and diabetes", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "expanding the knowledge of the eye and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285i–1», "b", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s285i–1», "b/1", some 6⟩, rules := [{ kind := .duty, who := "grant recipient", what := "establish mechanisms of diabetic eye disease requiring trained ophthalmologists", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "Establishing the biochemical, cellular, and genetic" }] },
       { loc := ⟨UsLaw.Usc.T42.«s285i–1», "b/2", some 7⟩, rules := [{ kind := .duty, who := "grant recipient", what := "establish technologies to evaluate retinal physiology and diabetes risks", refs := [⟨UsLaw.Usc.T42.«s285i–1», "a", some 0⟩], quote := "Establishing new frontiers in technology, such" }] },
@@ -476,7 +482,7 @@ noncomputable def c_s2021e : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/D", some 38⟩, rules := [{ kind := .procedure, who := "Secretary of Energy", what := "pay payments within 30 days after applicable date", refs := [⟨UsLaw.Usc.T42.«s2021e», "d/2/B", some 30⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/C", some 35⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/D/i", some 39⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/D/ii", some 40⟩], quote := "shall be paid within thirty days after" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/D/i", some 39⟩, rules := [{ kind := .effect, who := "non-compact State", what := "receive payments directly", refs := [⟨UsLaw.Usc.T42.«s2021e», "d/2/B", some 30⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/C", some 35⟩], quote := "if the State in which such waste originated" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/D/ii", some 40⟩, rules := [{ kind := .effect, who := "compact commission", what := "receive payments on behalf of member State", refs := [⟨UsLaw.Usc.T42.«s2021e», "d/2/B", some 30⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/C", some 35⟩], quote := "to the compact commission serving such State" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/E", some 41⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/E", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i", some 42⟩, rules := [{ kind := .prohibition, who := "payment recipient", what := "must not use payments except for specified disposal purposes", refs := [⟨UsLaw.Usc.T42.«s2021e», "d/2/B", some 30⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/C", some 35⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/I", some 43⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/II", some 44⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/III", some 45⟩, ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/IV", some 46⟩], quote := "may only be used to—" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/I", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2021e», "d/2/E/i/II", some 44⟩, rules := [] },
@@ -919,7 +925,7 @@ noncomputable def c_s2077a : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii/I", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit certification that hazard exists", refs := [⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii", some 13⟩], quote := "a certification that the hazard exists" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii/II", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit justification for waiver", refs := [⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii", some 13⟩], quote := "a justification for the waiver; and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii/III", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit notification and statement required by b/2/A", refs := [⟨UsLaw.Usc.T42.«s2077a», "b/2/B/ii", some 13⟩, ⟨UsLaw.Usc.T42.«s2077a», "b/2/A/i", some 9⟩, ⟨UsLaw.Usc.T42.«s2077a», "b/2/A/ii", some 10⟩], quote := "the notification required by clause (i)" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2077a», "c", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2077a», "c", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "c/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "revise part 810 of title 10 CFR", refs := [⟨UsLaw.Usc.T42.«s2077a», "c/1/A", some 19⟩, ⟨UsLaw.Usc.T42.«s2077a», "c/1/B", some 20⟩], quote := "Secretary of Energy shall expeditiously revise" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "c/1/A", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "ensure DNI is consulted regarding intelligence community views", refs := [⟨UsLaw.Usc.T42.«s2077a», "c/1", some 18⟩], quote := "is consulted with respect to the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "c/1/B", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "ensure DNI may present views on national security risks", refs := [⟨UsLaw.Usc.T42.«s2077a», "c/1", some 18⟩], quote := "is provided with an opportunity to" }] },
@@ -932,7 +938,7 @@ noncomputable def c_s2077a : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "d/2/C", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "assess available options resulting from noncompliance", refs := [⟨UsLaw.Usc.T42.«s2077a», "d", some 22⟩], quote := "an assessment of the options available" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "d/3", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "assess end-user compliance with transfer authorization obligations", refs := [⟨UsLaw.Usc.T42.«s2077a», "d", some 22⟩], quote := "an assessment of whether each end-user" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "d/4", some 29⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "describe consequences if end-user is noncompliant", refs := [⟨UsLaw.Usc.T42.«s2077a», "d", some 22⟩], quote := "a description of any consequences for" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2077a», "e", some 30⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2077a», "e", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "e/1", some 31⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit annual report on technology transfer application review activities", when := "concurrent with budget submission", refs := [⟨UsLaw.Usc.T42.«s2077a», "e/2", some 32⟩], quote := "Secretary of Energy shall submit to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "e/2", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "e/2/A", some 33⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "report number of transfer authorization applications submitted preceding year", refs := [⟨UsLaw.Usc.T42.«s2077a», "e/1", some 31⟩], quote := "the number of applications for authorization" }] },
@@ -944,7 +950,7 @@ noncomputable def c_s2077a : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "f/1", some 39⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "notify of diversions to authorized military programs", refs := [⟨UsLaw.Usc.T42.«s2077a», "f", some 38⟩], quote := "to a military program in a" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "f/2", some 40⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "notify of diversions to unauthorized foreign countries", refs := [⟨UsLaw.Usc.T42.«s2077a», "f", some 38⟩], quote := "to a foreign country to which" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "g", some 41⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "issue guidance on civil penalties and prosecution referrals", when := "within 60 days of November 25, 2015", quote := "Secretary of Energy shall issue guidance" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2077a», "h", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2077a», "h", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "h/1", some 43⟩, rules := [{ kind := .duty, who := "President", what := "submit annual report on sensitive item transfers", refs := [⟨UsLaw.Usc.T42.«s2077a», "h/1/A", some 44⟩, ⟨UsLaw.Usc.T42.«s2077a», "h/1/B", some 45⟩], quote := "President shall submit to the appropriate" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "h/1/A", some 44⟩, rules := [{ kind := .duty, who := "President", what := "describe covered country efforts to prevent sensitive item transfers", refs := [⟨UsLaw.Usc.T42.«s2077a», "h/1", some 43⟩], quote := "describing the efforts of covered foreign" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2077a», "h/1/B", some 45⟩, rules := [{ kind := .duty, who := "President", what := "assess adequacy of covered country prevention efforts", refs := [⟨UsLaw.Usc.T42.«s2077a», "h/1", some 43⟩], quote := "assessing the adequacy of such efforts" }] },
@@ -1572,7 +1578,7 @@ noncomputable def c_s2159 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2159», "i/3", some 22⟩, rules := [{ kind := .procedure, who := "House and Senate", what := "refer joint resolution to specified committees", quote := "referred to the appropriate committee or" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2159», "i/4", some 23⟩, rules := [{ kind := .procedure, who := "committee of either House", what := "discharged from consideration if not reported within 45 days", quote := "committee shall be discharged from further" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2159», "i/5", some 24⟩, rules := [{ kind := .procedure, who := "Senate and House Rules Committee", what := "consider joint resolutions pursuant to expedited procedures", quote := "considered in the Senate in accordance" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2159», "i/6", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2159», "i/6", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2159», "i/6/A", some 26⟩, rules := [{ kind := .procedure, who := "receiving House", what := "follow same procedure as if no joint resolution received", cond := ["joint resolution received from other House before passage"], refs := [⟨UsLaw.Usc.T42.«s2159», "i/1", some 17⟩], quote := "procedure in that House shall be" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2159», "i/6/B", some 27⟩, rules := [{ kind := .procedure, who := "receiving House", what := "vote on final passage on joint resolution of other House", cond := ["joint resolution received from other House before passage"], refs := [⟨UsLaw.Usc.T42.«s2159», "i/1", some 17⟩], quote := "vote on final passage shall be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
@@ -1644,7 +1650,7 @@ noncomputable def c_s2160d : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Commission", what := "determine no lesser enriched alternative fuel or target can be used", quote := "there is no alternative nuclear reactor fuel" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recipient", what := "provide assurances to use alternative when usable in reactor", quote := "proposed recipient of that uranium has provided" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "a/3", some 3⟩, rules := [{ kind := .effect, who := "United States Government", what := "actively develop alternative nuclear reactor fuel or target", quote := "United States Government is actively developing" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s2160d», "b", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s2160d», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "b/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "b/1/A", some 6⟩, rules := [{ kind := .definition, who := "highly enriched uranium", what := "uranium enriched to U-235 concentration above 20 percent", scope := "b", quote := "“highly enriched uranium” means uranium enriched" }] },
       { loc := ⟨UsLaw.Usc.T42.«s2160d», "b/1/B", some 7⟩, rules := [{ kind := .definition, who := "medical isotope", what := "specified isotopes and radioactive materials used to produce radiopharmaceuticals", scope := "b", quote := "“medical isotope” includes Molybdenum 99" }] },
@@ -1869,17 +1875,11 @@ noncomputable def c_s2162 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s2162», "e/3", some 16⟩, rules := [{ kind := .procedure, who := "Commission", what := "restore foreign atomic energy program information in accordance with regulations", refs := [⟨UsLaw.Usc.T42.«s2162», "e/2", some 12⟩], quote := "shall be restored to the Restricted Data" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s2163 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s2163»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s2163», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "authorize persons to permit DOD personnel access to Restricted Data", cond := ["required for duties, certified, determined safe, and standards adequate"], quote := "Commission may authorize any of its employees" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s285e_7, c_s285e_8, c_s285e_9, c_s285f, c_s285f_1, c_s285f_2, c_s285f_3, c_s285f_4, c_s285f_5, c_s285g, c_s285g_1, c_s285g_10, c_s285g_11, c_s285g_2, c_s285g_3, c_s285g_4, c_s285g_5, c_s285g_6, c_s285g_7, c_s285g_8, c_s285g_9, c_s285h, c_s285i, c_s285i_1, c_s285j, c_s285j_1, c_s285j_2, c_s285j_3, c_s285k, c_s285l, c_s285l_1, c_s2021b, c_s2021c, c_s2021d, c_s2021e, c_s2021f, c_s2021g, c_s2021h, c_s2021i, c_s2021j, c_s2022, c_s2023, c_s2033, c_s2034, c_s2035, c_s2038, c_s2039, c_s2040, c_s2051, c_s2052, c_s2053, c_s2061, c_s2062, c_s2063, c_s2064, c_s2065, c_s2071, c_s2073, c_s2074, c_s2075, c_s2076, c_s2077, c_s2077a, c_s2078, c_s2091, c_s2092, c_s2093, c_s2094, c_s2095, c_s2096, c_s2097, c_s2098, c_s2099, c_s2111, c_s2112, c_s2113, c_s2114, c_s2121, c_s2122, c_s2131, c_s2132, c_s2133, c_s2134, c_s2135, c_s2136, c_s2137, c_s2138, c_s2139, c_s2139a, c_s2140, c_s2141, c_s2142, c_s2151, c_s2152, c_s2153, c_s2153a, c_s2153b, c_s2153c, c_s2153d, c_s2153e, c_s2153e_1, c_s2153f, c_s2154, c_s2155, c_s2155a, c_s2155b, c_s2156, c_s2156a, c_s2157, c_s2158, c_s2159, c_s2160, c_s2160a, c_s2160b, c_s2160c, c_s2160d, c_s2160e, c_s2161, c_s2162, c_s2163]
+noncomputable def all : List Coverage := [c_s285e_6, c_s285e_7, c_s285e_8, c_s285e_9, c_s285f, c_s285f_1, c_s285f_2, c_s285f_3, c_s285f_4, c_s285f_5, c_s285g, c_s285g_1, c_s285g_10, c_s285g_11, c_s285g_2, c_s285g_3, c_s285g_4, c_s285g_5, c_s285g_6, c_s285g_7, c_s285g_8, c_s285g_9, c_s285h, c_s285i, c_s285i_1, c_s285j, c_s285j_1, c_s285j_2, c_s285j_3, c_s285k, c_s285l, c_s285l_1, c_s2021b, c_s2021c, c_s2021d, c_s2021e, c_s2021f, c_s2021g, c_s2021h, c_s2021i, c_s2021j, c_s2022, c_s2023, c_s2033, c_s2034, c_s2035, c_s2038, c_s2039, c_s2040, c_s2051, c_s2052, c_s2053, c_s2061, c_s2062, c_s2063, c_s2064, c_s2065, c_s2071, c_s2073, c_s2074, c_s2075, c_s2076, c_s2077, c_s2077a, c_s2078, c_s2091, c_s2092, c_s2093, c_s2094, c_s2095, c_s2096, c_s2097, c_s2098, c_s2099, c_s2111, c_s2112, c_s2113, c_s2114, c_s2121, c_s2122, c_s2131, c_s2132, c_s2133, c_s2134, c_s2135, c_s2136, c_s2137, c_s2138, c_s2139, c_s2139a, c_s2140, c_s2141, c_s2142, c_s2151, c_s2152, c_s2153, c_s2153a, c_s2153b, c_s2153c, c_s2153d, c_s2153e, c_s2153e_1, c_s2153f, c_s2154, c_s2155, c_s2155a, c_s2155b, c_s2156, c_s2156a, c_s2157, c_s2158, c_s2159, c_s2160, c_s2160a, c_s2160b, c_s2160c, c_s2160d, c_s2160e, c_s2161, c_s2162]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s285e_7, c_s285e_8, c_s285e_9, c_s285f, c_s285f_1, c_s285f_2, c_s285f_3, c_s285f_4, c_s285f_5, c_s285g, c_s285g_1, c_s285g_10, c_s285g_11, c_s285g_2, c_s285g_3, c_s285g_4, c_s285g_5, c_s285g_6, c_s285g_7, c_s285g_8, c_s285g_9, c_s285h, c_s285i, c_s285i_1, c_s285j, c_s285j_1, c_s285j_2, c_s285j_3, c_s285k, c_s285l, c_s285l_1, c_s2021b, c_s2021c, c_s2021d, c_s2021e].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s285e_6, c_s285e_7, c_s285e_8, c_s285e_9, c_s285f, c_s285f_1, c_s285f_2, c_s285f_3, c_s285f_4, c_s285f_5, c_s285g, c_s285g_1, c_s285g_10, c_s285g_11, c_s285g_2, c_s285g_3, c_s285g_4, c_s285g_5, c_s285g_6, c_s285g_7, c_s285g_8, c_s285g_9, c_s285h, c_s285i, c_s285i_1, c_s285j, c_s285j_1, c_s285j_2, c_s285j_3, c_s285k, c_s285l, c_s285l_1, c_s2021b, c_s2021c, c_s2021d, c_s2021e].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s2021f, c_s2021g, c_s2021h, c_s2021i, c_s2021j, c_s2022, c_s2023, c_s2033, c_s2034, c_s2035, c_s2038, c_s2039, c_s2040, c_s2051, c_s2052, c_s2053, c_s2061, c_s2062, c_s2063, c_s2064, c_s2065, c_s2071, c_s2073, c_s2074, c_s2075, c_s2076, c_s2077, c_s2077a, c_s2078, c_s2091, c_s2092, c_s2093, c_s2094, c_s2095, c_s2096, c_s2097, c_s2098, c_s2099, c_s2111, c_s2112, c_s2113, c_s2114, c_s2121].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s2122, c_s2131, c_s2132, c_s2133, c_s2134, c_s2135, c_s2136, c_s2137, c_s2138, c_s2139, c_s2139a, c_s2140, c_s2141, c_s2142, c_s2151, c_s2152, c_s2153, c_s2153a, c_s2153b, c_s2153c, c_s2153d, c_s2153e, c_s2153e_1, c_s2153f, c_s2154, c_s2155, c_s2155a, c_s2155b, c_s2156, c_s2156a, c_s2157, c_s2158, c_s2159, c_s2160, c_s2160a, c_s2160b, c_s2160c, c_s2160d].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s2160e, c_s2161, c_s2162, c_s2163].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s2160e, c_s2161, c_s2162].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N4

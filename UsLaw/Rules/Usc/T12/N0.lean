@@ -829,7 +829,7 @@ noncomputable def c_s248 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s248», "n", some 15⟩, rules := [{ kind := .power, who := "Board of Governors", what := "examine depository institution and affiliates regarding advances or discounts", quote := "To examine, at the Board’s discretion" }] },
       { loc := ⟨UsLaw.Usc.T12.«s248», "o", some 16⟩, rules := [{ kind := .power, who := "Board of Governors", what := "appoint FDIC as conservator or receiver for State member bank", refs := [⟨UsLaw.Usc.T12.«s1821», "c", some 62⟩], quote := "The Board may appoint the Federal Deposit" }] },
       { loc := ⟨UsLaw.Usc.T12.«s248», "p", some 17⟩, rules := [{ kind := .power, who := "Board of Governors", what := "act in own name and through own attorneys in litigation", quote := "The Board may act in its own" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s248», "q", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s248», "q", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s248», "q/1", some 19⟩, rules := [{ kind := .power, who := "Board of Governors", what := "authorize personnel to act as law enforcement officers", quote := "to authorize personnel to act as law" }] },
       { loc := ⟨UsLaw.Usc.T12.«s248», "q/2", some 20⟩, rules := [{ kind := .power, who := "Board of Governors", what := "delegate law enforcement authorization authority to Federal reserve banks", refs := [⟨UsLaw.Usc.T12.«s248», "q/5", some 23⟩], quote := "The Board may, subject to the regulations" }] },
       { loc := ⟨UsLaw.Usc.T12.«s248», "q/3", some 21⟩, rules := [{ kind := .right, who := "law enforcement officers", what := "carry firearms, make warrantless arrests, and access information", quote := "Law enforcement officers designated or authorized by" }] },

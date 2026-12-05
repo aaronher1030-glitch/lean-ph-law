@@ -899,7 +899,7 @@ noncomputable def c_s268a : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s268a», "b/1/B", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s268a», "b/1/C", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s268a», "b/1/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s268a», "b/2", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s268a», "b/2", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s268a», "b/2/A", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "authorize appropriated funds to acquire Fern Lake watershed", quote := "authorize the Secretary of the Interior" }] },
       { loc := ⟨UsLaw.Usc.T16.«s268a», "b/2/B", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "allow continued municipal water supply to Middlesboro", quote := "allow the continued supply of water" }] },
       { loc := ⟨UsLaw.Usc.T16.«s268a», "c", some 10⟩, rules := [] },

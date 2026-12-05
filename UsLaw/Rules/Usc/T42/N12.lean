@@ -10,6 +10,48 @@ import UsLaw.Usc.T50.S4
 namespace UsLaw.Rules.Usc.T42.N12
 open UsLaw
 
+noncomputable def c_s5106g : Coverage :=
+  { sec := UsLaw.Usc.T42.«s5106g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Alaska Native", what := "meaning given Native in referenced statute", refs := [⟨UsLaw.Usc.T42.«s5106g», "a/1", some 1⟩], quote := "term “Alaska Native” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/2", some 2⟩, rules := [{ kind := .definition, who := "infant or toddler with a disability", what := "meaning given in referenced statute", refs := [⟨UsLaw.Usc.T42.«s5106g», "a/2", some 2⟩], quote := "term “infant or toddler with a disability”" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Native Hawaiian", what := "meaning given in referenced statute", refs := [⟨UsLaw.Usc.T42.«s5106g», "a/3", some 3⟩], quote := "term “Native Hawaiian” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/4", some 4⟩, rules := [{ kind := .definition, who := "sexual abuse", what := "includes visual depiction coercion or child sexual exploitation", refs := [⟨UsLaw.Usc.T42.«s5106g», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T42.«s5106g», "a/4/B", some 6⟩], quote := "term “sexual abuse” includes" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/4/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/4/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5", some 7⟩, rules := [{ kind := .definition, who := "withholding of medically indicated treatment", what := "failure to provide physician-recommended life-saving treatment", exc := ["/us/usc/t42/s5106g/a/5/A", "/us/usc/t42/s5106g/a/5/B", "/us/usc/t42/s5106g/a/5/C"], refs := [⟨UsLaw.Usc.T42.«s5106g», "a/5/B/i", some 10⟩, ⟨UsLaw.Usc.T42.«s5106g», "a/5/B/ii", some 11⟩, ⟨UsLaw.Usc.T42.«s5106g», "a/5/B/iii", some 12⟩], quote := "term “withholding of medically indicated treatment”" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/B/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/B/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/B/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "a/5/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "b/1", some 15⟩, rules := [{ kind := .effect, who := "child", what := "deemed abuse and sexual abuse victim if human-trafficked", refs := [⟨UsLaw.Usc.T42.«s5106g», "a/4", some 4⟩], quote := "considered a victim of “child abuse and" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106g», "b/2", some 16⟩, rules := [{ kind := .permission, who := "State", what := "elect to define child as person under age 24", refs := [⟨UsLaw.Usc.T42.«s5106g», "b/1", some 15⟩, ⟨UsLaw.Usc.T42.«s5106g», "a/4", some 4⟩], quote := "State may elect to define that term" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s5106h : Coverage :=
+  { sec := UsLaw.Usc.T42.«s5106h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations to carry out subchapter", amt := "$120,000,000; such sums as necessary", quote := "authorized to be appropriated to carry out" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "make available 30 percent of appropriations for discretionary activities", amt := "30%", refs := [⟨UsLaw.Usc.T42.«s5106h», "a/1", some 1⟩], quote := "Secretary shall make available 30 percent" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "make available up to 40 percent for demonstration projects", amt := "not more than 40%", refs := [⟨UsLaw.Usc.T42.«s5106h», "a/2/A", some 3⟩], quote := "make available not more than 40" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106h», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure appropriated funds remain available until expended", quote := "Secretary shall ensure that funds appropriated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s5106i : Coverage :=
+  { sec := UsLaw.Usc.T42.«s5106i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s5106i», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106i», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this subchapter and subchapter III", what := "does not require medical care against religious beliefs", quote := "Nothing in this subchapter and subchapter III" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106i», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this subchapter and subchapter III", what := "does not mandate or prohibit abuse finding for spiritual care", quote := "require that a State find, or to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5106i», "b", some 3⟩, rules := [{ kind := .duty, who := "State", what := "maintain authority to pursue legal remedies for medical care", exc := ["withholding medically indicated treatments from disabled infants"], quote := "State shall, at a minimum, have" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s5107 : Coverage :=
   { sec := UsLaw.Usc.T42.«s5107»,
     items := [
@@ -289,7 +331,7 @@ noncomputable def c_s5116g : Coverage :=
 noncomputable def c_s5116h : Coverage :=
   { sec := UsLaw.Usc.T42.«s5116h»,
     items := [
-      { loc := ⟨UsLaw.Usc.T42.«s5116h», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5116h», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5116h», "1", some 0⟩, rules := [{ kind := .definition, who := "community referral services", what := "services provided to assist families in obtaining information and resources", quote := "term “community referral services” means services" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5116h», "2", some 1⟩, rules := [{ kind := .definition, who := "community-based and prevention-focused programs and activities designed to strengthen and support families to prevent child abuse and neglect", what := "organizations and networks providing activities to prevent child abuse", quote := "term “community-based and prevention-focused programs" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5116h», "3", some 2⟩, rules := [{ kind := .definition, who := "respite care services", what := "short term care services provided in temporary absence of caregiver", refs := [⟨UsLaw.Usc.T42.«s5116h», "3/A", some 3⟩, ⟨UsLaw.Usc.T42.«s5116h», "3/B", some 4⟩, ⟨UsLaw.Usc.T42.«s5116h», "3/C", some 5⟩], quote := "term “respite care services” means" }] },
@@ -386,7 +428,7 @@ noncomputable def c_s5133 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5133», "a", some 0⟩, rules := [{ kind := .definition, who := "small impoverished community", what := "community of 3,000 or fewer individuals that is economically disadvantaged", quote := "the term “small impoverished community” means" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "establish program providing technical and financial assistance for predisaster mitigation", quote := "The President may establish a program to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "c", some 2⟩, rules := [{ kind := .power, who := "President", what := "provide technical and financial assistance using Fund amounts", cond := ["natural disaster hazards identified", "ability to form partnerships demonstrated"], refs := [⟨UsLaw.Usc.T42.«s5133», "e", some 12⟩, ⟨UsLaw.Usc.T42.«s5133», "i", some 47⟩], quote := "may provide technical and financial assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "d", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/1/A", some 5⟩, rules := [{ kind := .permission, who := "Governor of each State", what := "recommend not fewer than five local governments for assistance", quote := "The Governor of each State may recommend" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/1/B", some 6⟩, rules := [{ kind := .procedure, who := "Governor of each State", what := "submit recommendations by October 1 or President's later deadline", when := "not later than October 1", refs := [⟨UsLaw.Usc.T42.«s5133», "d/1/A", some 5⟩], quote := "recommendations under subparagraph (A) shall be submitted" }] },
@@ -395,7 +437,7 @@ noncomputable def c_s5133 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/2/A", some 9⟩, rules := [{ kind := .duty, who := "President", what := "select local governments from those recommended by Governors", exc := ["extraordinary circumstances justify other selection"], refs := [⟨UsLaw.Usc.T42.«s5133», "d/2/B", some 10⟩], quote := "the President shall select from local governments" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/2/B", some 10⟩, rules := [{ kind := .power, who := "President", what := "select unrecommended local government under extraordinary circumstances", refs := [⟨UsLaw.Usc.T42.«s5133», "d/2/A", some 9⟩], quote := "the President may select a local government" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "d/3", some 11⟩, rules := [{ kind := .power, who := "President", what := "select any local governments of State if Governor fails timely recommendations", refs := [⟨UsLaw.Usc.T42.«s5133», "g", some 31⟩], quote := "the President may select, subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "e", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "e", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/1", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/1/A", some 14⟩, rules := [{ kind := .duty, who := "States and local governments", what := "use assistance principally to implement approved cost-effective predisaster mitigation measures", quote := "shall be used by States and local" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/1/B", some 15⟩, rules := [] },
@@ -404,12 +446,12 @@ noncomputable def c_s5133 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/1/B/iii", some 18⟩, rules := [{ kind := .permission, who := "States and local governments", what := "use assistance to establish hazard mitigation priorities and plans", quote := "to establish hazard mitigation priorities, and an" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/1/B/iv", some 19⟩, rules := [{ kind := .permission, who := "States and local governments", what := "use assistance to enforce and implement consensus-based building codes and standards", quote := "to establish and carry out enforcement activities" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "e/2", some 20⟩, rules := [{ kind := .permission, who := "State or local government", what := "use up to 10 percent of assistance for technology dissemination", amt := "10 percent", quote := "may use not more than 10 percent" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "f", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "f", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/1", some 22⟩, rules := [{ kind := .duty, who := "President", what := "award financial assistance competitively for cost-effective activities under criteria", refs := [⟨UsLaw.Usc.T42.«s5133», "g", some 31⟩], quote := "President shall award financial assistance under this" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/A", some 24⟩, rules := [{ kind := .duty, who := "President", what := "ensure State fiscal year assistance is not less than statutory minimum", amt := "$575,000", quote := "is not less than the lesser of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/A/i", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/A/ii", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/A/i", some 25⟩, rules := [{ kind := .effect, who := "minimum State allocation", what := "equals $575,000", amt := "$575,000", refs := [⟨UsLaw.Usc.T42.«s5133», "f/2", some 23⟩], quote := "$575,000; or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/A/ii", some 26⟩, rules := [{ kind := .effect, who := "minimum State allocation", what := "equals 1 percent of appropriations", amt := "1%", refs := [⟨UsLaw.Usc.T42.«s5133», "f/2", some 23⟩], quote := "amount that is equal to 1" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/2/B", some 27⟩, rules := [{ kind := .duty, who := "President", what := "ensure State fiscal year assistance does not exceed 15 percent", amt := "15 percent", quote := "does not exceed the amount that is" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/3", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "f/3/A", some 29⟩, rules := [{ kind := .power, who := "President", what := "withdraw allocated financial assistance remaining unobligated after three fiscal years", quote := "withdraw amounts of financial assistance made available" }] },
@@ -427,14 +469,14 @@ noncomputable def c_s5133 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5133», "g/10", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "g/11", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "g/12", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "h", some 44⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "h", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "h/1", some 45⟩, rules := [{ kind := .effect, who := "Financial assistance", what := "contribute up to 75 percent of total cost of mitigation", amt := "75 percent", quote := "may contribute up to 75 percent of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "h/2", some 46⟩, rules := [{ kind := .power, who := "President", what := "contribute up to 90 percent of mitigation cost for small impoverished community", amt := "90 percent", refs := [⟨UsLaw.Usc.T42.«s5133», "h/1", some 45⟩], quote := "President may contribute up to 90 percent" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "i", some 47⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "i", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "i/1", some 48⟩, rules := [{ kind := .power, who := "President", what := "set aside 6 percent from Disaster Relief Fund per major disaster", amt := "6 percent", refs := [⟨UsLaw.Usc.T42.«s5170b», "", none⟩, ⟨UsLaw.Usc.T42.«s5172», "", none⟩, ⟨UsLaw.Usc.T42.«s5173», "", none⟩, ⟨UsLaw.Usc.T42.«s5174», "", none⟩, ⟨UsLaw.Usc.T42.«s5177», "", none⟩, ⟨UsLaw.Usc.T42.«s5183», "", none⟩, ⟨UsLaw.Usc.T42.«s5189f», "", none⟩], quote := "President may set aside from the Disaster" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "i/2", some 49⟩, rules := [{ kind := .duty, who := "President", what := "determine estimated aggregate grant amount within 180 days after disaster declaration", when := "not later than 180 days", refs := [⟨UsLaw.Usc.T42.«s5133», "i/1", some 48⟩], quote := "Not later than 180 days after each" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "i/3", some 50⟩, rules := [{ kind := .prohibition, who := "set aside under paragraph (1)", what := "not reduce amounts otherwise made available for specified statutory sections", refs := [⟨UsLaw.Usc.T42.«s5133», "i/1", some 48⟩, ⟨UsLaw.Usc.T42.«s5170b», "", none⟩, ⟨UsLaw.Usc.T42.«s5170c», "", none⟩, ⟨UsLaw.Usc.T42.«s5172», "", none⟩, ⟨UsLaw.Usc.T42.«s5173», "", none⟩, ⟨UsLaw.Usc.T42.«s5174», "", none⟩, ⟨UsLaw.Usc.T42.«s5177», "", none⟩, ⟨UsLaw.Usc.T42.«s5183», "", none⟩, ⟨UsLaw.Usc.T42.«s5189f», "", none⟩], quote := "The amount set aside pursuant to paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "j", some 51⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "j", some 51⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "j/1", some 52⟩, rules := [{ kind := .definition, who := "multihazard advisory map", what := "map identifying each natural disaster hazard type simultaneously showing overlap", quote := "the term “multihazard advisory map” means" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "j/2", some 53⟩, rules := [{ kind := .duty, who := "President", what := "develop multihazard advisory maps for recurring hazard areas in >= 5 States", scope := "not fewer than five States", quote := "the President shall develop multihazard advisory maps" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "j/3", some 54⟩, rules := [{ kind := .duty, who := "President", what := "use most cost-effective and efficient technology practicable in developing maps", quote := "President shall use, to the maximum extent" }] },
@@ -445,7 +487,7 @@ noncomputable def c_s5133 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5133», "j/4/B/ii", some 59⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "j/4/B/iii", some 60⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "k", some 61⟩, rules := [{ kind := .duty, who := "President", what := "submit report evaluating implementation and recommending transfer of administration to States", when := "not later than 18 months after October 30, 2000", quote := "President, in consultation with State and local" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5133», "l", some 62⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5133», "l", some 62⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "l/1", some 63⟩, rules := [{ kind := .definition, who := "congressionally directed spending", what := "statutory provision or report language providing specific discretionary spending requested by member", quote := "the term “congressionally directed spending” means" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "l/2", some 64⟩, rules := [{ kind := .prohibition, who := "funds under this section", what := "must not be used for congressionally directed spending", quote := "None of the funds appropriated or otherwise" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5133», "l/3", some 65⟩, rules := [{ kind := .duty, who := "Administrator of FEMA", what := "submit certification to Congress whether financial assistance awarded in accordance with section", quote := "Administrator of the Federal Emergency Management Agency" }] }],
@@ -1208,7 +1250,7 @@ noncomputable def c_s5170c : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5170c», "b/2/B/iii/I", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5170c», "b/2/B/iii/II", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5170c», "b/3", some 14⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "not alter acquisition or relocation agreements effective before December 3, 1993", scope := "b; q: Nothing in this subsection is intended", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5170c», "c", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5170c», "c", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5170c», "c/1", some 16⟩, rules := [{ kind := .right, who := "State", what := "submit application to administer hazard mitigation grant program", quote := "State desiring to administer the hazard" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5170c», "c/2", some 17⟩, rules := [{ kind := .duty, who := "President", what := "establish criteria for approving State delegation applications", refs := [⟨UsLaw.Usc.T42.«s5170c», "c/1", some 16⟩, ⟨UsLaw.Usc.T42.«s5170c», "c/2/A", some 18⟩, ⟨UsLaw.Usc.T42.«s5170c», "c/2/B", some 19⟩], quote := "" },
         { kind := .power, who := "FEMA Administrator", what := "waive notice and comment and carry out pilot program", when := "until regulations are promulgated", quote := "Administrator may waive notice and comment" }] },
@@ -1332,13 +1374,13 @@ noncomputable def c_s5172 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/1/B/i", some 72⟩, rules := [{ kind := .duty, who := "President", what := "use established cost estimation procedures to determine eligible cost", refs := [⟨UsLaw.Usc.T42.«s5172», "e/1/B/ii", some 73⟩, ⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩], quote := "President shall use the cost estimation procedures" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/1/B/ii", some 73⟩, rules := [{ kind := .effect, who := "procedures", what := "apply only to projects with eligible cost at or above statutory threshold", refs := [⟨UsLaw.Usc.T42.«s5172», "e/1/B", some 71⟩, ⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩], quote := "shall apply only to projects the eligible" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/1/C", some 74⟩, rules := [{ kind := .permission, who := "President", what := "provide contributions on actual cost basis or cost-estimation procedures", quote := "Contributions for the eligible cost made under" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2/A", some 76⟩, rules := [{ kind := .power, who := "President", what := "include portion of actual cost exceeding estimated ceiling in eligible cost", refs := [⟨UsLaw.Usc.T42.«s5172», "e/1", some 66⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩], quote := "may determine that the eligible cost includes" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2/B", some 77⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2/B/i", some 78⟩, rules := [{ kind := .duty, who := "recipient", what := "use excess funds for cost-effective risk reduction activities", cond := ["actual cost between floor percentage and 100 percent of estimate"], refs := [⟨UsLaw.Usc.T42.«s5172», "e/1", some 66⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩], quote := "shall use the excess funds to carry" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2/B/ii", some 79⟩, rules := [{ kind := .duty, who := "recipient", what := "reimburse President difference between actual cost and floor percentage of estimate", cond := ["actual cost less than floor percentage of estimate"], refs := [⟨UsLaw.Usc.T42.«s5172», "e/1", some 66⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩], quote := "shall reimburse the President in the amount" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/2/C", some 80⟩, rules := [{ kind := .effect, who := "appeals process", what := "right of appeal unaffected by paragraph (2)", refs := [⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩], quote := "Nothing in this paragraph affects any right" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5172», "e/3", some 81⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/3/A", some 82⟩, rules := [{ kind := .duty, who := "President", what := "establish expert panel including industry and government representatives", when := "not later than 18 months after October 30, 2000", quote := "President, acting through the Administrator of the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/3/B", some 83⟩, rules := [{ kind := .duty, who := "expert panel", what := "develop recommendations on cost estimation procedures and floor and ceiling percentages", refs := [⟨UsLaw.Usc.T42.«s5172», "e/2", some 75⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3/B/i", some 84⟩, ⟨UsLaw.Usc.T42.«s5172», "e/3/B/ii", some 85⟩], quote := "expert panel shall develop recommendations concerning—" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5172», "e/3/B/i", some 84⟩, rules := [] },
@@ -1433,7 +1475,7 @@ noncomputable def c_s5174 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/1/A", some 57⟩, rules := [{ kind := .right, who := "Governor", what := "request grant to provide assistance under specified subsections", cond := ["President and State comply with paragraph (3)"], refs := [⟨UsLaw.Usc.T42.«s5174», "f/3", some 60⟩, ⟨UsLaw.Usc.T42.«s5174», "g", some 86⟩, ⟨UsLaw.Usc.T42.«s5174», "c/1/B", some 13⟩, ⟨UsLaw.Usc.T42.«s5174», "c/4", some 30⟩, ⟨UsLaw.Usc.T42.«s5174», "e", some 52⟩], quote := "Governor may request a grant from the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/1/B", some 58⟩, rules := [{ kind := .permission, who := "State receiving grant", what := "expend up to 5 percent for administrative costs", amt := "<= 5%", refs := [⟨UsLaw.Usc.T42.«s5174», "f/1/A", some 57⟩, ⟨UsLaw.Usc.T42.«s5174», "c/1/B", some 13⟩, ⟨UsLaw.Usc.T42.«s5174», "c/4", some 30⟩, ⟨UsLaw.Usc.T42.«s5174», "e", some 52⟩], quote := "expend not more than 5 percent of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/2", some 59⟩, rules := [{ kind := .duty, who := "President", what := "provide States substantial involvement and access to electronic records", quote := "President shall provide for the substantial and" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3", some 60⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3", some 60⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3/A", some 61⟩, rules := [{ kind := .procedure, who := "applicant State or Indian tribal government", what := "submit application for grant to President", refs := [⟨UsLaw.Usc.T42.«s5174», "c/1/B", some 13⟩, ⟨UsLaw.Usc.T42.«s5174», "c/4", some 30⟩, ⟨UsLaw.Usc.T42.«s5174», "e", some 52⟩], quote := "shall submit to the President an application" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3/B", some 62⟩, rules := [{ kind := .duty, who := "President", what := "establish criteria for approval of applications", refs := [⟨UsLaw.Usc.T42.«s5174», "f/3/A", some 61⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/B/i", some 63⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/B/ii", some 64⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/B/iii", some 65⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/B/iv", some 66⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/B/v", some 67⟩], quote := "President, in consultation and coordination with State" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3/B/i", some 63⟩, rules := [] },
@@ -1461,7 +1503,7 @@ noncomputable def c_s5174 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5174», "f/3/J/iii", some 85⟩, rules := [{ kind := .effect, who := "waiver authority and pilot program", what := "expire 2 years after October 5, 2018 or on final rule", refs := [⟨UsLaw.Usc.T42.«s5174», "f/3/J/i", some 83⟩, ⟨UsLaw.Usc.T42.«s5174», "f/3/J/ii", some 84⟩], quote := "authority under clause (i) and any" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "g", some 86⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "g/1", some 87⟩, rules := [{ kind := .effect, who := "Federal share of costs", what := "100 percent", exc := ["provided in paragraph (2)"], amt := "100%", refs := [⟨UsLaw.Usc.T42.«s5174», "g/2", some 88⟩], quote := "Federal share of the costs eligible to" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5174», "g/2", some 88⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5174», "g/2", some 88⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "g/2/A", some 89⟩, rules := [{ kind := .effect, who := "Federal share for other needs assistance", what := "75 percent", amt := "75%", refs := [⟨UsLaw.Usc.T42.«s5174», "e", some 52⟩], quote := "Federal share shall be 75 percent;" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "g/2/B", some 90⟩, rules := [{ kind := .duty, who := "State", what := "pay non-Federal share from State funds", refs := [⟨UsLaw.Usc.T42.«s5174», "e", some 52⟩], quote := "non-Federal share shall be paid from" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5174», "h", some 91⟩, rules := [] },
@@ -1816,12 +1858,12 @@ noncomputable def c_s5189h : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "c/2/E", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "publish specifics of FEMA contracts over $1,000,000", when := "within 10 days after first of month", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1/A", some 49⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/1/B", some 50⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/1/C", some 51⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/1/D", some 52⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/1/E", some 53⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/1/F", some 54⟩], quote := "shall publish on the website of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/A", some 49⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/B", some 50⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/C", some 51⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/D", some 52⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/E", some 53⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/F", some 54⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/A", some 49⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish name of contract party", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "the name of the party;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/B", some 50⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish contract award date", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "the date the contract was awarded;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/C", some 51⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish amount and scope of contract", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "the amount and scope of the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/D", some 52⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish whether contract was competitively bid", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "if the contract was awarded through" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/E", some 53⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish reason competitive bidding was bypassed", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "if no competitive bidding process was" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/1/F", some 54⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish authority used to bypass competitive bidding", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/1", some 48⟩], quote := "authority used to bypass the competitive" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/2", some 55⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "provide noncompetitive contract report to congressional committees", when := "within 10 days after fiscal year-end", refs := [⟨UsLaw.Usc.T42.«s5189h», "d/2/A", some 56⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/2/B", some 57⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/2/C", some 58⟩, ⟨UsLaw.Usc.T42.«s5189h», "d/2/D", some 59⟩], quote := "shall provide a report to the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/2/A", some 56⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/2/B", some 57⟩, rules := [] },
@@ -1829,13 +1871,13 @@ noncomputable def c_s5189h : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "d/2/D", some 59⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "e", some 60⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "initiate and maintain contract information collection effort", when := "within 180 days after 2018-10-05", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1/A", some 62⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/B", some 63⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/C", some 64⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/D", some 65⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/E", some 66⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/F", some 67⟩, ⟨UsLaw.Usc.T42.«s5189h», "e/1/G", some 68⟩], quote := "shall initiate and maintain an effort" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/A", some 62⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/B", some 63⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/C", some 64⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/D", some 65⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/E", some 66⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/F", some 67⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/G", some 68⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/A", some 62⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect disaster and project numbers", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the disaster number, project worksheet number," }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/B", some 63⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect name of each party", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the name of each party;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/C", some 64⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect contract award date", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the date the contract was awarded;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/D", some 65⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect contract amount", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the amount of the contract;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/E", some 66⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect scope of contract", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the scope of the contract;" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/F", some 67⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect contract performance period", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "the period of performance for the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/1/G", some 68⟩, rules := [{ kind := .duty, who := "Administrator", what := "collect whether contract was competitively bid", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "whether the contract was awarded through" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/2", some 69⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "make collected contract information available upon request", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "shall make the information collected and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5189h», "e/3", some 70⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "submit contract collection report to congressional committees", when := "within 365 days after 2018-10-05", refs := [⟨UsLaw.Usc.T42.«s5189h», "e/1", some 61⟩], quote := "shall submit a report to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
@@ -1848,7 +1890,7 @@ noncomputable def c_s5191 : Coverage :=
         { kind := .power, who := "President", what := "declare that an emergency exists", cond := ["requested by Governor"], quote := "President may declare that an emergency" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5191», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "exercise emergency authority based on Federal responsibility", exc := ["subject to subsection (a)"], refs := [⟨UsLaw.Usc.T42.«s5191», "a", some 0⟩], quote := "may exercise any authority vested in" },
         { kind := .duty, who := "President", what := "consult Governor of affected State if practicable", when := "determining emergency existence under subsection (b)", refs := [⟨UsLaw.Usc.T42.«s5191», "b", some 1⟩], quote := "President shall consult the Governor of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5191», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5191», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s5191», "c/1", some 3⟩, rules := [{ kind := .right, who := "Indian tribal government Chief Executive", what := "request declaration that emergency exists", refs := [⟨UsLaw.Usc.T42.«s5191», "a", some 0⟩], quote := "Chief Executive of an affected Indian" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5191», "c/2", some 4⟩, rules := [{ kind := .effect, who := "reference to State or Governor", what := "deemed to refer to Indian tribe or Chief Executive", scope := "subchapter IV; subchapter III", refs := [⟨UsLaw.Usc.T42.«s5153», "", none⟩, ⟨UsLaw.Usc.T42.«s5165d», "", none⟩], quote := "is deemed to refer to an" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5191», "c/3", some 5⟩, rules := [{ kind := .right, who := "Indian tribal government", what := "receive assistance under State request declaration", cond := ["no declaration under subsection (c) made"], refs := [⟨UsLaw.Usc.T42.«s5191», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s5191», "c/1", some 3⟩], quote := "Nothing in this subsection shall prohibit" }] }],
@@ -2238,54 +2280,12 @@ noncomputable def c_s5204c : Coverage :=
         { kind := .duty, who := "President", what := "require 50 percent local match for excess assistance", quote := "shall require a 50 percent local match" }] }],
     worded := [none] }
 
-noncomputable def c_s5205 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s5205»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Federal government", what := "initiate administrative recovery action after 3 years from final report", exc := ["civil or criminal fraud"], refs := [⟨UsLaw.Usc.T42.«s5205», "a/2", some 2⟩], quote := "no administrative action to recover" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "limitation under paragraph (1)", what := "does not apply if civil or criminal fraud", refs := [⟨UsLaw.Usc.T42.«s5205», "a/1", some 1⟩], quote := "unless there is evidence of civil" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "b/1", some 4⟩, rules := [{ kind := .effect, who := "accounting records", what := "presumed adequately maintained to identify fund source and application", when := "after 3 years from final report", quote := "there shall be a presumption that accounting records" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "b/2", some 5⟩, rules := [{ kind := .effect, who := "presumption", what := "rebutted only by affirmative evidence of non-maintenance", refs := [⟨UsLaw.Usc.T42.«s5205», "b/1", some 4⟩], quote := "rebutted only on production of affirmative evidence" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "b/3", some 6⟩, rules := [{ kind := .effect, who := "source documentation inability", what := "inability to produce after 3 years does not rebut presumption", refs := [⟨UsLaw.Usc.T42.«s5205», "b/1", some 4⟩], quote := "shall not constitute evidence to rebut" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "b/4", some 7⟩, rules := [{ kind := .right, who := "Federal, State, or local government", what := "access source documentation as long as records are maintained", quote := "last as long as the records are maintained" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "c", some 8⟩, rules := [{ kind := .exemption, who := "State or local government", what := "not liable for reimbursement or penalty", cond := ["c/1", "c/2", "c/3"], quote := "shall not be liable for reimbursement" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "d/1", some 13⟩, rules := [{ kind := .power, who := "Administrator of FEMA", what := "develop closeout incentives and penalties", quote := "may develop incentives and penalties" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205», "d/2", some 14⟩, rules := [{ kind := .duty, who := "FEMA", what := "meet responsibilities to improve closeout practices", quote := "meet its responsibilities to improve closeout practices" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s5205a : Coverage :=
-  { sec := UsLaw.Usc.T42.«s5205a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "deem covered disaster assistance properly procured and restore funding", refs := [⟨UsLaw.Usc.T42.«s5205a», "b", some 1⟩], quote := "deem any covered disaster assistance to have" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b/1", some 2⟩, rules := [{ kind := .definition, who := "covered disaster assistance", what := "local government assistance under cited sections satisfying IG audit findings", refs := [⟨UsLaw.Usc.T42.«s5205a», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T42.«s5205a», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T42.«s5205a», "b/2/C", some 6⟩], quote := "“covered disaster assistance” means assistance" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "b/2/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s5205a», "c", some 7⟩, rules := [{ kind := .effect, who := "section 5205a", what := "effective on October 5, 2018", when := "October 5, 2018", quote := "effective on October 5, 2018" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s5206 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s5206»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s5206», "a", some 0⟩, rules := [{ kind := .prohibition, who := "entity", what := "expend authorized funds unless complying with chapter 83 of title 41", quote := "No funds authorized to be appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5206», "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s5206», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator of FEMA", what := "determine within 90 days whether convicted person should be debarred", cond := ["person convicted of fraudulent Made in America label"], quote := "determine, not later than 90 days" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5206», "b/2", some 3⟩, rules := [{ kind := .definition, who := "debar", what := "defined as in referenced section", quote := "“debar” has the meaning given the term" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s5107, c_s5108, c_s5111, c_s5113, c_s5114, c_s5115, c_s5116, c_s5116a, c_s5116b, c_s5116d, c_s5116e, c_s5116f, c_s5116g, c_s5116h, c_s5116i, c_s5121, c_s5122, c_s5123, c_s5131, c_s5132, c_s5133, c_s5134, c_s5135, c_s5136, c_s5136a, c_s5141, c_s5143, c_s5144, c_s5147, c_s5148, c_s5149, c_s5150, c_s5151, c_s5152, c_s5153, c_s5154, c_s5154a, c_s5155, c_s5156, c_s5157, c_s5158, c_s5159, c_s5160, c_s5161, c_s5161a, c_s5162, c_s5163, c_s5164, c_s5165, c_s5165a, c_s5165b, c_s5165c, c_s5165d, c_s5165e, c_s5165f, c_s5165g, c_s5170, c_s5170a, c_s5170b, c_s5170c, c_s5171, c_s5172, c_s5173, c_s5174, c_s5174a, c_s5174b, c_s5177, c_s5177a, c_s5179, c_s5180, c_s5181, c_s5182, c_s5183, c_s5184, c_s5185, c_s5186, c_s5187, c_s5188, c_s5189, c_s5189a, c_s5189b, c_s5189c, c_s5189d, c_s5189e, c_s5189f, c_s5189g, c_s5189h, c_s5191, c_s5192, c_s5193, c_s5195, c_s5195a, c_s5195b, c_s5195c, c_s5196, c_s5196a, c_s5196b, c_s5196c, c_s5196d, c_s5196e, c_s5196f, c_s5196g, c_s5197, c_s5197a, c_s5197b, c_s5197c, c_s5197d, c_s5197e, c_s5197f, c_s5197g, c_s5197h, c_s5201, c_s5203, c_s5204, c_s5204a, c_s5204b, c_s5204c, c_s5205, c_s5205a, c_s5206]
+noncomputable def all : List Coverage := [c_s5106g, c_s5106h, c_s5106i, c_s5107, c_s5108, c_s5111, c_s5113, c_s5114, c_s5115, c_s5116, c_s5116a, c_s5116b, c_s5116d, c_s5116e, c_s5116f, c_s5116g, c_s5116h, c_s5116i, c_s5121, c_s5122, c_s5123, c_s5131, c_s5132, c_s5133, c_s5134, c_s5135, c_s5136, c_s5136a, c_s5141, c_s5143, c_s5144, c_s5147, c_s5148, c_s5149, c_s5150, c_s5151, c_s5152, c_s5153, c_s5154, c_s5154a, c_s5155, c_s5156, c_s5157, c_s5158, c_s5159, c_s5160, c_s5161, c_s5161a, c_s5162, c_s5163, c_s5164, c_s5165, c_s5165a, c_s5165b, c_s5165c, c_s5165d, c_s5165e, c_s5165f, c_s5165g, c_s5170, c_s5170a, c_s5170b, c_s5170c, c_s5171, c_s5172, c_s5173, c_s5174, c_s5174a, c_s5174b, c_s5177, c_s5177a, c_s5179, c_s5180, c_s5181, c_s5182, c_s5183, c_s5184, c_s5185, c_s5186, c_s5187, c_s5188, c_s5189, c_s5189a, c_s5189b, c_s5189c, c_s5189d, c_s5189e, c_s5189f, c_s5189g, c_s5189h, c_s5191, c_s5192, c_s5193, c_s5195, c_s5195a, c_s5195b, c_s5195c, c_s5196, c_s5196a, c_s5196b, c_s5196c, c_s5196d, c_s5196e, c_s5196f, c_s5196g, c_s5197, c_s5197a, c_s5197b, c_s5197c, c_s5197d, c_s5197e, c_s5197f, c_s5197g, c_s5197h, c_s5201, c_s5203, c_s5204, c_s5204a, c_s5204b, c_s5204c]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5107, c_s5108, c_s5111, c_s5113, c_s5114, c_s5115, c_s5116, c_s5116a, c_s5116b, c_s5116d, c_s5116e, c_s5116f, c_s5116g, c_s5116h, c_s5116i, c_s5121, c_s5122, c_s5123, c_s5131, c_s5132, c_s5133].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5106g, c_s5106h, c_s5106i, c_s5107, c_s5108, c_s5111, c_s5113, c_s5114, c_s5115, c_s5116, c_s5116a, c_s5116b, c_s5116d, c_s5116e, c_s5116f, c_s5116g, c_s5116h, c_s5116i, c_s5121, c_s5122, c_s5123, c_s5131, c_s5132, c_s5133].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s5134, c_s5135, c_s5136, c_s5136a, c_s5141, c_s5143, c_s5144, c_s5147, c_s5148, c_s5149, c_s5150, c_s5151, c_s5152, c_s5153, c_s5154, c_s5154a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s5155, c_s5156, c_s5157, c_s5158, c_s5159, c_s5160, c_s5161, c_s5161a, c_s5162, c_s5163, c_s5164, c_s5165, c_s5165a, c_s5165b, c_s5165c, c_s5165d, c_s5165e, c_s5165f, c_s5165g, c_s5170, c_s5170a, c_s5170b, c_s5170c, c_s5171, c_s5172].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s5173, c_s5174, c_s5174a, c_s5174b, c_s5177, c_s5177a, c_s5179, c_s5180, c_s5181, c_s5182, c_s5183, c_s5184, c_s5185, c_s5186, c_s5187, c_s5188, c_s5189, c_s5189a, c_s5189b, c_s5189c, c_s5189d, c_s5189e, c_s5189f, c_s5189g, c_s5189h].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s5191, c_s5192, c_s5193, c_s5195, c_s5195a, c_s5195b, c_s5195c, c_s5196, c_s5196a, c_s5196b, c_s5196c, c_s5196d, c_s5196e, c_s5196f, c_s5196g, c_s5197, c_s5197a, c_s5197b, c_s5197c, c_s5197d, c_s5197e, c_s5197f, c_s5197g, c_s5197h, c_s5201, c_s5203, c_s5204, c_s5204a, c_s5204b, c_s5204c, c_s5205, c_s5205a, c_s5206].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s5191, c_s5192, c_s5193, c_s5195, c_s5195a, c_s5195b, c_s5195c, c_s5196, c_s5196a, c_s5196b, c_s5196c, c_s5196d, c_s5196e, c_s5196f, c_s5196g, c_s5197, c_s5197a, c_s5197b, c_s5197c, c_s5197d, c_s5197e, c_s5197f, c_s5197g, c_s5197h, c_s5201, c_s5203, c_s5204, c_s5204a, c_s5204b, c_s5204c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N12

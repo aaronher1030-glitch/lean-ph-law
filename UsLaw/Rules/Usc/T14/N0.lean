@@ -101,7 +101,7 @@ noncomputable def c_s1101 : Coverage :=
 noncomputable def c_s1102 : Coverage :=
   { sec := UsLaw.Usc.T14.«s1102»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s1102», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s1102», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s1102», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "assign individual as Level 1 project or program manager without Level III certification", quote := "An individual may not be assigned" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1102», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "assign individual as Level 2 project or program manager without Level II certification", quote := "An individual may not be assigned" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1102», "b", some 3⟩, rules := [] },
@@ -722,8 +722,8 @@ noncomputable def c_s1902 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/A/ii", some 68⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit comments of Commandant with respect to report", when := "not later than 270 days", refs := [⟨UsLaw.Usc.T14.«s1902», "d/1", some 24⟩], quote := "the comments of the Commandant with" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/A/iii", some 69⟩, rules := [{ kind := .duty, who := "Commandant", what := "submit relevant focus group information gathered during program year", when := "not later than 270 days", refs := [⟨UsLaw.Usc.T14.«s1902», "d/9", some 64⟩], quote := "relevant information gathered during a focus" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/B", some 70⟩, rules := [{ kind := .duty, who := "Commandant", what := "brief congressional committees and Secretary of Homeland Security on report", when := "not later than 180 days", refs := [⟨UsLaw.Usc.T14.«s1902», "d/10/A", some 66⟩], quote := "the Commandant shall provide a briefing" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/B/i", some 71⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/B/ii", some 72⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/B/i", some 71⟩, rules := [{ kind := .duty, who := "Commandant", what := "brief congressional committees on submitted report", when := "within 180 days after report submission", refs := [⟨UsLaw.Usc.T14.«s1902», "d/10/A", some 66⟩], quote := "provide a briefing on the report" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s1902», "d/10/B/ii", some 72⟩, rules := [{ kind := .duty, who := "Commandant", what := "brief Secretary of Homeland Security on submitted report", when := "within 180 days after report submission", refs := [⟨UsLaw.Usc.T14.«s1902», "d/10/A", some 66⟩], quote := "provide a briefing on the report" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1902», "e", some 73⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "provide collected or reported info consistent with privacy protections", quote := "such information shall be provided in" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1902», "f", some 74⟩, rules := [{ kind := .duty, who := "Commandant", what := "ensure continuity of data collection and reporting for trend analysis", quote := "the Commandant shall ensure the continuity" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1902», "g", some 75⟩, rules := [] },
@@ -1040,7 +1040,8 @@ noncomputable def c_s1930 : Coverage :=
   { sec := UsLaw.Usc.T14.«s1930»,
     items := [
       { loc := ⟨UsLaw.Usc.T14.«s1930», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Academy", what := "charge fee for tuition, room, or board", exc := ["specifically authorized by law enacted after October 5, 1994"], refs := [⟨UsLaw.Usc.T14.«s1930», "b", some 1⟩], quote := "no charge or fee for tuition, room" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s1930», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T14.«s1930», "b", some 1⟩, rules := [{ kind := .exemption, who := "Coast Guard Academy", what := "charge fee for item or service imposed as of October 5, 1994", refs := [⟨UsLaw.Usc.T14.«s1930», "a", some 0⟩], quote := "does not apply with respect to any" },
+        { kind := .duty, who := "Secretary", what := "notify Congress of Academy fee changes", quote := "Secretary shall notify Congress of any change" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s1941 : Coverage :=
@@ -1101,6 +1102,21 @@ noncomputable def c_s1948 : Coverage :=
         { kind := .permission, who := "Commandant", what := "include specified marine safety topics in curriculum", quote := "These courses may include such topics as" }] }],
     worded := [none] }
 
+noncomputable def c_s2101 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s2101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "President", what := "appoint permanent commissioned officers in Regular Coast Guard", refs := [⟨UsLaw.Usc.T14.«s2101», "a/2", some 6⟩, ⟨UsLaw.Usc.T14.«s2101», "a/3", some 7⟩, ⟨UsLaw.Usc.T14.«s2101», "b", some 8⟩], quote := "President may appoint permanent commissioned officers" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "President", what := "appoint permanent commissioned officers in Regular Coast Guard", refs := [⟨UsLaw.Usc.T14.«s2101», "a/2", some 6⟩, ⟨UsLaw.Usc.T14.«s2101», "a/3", some 7⟩, ⟨UsLaw.Usc.T14.«s2101», "b", some 8⟩], quote := "Commissioned warrant officers, warrant officers," }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "President", what := "appoint permanent commissioned officers in Regular Coast Guard", cond := ["served at least 2 years"], refs := [⟨UsLaw.Usc.T14.«s2101», "a/2", some 6⟩, ⟨UsLaw.Usc.T14.«s2101», "a/3", some 7⟩, ⟨UsLaw.Usc.T14.«s2101», "b", some 8⟩], quote := "Members of the Coast Guard Reserve" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/1/D", some 5⟩, rules := [{ kind := .power, who := "President", what := "appoint permanent commissioned officers in Regular Coast Guard", cond := ["served 2 or more years aboard vessel"], refs := [⟨UsLaw.Usc.T14.«s2101», "a/2", some 6⟩, ⟨UsLaw.Usc.T14.«s2101», "a/3", some 7⟩, ⟨UsLaw.Usc.T14.«s2101», "b", some 8⟩], quote := "Licensed officers of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/2", some 6⟩, rules := [{ kind := .procedure, who := "President", what := "make original appointments with advice and consent of Senate", scope := "lieutenant commander and above", refs := [⟨UsLaw.Usc.T14.«s2101», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/D", some 5⟩], quote := "by and with the advice and" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "a/3", some 7⟩, rules := [{ kind := .procedure, who := "President", what := "make original appointments alone", scope := "ensign through lieutenant", refs := [⟨UsLaw.Usc.T14.«s2101», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1/D", some 5⟩], quote := "shall be made by the President alone" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "b", some 8⟩, rules := [{ kind := .prohibition, who := "President", what := "appoint individual as commissioned officer", exc := ["fitness established under Secretary regulations"], quote := "No individual shall be appointed a commissioned" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "c", some 9⟩, rules := [{ kind := .effect, who := "appointees under this section", what := "take precedence according to dates of commissions or Secretary determination", quote := "take precedence in the grade to which" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2101», "d", some 10⟩, rules := [{ kind := .definition, who := "\"original\"", what := "most recent appointment neither promotion nor demotion", quote := "the term “original”, with respect to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s2102 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2102»,
     items := [
@@ -1125,7 +1141,7 @@ noncomputable def c_s2103 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2103», "b", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2103», "b/1", some 9⟩, rules := [{ kind := .effect, who := "commissioned officers authorized", what := "distributed in grade according to specified mandatory percentages", quote := "shall be distributed in grade in the" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2103», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe distribution percentages for lieutenant, lieutenant (junior grade), and ensign", quote := "Secretary shall prescribe the percentages applicable" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2103», "b/3", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2103», "b/3", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2103», "b/3/A", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "reduce any grade distribution percentage in paragraph (1)", refs := [⟨UsLaw.Usc.T14.«s2103», "b/1", some 9⟩], quote := "may reduce, as the needs of" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2103», "b/3/B", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "apply total percentage reduction to lower grade or grades", refs := [⟨UsLaw.Usc.T14.«s2103», "b/1", some 9⟩, ⟨UsLaw.Usc.T14.«s2103», "b/3/A", some 12⟩], quote := "shall apply that total percentage reduction" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2103», "c", some 14⟩, rules := [] },
@@ -1303,13 +1319,13 @@ noncomputable def c_s2119 : Coverage :=
 noncomputable def c_s2120 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2120»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s2120», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2120», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene special selection board for administrative non-consideration", when := "officer not considered due to administrative error", quote := "the Secretary shall convene a special selection" },
         { kind := .effect, who := "officer", what := "not considered to have failed selection prior to special board", when := "officer not considered due to administrative error", quote := "such officer or former officer shall not" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "a/1/B", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "a/2", some 4⟩, rules := [{ kind := .effect, who := "officer below captain", what := "considered to have failed selection", cond := ["special selection board does not recommend promotion"], quote := "the officer or former officer shall be" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2120», "b", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2120», "b", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "b/1", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "convene special selection board for material error or information", when := "officer considered but not selected", refs := [⟨UsLaw.Usc.T14.«s2106», "", none⟩], quote := "Secretary may convene a special selection board" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "b/1/A", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "b/1/A/i", some 8⟩, rules := [] },
@@ -1332,7 +1348,7 @@ noncomputable def c_s2120 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2120», "f", some 25⟩, rules := [{ kind := .prohibition, who := "official or court of United States", what := "exercise jurisdiction over promotion non-selection claims", exc := ["board acted or Secretary rejected claim"], refs := [⟨UsLaw.Usc.T14.«s2120», "f/1", some 26⟩, ⟨UsLaw.Usc.T14.«s2120», "f/2", some 27⟩], quote := "No official or court of the United" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "f/1", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "f/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2120», "g", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2120», "g", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "g/1", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "g/1/A", some 30⟩, rules := [{ kind := .power, who := "court of the United States", what := "review Secretary decision not to convene special selection board", quote := "A court of the United States may" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "g/1/B", some 31⟩, rules := [{ kind := .power, who := "court of the United States", what := "review special selection board action for legal or factual error", quote := "an action of a special selection board" }] },
@@ -1362,8 +1378,8 @@ noncomputable def c_s2120a : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/A/ii", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure person has reasonable opportunity to submit comments", exc := ["c/3/C, c/3/D"], refs := [⟨UsLaw.Usc.T14.«s2120a», "c/1/B", some 11⟩, ⟨UsLaw.Usc.T14.«s2120a», "c/3/C", some 18⟩, ⟨UsLaw.Usc.T14.«s2120a», "c/3/D", some 23⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/B", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish summary of classified adverse information to person", when := "info not available due to classification", quote := "shall, to the maximum extent practicable" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i", some 19⟩, rules := [{ kind := .exemption, who := "Secretary", what := "need not afford opportunity to submit comments", cond := ["info available earlier", "person submitted comments"], refs := [⟨UsLaw.Usc.T14.«s2120a», "c/3/A/ii", some 16⟩], quote := "submit comments on information is not" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i/I", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i/II", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i/I", some 20⟩, rules := [{ kind := .exemption, who := "Coast Guard", what := "need not provide comment opportunity if info previously furnished", refs := [⟨UsLaw.Usc.T14.«s2120a», "c/3/A/ii", some 16⟩], quote := "opportunity to submit comments on information is" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i/II", some 21⟩, rules := [{ kind := .exemption, who := "Coast Guard", what := "need not provide comment opportunity if person previously commented", refs := [⟨UsLaw.Usc.T14.«s2120a», "c/3/A/ii", some 16⟩], quote := "person submitted comments on such information to" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/C/ii", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish person's previous comments to review board", refs := [⟨UsLaw.Usc.T14.«s2120a», "c/3/C/i/II", some 21⟩], quote := "shall be furnished to the special" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/D", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120a», "c/3/D/i", some 24⟩, rules := [{ kind := .permission, who := "person", what := "waive right to submit comments to board", refs := [⟨UsLaw.Usc.T14.«s2120a», "c/3/A/ii", some 16⟩], quote := "may waive either or both of" }] },
@@ -1400,9 +1416,9 @@ noncomputable def c_s2121 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2121», "f/1/B", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2121», "f/1/C", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A", some 11⟩, rules := [{ kind := .procedure, who := "Secretary", what := "delay promotion until proceedings complete or board issues recommendations", refs := [⟨UsLaw.Usc.T14.«s2121», "f/1/A", some 7⟩, ⟨UsLaw.Usc.T14.«s2121», "f/1/B", some 8⟩, ⟨UsLaw.Usc.T14.«s2121», "f/2/B", some 15⟩], quote := "promotion may be delayed under this" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/i", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/ii", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/iii", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/i", some 12⟩, rules := [{ kind := .permission, who := "Secretary", what := "delay promotion until investigation or proceedings complete", quote := "completion of the investigation or proceedings described" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/ii", some 13⟩, rules := [{ kind := .permission, who := "Secretary", what := "delay promotion until final proceeding decision is issued", quote := "final decision in the proceeding described in" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/A/iii", some 14⟩, rules := [{ kind := .permission, who := "Secretary", what := "delay promotion until special selection review board issues recommendations", quote := "special selection review board convened under" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2121», "f/2/B", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "not delay promotion over one year after scheduled date", exc := ["Secretary determines further delay needed in public interest"], quote := "may not be delayed under this" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2121», "f/3", some 16⟩, rules := [{ kind := .right, who := "officer", what := "receive original date of rank and position upon promotion", when := "subsequently promoted after delay", refs := [⟨UsLaw.Usc.T14.«s2121», "f/1", some 6⟩], quote := "shall be given the date of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16] }
@@ -1536,7 +1552,7 @@ noncomputable def c_s2132 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2132», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "may designate limited officers with expertise in military justice or healthcare", quote := "The Secretary may designate a limited number" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2132», "a/1", some 1⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Usc.T14.«s2132», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2132», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2132», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2132», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "designated officer", what := "shall not be included on active duty promotion list", refs := [⟨UsLaw.Usc.T14.«s2132», "a", some 0⟩], quote := "shall not be included on the active" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2132», "b/2", some 5⟩, rules := [{ kind := .duty, who := "designated officer", what := "shall be promoted under section 2126", refs := [⟨UsLaw.Usc.T14.«s2132», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2126», "", none⟩], quote := "shall be promoted under section 2126" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2132», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "designated officer", what := "may not be promoted higher than captain", refs := [⟨UsLaw.Usc.T14.«s2132», "a", some 0⟩], quote := "may not be promoted to a grade" }] }],
@@ -1697,7 +1713,7 @@ noncomputable def c_s2156 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2156»,
     items := [
       { loc := ⟨UsLaw.Usc.T14.«s2156», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "defer retirement or separation of commissioned officer for disability evaluation", exc := ["officer is commissioned warrant officer"], refs := [⟨UsLaw.Usc.T14.«s2156», "b", some 1⟩], quote := "Secretary may defer the retirement" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2156», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s2156», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2156», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "make deferment under subsection (a) only with officer's consent", refs := [⟨UsLaw.Usc.T14.«s2156», "a", some 0⟩], quote := "may only be made with the consent" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2156», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "end deferment within sixty days of receiving consent withdrawal notice", refs := [⟨UsLaw.Usc.T14.«s2156», "a", some 0⟩], quote := "shall end not later than the end" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1732,21 +1748,11 @@ noncomputable def c_s2161 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2161», "b", some 1⟩, rules := [{ kind := .prohibition, who := "individual", what := "serve on multiple boards considering the same officer", refs := [⟨UsLaw.Usc.T14.«s2158», "", none⟩, ⟨UsLaw.Usc.T14.«s2159», "", none⟩], quote := "No individual may be a member" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2162 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s2162»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s2162», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2162», "1", some 0⟩, rules := [{ kind := .right, who := "officer under consideration for removal", what := "receive written notice at least thirty days before inquiry hearing", quote := "notified in writing at least thirty days" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2162», "2", some 1⟩, rules := [{ kind := .right, who := "officer under consideration for removal", what := "be allowed reasonable time to prepare defense", quote := "allowed reasonable time, as determined by" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2162», "3", some 2⟩, rules := [{ kind := .right, who := "officer under consideration for removal", what := "appear in person and by counsel at board proceedings", quote := "allowed to appear in person and by" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2162», "4", some 3⟩, rules := [{ kind := .right, who := "officer under consideration for removal", what := "access and receive records, or summary if withheld for security", quote := "allowed full access to, and furnished copies" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s101, c_s102, c_s103, c_s104, c_s105, c_s106, c_s107, c_s1101, c_s1102, c_s1103, c_s1104, c_s1105, c_s1106, c_s1107, c_s1108, c_s1109, c_s1110, c_s1111, c_s1131, c_s1132, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139, c_s1140, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1157, c_s1158, c_s1159, c_s1171, c_s1181, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1941, c_s1942, c_s1943, c_s1944, c_s1945, c_s1946, c_s1947, c_s1948, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2120a, c_s2121, c_s2122, c_s2123, c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2129, c_s2130, c_s2131, c_s2132, c_s2141, c_s2142, c_s2143, c_s2144, c_s2145, c_s2146, c_s2147, c_s2148, c_s2149, c_s2150, c_s2151, c_s2152, c_s2153, c_s2154, c_s2155, c_s2156, c_s2157, c_s2158, c_s2159, c_s2161, c_s2162]
+noncomputable def all : List Coverage := [c_s101, c_s102, c_s103, c_s104, c_s105, c_s106, c_s107, c_s1101, c_s1102, c_s1103, c_s1104, c_s1105, c_s1106, c_s1107, c_s1108, c_s1109, c_s1110, c_s1111, c_s1131, c_s1132, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139, c_s1140, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1157, c_s1158, c_s1159, c_s1171, c_s1181, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1941, c_s1942, c_s1943, c_s1944, c_s1945, c_s1946, c_s1947, c_s1948, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2120a, c_s2121, c_s2122, c_s2123, c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2129, c_s2130, c_s2131, c_s2132, c_s2141, c_s2142, c_s2143, c_s2144, c_s2145, c_s2146, c_s2147, c_s2148, c_s2149, c_s2150, c_s2151, c_s2152, c_s2153, c_s2154, c_s2155, c_s2156, c_s2157, c_s2158, c_s2159, c_s2161]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s101, c_s102, c_s103, c_s104, c_s105, c_s106, c_s107, c_s1101, c_s1102, c_s1103, c_s1104, c_s1105, c_s1106, c_s1107, c_s1108, c_s1109, c_s1110, c_s1111, c_s1131, c_s1132, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139, c_s1140].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1157, c_s1158, c_s1159, c_s1171, c_s1181, c_s1901, c_s1902, c_s1903, c_s1904].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1941, c_s1942, c_s1943, c_s1944, c_s1945, c_s1946, c_s1947, c_s1948, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2120a, c_s2121].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s2122, c_s2123, c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2129, c_s2130, c_s2131, c_s2132, c_s2141, c_s2142, c_s2143, c_s2144, c_s2145, c_s2146, c_s2147, c_s2148, c_s2149, c_s2150, c_s2151, c_s2152, c_s2153, c_s2154, c_s2155, c_s2156, c_s2157, c_s2158, c_s2159, c_s2161, c_s2162].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1921, c_s1922, c_s1923, c_s1924, c_s1925, c_s1926, c_s1927, c_s1928, c_s1929, c_s1930, c_s1941, c_s1942, c_s1943, c_s1944, c_s1945, c_s1946, c_s1947, c_s1948, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2120a, c_s2121].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s2122, c_s2123, c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2129, c_s2130, c_s2131, c_s2132, c_s2141, c_s2142, c_s2143, c_s2144, c_s2145, c_s2146, c_s2147, c_s2148, c_s2149, c_s2150, c_s2151, c_s2152, c_s2153, c_s2154, c_s2155, c_s2156, c_s2157, c_s2158, c_s2159, c_s2161].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T14.N0

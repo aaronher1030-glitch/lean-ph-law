@@ -771,7 +771,7 @@ noncomputable def c_s7024 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s7024», "a", some 0⟩, rules := [{ kind := .establishment, who := "Director of Small Business Programs", what := "appointed by Secretary of the Army", quote := "There is a Director of Small" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7024», "b", some 1⟩, rules := [{ kind := .establishment, who := "Office of Small Business Programs", what := "established within Department of the Army headed by Director", quote := "Office of Small Business Programs of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s7024», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s7024», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s7024», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Director of Small Business Programs", what := "perform duties and exercise powers prescribed by Secretary", refs := [⟨UsLaw.Usc.T10.«s7024», "c/2", some 4⟩], quote := "perform such duties regarding small business" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7024», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Director of Small Business Programs", what := "section 15(k) of Small Business Act applies", quote := "Small Business Act ([ref]), except for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
@@ -925,10 +925,10 @@ noncomputable def c_s7062 : Coverage :=
   { sec := UsLaw.Usc.T10.«s7062»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s7062», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide capable Army", quote := "intent of Congress to provide an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/3", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/4", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide Army capable of preserving peace and security", quote := "preserving the peace and security" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide Army capable of supporting national policies", quote := "supporting the national policies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide Army capable of implementing national objectives", quote := "implementing the national objectives" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s7062», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide Army capable of overcoming aggressive nations", quote := "overcoming any nations responsible for aggressive acts" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7062», "b", some 5⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "organize, train, and equip Army for prompt and sustained combat", quote := "organized, trained, and equipped primarily" },
         { kind := .duty, who := "Army", what := "prepare land forces for prosecution of war and peacetime expansion", quote := "responsible for the preparation of land" }] },
       { loc := ⟨UsLaw.Usc.T10.«s7062», "c", some 6⟩, rules := [] },

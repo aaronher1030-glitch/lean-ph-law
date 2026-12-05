@@ -469,7 +469,7 @@ noncomputable def c_s526 : Coverage :=
 noncomputable def c_s527 : Coverage :=
   { sec := UsLaw.Usc.T30.«s527»,
     items := [
-      { loc := ⟨UsLaw.Usc.T30.«s527», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T30.«s527», "", none⟩, rules := [{ kind := .procedure, who := "mineral applicant, offeror, permittee, or lessee", what := "file request for publication and establish procedure for mining claims", quote := "Any applicant, offeror, permittee, or" }] }],
     worded := [none] }
 
 noncomputable def c_s528 : Coverage :=

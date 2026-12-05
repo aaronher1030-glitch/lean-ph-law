@@ -7,6 +7,27 @@ import UsLaw.Usc.T26.S2
 namespace UsLaw.Rules.Usc.T12.N8
 open UsLaw
 
+noncomputable def c_s2279aa_8 : Coverage :=
+  { sec := UsLaw.Usc.T12.«s2279aa–8»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Corporation", what := "establish underwriting, appraisal, and repayment standards for qualified loans", quote := "Corporation shall establish underwriting, security" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "a/2", some 2⟩, rules := [{ kind := .effect, who := "standards", what := "subject to authorities of Farm Credit Administration", quote := "standards shall be subject to" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Corporation", what := "confine corporate operations to mortgage loans meeting institutional purchase standards", quote := "Corporation shall confine corporate operations" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "provide that agricultural mortgage loans with LTV over 80% are disqualified", quote := "provide that no agricultural mortgage" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "require borrower demonstration of sufficient cash-flow to service loan", quote := "require each borrower to demonstrate" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "establish sufficient documentation standards", quote := "contain sufficient documentation standards" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/4", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "establish adequate standards to protect appraisal process integrity", quote := "contain adequate standards to protect" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "ensure farmer actively engaged in production and require certification", quote := "contain adequate standards to ensure" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/6", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "establish standards to minimize speculation in agricultural real estate", quote := "minimize speculation in agricultural real estate" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "b/7", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "consider purpose for which real estate is taxed", quote := "consider the purpose for which" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "c/1", some 13⟩, rules := [{ kind := .prohibition, who := "agricultural real estate loan", what := "be treated as qualified loan", cond := ["principal amount exceeds $2,500,000 adjusted for inflation"], exc := ["secured by real estate not exceeding 2,000 acres"], amt := "$2,500,000", refs := [⟨UsLaw.Usc.T12.«s2279aa–8», "c/2", some 14⟩], quote := "may not be treated as" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "c/2", some 14⟩, rules := [{ kind := .exemption, who := "agricultural mortgage loan", what := "loan amount limit does not apply", cond := ["secured by agricultural real estate comprising not over 2,000 acres"], amt := "2,000 acres", refs := [⟨UsLaw.Usc.T12.«s2279aa–8», "c/1", some 13⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s2279aa–8», "d", some 15⟩, rules := [{ kind := .prohibition, who := "standards established under subsection (a)", what := "discriminate against small originators or mortgage loans at least $50,000", amt := "$50,000", refs := [⟨UsLaw.Usc.T12.«s2279aa–8», "a", some 0⟩], quote := "shall not discriminate against small" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
 noncomputable def c_s2279aa_9 : Coverage :=
   { sec := UsLaw.Usc.T12.«s2279aa–9»,
     items := [
@@ -294,7 +315,7 @@ noncomputable def c_s2279d : Coverage :=
 noncomputable def c_s2279e : Coverage :=
   { sec := UsLaw.Usc.T12.«s2279e»,
     items := [
-      { loc := ⟨UsLaw.Usc.T12.«s2279e», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s2279e», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s2279e», "a/1", some 1⟩, rules := [{ kind := .duty, who := "institutions involved", what := "submit plan and voter disclosure information to FCA Board", when := "prior to submission to voters", quote := "plan shall be submitted to the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2279e», "a/2", some 2⟩, rules := [{ kind := .permission, who := "submitting institutions", what := "submit plan and disclosure information to voters", when := "after FCA Board approval or 60 days inaction", quote := "submitting institutions may submit the plan" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2279e», "b", some 3⟩, rules := [{ kind := .duty, who := "Farm Credit Administration Board", what := "specify reasons in notification if plan disapproved", when := "FCA Board disapproves plan for submission", quote := "notification to the submitting institutions shall" }] },
@@ -540,7 +561,7 @@ noncomputable def c_s2404 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s2404», "b", some 1⟩, rules := [{ kind := .power, who := "member or agent of Commission", what := "take authorized action of Commission when authorized", quote := "may take any action which the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2404», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "secure information directly from departments or agencies", quote := "Commission may secure directly from any" },
         { kind := .duty, who := "head of Federal department or agency", what := "furnish requested information upon Chairperson request", quote := "shall furnish such information to the" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s2404», "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s2404», "d", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s2404», "d/1", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "issue subpenas for witness attendance and evidence production", scope := "within the United States", quote := "shall have power to issue subpenas" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2404», "d/2", some 5⟩, rules := [{ kind := .power, who := "court of the United States", what := "order obedience to Commission subpena under pain of contempt", quote := "order such person to appear before" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2404», "d/3", some 6⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve subpenas under Federal Rules of Civil Procedure", quote := "subpenas of the Commission shall be" }] },
@@ -1127,7 +1148,7 @@ noncomputable def c_s2805 : Coverage :=
 noncomputable def c_s2806 : Coverage :=
   { sec := UsLaw.Usc.T12.«s2806»,
     items := [
-      { loc := ⟨UsLaw.Usc.T12.«s2806», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s2806», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s2806», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director of the Bureau of Consumer Financial Protection", what := "develop or assist in improving address and census tract matching methods", quote := "shall develop or assist in the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2806», "a/2", some 2⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums to carry out this subsection", quote := "There are authorized to be appropriated" }] },
       { loc := ⟨UsLaw.Usc.T12.«s2806», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of the Bureau of Consumer Financial Protection", what := "utilize, contract with, act through, or compensate any person or agency", quote := "authorized to utilize, contract with, act" }] },
@@ -1631,7 +1652,7 @@ noncomputable def c_s3051 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s3051», "b/3/A", some 13⟩, rules := [{ kind := .permission, who := "nonprofit corporation", what := "perform functions authorized under sections 3043 through 3048 and ref", quote := "functions which are authorized to be performed" }] },
       { loc := ⟨UsLaw.Usc.T12.«s3051», "b/3/B", some 14⟩, rules := [{ kind := .permission, who := "nonprofit corporation", what := "perform functions necessary to comply with DC incorporation laws", quote := "functions as are necessary to comply with" }] },
       { loc := ⟨UsLaw.Usc.T12.«s3051», "b/3/C", some 15⟩, rules := [{ kind := .permission, who := "nonprofit corporation", what := "perform functions necessary to remain tax-qualified", quote := "functions as are necessary to remain qualified" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3051», "b/4", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s3051», "b/4", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s3051», "b/4/A", some 17⟩, rules := [{ kind := .permission, who := "Bank", what := "provide administrative or staff support to nonprofit corporation", quote := "Bank may provide administrative or staff support" }] },
       { loc := ⟨UsLaw.Usc.T12.«s3051», "b/4/B", some 18⟩, rules := [{ kind := .permission, who := "member of Board of Directors of Bank", what := "serve as director of nonprofit corporation", quote := "any member of the Board of Directors" }] },
       { loc := ⟨UsLaw.Usc.T12.«s3051», "c", some 19⟩, rules := [] },
@@ -1709,50 +1730,11 @@ noncomputable def c_s3102 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s3102», "j/2", some 19⟩, rules := [{ kind := .duty, who := "Comptroller of the Currency or Federal Deposit Insurance Corporation", what := "turn over remaining receivership assets to foreign bank or liquidator", when := "after paying proved depositors, creditors, and expenses", quote := "shall turn over the remainder, if" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s3103 : Coverage :=
-  { sec := UsLaw.Usc.T12.«s3103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/1", some 1⟩, rules := [{ kind := .permission, who := "foreign bank", what := "establish Federal branch or agency outside home State", cond := ["written approval by Board and Comptroller"], refs := [⟨UsLaw.Usc.T12.«s3102», "", none⟩], quote := "may establish and operate a Federal" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/2", some 2⟩, rules := [{ kind := .permission, who := "foreign bank", what := "establish State branch or agency outside home State", cond := ["written approval by Board and State supervisor"], refs := [⟨UsLaw.Usc.T12.«s1828», "d/4", some 86⟩, ⟨UsLaw.Usc.T12.«s1831u», "", none⟩], quote := "may establish and operate a State" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3/A", some 4⟩, rules := [{ kind := .duty, who := "Board of Governors and Comptroller", what := "apply statutory standards for foreign bank office establishment", quote := "shall apply the standards applicable to" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3/B/i", some 6⟩, rules := [{ kind := .prohibition, who := "Board of Governors and Comptroller", what := "approve application unless financial resources are equivalent", quote := "may not approve an application unless" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3/B/ii", some 7⟩, rules := [{ kind := .duty, who := "Board of Governors and Comptroller", what := "consult with Secretary of the Treasury regarding capital equivalency", quote := "consult with the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/3/C", some 8⟩, rules := [{ kind := .duty, who := "Board of Governors and Comptroller", what := "apply interstate merger transaction requirements and conditions", quote := "shall apply the same requirements and" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/4", some 9⟩, rules := [{ kind := .effect, who := "interstate branch or agency operation", what := "governed by statutory merger operation provisions", refs := [⟨UsLaw.Usc.T12.«s1831u», "c", some 48⟩, ⟨UsLaw.Usc.T12.«s1831u», "d/2", some 63⟩], quote := "shall apply with respect to each" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/5", some 10⟩, rules := [{ kind := .prohibition, who := "foreign bank", what := "acquire, establish, or operate out-of-State branch or agency", exc := ["provided in this section"], quote := "may not, directly or indirectly, acquire" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/6", some 11⟩, rules := [{ kind := .power, who := "Board of Governors and Comptroller", what := "require establishment of domestic banking subsidiary", cond := ["capital adherence verifiable only through domestic subsidiary"], quote := "may approve an application under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/A", some 13⟩, rules := [{ kind := .permission, who := "foreign bank", what := "establish out-of-State branch or agency receiving limited deposits", cond := ["approved by Board and licensing authority", "permitted by State", "deposits limited under Edge Act"], quote := "establish and operate a Federal branch" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/A/i", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/A/ii", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/B", some 16⟩, rules := [{ kind := .permission, who := "foreign bank", what := "upgrade out-of-State agency or limited branch", cond := ["approved by Board and licensing authority", "permitted by State", "operating pre-1994 or meeting age requirement"], quote := "upgrade an agency, or a branch" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/B/i", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/B/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/B/ii/I", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/7/B/ii/II", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/8", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/8/A", some 22⟩, rules := [{ kind := .effect, who := "Community Reinvestment Act of 1977", what := "applies to acquired branch as regulated financial institution", cond := ["foreign bank acquires bank in State without branch"], quote := "shall continue to apply to each" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/8/B", some 23⟩, rules := [{ kind := .exemption, who := "limited branch", what := "exempt from community credit needs continuing requirement", cond := ["receives only Edge Act permissible deposits"], refs := [⟨UsLaw.Usc.T12.«s3103», "a/8/A", some 22⟩], quote := "Paragraph (1) shall not apply to" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/9/A", some 25⟩, rules := [{ kind := .definition, who := "home State", what := "State where national bank main office is located", scope := "national bank", quote := "the State in which the main" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "a/9/B", some 26⟩, rules := [{ kind := .definition, who := "home State", what := "State by which State bank is chartered", scope := "State bank", quote := "the State by which the bank" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "b", some 27⟩, rules := [{ kind := .permission, who := "foreign bank", what := "continue operating lawful pre-existing interstate operations", exc := ["lawfully revoked"], when := "grandfathered as of 1978 or 1994", quote := "may establish and operate, outside its" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "c", some 28⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "c/1", some 29⟩, rules := [{ kind := .definition, who := "home State", what := "selected State or State chosen by Board", cond := ["multi-state foreign bank operations exist"], scope := "multi-state foreign bank", quote := "home State of the foreign bank" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "c/2", some 30⟩, rules := [{ kind := .definition, who := "home State", what := "State where foreign bank maintains sole operations", cond := ["foreign bank operates in only one State"], scope := "single-state foreign bank", quote := "home State of the foreign bank" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "d", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "d/1", some 32⟩, rules := [{ kind := .effect, who := "domestic bank control", what := "does not affect foreign bank branching authority", quote := "shall not affect the authority of" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s3103», "d/2", some 33⟩, rules := [{ kind := .effect, who := "foreign bank ownership", what := "does not affect domestic bank out-of-State branching authority", refs := [⟨UsLaw.Usc.T12.«s1828», "d/4", some 86⟩, ⟨UsLaw.Usc.T12.«s1831u», "", none⟩], quote := "shall not affect the authority of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def all : List Coverage := [c_s2279aa_9, c_s2279b, c_s2279bb, c_s2279bb_1, c_s2279bb_2, c_s2279bb_3, c_s2279bb_4, c_s2279bb_5, c_s2279bb_6, c_s2279c, c_s2279c_1, c_s2279c_2, c_s2279cc, c_s2279d, c_s2279e, c_s2279f, c_s2279f_1, c_s2279g, c_s2281, c_s2282, c_s2283, c_s2284, c_s2285, c_s2285a, c_s2286, c_s2287, c_s2288, c_s2289, c_s2290, c_s2291, c_s2292, c_s2293, c_s2294, c_s2294a, c_s2295, c_s2296, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2501, c_s2502, c_s2503, c_s2601, c_s2602, c_s2603, c_s2604, c_s2605, c_s2606, c_s2607, c_s2608, c_s2609, c_s2610, c_s2614, c_s2615, c_s2616, c_s2617, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2707, c_s2708, c_s2711, c_s2801, c_s2802, c_s2803, c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s3001, c_s3011, c_s3012, c_s3013, c_s3014, c_s3015, c_s3016, c_s3017, c_s3017a, c_s3018, c_s3019, c_s3020, c_s3021, c_s3022, c_s3023, c_s3024, c_s3025, c_s3026, c_s3041, c_s3042, c_s3043, c_s3044, c_s3045, c_s3046, c_s3047, c_s3048, c_s3049, c_s3050, c_s3051, c_s3101, c_s3102, c_s3103]
+noncomputable def all : List Coverage := [c_s2279aa_8, c_s2279aa_9, c_s2279b, c_s2279bb, c_s2279bb_1, c_s2279bb_2, c_s2279bb_3, c_s2279bb_4, c_s2279bb_5, c_s2279bb_6, c_s2279c, c_s2279c_1, c_s2279c_2, c_s2279cc, c_s2279d, c_s2279e, c_s2279f, c_s2279f_1, c_s2279g, c_s2281, c_s2282, c_s2283, c_s2284, c_s2285, c_s2285a, c_s2286, c_s2287, c_s2288, c_s2289, c_s2290, c_s2291, c_s2292, c_s2293, c_s2294, c_s2294a, c_s2295, c_s2296, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2501, c_s2502, c_s2503, c_s2601, c_s2602, c_s2603, c_s2604, c_s2605, c_s2606, c_s2607, c_s2608, c_s2609, c_s2610, c_s2614, c_s2615, c_s2616, c_s2617, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2707, c_s2708, c_s2711, c_s2801, c_s2802, c_s2803, c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s3001, c_s3011, c_s3012, c_s3013, c_s3014, c_s3015, c_s3016, c_s3017, c_s3017a, c_s3018, c_s3019, c_s3020, c_s3021, c_s3022, c_s3023, c_s3024, c_s3025, c_s3026, c_s3041, c_s3042, c_s3043, c_s3044, c_s3045, c_s3046, c_s3047, c_s3048, c_s3049, c_s3050, c_s3051, c_s3101, c_s3102]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2279aa_9, c_s2279b, c_s2279bb, c_s2279bb_1, c_s2279bb_2, c_s2279bb_3, c_s2279bb_4, c_s2279bb_5, c_s2279bb_6, c_s2279c, c_s2279c_1, c_s2279c_2, c_s2279cc, c_s2279d, c_s2279e, c_s2279f, c_s2279f_1, c_s2279g, c_s2281, c_s2282, c_s2283, c_s2284, c_s2285, c_s2285a, c_s2286, c_s2287, c_s2288, c_s2289, c_s2290, c_s2291, c_s2292, c_s2293, c_s2294, c_s2294a, c_s2295, c_s2296, c_s2401, c_s2402].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2501, c_s2502, c_s2503, c_s2601, c_s2602, c_s2603, c_s2604, c_s2605, c_s2606, c_s2607, c_s2608, c_s2609, c_s2610, c_s2614, c_s2615, c_s2616, c_s2617, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2707, c_s2708, c_s2711, c_s2801, c_s2802, c_s2803].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s3001, c_s3011, c_s3012, c_s3013, c_s3014, c_s3015, c_s3016, c_s3017, c_s3017a, c_s3018, c_s3019, c_s3020, c_s3021, c_s3022, c_s3023, c_s3024, c_s3025, c_s3026, c_s3041, c_s3042, c_s3043, c_s3044, c_s3045, c_s3046, c_s3047, c_s3048, c_s3049, c_s3050, c_s3051, c_s3101, c_s3102].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s3103].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2279aa_8, c_s2279aa_9, c_s2279b, c_s2279bb, c_s2279bb_1, c_s2279bb_2, c_s2279bb_3, c_s2279bb_4, c_s2279bb_5, c_s2279bb_6, c_s2279c, c_s2279c_1, c_s2279c_2, c_s2279cc, c_s2279d, c_s2279e, c_s2279f, c_s2279f_1, c_s2279g, c_s2281, c_s2282, c_s2283, c_s2284, c_s2285, c_s2285a, c_s2286, c_s2287, c_s2288, c_s2289, c_s2290, c_s2291, c_s2292, c_s2293, c_s2294].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2294a, c_s2295, c_s2296, c_s2401, c_s2402, c_s2403, c_s2404, c_s2405, c_s2406, c_s2407, c_s2408, c_s2501, c_s2502, c_s2503, c_s2601, c_s2602, c_s2603, c_s2604, c_s2605, c_s2606, c_s2607, c_s2608, c_s2609, c_s2610, c_s2614, c_s2615, c_s2616, c_s2617, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2707, c_s2708, c_s2711, c_s2801, c_s2802].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2803, c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s3001, c_s3011, c_s3012, c_s3013, c_s3014, c_s3015, c_s3016, c_s3017, c_s3017a, c_s3018, c_s3019].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s3020, c_s3021, c_s3022, c_s3023, c_s3024, c_s3025, c_s3026, c_s3041, c_s3042, c_s3043, c_s3044, c_s3045, c_s3046, c_s3047, c_s3048, c_s3049, c_s3050, c_s3051, c_s3101, c_s3102].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T12.N8

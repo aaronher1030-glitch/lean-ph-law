@@ -40,7 +40,8 @@ noncomputable def c_s4 : Coverage :=
 noncomputable def c_s40 : Coverage :=
   { sec := UsLaw.Usc.T18.«s40»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s40», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s40», "a", some 0⟩, rules := [{ kind := .duty, who := "driver of a commercial motor vehicle", what := "stop and submit to inspection", when := "directed by authorized employee", refs := [⟨UsLaw.Usc.T18.«s40», "a", some 0⟩], quote := "shall stop and submit to inspection" },
+        { kind := .prohibition, who := "driver of a commercial motor vehicle", what := "not leave inspection site", exc := ["authorized by an authorized employee"], refs := [⟨UsLaw.Usc.T18.«s40», "a", some 0⟩], quote := "shall not leave the inspection site" }] },
       { loc := ⟨UsLaw.Usc.T18.«s40», "b", some 1⟩, rules := [{ kind := .penalty, who := "driver of a commercial motor vehicle", what := "fine or imprisonment not over 1 year", cond := ["knowingly fails to stop or leaves without authorization"], amt := "fine under title 18, max 1 year", refs := [⟨UsLaw.Usc.T18.«s40», "a", some 0⟩], quote := "fined under this title or imprisoned" }] }],
     worded := [some 0, some 1] }
 
@@ -79,17 +80,22 @@ noncomputable def c_s40A : Coverage :=
 noncomputable def c_s41 : Coverage :=
   { sec := UsLaw.Usc.T18.«s41»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s41», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T18.«s41», "", none⟩, rules := [{ kind := .penalty, who := "person who violates section", what := "fine under title 18 or imprisonment up to six months", exc := ["in compliance with promulgated rules"], amt := "not more than six months", refs := [⟨UsLaw.Usc.T18.«s41», "", none⟩], quote := "shall be fined under this title" }] }],
     worded := [none] }
 
 noncomputable def c_s42 : Coverage :=
   { sec := UsLaw.Usc.T18.«s42»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not import or ship designated injurious species", refs := [⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩], quote := "is hereby prohibited" },
+        { kind := .duty, who := "importer or consignee", what := "promptly export or destroy prohibited species at own expense", refs := [⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩], quote := "shall be promptly exported or destroyed" },
+        { kind := .effect, who := "this section", what := "does not repeal or modify specified Acts", refs := [⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩], quote := "Nothing in this section shall be construed" },
+        { kind := .effect, who := "this section", what := "does not authorize action regarding plant pests under specified Act", refs := [⟨UsLaw.Usc.T18.«s42», "a/1", some 1⟩], quote := "this section shall not authorize any action" }] },
       { loc := ⟨UsLaw.Usc.T18.«s42», "a/2", some 2⟩, rules := [{ kind := .definition, who := "wild", what := "creatures normally found in a wild state", quote := "term “wild” relates to any creatures" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s42», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s42», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "permit importation for specified purposes", cond := ["proper showing of responsibility and protection found"], refs := [⟨UsLaw.Usc.T18.«s42», "a/3", some 3⟩], quote := "shall permit the importation for zoological" },
+        { kind := .exemption, who := "Federal agencies", what := "importations for own use not restricted", refs := [⟨UsLaw.Usc.T18.«s42», "a/3", some 3⟩], quote := "this Act shall not restrict importations" }] },
       { loc := ⟨UsLaw.Usc.T18.«s42», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "importer", what := "subsection does not restrict dead specimens or designated birds", quote := "Nothing in this subsection shall restrict" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s42», "a/5", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s42», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury and Secretary of the Interior", what := "enforce provisions of this subsection", refs := [⟨UsLaw.Usc.T18.«s42», "a/5", some 5⟩], quote := "shall enforce the provisions of this subsection" },
+        { kind := .power, who := "Secretary of the Treasury", what := "require furnishing of appropriate bond", cond := ["requested by Secretary of the Interior"], refs := [⟨UsLaw.Usc.T18.«s42», "a/5", some 5⟩], quote := "may require the furnishing of an appropriate" }] },
       { loc := ⟨UsLaw.Usc.T18.«s42», "b", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "fine or imprisonment not over six months", cond := ["violates section or regulations issued pursuant thereto"], amt := "fine under title 18, max six months", refs := [⟨UsLaw.Usc.T18.«s42», "c", some 7⟩], quote := "fined under this title or imprisoned" }] },
       { loc := ⟨UsLaw.Usc.T18.«s42», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s42», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly cause wild animal transportation under inhumane conditions", refs := [⟨UsLaw.Usc.T18.«s42», "c/2", some 9⟩], quote := "unlawful for any person, including any" }] },

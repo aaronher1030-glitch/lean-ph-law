@@ -199,7 +199,7 @@ noncomputable def c_s8856 : Coverage :=
 noncomputable def c_s8857 : Coverage :=
   { sec := UsLaw.Usc.T10.«s8857»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s8857», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s8857», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s8857», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commanding officer", what := "secure all captured vessel documents and papers", quote := "secure the documents of the captured" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8857», "a/2", some 2⟩, rules := [{ kind := .duty, who := "commanding officer", what := "inventory and seal all captured documents and papers", quote := "inventory and seal all the documents" }] },
       { loc := ⟨UsLaw.Usc.T10.«s8857», "a/3", some 3⟩, rules := [{ kind := .duty, who := "commanding officer", what := "send inventory, documents, papers, and explanatory statement to court", refs := [⟨UsLaw.Usc.T10.«s8857», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T10.«s8857», "a/3/B", some 5⟩], quote := "send the inventory and documents and" }] },
@@ -1081,8 +1081,8 @@ noncomputable def c_s9038 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s9038», "b/2/B", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "recommend officer unless determined to have significant joint duty experience", refs := [⟨UsLaw.Usc.T10.«s9038», "b/2", some 3⟩], quote := "is determined by the Chairman of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9038», "b/3", some 6⟩, rules := [{ kind := .effect, who := "officer serving as Chief of Air Force Reserve", what := "counted under grade limitations of sections 525 and 526", quote := "shall be counted for purposes of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9038», "b/4", some 7⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive joint duty requirement on case-by-case basis", cond := ["officer qualified and waiver necessary"], when := "until December 31, 2006", refs := [⟨UsLaw.Usc.T10.«s9038», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T10.«s9038», "b/4/A", some 8⟩, ⟨UsLaw.Usc.T10.«s9038», "b/4/B", some 9⟩], quote := "may waive subparagraph (B) of paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s9038», "b/4/A", some 8⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s9038», "b/4/B", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s9038», "b/4/A", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive subparagraph (B) of paragraph (2)", cond := ["officer is qualified", "waiver necessary for good of service"], when := "until December 31, 2006", refs := [⟨UsLaw.Usc.T10.«s9038», "b/4/B", some 9⟩], quote := "the officer is qualified for service" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s9038», "b/4/B", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s9038», "c", some 10⟩, rules := [{ kind := .effect, who := "Chief of Air Force Reserve", what := "appointed for four years, removable for cause, reappointable once", quote := "is appointed for a period of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9038», "d", some 11⟩, rules := [{ kind := .duty, who := "Chief of Air Force Reserve", what := "prepare, justify, and execute designated budgets for Reserve", quote := "is responsible for preparation, justification, and" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9038», "e", some 12⟩, rules := [{ kind := .duty, who := "Chief of Air Force Reserve", what := "manage Full Time Support Program for Air Force Reserve", quote := "manages, with respect to the Air" }] },
@@ -1094,8 +1094,8 @@ noncomputable def c_s9039 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s9039», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s9039», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Chief of Chaplains", what := "established, appointed by President with Senate consent from active chaplains", quote := "There is a Chief of Chaplains" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s9039», "a/1/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s9039», "a/1/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s9039», "a/1/A", some 2⟩, rules := [{ kind := .establishment, who := "Chief of Chaplains", what := "appointed from active-duty officers designated chaplains with eight years service", refs := [⟨UsLaw.Usc.T10.«s9039», "a/1/B", some 3⟩], quote := "are serving on active duty; and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s9039», "a/1/B", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s9039», "a/2", some 4⟩, rules := [{ kind := .effect, who := "Chief of Chaplains", what := "appointed for three-year term, terminable or extendable by President", quote := "shall be appointed for a term" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9039», "a/3", some 5⟩, rules := [{ kind := .duty, who := "Chief of Chaplains", what := "perform duties prescribed by Secretary of Air Force and law", quote := "shall perform such duties as may" }] },
       { loc := ⟨UsLaw.Usc.T10.«s9039», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "ensure recommended officer is recommended by selection board", quote := "shall ensure that the officer selected" }] },

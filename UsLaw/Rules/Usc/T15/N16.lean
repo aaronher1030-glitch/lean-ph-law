@@ -16,6 +16,27 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Usc.T15.N16
 open UsLaw
 
+noncomputable def c_s5308 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s5308»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s5308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "disclose confidential or privileged trade secrets or financial information obtained", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall be disclosed." }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5308», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide protection against dissemination of qualifying research information", when := "up to 5 years after development", refs := [⟨UsLaw.Usc.T15.«s5308», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s5308», "b/2", some 3⟩, ⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "may provide appropriate protection against the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5308», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s5308», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s5308», "c", some 4⟩, rules := [{ kind := .effect, who := "Institutes", what := "be treated same as nonprofit organizations under 35 U.S.C. chapter 18", quote := "the Institutes shall be treated in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s5401 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s5401»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "find United States fastener industry significantly contributes to global economy", quote := "The Congress finds that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "find American economy uses billions of fasteners each year", quote := "The Congress finds that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "find improved quality systems ensure virtually all fasteners meet consensus standards", quote := "The Congress finds that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "find small number of mismarked, misrepresented, and counterfeit fasteners enter commerce", quote := "The Congress finds that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s5401», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "find multiple criteria exist for identifying fasteners and evaluating characteristics", quote := "The Congress finds that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
 noncomputable def c_s5402 : Coverage :=
   { sec := UsLaw.Usc.T15.«s5402»,
     items := [
@@ -700,7 +721,7 @@ noncomputable def c_s6102 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s6102», "c", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6102», "c/1", some 10⟩, rules := [{ kind := .effect, who := "violation of rule under subsection (a)", what := "treated as violation of FTC Act rule", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s6102», "a", some 0⟩], quote := "shall be treated as a violation" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6102», "c/2", some 11⟩, rules := [{ kind := .effect, who := "violation by person subject to CFPA", what := "treated as violation of rule under CFPA section 1031", refs := [⟨UsLaw.Usc.T12.«s5531», "", none⟩, ⟨UsLaw.Usc.T15.«s6102», "a", some 0⟩], quote := "that is committed by a person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6102», "d", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6102», "d", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6102», "d/1", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6102», "d/1/A", some 14⟩, rules := [{ kind := .duty, who := "Securities and Exchange Commission", what := "promulgate substantially similar telemarketing rules", exc := ["exception under subparagraph (B) applies"], when := "not later than 6 months after FTC rules", refs := [⟨UsLaw.Usc.T15.«s6102», "d/1/B", some 15⟩, ⟨UsLaw.Usc.T15.«s6102», "d/2", some 18⟩], quote := "the Securities and Exchange Commission shall" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6102», "d/1/B", some 15⟩, rules := [{ kind := .duty, who := "Securities and Exchange Commission", what := "publish in Federal Register determination that exception applies", cond := ["exception under clause (i) or (ii) applies"], refs := [⟨UsLaw.Usc.T15.«s6102», "d/1/B/i", some 16⟩, ⟨UsLaw.Usc.T15.«s6102», "d/1/B/ii", some 17⟩], quote := "the Securities and Exchange Commission shall" }] },
@@ -775,7 +796,7 @@ noncomputable def c_s6107 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s6107», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "bring criminal contempt action for orders obtained under chapter", refs := [⟨UsLaw.Usc.T15.«s6107», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s6107», "c", some 2⟩], quote := "Federal Trade Commission may bring a criminal" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6107», "b", some 1⟩, rules := [{ kind := .procedure, who := "Federal Trade Commission", what := "action brought only after Attorney General appoints Commission attorney", refs := [⟨UsLaw.Usc.T15.«s6107», "a", some 0⟩], quote := "may be brought by the Federal Trade Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6107», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6107», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6107», "c/1", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "appoint special assistant United States Attorney upon request or motion", refs := [⟨UsLaw.Usc.T15.«s6107», "b", some 1⟩], quote := "may be appointed under subsection (b)" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6107», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Attorney General", what := "act upon appointment request within 45 days", when := "within 45 days of receipt", refs := [⟨UsLaw.Usc.T15.«s6107», "c/1", some 3⟩], quote := "Attorney General shall act upon any request" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6107», "d", some 5⟩, rules := [{ kind := .effect, who := "Federal Trade Commission", what := "authority to bring criminal contempt action expires 2 years after rules", when := "2 years after first promulgation", refs := [⟨UsLaw.Usc.T15.«s6107», "a", some 0⟩], quote := "authority of the Federal Trade Commission to bring" }] }],
@@ -1219,13 +1240,13 @@ noncomputable def c_s6308 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s6308», "b/1/B/i", some 5⟩, rules := [{ kind := .prohibition, who := "manager", what := "have direct or indirect financial interest in boxer promotion", cond := ["boxer participating in match of 10 rounds or more"], exc := ["boxer acting as own promoter or manager"], refs := [⟨UsLaw.Usc.T15.«s6308», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T15.«s6308», "b/2/B", some 9⟩], quote := "to have a direct or indirect" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6308», "b/1/B/ii", some 6⟩, rules := [{ kind := .prohibition, who := "manager", what := "be employed by or receive compensation or benefits from promoter", cond := ["boxer participating in match of 10 rounds or more"], exc := ["boxer acting as own promoter or manager", "amounts received under contract with boxer"], refs := [⟨UsLaw.Usc.T15.«s6308», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T15.«s6308», "b/2/B", some 9⟩], quote := "to be employed by or receive" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6308», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6308», "b/2/A", some 8⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s6308», "b/2/B", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6308», "b/2/A", some 8⟩, rules := [{ kind := .exemption, who := "boxer", what := "firewall does not prohibit acting as promoter or manager", refs := [⟨UsLaw.Usc.T15.«s6308», "b/2/B", some 9⟩], quote := "does not prohibit a boxer from" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s6308», "b/2/B", some 9⟩, rules := [{ kind := .effect, who := "firewall provision", what := "applies only to matches of 10 rounds or more", refs := [⟨UsLaw.Usc.T15.«s6308», "b/2/A", some 8⟩], quote := "only applies to boxers participating in" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6308», "c", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6308», "c/1", some 11⟩, rules := [{ kind := .prohibition, who := "sanctioning organization officer or employee", what := "receive compensation, gift, or benefit from promoter, boxer, or manager", exc := ["published fee and expenses reported to commission", "de minimis gift"], refs := [⟨UsLaw.Usc.T15.«s6308», "c/2/A", some 13⟩, ⟨UsLaw.Usc.T15.«s6308», "c/2/B", some 14⟩], quote := "no officer or employee of a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6308», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6308», "c/2/A", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s6308», "c/2/B", some 14⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T15.«s6308», "c/2/A", some 13⟩, rules := [{ kind := .exemption, who := "promoter, boxer, or manager", what := "prohibition excludes published sanctioning fees reported to commission", refs := [⟨UsLaw.Usc.T15.«s6308», "c/2/B", some 14⟩], quote := "the receipt of payment by a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s6308», "c/2/B", some 14⟩, rules := [{ kind := .exemption, who := "sanctioning organization payee", what := "prohibition excludes receipt of de minimis gifts", refs := [⟨UsLaw.Usc.T15.«s6308», "c/2/A", some 13⟩], quote := "the receipt of a gift or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s6309 : Coverage :=
@@ -1468,7 +1489,7 @@ noncomputable def c_s6501 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s6501», "7", some 20⟩, rules := [{ kind := .definition, who := "parent", what := "includes a legal guardian", quote := "includes a legal guardian" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6501», "8", some 21⟩, rules := [{ kind := .definition, who := "personal information", what := "individually identifiable information about an individual collected online, including specified items", quote := "individually identifiable information about an individual collected" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6501», "8/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6501», "8/B", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6501», "8/B", some 23⟩, rules := [{ kind := .definition, who := "personal information", what := "includes home or other physical address with street and city", quote := "a home or other physical address" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6501», "8/C", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6501», "8/D", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6501», "8/E", some 26⟩, rules := [] },
@@ -1525,7 +1546,7 @@ noncomputable def c_s6503 : Coverage :=
   { sec := UsLaw.Usc.T15.«s6503»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s6503», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "satisfy regulation requirements by following approved self-regulatory guidelines", refs := [⟨UsLaw.Usc.T15.«s6503», "b", some 1⟩], quote := "An operator may satisfy the requirements" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6503», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6503», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6503», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "provide self-regulation incentives in prescribing regulations", quote := "In prescribing regulations under [ref], the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6503», "b/2", some 3⟩, rules := [{ kind := .effect, who := "compliant person", what := "deemed in compliance with regulations under guidelines approved by Commission", quote := "will be deemed to be in" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6503», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "act upon safe harbor requests within 180 days in writing", quote := "The Commission shall act upon requests" }] },
@@ -1748,19 +1769,19 @@ noncomputable def c_s6604 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s6604», "a", some 0⟩, rules := [{ kind := .right, who := "defendant", what := "not liable for punitive damages unless clear standard proven", quote := "defendant shall not be liable for" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/1/A", some 3⟩, rules := [{ kind := .effect, who := "punitive damages cap", what := "three times compensatory damages", refs := [⟨UsLaw.Usc.T15.«s6604», "b/2", some 5⟩], quote := "three times the amount awarded for" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "punitive damages cap", what := "$250,000", amt := "$250,000", refs := [⟨UsLaw.Usc.T15.«s6604», "b/2", some 5⟩], quote := "$250,000" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/A", some 6⟩, rules := [{ kind := .definition, who := "defendant", what := "individual with net worth not exceeding $500,000", amt := "$500,000", refs := [⟨UsLaw.Usc.T15.«s6604», "b/2/A/i", some 7⟩, ⟨UsLaw.Usc.T15.«s6604», "b/2/A/ii", some 8⟩], quote := "net worth does not exceed $500,000" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/A/i", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/A/ii", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/A/i", some 7⟩, rules := [{ kind := .effect, who := "defendant", what := "individual sued as individual eligible for punitive cap", refs := [⟨UsLaw.Usc.T15.«s6604», "b/2/A/ii", some 8⟩], quote := "is sued in his or her" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/A/ii", some 8⟩, rules := [{ kind := .effect, who := "defendant", what := "net worth at most $500,000 eligible for cap", amt := "<= $500,000", refs := [⟨UsLaw.Usc.T15.«s6604», "b/2/A/i", some 7⟩], quote := "whose net worth does not exceed" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/2/B", some 9⟩, rules := [{ kind := .definition, who := "defendant", what := "business or organization with fewer than 50 full-time employees", quote := "with fewer than 50 full-time" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "b/3", some 10⟩, rules := [{ kind := .exemption, who := "punitive damages cap", what := "cap inapplicable if specific intent to injure is established", refs := [⟨UsLaw.Usc.T15.«s6604», "b/1", some 2⟩], quote := "Paragraph (1) does not apply if" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "c", some 11⟩, rules := [{ kind := .prohibition, who := "court", what := "must not award punitive damages against government entity", quote := "may not be awarded against a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "d", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "d/1", some 13⟩, rules := [{ kind := .prohibition, who := "court", what := "must not award punitive damages against higher education institution", exc := ["exception under paragraph (2) applies"], refs := [⟨UsLaw.Usc.T15.«s6604», "d/2", some 14⟩, ⟨UsLaw.Usc.T20.«s1001», "a", some 0⟩], quote := "may not be awarded against an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6604», "d/2", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s6604», "d/2", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "d/2/A", some 15⟩, rules := [{ kind := .exemption, who := "higher education institution", what := "punitive damages ban inapplicable if Y2K testing passed", refs := [⟨UsLaw.Usc.T15.«s6604», "d/1", some 13⟩], quote := "passed Y2K data exchange testing with" }] },
       { loc := ⟨UsLaw.Usc.T15.«s6604», "d/2/B", some 16⟩, rules := [{ kind := .exemption, who := "higher education institution", what := "punitive damages ban inapplicable if testing not ongoing", refs := [⟨UsLaw.Usc.T15.«s6604», "d/1", some 13⟩], quote := "not or was not in the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
@@ -1899,42 +1920,12 @@ noncomputable def c_s6610 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s6610», "2", some 1⟩, rules := [{ kind := .right, who := "party", what := "claim or be awarded damages allowed by State or Federal law", cond := ["contract silent on damages"], scope := "Y2K contract actions", refs := [⟨UsLaw.Usc.T15.«s6610», "", none⟩], quote := "operation of State law at the time" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s6611 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s6611»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "a", some 0⟩, rules := [{ kind := .prohibition, who := "party making tort claim", what := "recover damages for economic loss", exc := ["contract provides", "or direct tangible property damage", "and law permits"], refs := [⟨UsLaw.Usc.T15.«s6611», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s6611», "a/2", some 2⟩], quote := "may not recover damages for economic" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b", some 3⟩, rules := [{ kind := .definition, who := "economic loss", what := "compensation for any loss, including lost profits, business interruption, consequential damages", exc := ["written contract provides otherwise"], refs := [⟨UsLaw.Usc.T15.«s6611», "b/1", some 4⟩, ⟨UsLaw.Usc.T15.«s6611», "b/2", some 5⟩, ⟨UsLaw.Usc.T15.«s6611», "b/3", some 6⟩, ⟨UsLaw.Usc.T15.«s6611», "b/4", some 7⟩, ⟨UsLaw.Usc.T15.«s6611», "b/5", some 8⟩, ⟨UsLaw.Usc.T15.«s6611», "b/6", some 9⟩], quote := "term “economic loss” means amounts awarded" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6611», "c", some 10⟩, rules := [{ kind := .right, who := "liable person in excluded civil action", what := "pursue remedy against person responsible for Y2K failure", refs := [⟨UsLaw.Usc.T15.«s6603», "c", some 2⟩], quote := "pursue any remedy otherwise available under Federal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s6612 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s6612»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "a", some 0⟩, rules := [{ kind := .exemption, who := "defendant", what := "not liable for Y2K failure awareness claim", exc := ["plaintiff establishes element by state law standard"], refs := [⟨UsLaw.Usc.T15.«s6612», "a", some 0⟩], quote := "the defendant is not liable unless" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "defendant", what := "not liable for bystander damages", cond := ["b/1/A", "b/1/B", "b/1/C"], exc := ["plaintiff proves actual knowledge or reckless disregard"], refs := [⟨UsLaw.Usc.T15.«s6612», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T15.«s6612», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T15.«s6612», "b/1/C", some 5⟩], quote := "the defendant shall not be liable" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/2", some 6⟩, rules := [{ kind := .definition, who := "substantial privity", what := "contractual relations or specifically identified acknowledged special beneficiary", scope := "/us/usc/t15/s6612/b/1/B", refs := [⟨UsLaw.Usc.T15.«s6612», "b/1/B", some 4⟩], quote := "a plaintiff and a defendant are in substantial privity" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "b/3", some 7⟩, rules := [{ kind := .definition, who := "claims in which awareness is an element", what := "excludes negligence claims, includes fraud, fiduciary duty, and misrepresentation", scope := "/us/usc/t15/s6612/b/1/C", refs := [⟨UsLaw.Usc.T15.«s6612», "b/1/C", some 5⟩], quote := "do not include claims for negligence" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "c", some 8⟩, rules := [{ kind := .effect, who := "control of entity or product", what := "not sole basis for recovery of damages", quote := "shall not constitute the sole basis" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6612», "d", some 9⟩, rules := [{ kind := .effect, who := "/us/stat/112/2386/s4", what := "protections apply to any Y2K action", quote := "shall apply to any Y2K action" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def all : List Coverage := [c_s5402, c_s5403, c_s5407, c_s5408, c_s5409, c_s5410, c_s5411, c_s5411a, c_s5411b, c_s5501, c_s5502, c_s5503, c_s5511, c_s5512, c_s5521, c_s5522, c_s5523, c_s5524, c_s5527, c_s5541, c_s5542, c_s5701, c_s5711, c_s5712, c_s5713, c_s5714, c_s5721, c_s5722, c_s5723, c_s5724, c_s5901, c_s5902, c_s5903, c_s5904, c_s6001, c_s6002, c_s6003, c_s6004, c_s6005, c_s6006, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6151, c_s6152, c_s6153, c_s6154, c_s6155, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205, c_s6206, c_s6207, c_s6208, c_s6209, c_s6210, c_s6211, c_s6212, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6307a, c_s6307b, c_s6307c, c_s6307d, c_s6307e, c_s6307f, c_s6307g, c_s6307h, c_s6308, c_s6309, c_s6310, c_s6311, c_s6312, c_s6313, c_s6401, c_s6402, c_s6403, c_s6404, c_s6405, c_s6406, c_s6407, c_s6408, c_s6409, c_s6410, c_s6411, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6551, c_s6552, c_s6553, c_s6554, c_s6555, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6606, c_s6607, c_s6608, c_s6609, c_s6610, c_s6611, c_s6612]
+noncomputable def all : List Coverage := [c_s5308, c_s5401, c_s5402, c_s5403, c_s5407, c_s5408, c_s5409, c_s5410, c_s5411, c_s5411a, c_s5411b, c_s5501, c_s5502, c_s5503, c_s5511, c_s5512, c_s5521, c_s5522, c_s5523, c_s5524, c_s5527, c_s5541, c_s5542, c_s5701, c_s5711, c_s5712, c_s5713, c_s5714, c_s5721, c_s5722, c_s5723, c_s5724, c_s5901, c_s5902, c_s5903, c_s5904, c_s6001, c_s6002, c_s6003, c_s6004, c_s6005, c_s6006, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6151, c_s6152, c_s6153, c_s6154, c_s6155, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205, c_s6206, c_s6207, c_s6208, c_s6209, c_s6210, c_s6211, c_s6212, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6307a, c_s6307b, c_s6307c, c_s6307d, c_s6307e, c_s6307f, c_s6307g, c_s6307h, c_s6308, c_s6309, c_s6310, c_s6311, c_s6312, c_s6313, c_s6401, c_s6402, c_s6403, c_s6404, c_s6405, c_s6406, c_s6407, c_s6408, c_s6409, c_s6410, c_s6411, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6551, c_s6552, c_s6553, c_s6554, c_s6555, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6606, c_s6607, c_s6608, c_s6609, c_s6610]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5402, c_s5403, c_s5407, c_s5408, c_s5409, c_s5410, c_s5411, c_s5411a, c_s5411b, c_s5501, c_s5502, c_s5503, c_s5511, c_s5512, c_s5521, c_s5522, c_s5523, c_s5524, c_s5527, c_s5541, c_s5542, c_s5701, c_s5711].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5712, c_s5713, c_s5714, c_s5721, c_s5722, c_s5723, c_s5724, c_s5901, c_s5902, c_s5903, c_s5904, c_s6001, c_s6002, c_s6003, c_s6004, c_s6005, c_s6006, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6151, c_s6152, c_s6153, c_s6154, c_s6155, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205, c_s6206, c_s6207, c_s6208, c_s6209, c_s6210, c_s6211].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s6212, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6307a, c_s6307b, c_s6307c, c_s6307d, c_s6307e, c_s6307f, c_s6307g, c_s6307h, c_s6308, c_s6309, c_s6310, c_s6311, c_s6312, c_s6313, c_s6401, c_s6402, c_s6403, c_s6404, c_s6405, c_s6406, c_s6407, c_s6408, c_s6409, c_s6410, c_s6411, c_s6501, c_s6502, c_s6503, c_s6504].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s6505, c_s6506, c_s6551, c_s6552, c_s6553, c_s6554, c_s6555, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6606, c_s6607, c_s6608, c_s6609, c_s6610, c_s6611, c_s6612].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5308, c_s5401, c_s5402, c_s5403, c_s5407, c_s5408, c_s5409, c_s5410, c_s5411, c_s5411a, c_s5411b, c_s5501, c_s5502, c_s5503, c_s5511, c_s5512, c_s5521, c_s5522, c_s5523, c_s5524, c_s5527, c_s5541, c_s5542, c_s5701].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s5711, c_s5712, c_s5713, c_s5714, c_s5721, c_s5722, c_s5723, c_s5724, c_s5901, c_s5902, c_s5903, c_s5904, c_s6001, c_s6002, c_s6003, c_s6004, c_s6005, c_s6006, c_s6101, c_s6102, c_s6103, c_s6104, c_s6105, c_s6106, c_s6107, c_s6108, c_s6151, c_s6152, c_s6153, c_s6154, c_s6155, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s6206, c_s6207, c_s6208, c_s6209, c_s6210, c_s6211, c_s6212, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6307a, c_s6307b, c_s6307c, c_s6307d, c_s6307e, c_s6307f, c_s6307g, c_s6307h, c_s6308, c_s6309, c_s6310, c_s6311, c_s6312, c_s6313, c_s6401, c_s6402, c_s6403, c_s6404, c_s6405, c_s6406, c_s6407, c_s6408, c_s6409, c_s6410, c_s6411, c_s6501].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6551, c_s6552, c_s6553, c_s6554, c_s6555, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6606].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s6607, c_s6608, c_s6609, c_s6610].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N16

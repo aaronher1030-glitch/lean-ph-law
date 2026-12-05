@@ -6,6 +6,13 @@ import UsLaw.Usc.T54.S0
 namespace UsLaw.Rules.Usc.T16.N25
 open UsLaw
 
+noncomputable def c_s428c : Coverage :=
+  { sec := UsLaw.Usc.T16.«s428c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s428c», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "assign Interior officials to assist commission", quote := "" },
+        { kind := .duty, who := "Secretary of the Interior", what := "pay reasonable expenses of commission and assistants", quote := "" }] }],
+    worded := [none] }
+
 noncomputable def c_s428d : Coverage :=
   { sec := UsLaw.Usc.T16.«s428d»,
     items := [
@@ -416,8 +423,8 @@ noncomputable def c_s430f_6 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "a/4/B", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/1", some 13⟩, rules := [{ kind := .purpose, who := "Congress", what := "establish Corinth Unit of Shiloh National Military Park", scope := "Corinth, Mississippi and Tennessee", refs := [⟨UsLaw.Usc.T16.«s430f–8», "", none⟩], quote := "establish the Corinth Unit of the Shiloh" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/1/A", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/1/B", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/1/A", some 14⟩, rules := [{ kind := .purpose, who := "Congress", what := "establish Corinth Unit of Shiloh Park in Corinth, Mississippi", quote := "in the city of Corinth, Mississippi;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/1/B", some 15⟩, rules := [{ kind := .purpose, who := "Congress", what := "establish Corinth Unit of Shiloh Park in Tennessee", quote := "in the State of Tennessee;" }] },
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/2", some 16⟩, rules := [{ kind := .purpose, who := "Congress", what := "direct Secretary to manage Corinth resources cooperatively", refs := [⟨UsLaw.Usc.T16.«s430f–10», "", none⟩], quote := "direct the Secretary of the Interior to manage" }] },
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/2/A", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s430f–6», "b/2/B", some 18⟩, rules := [] },
@@ -691,7 +698,7 @@ noncomputable def c_s430h_3 : Coverage :=
         { kind := .power, who := "Secretary of the Interior", what := "release or quitclaim interest in unused public roads", quote := "release or quitclaim to Warren County" },
         { kind := .duty, who := "United States", what := "reserve title to monuments and administration easements", quote := "reserve from the conveyance or conveyances" }] },
       { loc := ⟨UsLaw.Usc.T16.«s430h–3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "acquire up to 544 acres for park addition", amt := "544 acres", quote := "acquire not in excess of five" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s430h–3», "c", some 2⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s430h–3», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into road agreements and obligate funds with local officials", quote := "to enter into agreements with duly" }] }],
     worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s430h_4 : Coverage :=
@@ -1025,15 +1032,9 @@ noncomputable def c_s430ww_1 : Coverage :=
         { kind := .power, who := "Secretary of the Interior", what := "acquire necessary park land out of donated funds", quote := "acquire on behalf of the United" }] }],
     worded := [none] }
 
-noncomputable def c_s430ww_2 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s430ww–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s430ww–2», "", none⟩, rules := [{ kind := .duty, who := "National Park Service", what := "administer, protect, and develop Saratoga National Historical Park", quote := "administration, protection, and development of the" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s428d, c_s428d_1, c_s428d_2, c_s428d_3, c_s428e, c_s428f, c_s428g, c_s428h, c_s428i, c_s428k, c_s428l, c_s428m, c_s428n, c_s428o, c_s428p, c_s428p_1, c_s428p_2, c_s429, c_s429a, c_s429a_1, c_s429a_2, c_s429b, c_s429b_1, c_s429b_2, c_s429b_3, c_s429b_4, c_s429b_5, c_s430, c_s430a, c_s430a_1, c_s430a_2, c_s430a_3, c_s430aa, c_s430b, c_s430bb, c_s430c, c_s430cc, c_s430d, c_s430dd, c_s430e, c_s430ee, c_s430f, c_s430f_1, c_s430f_10, c_s430f_12, c_s430f_13, c_s430f_2, c_s430f_3, c_s430f_4, c_s430f_5, c_s430f_6, c_s430f_7, c_s430f_8, c_s430f_9, c_s430ff, c_s430g, c_s430g_1, c_s430g_10, c_s430g_2, c_s430g_3, c_s430g_4, c_s430g_5, c_s430g_6, c_s430g_7, c_s430g_8, c_s430g_9, c_s430gg, c_s430h, c_s430h_1, c_s430h_10, c_s430h_11, c_s430h_12, c_s430h_13, c_s430h_14, c_s430h_15, c_s430h_2, c_s430h_3, c_s430h_4, c_s430h_5, c_s430h_6, c_s430h_7, c_s430h_8, c_s430h_9, c_s430hh, c_s430i, c_s430ii, c_s430j, c_s430jj, c_s430k, c_s430kk, c_s430l, c_s430ll, c_s430m, c_s430mm, c_s430nn, c_s430o, c_s430oo, c_s430p, c_s430pp, c_s430q, c_s430qq, c_s430r, c_s430rr, c_s430s, c_s430ss, c_s430t, c_s430t_1, c_s430tt, c_s430u, c_s430uu, c_s430uu_1, c_s430uu_2, c_s430uu_3, c_s430uu_4, c_s430v, c_s430vv, c_s430w, c_s430ww, c_s430ww_1, c_s430ww_2]
+noncomputable def all : List Coverage := [c_s428c, c_s428d, c_s428d_1, c_s428d_2, c_s428d_3, c_s428e, c_s428f, c_s428g, c_s428h, c_s428i, c_s428k, c_s428l, c_s428m, c_s428n, c_s428o, c_s428p, c_s428p_1, c_s428p_2, c_s429, c_s429a, c_s429a_1, c_s429a_2, c_s429b, c_s429b_1, c_s429b_2, c_s429b_3, c_s429b_4, c_s429b_5, c_s430, c_s430a, c_s430a_1, c_s430a_2, c_s430a_3, c_s430aa, c_s430b, c_s430bb, c_s430c, c_s430cc, c_s430d, c_s430dd, c_s430e, c_s430ee, c_s430f, c_s430f_1, c_s430f_10, c_s430f_12, c_s430f_13, c_s430f_2, c_s430f_3, c_s430f_4, c_s430f_5, c_s430f_6, c_s430f_7, c_s430f_8, c_s430f_9, c_s430ff, c_s430g, c_s430g_1, c_s430g_10, c_s430g_2, c_s430g_3, c_s430g_4, c_s430g_5, c_s430g_6, c_s430g_7, c_s430g_8, c_s430g_9, c_s430gg, c_s430h, c_s430h_1, c_s430h_10, c_s430h_11, c_s430h_12, c_s430h_13, c_s430h_14, c_s430h_15, c_s430h_2, c_s430h_3, c_s430h_4, c_s430h_5, c_s430h_6, c_s430h_7, c_s430h_8, c_s430h_9, c_s430hh, c_s430i, c_s430ii, c_s430j, c_s430jj, c_s430k, c_s430kk, c_s430l, c_s430ll, c_s430m, c_s430mm, c_s430nn, c_s430o, c_s430oo, c_s430p, c_s430pp, c_s430q, c_s430qq, c_s430r, c_s430rr, c_s430s, c_s430ss, c_s430t, c_s430t_1, c_s430tt, c_s430u, c_s430uu, c_s430uu_1, c_s430uu_2, c_s430uu_3, c_s430uu_4, c_s430v, c_s430vv, c_s430w, c_s430ww, c_s430ww_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s428d, c_s428d_1, c_s428d_2, c_s428d_3, c_s428e, c_s428f, c_s428g, c_s428h, c_s428i, c_s428k, c_s428l, c_s428m, c_s428n, c_s428o, c_s428p, c_s428p_1, c_s428p_2, c_s429, c_s429a, c_s429a_1, c_s429a_2, c_s429b, c_s429b_1, c_s429b_2, c_s429b_3, c_s429b_4, c_s429b_5, c_s430, c_s430a, c_s430a_1, c_s430a_2, c_s430a_3, c_s430aa, c_s430b, c_s430bb, c_s430c, c_s430cc, c_s430d, c_s430dd, c_s430e, c_s430ee, c_s430f, c_s430f_1, c_s430f_10, c_s430f_12, c_s430f_13, c_s430f_2, c_s430f_3, c_s430f_4, c_s430f_5, c_s430f_6, c_s430f_7, c_s430f_8, c_s430f_9, c_s430ff, c_s430g, c_s430g_1, c_s430g_10, c_s430g_2, c_s430g_3, c_s430g_4, c_s430g_5, c_s430g_6, c_s430g_7, c_s430g_8, c_s430g_9, c_s430gg, c_s430h, c_s430h_1, c_s430h_10, c_s430h_11, c_s430h_12, c_s430h_13, c_s430h_14, c_s430h_15, c_s430h_2, c_s430h_3, c_s430h_4, c_s430h_5, c_s430h_6, c_s430h_7, c_s430h_8, c_s430h_9, c_s430hh, c_s430i, c_s430ii, c_s430j, c_s430jj, c_s430k, c_s430kk, c_s430l, c_s430ll, c_s430m, c_s430mm, c_s430nn, c_s430o, c_s430oo].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s430p, c_s430pp, c_s430q, c_s430qq, c_s430r, c_s430rr, c_s430s, c_s430ss, c_s430t, c_s430t_1, c_s430tt, c_s430u, c_s430uu, c_s430uu_1, c_s430uu_2, c_s430uu_3, c_s430uu_4, c_s430v, c_s430vv, c_s430w, c_s430ww, c_s430ww_1, c_s430ww_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s428c, c_s428d, c_s428d_1, c_s428d_2, c_s428d_3, c_s428e, c_s428f, c_s428g, c_s428h, c_s428i, c_s428k, c_s428l, c_s428m, c_s428n, c_s428o, c_s428p, c_s428p_1, c_s428p_2, c_s429, c_s429a, c_s429a_1, c_s429a_2, c_s429b, c_s429b_1, c_s429b_2, c_s429b_3, c_s429b_4, c_s429b_5, c_s430, c_s430a, c_s430a_1, c_s430a_2, c_s430a_3, c_s430aa, c_s430b, c_s430bb, c_s430c, c_s430cc, c_s430d, c_s430dd, c_s430e, c_s430ee, c_s430f, c_s430f_1, c_s430f_10, c_s430f_12, c_s430f_13, c_s430f_2, c_s430f_3, c_s430f_4, c_s430f_5, c_s430f_6, c_s430f_7, c_s430f_8, c_s430f_9, c_s430ff, c_s430g, c_s430g_1, c_s430g_10, c_s430g_2, c_s430g_3, c_s430g_4, c_s430g_5, c_s430g_6, c_s430g_7, c_s430g_8, c_s430g_9, c_s430gg, c_s430h, c_s430h_1, c_s430h_10, c_s430h_11, c_s430h_12, c_s430h_13, c_s430h_14, c_s430h_15, c_s430h_2, c_s430h_3, c_s430h_4, c_s430h_5, c_s430h_6, c_s430h_7, c_s430h_8, c_s430h_9, c_s430hh, c_s430i, c_s430ii, c_s430j, c_s430jj, c_s430k, c_s430kk, c_s430l, c_s430ll, c_s430m, c_s430mm, c_s430nn, c_s430o].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s430oo, c_s430p, c_s430pp, c_s430q, c_s430qq, c_s430r, c_s430rr, c_s430s, c_s430ss, c_s430t, c_s430t_1, c_s430tt, c_s430u, c_s430uu, c_s430uu_1, c_s430uu_2, c_s430uu_3, c_s430uu_4, c_s430v, c_s430vv, c_s430w, c_s430ww, c_s430ww_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N25

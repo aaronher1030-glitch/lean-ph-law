@@ -15,6 +15,22 @@ import UsLaw.Usc.T5.S0
 namespace UsLaw.Rules.Usc.T14.N2
 open UsLaw
 
+noncomputable def c_s705 : Coverage :=
+  { sec := UsLaw.Usc.T14.«s705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T14.«s705», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "build vessel for Coast Guard at designated Navy yards", when := "requested by Secretary", quote := "build any vessel for the Coast" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "receive Coast Guard members for instruction in Navy schools", when := "requested by Secretary", quote := "receive members of the Coast Guard" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "permit Coast Guard personnel and dependents to occupy Navy quarters", when := "requested by Secretary", quote := "permit personnel of the Coast Guard" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "detail Chaplain Corps personnel to Coast Guard", when := "requested by Secretary", quote := "detail personnel from the Chaplain Corps" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "b", some 5⟩, rules := [{ kind := .right, who := "Coast Guard members", what := "purchase supplies from Navy and Marine Corps at service prices", quote := "shall be permitted to purchase quartermaster" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide peacetime training and planning for wartime Coast Guard Navy operation", when := "Coast Guard operating in Homeland Security", quote := "Secretary shall provide for such peacetime" },
+        { kind := .permission, who := "Secretary of the Navy and Secretary of Homeland Security", what := "exchange information, personnel, and facilities for joint planning and wartime operation", quote := "may from time to time exchange" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "d/1", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide support services to chaplain-led family programs", refs := [⟨UsLaw.Usc.T14.«s705», "a/4", some 4⟩], quote := "Secretary may provide support services to" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "d/2", some 9⟩, rules := [{ kind := .definition, who := "support services", what := "transportation, food, lodging, child care, supplies, fees, and training materials", refs := [⟨UsLaw.Usc.T14.«s705», "d/1", some 8⟩], quote := "term “support services” include transportation, food" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s705», "d/3", some 10⟩, rules := [{ kind := .definition, who := "dependents", what := "meaning defined in referenced law", refs := [⟨UsLaw.Usc.T14.«s705», "d/1", some 8⟩], quote := "term “dependents” has the same meaning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10] }
+
 noncomputable def c_s706 : Coverage :=
   { sec := UsLaw.Usc.T14.«s706»,
     items := [
@@ -175,7 +191,7 @@ noncomputable def c_s719 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s719», "d", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s719», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Commandant", what := "afford personnel adequate education and training opportunities", quote := "afforded opportunities for adequate education and" }] },
       { loc := ⟨UsLaw.Usc.T14.«s719», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish continuous and experiential learning requirements for personnel", quote := "establish minimum levels and requirements for" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s719», "e", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T14.«s719», "e", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s719», "e/1", some 19⟩, rules := [{ kind := .exemption, who := "Coast Guard", what := "disclosure of covered information not required for 5 years", when := "for 5 years after receipt", refs := [⟨UsLaw.Usc.T14.«s719», "e/2", some 20⟩], quote := "Disclosure of information described in paragraph" }] },
       { loc := ⟨UsLaw.Usc.T14.«s719», "e/2", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s719», "e/2/A", some 21⟩, rules := [] },
@@ -838,9 +854,9 @@ noncomputable def c_s2732 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2732»,
     items := [
       { loc := ⟨UsLaw.Usc.T14.«s2732», "", none⟩, rules := [{ kind := .power, who := "President", what := "award medal of honor for gallantry in action", refs := [⟨UsLaw.Usc.T14.«s2732», "1", some 0⟩, ⟨UsLaw.Usc.T14.«s2732», "2", some 1⟩, ⟨UsLaw.Usc.T14.«s2732», "3", some 2⟩], quote := "The President may award, and present" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2732», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2732», "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T14.«s2732», "3", some 2⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "1", some 0⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor for conspicuous gallantry against US enemy", quote := "while engaged in an action against an" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "2", some 1⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor in operations involving foreign force conflict", quote := "while engaged in military operations involving conflict" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2732», "3", some 2⟩, rules := [{ kind := .power, who := "President", what := "award Medal of Honor serving with friendly force in armed conflict", quote := "while serving with friendly foreign forces engaged" }] }],
     worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s2733 : Coverage :=
@@ -1319,20 +1335,10 @@ noncomputable def c_s2927 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2927», "b/4", some 29⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "does not affect preexisting reimbursement arrangements", refs := [⟨UsLaw.Usc.T14.«s2927», "b/1", some 26⟩, ⟨UsLaw.Usc.T14.«s2927», "b/2", some 27⟩, ⟨UsLaw.Usc.T14.«s2927», "b/3", some 28⟩], quote := "Nothing in this subsection may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
-noncomputable def c_s2941 : Coverage :=
-  { sec := UsLaw.Usc.T14.«s2941»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T14.«s2941», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2941», "1", some 0⟩, rules := [{ kind := .definition, who := "construct", what := "to build, renovate, or improve military housing", quote := "term “construct” means to build, renovate," }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2941», "2", some 1⟩, rules := [{ kind := .definition, who := "construction", what := "building, renovating, or improving military housing", quote := "term “construction” means building, renovating, or" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2941», "3", some 2⟩, rules := [{ kind := .definition, who := "military unaccompanied housing", what := "military housing for members unaccompanied by dependents", quote := "“military unaccompanied housing” means military housing" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2941», "4", some 3⟩, rules := [{ kind := .definition, who := "United States", what := "includes Puerto Rico, Guam, Virgin Islands, DC", scope := "/us/usc/t14/ch29", quote := "“United States” includes the Commonwealth of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s706, c_s707, c_s708, c_s709, c_s710, c_s711, c_s712, c_s713, c_s714, c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s722, c_s901, c_s902, c_s903, c_s904, c_s905, c_s906, c_s907, c_s908, c_s909, c_s910, c_s911, c_s912, c_s913, c_s914, c_s931, c_s932, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s945, c_s946, c_s947, c_s948, c_s949, c_s950, c_s951, c_s952, c_s953, c_s954, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2921, c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927, c_s2941]
+noncomputable def all : List Coverage := [c_s705, c_s706, c_s707, c_s708, c_s709, c_s710, c_s711, c_s712, c_s713, c_s714, c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s722, c_s901, c_s902, c_s903, c_s904, c_s905, c_s906, c_s907, c_s908, c_s909, c_s910, c_s911, c_s912, c_s913, c_s914, c_s931, c_s932, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s945, c_s946, c_s947, c_s948, c_s949, c_s950, c_s951, c_s952, c_s953, c_s954, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2921, c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s706, c_s707, c_s708, c_s709, c_s710, c_s711, c_s712, c_s713, c_s714, c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s722, c_s901, c_s902, c_s903, c_s904, c_s905, c_s906, c_s907, c_s908, c_s909, c_s910, c_s911, c_s912, c_s913, c_s914, c_s931, c_s932, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939, c_s940, c_s941].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s942, c_s943, c_s944, c_s945, c_s946, c_s947, c_s948, c_s949, c_s950, c_s951, c_s952, c_s953, c_s954, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2921].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927, c_s2941].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s705, c_s706, c_s707, c_s708, c_s709, c_s710, c_s711, c_s712, c_s713, c_s714, c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s722, c_s901, c_s902, c_s903, c_s904, c_s905, c_s906, c_s907, c_s908, c_s909, c_s910, c_s911, c_s912, c_s913, c_s914, c_s931, c_s932, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s939, c_s940, c_s941, c_s942, c_s943, c_s944, c_s945, c_s946, c_s947, c_s948, c_s949, c_s950, c_s951, c_s952, c_s953, c_s954, c_s2538, c_s2539, c_s2701, c_s2702, c_s2703, c_s2704, c_s2706, c_s2707, c_s2708, c_s2709, c_s2710, c_s2711, c_s2712, c_s2713, c_s2731, c_s2732, c_s2733, c_s2734, c_s2735, c_s2736, c_s2737, c_s2738, c_s2739, c_s2740, c_s2741, c_s2742, c_s2743, c_s2744, c_s2745, c_s2746, c_s2747, c_s2748, c_s2761, c_s2762, c_s2763, c_s2764, c_s2765, c_s2766, c_s2767, c_s2768, c_s2769, c_s2770, c_s2771, c_s2772, c_s2773, c_s2774, c_s2775, c_s2776, c_s2777, c_s2778, c_s2779, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2906, c_s2921, c_s2922, c_s2923, c_s2924, c_s2925, c_s2926, c_s2927].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T14.N2

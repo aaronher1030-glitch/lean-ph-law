@@ -13,6 +13,17 @@ import UsLaw.Usc.T54.S0
 namespace UsLaw.Rules.Usc.T16.N21
 open UsLaw
 
+noncomputable def c_s410cc : Coverage :=
+  { sec := UsLaw.Usc.T16.«s410cc»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds Lowell sites and structures symbolize Industrial Revolution", quote := "symbolize in physical form the Industrial" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds ethnic cultural heritage preserved in Lowell neighborhoods", quote := "cultural heritage of many of the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds large proportion of Lowell structures are nationally significant", quote := "very large proportion of the buildings" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "finds early structures may be lost without Federal assistance", quote := "structures in Lowell may be lost" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc», "b", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "preserve and interpret nationally significant Lowell sites and structures", quote := "purpose of this subchapter to preserve" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
 noncomputable def c_s410cc_1 : Coverage :=
   { sec := UsLaw.Usc.T16.«s410cc–1»,
     items := [
@@ -255,14 +266,14 @@ noncomputable def c_s410cc_33 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "a/7/A", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "a/7/B", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "a/7/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b/1", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b/2", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b/1", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "make preservation grants to owners of described property", quote := "The Commission may make grants to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b/2", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "make grants for educational, cultural, or necessary services", quote := "The Commission, with the approval of" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "b/3", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "c/1", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "c/2", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "d", some 20⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "c/1", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "provide technical assistance to property owners for repairs or loans", refs := [⟨UsLaw.Usc.T16.«s410cc–33», "a", some 0⟩], quote := "owners of property within the park" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "c/2", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "provide technical assistance to persons or entities supporting subchapter", quote := "any other person or public or" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410cc–33», "d", some 20⟩, rules := [{ kind := .duty, who := "Commission", what := "make grant and loan records available to Secretary upon request", quote := "The Commission shall make available to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s410cc_34 : Coverage :=
@@ -377,14 +388,14 @@ noncomputable def c_s410ee : Coverage :=
         { kind := .effect, who := "specified church or state lands", what := "may be acquired by donation only", scope := "Archdiocese, State of Texas, political subdivisions", quote := "may be acquired by donation only" },
         { kind := .duty, who := "Secretary of the Interior", what := "submit proposed cooperative agreements to Department of Justice", refs := [⟨UsLaw.Usc.T16.«s410ee», "b/2", some 18⟩], quote := "Secretary shall submit all proposed cooperative" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "acquire described lands and interests in San Antonio historic missions", refs := [⟨UsLaw.Usc.T16.«s410ee», "b/1/A", some 10⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/B", some 11⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/C", some 12⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/D", some 13⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/E", some 14⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/F", some 15⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/G", some 16⟩, ⟨UsLaw.Usc.T16.«s410ee», "b/1/H", some 17⟩], quote := "to acquire by donation, purchase with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/A", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/B", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/C", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/D", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/E", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/F", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/G", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/H", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/A", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Mission San Jose y San Miguel de Aguayo", quote := "Mission San Jose y San Miguel" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/B", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Mission Nuestra Senora de la Purisima Concepcion", quote := "Mission Nuestra Senora de la Purisima" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/C", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Mission San Francisco de la Espada", quote := "Mission San Francisco de la Espada;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/D", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Espada Acequia", quote := "Espada Acequia, the section of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/E", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Espada Dam and Aqueduct", quote := "Espada Dam and Aqueduct;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/F", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting Mission San Juan Capistrano", quote := "Mission San Juan Capistrano;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/G", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands constituting San Juan Acequia", quote := "San Juan Acequia, on the east" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/1/H", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire lands necessary for public access, interpretation, and protection", quote := "such lands and interests therein which" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ee», "b/2", some 18⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "enter cooperative agreements with owners of historic properties", refs := [⟨UsLaw.Usc.T16.«s410ee», "b/1", some 9⟩], quote := "to enter cooperative agreements with the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ee», "c", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410ee», "c/1", some 20⟩, rules := [{ kind := .right, who := "owner of improved property", what := "retain noncommercial residential use and occupancy right upon acquisition", exc := ["property deemed necessary for visitor facilities or administration"], quote := "retain for themselves and their successors" },
@@ -423,12 +434,12 @@ noncomputable def c_s410ff : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s410ff», "", none⟩, rules := [{ kind := .establishment, who := "Channel Islands National Park", what := "established encompassing specified islands, rocks, submerged lands, and waters", quote := "established the Channel Islands National Park" },
         { kind := .effect, who := "Channel Islands National Monument", what := "abolished and incorporated into Channel Islands National Park", quote := "Channel Islands National Monument is hereby" },
         { kind := .procedure, who := "park map", what := "be on file and available for public inspection", scope := "Superintendent and NPS Director offices", refs := [⟨UsLaw.Usc.T16.«s410ff», "", none⟩], quote := "shall be on file and available" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "4", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "5", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s410ff», "6", some 5⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect brown pelican nesting area", quote := "the brown pelican nesting area;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect undisturbed tide pools providing species diversity", quote := "the undisturbed tide pools providing species" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect pinnipeds breeding and pupping on Channel Islands", quote := "the pinnipeds which breed and pup" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect Eolian landforms and caliche", quote := "the Eolian landforms and caliche;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect presumed burial place of Juan Rodriguez Cabrillo", quote := "the presumed burial place of Juan" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410ff», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect archaeological evidence of Native Americans", quote := "the archaeological evidence of substantial populations" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s410ff_1 : Coverage :=
@@ -684,7 +695,7 @@ noncomputable def c_s410ii_1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s410ii–1», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "establish Chaco Culture National Historical Park", quote := "established in the State of New Mexico" },
         { kind := .effect, who := "Chaco Canyon National Monument", what := "abolish monument and transfer available funds to historical park", quote := "Chaco Canyon National Monument is hereby abolished" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410ii–1», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410ii–1», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–1», "b/1", some 2⟩, rules := [{ kind := .establishment, who := "Congress", what := "designate 39 outlying sites as Chaco Culture Archeological Protection Sites", amt := "14,372 acres", quote := "Thirty-nine outlying sites as generally depicted" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "keep protection sites map on file for public inspection", quote := "map referred to in paragraph (1) shall" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -696,7 +707,7 @@ noncomputable def c_s410ii_3 : Coverage :=
         { kind := .prohibition, who := "Secretary", what := "acquire New Mexico public property except by exchange or donation", scope := "New Mexico state or local property", quote := "acquired by exchange or donation only" },
         { kind := .prohibition, who := "Secretary", what := "acquire Indian trust property without consent", scope := "Indian trust property", quote := "acquired only with the consent of such" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "b", some 1⟩, rules := [{ kind := .power, who := "tribal authorities", what := "convey trust beneficial interest to Secretary", refs := [⟨UsLaw.Usc.T16.«s410ii–1», "", none⟩], quote := "tribal authorities are authorized to convey" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "attempt to acquire private lands by exchange prior to other methods", quote := "Secretary shall attempt to acquire private" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek combination of acquisition and cooperative agreements for private sites", refs := [⟨UsLaw.Usc.T16.«s410ii–1», "", none⟩, ⟨UsLaw.Usc.T16.«s410ii–4», "", none⟩], quote := "Secretary shall seek to use a combination" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410ii–3», "d", some 5⟩, rules := [] },
@@ -1182,7 +1193,7 @@ noncomputable def c_s410y_3 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s410y–3», "a", some 0⟩, rules := [{ kind := .effect, who := "valid existing rights", what := "not adversely affected by enactment of subchapter", quote := "enactment of this subchapter shall not affect adversely" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410y–3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "authorize other uses, utility, highway, and railway crossings under permit", cond := ["not in conflict with park purposes"], quote := "Other uses of park lands, and utility" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410y–3», "c", some 2⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s410y–3», "c", some 2⟩, rules := [{ kind := .right, who := "individuals", what := "cross park by foot at designated locations", cond := ["firearms unloaded", "bows unstrung", "dogs on leash"], quote := "Authority is hereby granted for individuals" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s410y_4 : Coverage :=
@@ -1210,7 +1221,7 @@ noncomputable def c_s410y_6 : Coverage :=
   { sec := UsLaw.Usc.T16.«s410y–6»,
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s410y–6», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "use available canal administration funds for park purposes", quote := "may hereafter be used by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410y–6», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s410y–6», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for subchapter land acquisition and development", amt := "$28,400,000 for land acquisition; $17,000,000 for development", quote := "There are authorized to be appropriated" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s410z : Coverage :=
@@ -1444,17 +1455,10 @@ noncomputable def c_s410aaa_47 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s410aaa–47», "", none⟩, rules := [{ kind := .effect, who := "Federal lands within preserve", what := "withdrawn from public land, mining, and leasing laws", exc := ["valid existing rights"], quote := "all Federal lands within the preserve" }] }],
     worded := [none] }
 
-noncomputable def c_s410aaa_48 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s410aaa–48»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s410aaa–48», "", none⟩, rules := [{ kind := .effect, who := "mining claims within preserve", what := "subject to NPS mining laws and regulations", exc := ["valid existing rights"], quote := "mining claims located within the preserve" },
-        { kind := .effect, who := "mining patent", what := "conveys title only to minerals and necessary surface use", when := "issued after October 31, 1994", quote := "patent issued after October 31, 1994" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s410cc_1, c_s410cc_11, c_s410cc_12, c_s410cc_13, c_s410cc_14, c_s410cc_21, c_s410cc_22, c_s410cc_23, c_s410cc_24, c_s410cc_25, c_s410cc_31, c_s410cc_32, c_s410cc_33, c_s410cc_34, c_s410cc_35, c_s410cc_36, c_s410cc_37, c_s410d, c_s410dd, c_s410e, c_s410ee, c_s410f, c_s410ff, c_s410ff_1, c_s410ff_2, c_s410ff_3, c_s410ff_4, c_s410ff_5, c_s410ff_6, c_s410ff_7, c_s410g, c_s410gg, c_s410gg_1, c_s410gg_2, c_s410gg_3, c_s410gg_4, c_s410gg_5, c_s410h, c_s410hh, c_s410hh_1, c_s410hh_2, c_s410hh_3, c_s410hh_4, c_s410hh_5, c_s410i, c_s410ii, c_s410ii_1, c_s410ii_3, c_s410ii_4, c_s410ii_5, c_s410ii_6, c_s410ii_7, c_s410j, c_s410jj, c_s410jj_1, c_s410jj_2, c_s410jj_3, c_s410jj_4, c_s410jj_5, c_s410jj_6, c_s410k, c_s410l, c_s410m, c_s410n, c_s410o, c_s410p, c_s410q, c_s410r, c_s410r_1, c_s410r_2, c_s410r_3, c_s410r_4, c_s410r_5, c_s410r_6, c_s410r_7, c_s410r_8, c_s410r_9, c_s410s, c_s410t, c_s410u, c_s410v, c_s410w, c_s410x, c_s410x_1, c_s410x_2, c_s410y, c_s410y_1, c_s410y_1a, c_s410y_2, c_s410y_3, c_s410y_4, c_s410y_5, c_s410y_6, c_s410z, c_s410z_1, c_s410z_2, c_s410z_3, c_s410z_4, c_s410z_5, c_s410aaa, c_s410aaa_1, c_s410aaa_2, c_s410aaa_21, c_s410aaa_22, c_s410aaa_23, c_s410aaa_24, c_s410aaa_25, c_s410aaa_26, c_s410aaa_27, c_s410aaa_28, c_s410aaa_3, c_s410aaa_4, c_s410aaa_41, c_s410aaa_42, c_s410aaa_43, c_s410aaa_44, c_s410aaa_45, c_s410aaa_46, c_s410aaa_47, c_s410aaa_48]
+noncomputable def all : List Coverage := [c_s410cc, c_s410cc_1, c_s410cc_11, c_s410cc_12, c_s410cc_13, c_s410cc_14, c_s410cc_21, c_s410cc_22, c_s410cc_23, c_s410cc_24, c_s410cc_25, c_s410cc_31, c_s410cc_32, c_s410cc_33, c_s410cc_34, c_s410cc_35, c_s410cc_36, c_s410cc_37, c_s410d, c_s410dd, c_s410e, c_s410ee, c_s410f, c_s410ff, c_s410ff_1, c_s410ff_2, c_s410ff_3, c_s410ff_4, c_s410ff_5, c_s410ff_6, c_s410ff_7, c_s410g, c_s410gg, c_s410gg_1, c_s410gg_2, c_s410gg_3, c_s410gg_4, c_s410gg_5, c_s410h, c_s410hh, c_s410hh_1, c_s410hh_2, c_s410hh_3, c_s410hh_4, c_s410hh_5, c_s410i, c_s410ii, c_s410ii_1, c_s410ii_3, c_s410ii_4, c_s410ii_5, c_s410ii_6, c_s410ii_7, c_s410j, c_s410jj, c_s410jj_1, c_s410jj_2, c_s410jj_3, c_s410jj_4, c_s410jj_5, c_s410jj_6, c_s410k, c_s410l, c_s410m, c_s410n, c_s410o, c_s410p, c_s410q, c_s410r, c_s410r_1, c_s410r_2, c_s410r_3, c_s410r_4, c_s410r_5, c_s410r_6, c_s410r_7, c_s410r_8, c_s410r_9, c_s410s, c_s410t, c_s410u, c_s410v, c_s410w, c_s410x, c_s410x_1, c_s410x_2, c_s410y, c_s410y_1, c_s410y_1a, c_s410y_2, c_s410y_3, c_s410y_4, c_s410y_5, c_s410y_6, c_s410z, c_s410z_1, c_s410z_2, c_s410z_3, c_s410z_4, c_s410z_5, c_s410aaa, c_s410aaa_1, c_s410aaa_2, c_s410aaa_21, c_s410aaa_22, c_s410aaa_23, c_s410aaa_24, c_s410aaa_25, c_s410aaa_26, c_s410aaa_27, c_s410aaa_28, c_s410aaa_3, c_s410aaa_4, c_s410aaa_41, c_s410aaa_42, c_s410aaa_43, c_s410aaa_44, c_s410aaa_45, c_s410aaa_46, c_s410aaa_47]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s410cc_1, c_s410cc_11, c_s410cc_12, c_s410cc_13, c_s410cc_14, c_s410cc_21, c_s410cc_22, c_s410cc_23, c_s410cc_24, c_s410cc_25, c_s410cc_31, c_s410cc_32, c_s410cc_33, c_s410cc_34, c_s410cc_35, c_s410cc_36, c_s410cc_37, c_s410d, c_s410dd, c_s410e, c_s410ee, c_s410f, c_s410ff, c_s410ff_1, c_s410ff_2, c_s410ff_3, c_s410ff_4, c_s410ff_5, c_s410ff_6, c_s410ff_7, c_s410g, c_s410gg, c_s410gg_1, c_s410gg_2, c_s410gg_3, c_s410gg_4, c_s410gg_5, c_s410h, c_s410hh].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s410cc, c_s410cc_1, c_s410cc_11, c_s410cc_12, c_s410cc_13, c_s410cc_14, c_s410cc_21, c_s410cc_22, c_s410cc_23, c_s410cc_24, c_s410cc_25, c_s410cc_31, c_s410cc_32, c_s410cc_33, c_s410cc_34, c_s410cc_35, c_s410cc_36, c_s410cc_37, c_s410d, c_s410dd, c_s410e, c_s410ee, c_s410f, c_s410ff, c_s410ff_1, c_s410ff_2, c_s410ff_3, c_s410ff_4, c_s410ff_5, c_s410ff_6, c_s410ff_7, c_s410g, c_s410gg, c_s410gg_1, c_s410gg_2, c_s410gg_3, c_s410gg_4, c_s410gg_5, c_s410h, c_s410hh].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s410hh_1, c_s410hh_2, c_s410hh_3, c_s410hh_4, c_s410hh_5, c_s410i, c_s410ii, c_s410ii_1, c_s410ii_3, c_s410ii_4, c_s410ii_5, c_s410ii_6, c_s410ii_7, c_s410j, c_s410jj, c_s410jj_1, c_s410jj_2, c_s410jj_3, c_s410jj_4, c_s410jj_5, c_s410jj_6, c_s410k, c_s410l, c_s410m, c_s410n, c_s410o, c_s410p, c_s410q, c_s410r, c_s410r_1, c_s410r_2, c_s410r_3, c_s410r_4, c_s410r_5, c_s410r_6, c_s410r_7, c_s410r_8, c_s410r_9, c_s410s, c_s410t, c_s410u, c_s410v, c_s410w, c_s410x, c_s410x_1, c_s410x_2, c_s410y, c_s410y_1, c_s410y_1a, c_s410y_2, c_s410y_3, c_s410y_4, c_s410y_5, c_s410y_6, c_s410z, c_s410z_1, c_s410z_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s410z_3, c_s410z_4, c_s410z_5, c_s410aaa, c_s410aaa_1, c_s410aaa_2, c_s410aaa_21, c_s410aaa_22, c_s410aaa_23, c_s410aaa_24, c_s410aaa_25, c_s410aaa_26, c_s410aaa_27, c_s410aaa_28, c_s410aaa_3, c_s410aaa_4, c_s410aaa_41, c_s410aaa_42, c_s410aaa_43, c_s410aaa_44, c_s410aaa_45, c_s410aaa_46, c_s410aaa_47, c_s410aaa_48].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s410z_3, c_s410z_4, c_s410z_5, c_s410aaa, c_s410aaa_1, c_s410aaa_2, c_s410aaa_21, c_s410aaa_22, c_s410aaa_23, c_s410aaa_24, c_s410aaa_25, c_s410aaa_26, c_s410aaa_27, c_s410aaa_28, c_s410aaa_3, c_s410aaa_4, c_s410aaa_41, c_s410aaa_42, c_s410aaa_43, c_s410aaa_44, c_s410aaa_45, c_s410aaa_46, c_s410aaa_47].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N21

@@ -94,7 +94,7 @@ noncomputable def c_s2783 : Coverage :=
 noncomputable def c_s2784a : Coverage :=
   { sec := UsLaw.Usc.T10.«s2784a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2784a», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2784a», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require travel allowance disbursed directly to travel card issuer", cond := ["disbursed for travel card official expenses"], quote := "require that any part of a" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive direct payment requirement to travel card issuer", refs := [⟨UsLaw.Usc.T10.«s2784a», "a/1", some 1⟩], quote := "waive the requirement for a direct" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "a/3", some 3⟩, rules := [{ kind := .definition, who := "travel and transportation allowances", what := "amounts entitled under specified laws", refs := [⟨UsLaw.Usc.T10.«s2784a», "a/1", some 1⟩], quote := "travel and transportation allowances referred to" }] },
@@ -106,10 +106,10 @@ noncomputable def c_s2784a : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "deduct over 15 percent of disposable pay per period", exc := ["written consent of employee or member"], refs := [⟨UsLaw.Usc.T10.«s2784a», "b/1", some 5⟩], quote := "may not exceed 15 percent of" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe procedures for deducting and withholding amounts from pay", quote := "prescribe procedures for deducting and withholding" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "c", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require deduction and withholding from retired pay for delinquent charges", refs := [⟨UsLaw.Usc.T10.«s2784a», "b", some 4⟩], quote := "require amounts to be deducted and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2784a», "d", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2784a», "d", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "d/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "evaluate creditworthiness before issuing Defense travel card", quote := "evaluate the creditworthiness of an employee" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "d/2", some 14⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "issue Defense travel card to individual found not creditworthy", refs := [⟨UsLaw.Usc.T10.«s2784a», "d/1", some 13⟩], quote := "may not be issued a Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2784a», "e", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2784a», "e", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "e/1", some 16⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations on disciplinary action for travel card abuse", quote := "prescribe regulations for making determinations regarding" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "e/2", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2784a», "e/2/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include adverse personnel actions and punishments in travel card regulations", refs := [⟨UsLaw.Usc.T10.«s2784a», "e/1", some 16⟩], quote := "provide for appropriate adverse personnel actions" }] },
@@ -145,7 +145,7 @@ noncomputable def c_s2787 : Coverage :=
   { sec := UsLaw.Usc.T10.«s2787»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s2787», "a", some 0⟩, rules := [{ kind := .power, who := "designated officer or civilian employee", what := "act on property surveys and vouchers under regulations", refs := [⟨UsLaw.Usc.T10.«s2787», "c", some 4⟩], quote := "may act upon reports of surveys" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2787», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2787», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2787», "b/1", some 2⟩, rules := [{ kind := .effect, who := "action taken under subsection (a)", what := "is final except pecuniary liability actions", refs := [⟨UsLaw.Usc.T10.«s2787», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2787», "b/2", some 3⟩], quote := "Action taken under subsection (a) is" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2787», "b/2", some 3⟩, rules := [{ kind := .effect, who := "action holding person pecuniarily liable", what := "not final until approved by designated official", refs := [⟨UsLaw.Usc.T10.«s2787», "a", some 0⟩], quote := "not final until approved by a" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2787», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations to carry out this section", quote := "prescribe regulations to carry out this" }] }],
@@ -478,7 +478,7 @@ noncomputable def c_s2813 : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s2813», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of military department concerned", what := "acquire existing facility instead of authorized construction project", cond := ["a/1", "a/2"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2813», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of military department concerned", what := "determine acquired facility satisfies authorized project requirements", refs := [⟨UsLaw.Usc.T10.«s2813», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2813», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of military department concerned", what := "determine acquiring facility is in best interests of United States", refs := [⟨UsLaw.Usc.T10.«s2813», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2813», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2813», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2813», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Secretary of military department concerned", what := "carry out modifications, repairs, or conversions on acquired facility", refs := [⟨UsLaw.Usc.T10.«s2813», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2813», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "keep modification costs within authorized amount and consider costs in determinations", refs := [⟨UsLaw.Usc.T10.«s2813», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2813», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T10.«s2813», "b/2/B", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2813», "b/2/A", some 6⟩, rules := [{ kind := .other, who := "determination criterion", what := "whether facility acquisition is more cost effective than construction", refs := [⟨UsLaw.Usc.T10.«s2813», "b/2", some 5⟩], quote := "" }] },
@@ -547,7 +547,7 @@ noncomputable def c_s2814 : Coverage :=
 noncomputable def c_s2815 : Coverage :=
   { sec := UsLaw.Usc.T10.«s2815»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2815», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2815», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out installation resilience projects", exc := ["e"], quote := "shall carry out military construction projects," }] },
       { loc := ⟨UsLaw.Usc.T10.«s2815», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out installation resilience projects", quote := "shall carry out military construction projects," }] },
       { loc := ⟨UsLaw.Usc.T10.«s2815», "b", some 3⟩, rules := [] },
@@ -607,10 +607,10 @@ noncomputable def c_s2815a : Coverage :=
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "d/3", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "d/4", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "d/5", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2815a», "e", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2815a», "e", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "e/1", some 27⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "coordinate related projects on same installation", refs := [⟨UsLaw.Usc.T10.«s2815a», "", none⟩], quote := "shall ensure coordination between the projects" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "e/2", some 28⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense for Energy, Installations, and Environment", what := "designate official to coordinate section projects", quote := "shall designate an official to be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2815a», "f", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2815a», "f", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "f/1", some 30⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "submit annual report on section projects", when := "not later than 90 days after fiscal year end", refs := [⟨UsLaw.Usc.T10.«s2815a», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T10.«s2815a», "f/1/B", some 32⟩], quote := "shall submit to the congressional defense" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "f/1/A", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2815a», "f/1/B", some 32⟩, rules := [] },
@@ -814,7 +814,7 @@ noncomputable def c_s2826 : Coverage :=
   { sec := UsLaw.Usc.T10.«s2826»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s2826», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "ensure family housing room patterns and floor areas match locality", quote := "the Secretary concerned shall ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2826», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2826», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2826», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "include net floor area information in family housing requests", quote := "the Secretary concerned shall include in" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2826», "b/2", some 3⟩, rules := [{ kind := .definition, who := "net floor area", what := "total interior floor space excluding specified unfinished and ancillary areas", refs := [⟨UsLaw.Usc.T10.«s2826», "b/1", some 2⟩], quote := "the term “net floor area”, in" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -987,7 +987,7 @@ noncomputable def c_s2837 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s2837», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "conduct HRMA for each US installation every five years", quote := "shall conduct a Housing Requirements and" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2837», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2837», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2837», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2837», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "prioritize HRMAs for installations without HRMA in past five years", exc := ["b/2"], quote := "shall prioritize the conduct of HRMAs" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2837», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "prioritize HRMAs for installations with housing shortages", exc := ["b/2"], quote := "in locations with housing shortages" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2837», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "military department", what := "prioritization requirement does not apply", cond := ["5-year requirement existed before enactment"], refs := [⟨UsLaw.Usc.T10.«s2837», "b/1", some 2⟩], quote := "Paragraph (1) shall not apply" }] },
@@ -1045,7 +1045,7 @@ noncomputable def c_s2851a : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s2851a», "a", some 0⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense for Energy, Installations, and Environment", what := "serve as Chief Housing Officer overseeing covered housing units", quote := "shall serve as the Chief Housing" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2851a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2851a», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2851a», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2851a», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Chief Housing Officer", what := "create and standardize policies regarding covered housing units", quote := "Creation and standardization of policies and" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2851a», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Chief Housing Officer", what := "oversee administration of DoD-wide covered housing policies", quote := "Oversight of the administration of any" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2851a», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Chief Housing Officer", what := "further delegate principal duties", refs := [⟨UsLaw.Usc.T10.«s2851a», "b/1", some 2⟩], quote := "may not be further delegated" }] }],
@@ -1219,10 +1219,10 @@ noncomputable def c_s2856b : Coverage :=
   { sec := UsLaw.Usc.T10.«s2856b»,
     items := [
       { loc := ⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish uniform minimum standards for covered unaccompanied housing", refs := [⟨UsLaw.Usc.T10.«s2856b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2856b», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2856b», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2856b», "a/4", some 4⟩], quote := "shall establish uniform minimum standards for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/3", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/4", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish minimum requirements for housing condition", refs := [⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩], quote := "condition" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish minimum requirements for habitability and comfort", refs := [⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩], quote := "habitability, health, and environmental comfort" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish minimum requirements for safety and security", refs := [⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩], quote := "safety and security" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2856b», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish minimum requirements for other appropriate elements", refs := [⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩], quote := "any other element the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2856b», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "issue waiver of uniform standard under subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2856b», "a", some 0⟩], quote := "may only be issued by a" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2856b», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include certification from each military department Secretary regarding repair costs", when := "in conjunction with President's budget submission", quote := "shall include, in conjunction with the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
@@ -1575,10 +1575,10 @@ noncomputable def c_s2872b : Coverage :=
 noncomputable def c_s2873 : Coverage :=
   { sec := UsLaw.Usc.T10.«s2873»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2873», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2873», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2873», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "make direct loans to eligible entity for housing acquisition or construction", cond := ["appropriations or budget authority made in advance"], refs := [⟨UsLaw.Usc.T10.«s2873», "c", some 9⟩], quote := "may make direct loans to an" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2873», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "establish terms and conditions to protect United States interests", quote := "shall establish such terms and conditions" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2873», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T10.«s2873», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T10.«s2873», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "guarantee loan made to eligible entity for housing acquisition or construction", cond := ["appropriations or budget authority made in advance"], refs := [⟨UsLaw.Usc.T10.«s2873», "c", some 9⟩], quote := "may guarantee a loan made to" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2873», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "guarantee loan exceeding lesser of 80 percent value or principal", amt := "<= min(80% value, principal)", refs := [⟨UsLaw.Usc.T10.«s2873», "b/1", some 4⟩], quote := "may not exceed the amount equal" }] },
       { loc := ⟨UsLaw.Usc.T10.«s2873», "b/2/A", some 6⟩, rules := [] },

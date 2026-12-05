@@ -13,6 +13,24 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Usc.T42.N10
 open UsLaw
 
+noncomputable def c_s4278 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s4278»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s4278», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriation of necessary sums", quote := "authorized to be appropriated such sums" }] }],
+    worded := [none] }
+
+noncomputable def c_s4279 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s4279»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s4279», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "receive and expend grant, contract, and contribution funds for chapter purposes", quote := "authorized to receive funds through grants" }] }],
+    worded := [none] }
+
+noncomputable def c_s4321 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s4321»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s4321», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare national environmental policy, promote environmental protection, and establish CEQ", quote := "purposes of this chapter are" }] }],
+    worded := [none] }
+
 noncomputable def c_s4331 : Coverage :=
   { sec := UsLaw.Usc.T42.«s4331»,
     items := [
@@ -393,7 +411,7 @@ noncomputable def c_s4365 : Coverage :=
         { kind := .duty, who := "Science Advisory Board", what := "provide scientific advice requested by Administrator or specified committees", quote := "shall provide such scientific advice as may be requested" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "b", some 1⟩, rules := [{ kind := .establishment, who := "Science Advisory Board", what := "composed of at least nine qualified members", amt := "9 members", quote := "composed of at least nine members" },
         { kind := .duty, who := "Science Advisory Board", what := "meet as designated by Chairman with Administrator", quote := "shall meet at such times and places" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4365», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4365», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "make proposed document, standard, or regulation available to Board", quote := "shall make available to the Board such proposed" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Board", what := "provide advice and comments on proposed criteria to Administrator", quote := "may make available to the Administrator, within the time" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "d", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "avail itself of technical capabilities of Federal agencies", quote := "Board shall avail itself of the technical and" }] },
@@ -411,7 +429,7 @@ noncomputable def c_s4365 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4365», "e/2/B/i/II", some 17⟩, rules := [{ kind := .prohibition, who := "non-Board individuals", what := "appointed members must not be Board members at appointment", quote := "individuals who are not members of the Board" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "e/2/B/ii", some 18⟩, rules := [{ kind := .power, who := "Administrator and Board", what := "appoint members in consultation with Secretary of Agriculture", quote := "appointed by the Administrator and the Board, in" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "e/2/C", some 19⟩, rules := [{ kind := .duty, who := "agriculture-related committees", what := "provide advice to Board on agriculture-impacting matters", quote := "shall provide scientific and technical advice to the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4365», "f", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4365», "f", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "f/1", some 21⟩, rules := [{ kind := .duty, who := "Administrator", what := "appoint Board secretary and employees upon Board recommendation", quote := "Administrator shall appoint a secretary, and such other" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "f/2", some 22⟩, rules := [{ kind := .permission, who := "President", what := "compensate Board members up to maximum GS-18 rate", amt := "GS-18", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "may be compensated at a rate to be fixed" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4365», "g", some 23⟩, rules := [{ kind := .duty, who := "Board", what := "consult and coordinate activities with Scientific Advisory Panel", quote := "Board shall consult and coordinate its activities" }] },
@@ -429,7 +447,7 @@ noncomputable def c_s4366 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4366», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator of the EPA", what := "determine steps to accomplish coordination and encourage them", quote := "determine the steps which might be taken" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4366», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Administrator of the EPA", what := "determine additional legislative actions needed for coordination", quote := "determine the additional legislative actions which would" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4366», "b", some 4⟩, rules := [{ kind := .duty, who := "Administrator of the EPA", what := "coordinate EPA research programs with heads of other agencies", quote := "Administrator of the Environmental Protection Agency shall coordinate" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4366», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4366», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4366», "c/1", some 6⟩, rules := [{ kind := .duty, who := "CEQ and OSTP", what := "promptly undertake joint study on research coordination", quote := "Council on Environmental Quality in consultation with the" },
         { kind := .duty, who := "Chairman of the Council", what := "report study results to President and Congress", when := "not later than May 31, 1978", quote := "shall submit such report to the President" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4366», "c/2", some 7⟩, rules := [{ kind := .duty, who := "President", what := "report to Congress on study recommendation implementation", when := "not later than September 30, 1978", refs := [⟨UsLaw.Usc.T42.«s4366», "c/1", some 6⟩], quote := "President shall report to the Congress on steps" }] }],
@@ -823,8 +841,8 @@ noncomputable def c_s4370m_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/i/IV", some 59⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/i/V", some 60⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/i/VI", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/ii", some 62⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/iii", some 63⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/ii", some 62⟩, rules := [{ kind := .duty, who := "facilitating, lead, cooperating, or participating agency", what := "post unhyperlinked clause (i) documents to Dashboard", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A", some 52⟩], quote := "any document described in clause (i)" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A/iii", some 63⟩, rules := [{ kind := .duty, who := "facilitating, lead, cooperating, or participating agency", what := "post public meeting and hearing information to Dashboard", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A", some 52⟩], quote := "information about project-related public meetings, public" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/3/B", some 64⟩, rules := [{ kind := .duty, who := "Federal agency", what := "post information within 5 business days of receipt", when := "within 5 business days after receipt", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "b/3/A", some 52⟩], quote := "shall be posted to the website" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/4", some 65⟩, rules := [{ kind := .duty, who := "Executive Director", what := "publish timetables, compliance status, modifications, and MOUs", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "b/4/A", some 66⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "b/4/B", some 67⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "b/4/C", some 68⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "b/4/D", some 69⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "b/4/E", some 70⟩], quote := "The Executive Director shall publish to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "b/4/A", some 66⟩, rules := [] },
@@ -854,8 +872,8 @@ noncomputable def c_s4370m_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/i", some 90⟩, rules := [{ kind := .duty, who := "Executive Director", what := "mediate permitting timetable disputes as necessary", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/A", some 81⟩], quote := "shall, as necessary, mediate any" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/ii", some 91⟩, rules := [{ kind := .duty, who := "Office of Management and Budget Director", what := "resolve dispute and direct agencies to resolve", when := "if dispute unresolved after 30 days", quote := "shall facilitate a resolution of the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii", some 92⟩, rules := [{ kind := .effect, who := "OMB Director dispute action", what := "final, conclusive, and not subject to judicial review", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/ii", some 91⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii/I", some 93⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii/II", some 94⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii/I", some 93⟩, rules := [{ kind := .effect, who := "OMB Director action", what := "final and conclusive in resolving dispute", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii", some 92⟩], quote := "be final and conclusive; and" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii/II", some 94⟩, rules := [{ kind := .effect, who := "OMB Director action", what := "not subject to judicial review", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/C/iii", some 92⟩], quote := "not be subject to judicial review" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D", some 95⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i", some 96⟩, rules := [{ kind := .power, who := "facilitating or lead agency", what := "modify permitting timetable", cond := ["consultation, agreement, written justification, and ED approval satisfied"], refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/A", some 81⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i/I", some 97⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i/II", some 98⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i/III", some 99⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i/IV", some 100⟩], quote := "may modify a permitting timetable established" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/i/I", some 97⟩, rules := [] },
@@ -870,13 +888,13 @@ noncomputable def c_s4370m_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/iv/I", some 106⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D/iv/II", some 107⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/E", some 108⟩, rules := [{ kind := .duty, who := "facilitating or lead agency", what := "ensure timetable is consistent with other Federal laws", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/A", some 81⟩], quote := "shall be consistent with any other" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F", some 109⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F", some 109⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/i", some 110⟩, rules := [{ kind := .duty, who := "Federal agency", what := "conform to completion dates in permitting timetable", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/A", some 81⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/D", some 95⟩], quote := "Each Federal agency shall conform to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii", some 111⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit explanation, establish alternative date, and report monthly", cond := ["agency fails or anticipates failing completion date"], refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/I", some 112⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/II", some 113⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/III", some 114⟩], quote := "If a Federal agency fails to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/I", some 112⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/II", some 113⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F/ii/III", some 114⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G", some 115⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G", some 115⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G/i", some 116⟩, rules := [{ kind := .power, who := "facilitating or lead agency", what := "request updated ability statement from project sponsor", cond := ["reasonable basis to doubt sponsor ability"], quote := "may request the project sponsor provide" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G/ii", some 117⟩, rules := [{ kind := .duty, who := "lead or facilitating agency", what := "notify Executive Director of failure to respond", cond := ["sponsor fails to respond within 30 days"], refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G/i", some 116⟩], quote := "shall notify the Executive Director, who" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G/iii", some 118⟩, rules := [{ kind := .effect, who := "completion dates", what := "tolled and compliance duty relieved until sponsor submits statement", when := "on publication of notice", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "c/2/F", some 109⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "c/2/G/ii", some 117⟩], quote := "completion dates in the permitting timetable" }] },
@@ -900,8 +918,8 @@ noncomputable def c_s4370m_2 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "e/3", some 136⟩, rules := [{ kind := .prohibition, who := "lead agency", what := "designate non-participating agency as cooperating agency", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "a/3", some 18⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "e/1", some 134⟩], quote := "shall not be designated as a" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f", some 137⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/1", some 138⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of the Army", what := "use best efforts to provide Dashboard information", cond := ["requested by Executive Director"], refs := [⟨UsLaw.Usc.T42.«s4370m–2», "f/1/A", some 139⟩, ⟨UsLaw.Usc.T42.«s4370m–2», "f/1/B", some 140⟩], quote := "shall use best efforts to provide" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/1/A", some 139⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/1/B", some 140⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/1/A", some 139⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of the Army", what := "provide Dashboard information if investment over $200,000,000", amt := "> $200,000,000", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "f/1", some 138⟩], quote := "a total investment of more than" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/1/B", some 140⟩, rules := [{ kind := .duty, who := "Secretary and Secretary of the Army", what := "provide Dashboard information if requiring NEPA EIS", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "f/1", some 138⟩], quote := "an environmental impact statement under NEPA" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4370m–2», "f/2", some 141⟩, rules := [{ kind := .effect, who := "Dashboard inclusion", what := "does not subject non-covered projects to subchapter requirements", refs := [⟨UsLaw.Usc.T42.«s4370m–2», "f/1", some 138⟩], quote := "shall not subject those projects to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141] }
 
@@ -1511,7 +1529,7 @@ noncomputable def c_s4634 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4634», "b/1", some 2⟩, rules := [{ kind := .effect, who := "memorandum of understanding", what := "provide for periodic training of agency personnel", quote := "provides for periodic training of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4634», "b/2", some 3⟩, rules := [{ kind := .effect, who := "memorandum of understanding", what := "address ways lead agency provides assistance and coordination", quote := "addresses ways in which the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4634», "b/3", some 4⟩, rules := [{ kind := .effect, who := "memorandum of understanding", what := "address funding of training assistance and coordination activities", refs := [⟨UsLaw.Usc.T42.«s4634», "c", some 5⟩], quote := "addresses the funding of the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4634», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s4634», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s4634», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "transfer funds to lead agency for training and coordination", exc := ["agency is the lead agency"], when := "fiscal year starting July 6, 2013 and thereafter", amt := ">= $35000", refs := [⟨UsLaw.Usc.T42.«s4634», "b", some 1⟩], quote := "shall transfer to the lead" }] },
       { loc := ⟨UsLaw.Usc.T42.«s4634», "c/2", some 7⟩, rules := [{ kind := .effect, who := "transfer funds cost", what := "be included as part of program or project cost", refs := [⟨UsLaw.Usc.T42.«s4634», "c/1", some 6⟩], quote := "shall be included as part" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
@@ -1669,63 +1687,11 @@ noncomputable def c_s4727 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4727», "", none⟩, rules := [{ kind := .permission, who := "two or more States", what := "enter into interstate compacts or agreements for personnel programs", exc := ["in conflict with any law"], quote := "consent of the Congress is hereby given" }] }],
     worded := [none] }
 
-noncomputable def c_s4728 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4728»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a", some 0⟩, rules := [{ kind := .effect, who := "functions, powers, and duties", what := "be transferred to Office regarding merit personnel standards", refs := [⟨UsLaw.Usc.T42.«s4728», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s4728», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s4728», "a/3", some 5⟩, ⟨UsLaw.Usc.T42.«s4728», "a/4", some 10⟩], quote := "transferred to the Office all functions" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/3/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/3/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/3/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/3/D", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "a/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "b", some 11⟩, rules := [{ kind := .power, who := "Federal agencies", what := "require systems of personnel administration consistent with Office standards", quote := "require as a condition of participation in" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "b/1", some 12⟩, rules := [{ kind := .duty, who := "Office", what := "include statutory merit principles in prescribed standards", refs := [⟨UsLaw.Usc.T42.«s4728», "b", some 11⟩], quote := "include the merit principles in" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "b/2", some 13⟩, rules := [{ kind := .duty, who := "Office", what := "prescribe standards minimizing Federal intervention", refs := [⟨UsLaw.Usc.T42.«s4728», "b", some 11⟩], quote := "prescribed in such a manner as" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "c/1", some 15⟩, rules := [{ kind := .duty, who := "Office", what := "provide consultation and technical advice and assistance to State and local governments", refs := [⟨UsLaw.Usc.T42.«s4728», "a", some 0⟩], quote := "provide consultation and technical advice and" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "c/2", some 16⟩, rules := [{ kind := .duty, who := "Office", what := "advise Federal agencies and recommend and coordinate actions", quote := "advise Federal agencies administering programs of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "d", some 17⟩, rules := [{ kind := .effect, who := "personnel, property, records, and unexpended balances", what := "be transferred to Office as directed by OMB Director", quote := "transferred to the Office at such time" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "e", some 18⟩, rules := [{ kind := .effect, who := "existing personnel standards", what := "continue in effect until modified or superseded by Office", refs := [⟨UsLaw.Usc.T42.«s4728», "a", some 0⟩], quote := "continue in effect until modified or superseded" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "f", some 19⟩, rules := [{ kind := .duty, who := "Office", what := "establish standards and regulations encouraging innovation and allowing diversity", quote := "shall be such as to encourage" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g", some 20⟩, rules := [{ kind := .effect, who := "section and related sections", what := "not authorize control over personnel or prohibit employee participation or protections", refs := [⟨UsLaw.Usc.T42.«s4728», "g/1", some 21⟩, ⟨UsLaw.Usc.T42.«s4728», "g/2", some 22⟩, ⟨UsLaw.Usc.T42.«s4728», "g/3", some 23⟩, ⟨UsLaw.Usc.T42.«s4728», "g/4", some 24⟩, ⟨UsLaw.Usc.T42.«s4728», "g/5", some 25⟩, ⟨UsLaw.Usc.T42.«s4728», "g/6", some 26⟩], quote := "Nothing in this section or in section" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/5", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "g/6", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "h", some 27⟩, rules := [{ kind := .effect, who := "statutory personnel requirements for Federal grants-in-aid", what := "be abolished", exc := ["excepted under paragraphs (1)–(4)"], when := "after October 13, 1979", refs := [⟨UsLaw.Usc.T42.«s4728», "h/1", some 28⟩, ⟨UsLaw.Usc.T42.«s4728», "h/2", some 29⟩, ⟨UsLaw.Usc.T42.«s4728», "h/3", some 30⟩, ⟨UsLaw.Usc.T42.«s4728», "h/4", some 31⟩], quote := "all statutory personnel requirements established as" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "h/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "h/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "h/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s4728», "h/4", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s4741 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4741»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4741», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "strengthen training and development of State and local government personnel", quote := "purpose of this subchapter is to strengthen" }] }],
-    worded := [none] }
-
-noncomputable def c_s4742 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4742»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4742», "a", some 0⟩, rules := [{ kind := .power, who := "Federal agency", what := "admit State and local personnel to agency training programs", quote := "admit State and local government employees and" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4742», "b", some 1⟩, rules := [{ kind := .power, who := "Federal agencies", what := "waive payments for training costs", quote := "waive, in whole or in part, payments" },
-        { kind := .effect, who := "payments received", what := "be credited to appropriation or fund used for training costs", quote := "Payments received by the Federal agency concerned" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s4742», "c", some 2⟩, rules := [{ kind := .power, who := "Office", what := "use authorized appropriations to pay or reimburse initial training costs", quote := "use appropriations authorized by this chapter to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s4331, c_s4332, c_s4333, c_s4334, c_s4335, c_s4336, c_s4336a, c_s4336b, c_s4336c, c_s4336d, c_s4336e, c_s4336f, c_s4342, c_s4343, c_s4344, c_s4345, c_s4346, c_s4346a, c_s4346b, c_s4347, c_s4361b, c_s4361c, c_s4362, c_s4362a, c_s4363, c_s4363a, c_s4364, c_s4365, c_s4366, c_s4367, c_s4368, c_s4368a, c_s4368b, c_s4369, c_s4369a, c_s4370, c_s4370a, c_s4370b, c_s4370c, c_s4370d, c_s4370e, c_s4370f, c_s4370g, c_s4370h, c_s4370i, c_s4370j, c_s4370m, c_s4370m_1, c_s4370m_10, c_s4370m_11, c_s4370m_2, c_s4370m_3, c_s4370m_4, c_s4370m_5, c_s4370m_6, c_s4370m_7, c_s4370m_8, c_s4370m_9, c_s4371, c_s4372, c_s4373, c_s4374, c_s4375, c_s4391, c_s4392, c_s4393, c_s4395, c_s4501, c_s4502, c_s4503, c_s4525, c_s4526, c_s4527, c_s4541, c_s4542, c_s4577, c_s4578, c_s4591, c_s4592, c_s4593, c_s4594, c_s4601, c_s4602, c_s4603, c_s4604, c_s4605, c_s4621, c_s4622, c_s4623, c_s4624, c_s4625, c_s4626, c_s4627, c_s4628, c_s4629, c_s4630, c_s4631, c_s4632, c_s4633, c_s4634, c_s4635, c_s4636, c_s4638, c_s4651, c_s4652, c_s4653, c_s4654, c_s4655, c_s4701, c_s4702, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727, c_s4728, c_s4741, c_s4742]
+noncomputable def all : List Coverage := [c_s4278, c_s4279, c_s4321, c_s4331, c_s4332, c_s4333, c_s4334, c_s4335, c_s4336, c_s4336a, c_s4336b, c_s4336c, c_s4336d, c_s4336e, c_s4336f, c_s4342, c_s4343, c_s4344, c_s4345, c_s4346, c_s4346a, c_s4346b, c_s4347, c_s4361b, c_s4361c, c_s4362, c_s4362a, c_s4363, c_s4363a, c_s4364, c_s4365, c_s4366, c_s4367, c_s4368, c_s4368a, c_s4368b, c_s4369, c_s4369a, c_s4370, c_s4370a, c_s4370b, c_s4370c, c_s4370d, c_s4370e, c_s4370f, c_s4370g, c_s4370h, c_s4370i, c_s4370j, c_s4370m, c_s4370m_1, c_s4370m_10, c_s4370m_11, c_s4370m_2, c_s4370m_3, c_s4370m_4, c_s4370m_5, c_s4370m_6, c_s4370m_7, c_s4370m_8, c_s4370m_9, c_s4371, c_s4372, c_s4373, c_s4374, c_s4375, c_s4391, c_s4392, c_s4393, c_s4395, c_s4501, c_s4502, c_s4503, c_s4525, c_s4526, c_s4527, c_s4541, c_s4542, c_s4577, c_s4578, c_s4591, c_s4592, c_s4593, c_s4594, c_s4601, c_s4602, c_s4603, c_s4604, c_s4605, c_s4621, c_s4622, c_s4623, c_s4624, c_s4625, c_s4626, c_s4627, c_s4628, c_s4629, c_s4630, c_s4631, c_s4632, c_s4633, c_s4634, c_s4635, c_s4636, c_s4638, c_s4651, c_s4652, c_s4653, c_s4654, c_s4655, c_s4701, c_s4702, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s4331, c_s4332, c_s4333, c_s4334, c_s4335, c_s4336, c_s4336a, c_s4336b, c_s4336c, c_s4336d, c_s4336e, c_s4336f, c_s4342, c_s4343, c_s4344, c_s4345, c_s4346, c_s4346a, c_s4346b, c_s4347, c_s4361b, c_s4361c, c_s4362, c_s4362a, c_s4363, c_s4363a, c_s4364, c_s4365, c_s4366, c_s4367, c_s4368, c_s4368a, c_s4368b].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s4278, c_s4279, c_s4321, c_s4331, c_s4332, c_s4333, c_s4334, c_s4335, c_s4336, c_s4336a, c_s4336b, c_s4336c, c_s4336d, c_s4336e, c_s4336f, c_s4342, c_s4343, c_s4344, c_s4345, c_s4346, c_s4346a, c_s4346b, c_s4347, c_s4361b, c_s4361c, c_s4362, c_s4362a, c_s4363, c_s4363a, c_s4364, c_s4365, c_s4366, c_s4367, c_s4368, c_s4368a, c_s4368b].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s4369, c_s4369a, c_s4370, c_s4370a, c_s4370b, c_s4370c, c_s4370d, c_s4370e, c_s4370f, c_s4370g, c_s4370h, c_s4370i, c_s4370j, c_s4370m, c_s4370m_1, c_s4370m_10, c_s4370m_11, c_s4370m_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s4370m_3, c_s4370m_4, c_s4370m_5, c_s4370m_6, c_s4370m_7, c_s4370m_8, c_s4370m_9, c_s4371, c_s4372, c_s4373, c_s4374, c_s4375, c_s4391, c_s4392, c_s4393, c_s4395, c_s4501, c_s4502, c_s4503, c_s4525, c_s4526, c_s4527, c_s4541, c_s4542, c_s4577, c_s4578, c_s4591, c_s4592, c_s4593, c_s4594, c_s4601, c_s4602, c_s4603, c_s4604, c_s4605, c_s4621, c_s4622].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s4623, c_s4624, c_s4625, c_s4626, c_s4627, c_s4628, c_s4629, c_s4630, c_s4631, c_s4632, c_s4633, c_s4634, c_s4635, c_s4636, c_s4638, c_s4651, c_s4652, c_s4653, c_s4654, c_s4655, c_s4701, c_s4702, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727, c_s4728, c_s4741, c_s4742].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s4623, c_s4624, c_s4625, c_s4626, c_s4627, c_s4628, c_s4629, c_s4630, c_s4631, c_s4632, c_s4633, c_s4634, c_s4635, c_s4636, c_s4638, c_s4651, c_s4652, c_s4653, c_s4654, c_s4655, c_s4701, c_s4702, c_s4721, c_s4722, c_s4723, c_s4724, c_s4725, c_s4726, c_s4727].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N10

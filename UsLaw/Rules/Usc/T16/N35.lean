@@ -7,6 +7,20 @@ import UsLaw.Usc.T40.S0
 namespace UsLaw.Rules.Usc.T16.N35
 open UsLaw
 
+noncomputable def c_s555b : Coverage :=
+  { sec := UsLaw.Usc.T16.«s555b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s555b», "", none⟩, rules := [{ kind := .effect, who := "Forest Service funds", what := "available for sidewalk, curb, or street paving expenses", quote := "shall be available for expenses" }] }],
+    worded := [none] }
+
+noncomputable def c_s556 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s556»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s556», "", none⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Forest Service appropriations for officer travel expenses", exc := ["traveling on business directly connected with Service"], quote := "No part of any funds" },
+        { kind := .prohibition, who := "anyone", what := "use Forest Service appropriations for newspaper or magazine articles", exc := ["scientific or technical articles for scientific publications"], quote := "nor shall any such funds" },
+        { kind := .permission, who := "Forest Service", what := "give facts or official information without discrimination", quote := "this shall not prevent the giving" }] }],
+    worded := [none] }
+
 noncomputable def c_s556b : Coverage :=
   { sec := UsLaw.Usc.T16.«s556b»,
     items := [
@@ -951,41 +965,8 @@ noncomputable def c_s583j_1 : Coverage :=
         { kind := .exemption, who := "Foundation officers and employees", what := "appointment and pay exempt from title 5 competitive service and classification laws", quote := "appointed without regard to the provisions of title 5" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s583j_2 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s583j–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Foundation", what := "have perpetual succession", quote := "shall have perpetual succession" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Foundation", what := "conduct business throughout States, territories, possessions, and foreign countries", quote := "may conduct business throughout the several States" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Foundation", what := "maintain principal offices in Washington, D.C. metropolitan area", scope := "Washington, D.C. metropolitan area", quote := "shall have its principal offices" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Foundation", what := "maintain designated agent in District of Columbia for service of process", scope := "District of Columbia", quote := "shall at all times maintain a designated agent" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "b", some 5⟩, rules := [{ kind := .effect, who := "person serving process", what := "service upon designated agent or agent business address is service upon Foundation", refs := [⟨UsLaw.Usc.T16.«s583j–2», "a/4", some 4⟩], quote := "shall be deemed as service upon or notice" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "c", some 6⟩, rules := [{ kind := .effect, who := "Foundation", what := "official seal selected by Board shall be judicially noticed", quote := "official seal selected by the Board which shall be judicially noticed" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d", some 7⟩, rules := [{ kind := .power, who := "Foundation", what := "exercise usual D.C. corporate powers and enumerated operational powers", refs := [⟨UsLaw.Usc.T16.«s583j–2», "d/1", some 8⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/2", some 9⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/3", some 10⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/4", some 11⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/5", some 12⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/6", some 13⟩, ⟨UsLaw.Usc.T16.«s583j–2», "d/7", some 14⟩], quote := "usual powers of a corporation in the District" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/1", some 8⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/2", some 9⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/3", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/4", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/5", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/6", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "d/7", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "e/1", some 16⟩, rules := [{ kind := .power, who := "Foundation", what := "acquire, hold, and dispose of real property interests including encumbered gifts", quote := "Foundation may acquire, hold and dispose of lands" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "condemn Foundation lands determined valuable by Chief of Forest Service", quote := "No lands or waters, or interests therein" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "e/3", some 18⟩, rules := [{ kind := .exemption, who := "Foundation", what := "Foundation, its income, property, and transactions are exempt from all taxation", quote := "exempt from all Federal, State, and local taxation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–2», "e/4", some 19⟩, rules := [{ kind := .effect, who := "donor", what := "transfers to Foundation treated as tax-exempt organization contributions under IRC", quote := "treated as contributions, gifts, or transfers" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s583j_3 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s583j–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s583j–3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide $500,000 per year for startup expenses for two years", when := "two years beginning October 1, 1992", amt := "$500,000 per year", quote := "Secretary is authorized to provide to the Foundation" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide matching funds for Foundation administrative and project expenses", when := "fiscal years 2016 through 2023", quote := "Secretary is authorized to provide matching funds" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s583j–3», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide Foundation use of Department personnel, facilities, and equipment", quote := "Secretary may provide the Foundation use" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s556b, c_s556c, c_s556d, c_s556e, c_s556f, c_s556g, c_s556h, c_s556i, c_s557, c_s557a, c_s558a, c_s558b, c_s558c, c_s558d, c_s558e, c_s558f, c_s558g, c_s559, c_s559a, c_s559b, c_s559c, c_s559d, c_s559e, c_s559f, c_s559g, c_s560, c_s562, c_s562a, c_s562b, c_s563, c_s565a, c_s565a_1, c_s565a_2, c_s565a_3, c_s565b, c_s566b, c_s567a, c_s567b, c_s567c, c_s568, c_s568a, c_s569, c_s570, c_s571c, c_s572, c_s572a, c_s574, c_s575, c_s576, c_s576a, c_s576b, c_s576c, c_s576d, c_s577, c_s577a, c_s577b, c_s577c, c_s577d, c_s577d_1, c_s577e, c_s577f, c_s577g, c_s577g_1, c_s577h, c_s579a, c_s579b, c_s579c, c_s579c_1, c_s579d, c_s579e, c_s579f, c_s580, c_s580a, c_s580b, c_s580c, c_s580d, c_s580e, c_s580f, c_s580g, c_s580h, c_s580i, c_s580j, c_s580k, c_s580l, c_s580m, c_s580n, c_s580o, c_s580p, c_s580p_1, c_s580p_2, c_s580p_3, c_s580p_4, c_s580q, c_s581i_1, c_s581j, c_s581k, c_s582, c_s582a, c_s582a_1, c_s582a_2, c_s582a_3, c_s582a_4, c_s582a_5, c_s582a_6, c_s582a_7, c_s582a_8, c_s583, c_s583a, c_s583b, c_s583c, c_s583d, c_s583e, c_s583f, c_s583g, c_s583h, c_s583i, c_s583j, c_s583j_1, c_s583j_2, c_s583j_3]
+noncomputable def all : List Coverage := [c_s555b, c_s556, c_s556b, c_s556c, c_s556d, c_s556e, c_s556f, c_s556g, c_s556h, c_s556i, c_s557, c_s557a, c_s558a, c_s558b, c_s558c, c_s558d, c_s558e, c_s558f, c_s558g, c_s559, c_s559a, c_s559b, c_s559c, c_s559d, c_s559e, c_s559f, c_s559g, c_s560, c_s562, c_s562a, c_s562b, c_s563, c_s565a, c_s565a_1, c_s565a_2, c_s565a_3, c_s565b, c_s566b, c_s567a, c_s567b, c_s567c, c_s568, c_s568a, c_s569, c_s570, c_s571c, c_s572, c_s572a, c_s574, c_s575, c_s576, c_s576a, c_s576b, c_s576c, c_s576d, c_s577, c_s577a, c_s577b, c_s577c, c_s577d, c_s577d_1, c_s577e, c_s577f, c_s577g, c_s577g_1, c_s577h, c_s579a, c_s579b, c_s579c, c_s579c_1, c_s579d, c_s579e, c_s579f, c_s580, c_s580a, c_s580b, c_s580c, c_s580d, c_s580e, c_s580f, c_s580g, c_s580h, c_s580i, c_s580j, c_s580k, c_s580l, c_s580m, c_s580n, c_s580o, c_s580p, c_s580p_1, c_s580p_2, c_s580p_3, c_s580p_4, c_s580q, c_s581i_1, c_s581j, c_s581k, c_s582, c_s582a, c_s582a_1, c_s582a_2, c_s582a_3, c_s582a_4, c_s582a_5, c_s582a_6, c_s582a_7, c_s582a_8, c_s583, c_s583a, c_s583b, c_s583c, c_s583d, c_s583e, c_s583f, c_s583g, c_s583h, c_s583i, c_s583j, c_s583j_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s556b, c_s556c, c_s556d, c_s556e, c_s556f, c_s556g, c_s556h, c_s556i, c_s557, c_s557a, c_s558a, c_s558b, c_s558c, c_s558d, c_s558e, c_s558f, c_s558g, c_s559, c_s559a, c_s559b, c_s559c, c_s559d, c_s559e, c_s559f, c_s559g, c_s560, c_s562, c_s562a, c_s562b, c_s563, c_s565a, c_s565a_1, c_s565a_2, c_s565a_3, c_s565b, c_s566b, c_s567a, c_s567b, c_s567c, c_s568, c_s568a, c_s569, c_s570, c_s571c, c_s572, c_s572a, c_s574, c_s575, c_s576, c_s576a, c_s576b, c_s576c, c_s576d, c_s577, c_s577a, c_s577b, c_s577c, c_s577d, c_s577d_1, c_s577e, c_s577f, c_s577g, c_s577g_1, c_s577h, c_s579a, c_s579b, c_s579c, c_s579c_1, c_s579d, c_s579e, c_s579f, c_s580, c_s580a, c_s580b, c_s580c, c_s580d, c_s580e, c_s580f, c_s580g, c_s580h, c_s580i, c_s580j, c_s580k, c_s580l, c_s580m, c_s580n, c_s580o, c_s580p, c_s580p_1, c_s580p_2, c_s580p_3, c_s580p_4, c_s580q, c_s581i_1, c_s581j, c_s581k, c_s582, c_s582a, c_s582a_1, c_s582a_2, c_s582a_3, c_s582a_4, c_s582a_5, c_s582a_6, c_s582a_7, c_s582a_8, c_s583, c_s583a, c_s583b, c_s583c, c_s583d, c_s583e, c_s583f, c_s583g, c_s583h, c_s583i, c_s583j, c_s583j_1, c_s583j_2, c_s583j_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s555b, c_s556, c_s556b, c_s556c, c_s556d, c_s556e, c_s556f, c_s556g, c_s556h, c_s556i, c_s557, c_s557a, c_s558a, c_s558b, c_s558c, c_s558d, c_s558e, c_s558f, c_s558g, c_s559, c_s559a, c_s559b, c_s559c, c_s559d, c_s559e, c_s559f, c_s559g, c_s560, c_s562, c_s562a, c_s562b, c_s563, c_s565a, c_s565a_1, c_s565a_2, c_s565a_3, c_s565b, c_s566b, c_s567a, c_s567b, c_s567c, c_s568, c_s568a, c_s569, c_s570, c_s571c, c_s572, c_s572a, c_s574, c_s575, c_s576, c_s576a, c_s576b, c_s576c, c_s576d, c_s577, c_s577a, c_s577b, c_s577c, c_s577d, c_s577d_1, c_s577e, c_s577f, c_s577g, c_s577g_1, c_s577h, c_s579a, c_s579b, c_s579c, c_s579c_1, c_s579d, c_s579e, c_s579f, c_s580, c_s580a, c_s580b, c_s580c, c_s580d, c_s580e, c_s580f, c_s580g, c_s580h, c_s580i, c_s580j, c_s580k, c_s580l, c_s580m, c_s580n, c_s580o, c_s580p, c_s580p_1, c_s580p_2, c_s580p_3, c_s580p_4, c_s580q, c_s581i_1, c_s581j, c_s581k, c_s582, c_s582a, c_s582a_1, c_s582a_2, c_s582a_3, c_s582a_4, c_s582a_5, c_s582a_6, c_s582a_7, c_s582a_8, c_s583, c_s583a, c_s583b, c_s583c, c_s583d, c_s583e, c_s583f, c_s583g, c_s583h, c_s583i, c_s583j, c_s583j_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N35

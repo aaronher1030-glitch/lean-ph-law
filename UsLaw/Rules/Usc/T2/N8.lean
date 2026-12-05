@@ -322,7 +322,7 @@ noncomputable def c_s6611 : Coverage :=
   { sec := UsLaw.Usc.T2.«s6611»,
     items := [
       { loc := ⟨UsLaw.Usc.T2.«s6611», "a", some 0⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "transfer sums to expenses appropriations account", cond := ["approved by Senate Appropriations Committee"], quote := "authorized, with the approval of the Senate" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T2.«s6611», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "Sergeant at Arms Business Continuity and Disaster Recovery Fund", refs := [⟨UsLaw.Usc.T2.«s6611», "b/2", some 5⟩], quote := "the term “Fund” means the Sergeant" }] },
       { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1/B", some 4⟩, rules := [{ kind := .definition, who := "Sergeant at Arms", what := "Sergeant at Arms and Doorkeeper of the Senate", quote := "the term “Sergeant at Arms” means" }] },

@@ -11,6 +11,14 @@ import UsLaw.Usc.T41.S0
 namespace UsLaw.Rules.Usc.T16.N19
 open UsLaw
 
+noncomputable def c_s8211 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s8211»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s8211», "", none⟩, rules := [{ kind := .exemption, who := "Board and any Partnership", what := "Federal Advisory Committee Act does not apply", refs := [⟨UsLaw.Usc.T16.«s8211», "1", some 0⟩, ⟨UsLaw.Usc.T16.«s8211», "2", some 1⟩], quote := "shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8211», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s8211», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
 noncomputable def c_s8212 : Coverage :=
   { sec := UsLaw.Usc.T16.«s8212»,
     items := [
@@ -43,7 +51,7 @@ noncomputable def c_s8212 : Coverage :=
 noncomputable def c_s8213 : Coverage :=
   { sec := UsLaw.Usc.T16.«s8213»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s8213», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8213», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8213», "1", some 0⟩, rules := [{ kind := .purpose, who := "Partnership designated under chapter", what := "sole purpose of promoting fish conservation", quote := "shall be for the sole purpose" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8213», "2", some 1⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "use Partnership to implement regulatory authority", quote := "shall not be used to implement" }] }],
     worded := [none, some 0, some 1] }
@@ -224,8 +232,8 @@ noncomputable def c_s8422 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "issue guidance for recreational climbing activities on covered Federal land", when := "not later than July 4, 2026", refs := [⟨UsLaw.Usc.T16.«s8422», "g", some 8⟩], quote := "issue guidance for recreational climbing activities" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8422», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "ensure guidance requires compliance with applicable laws on covered land", refs := [⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s8422», "g", some 8⟩], quote := "guidance issued under subsection (a) shall" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8422», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "recognize recreational climbing is appropriate use within National Wilderness Preservation System", refs := [⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s8422», "c/1", some 3⟩, ⟨UsLaw.Usc.T16.«s8422», "c/2", some 4⟩], quote := "guidance issued under subsection (a) shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8422», "c/1", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8422», "c/2", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8422», "c/1", some 3⟩, rules := [{ kind := .right, who := "public", what := "engage in recreational climbing in wilderness", cond := ["in accordance with Wilderness Act"], quote := "in accordance with the Wilderness Act" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8422», "c/2", some 4⟩, rules := [{ kind := .right, who := "public", what := "engage in recreational climbing in wilderness", cond := ["subject to Secretary's appropriate terms"], quote := "subject to any terms and conditions" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8422», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "describe requirements for placement and maintenance of fixed anchors", refs := [⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩], quote := "describe the requirements, if any, for" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8422», "e", some 6⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "include direction providing for continued use and maintenance of routes", refs := [⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩], quote := "include direction providing for the continued" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8422», "f", some 7⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "provide opportunities for public comment before finalizing guidance", when := "before finalizing guidance under (a)", refs := [⟨UsLaw.Usc.T16.«s8422», "a", some 0⟩], quote := "provide opportunities for public comment with" }] },
@@ -261,11 +269,11 @@ noncomputable def c_s8423 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/ii/I", some 22⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "include significantly modified landscapes, berms, or buffer distances", refs := [⟨UsLaw.Usc.T16.«s8423», "b/3/A", some 13⟩], quote := "significantly modified landscapes, including berms" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/ii/II", some 23⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "include designated firing line at target shooting range", refs := [⟨UsLaw.Usc.T16.«s8423», "b/3/A", some 13⟩], quote := "a designated firing line; and" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii", some 24⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "include shade structures, trash containers, restrooms, benches, or other features", refs := [⟨UsLaw.Usc.T16.«s8423», "b/3/A", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/I", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/II", some 26⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/III", some 27⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/IV", some 28⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/V", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/I", some 25⟩, rules := [{ kind := .permission, who := "target shooting range", what := "include shade structures", quote := "shade structures;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/II", some 26⟩, rules := [{ kind := .permission, who := "target shooting range", what := "include trash containers", quote := "trash containers;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/III", some 27⟩, rules := [{ kind := .permission, who := "target shooting range", what := "include restrooms", quote := "restrooms;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/IV", some 28⟩, rules := [{ kind := .permission, who := "target shooting range", what := "include benches", quote := "benches; and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/B/iii/V", some 29⟩, rules := [{ kind := .permission, who := "target shooting range", what := "include other features Secretary deems necessary", quote := "any other features that the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8423», "b/3/C", some 30⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "consider range on Recreation and Public Purposes Act land compliant", refs := [⟨UsLaw.Usc.T16.«s8423», "b/3/A", some 13⟩, ⟨UsLaw.Usc.T16.«s8423», "b/3/B", some 16⟩], quote := "may consider a target shooting range" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8423», "c", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8423», "c/1", some 32⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "subject management of range to conditions necessary for safe use", refs := [⟨UsLaw.Usc.T16.«s8423», "c/1/A", some 33⟩, ⟨UsLaw.Usc.T16.«s8423», "c/1/B", some 34⟩], quote := "subject to such conditions as the" }] },
@@ -289,7 +297,7 @@ noncomputable def c_s8423 : Coverage :=
 noncomputable def c_s8424 : Coverage :=
   { sec := UsLaw.Usc.T16.«s8424»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s8424», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8424», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8424», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Recreation Area", what := "recreation area and grounds shown on Ouachita Camping Restoration map", quote := "“Recreation Area” means the recreation" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8424», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "“Secretary” means the Secretary of Agriculture" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8424», "b", some 3⟩, rules := [] },
@@ -542,8 +550,8 @@ noncomputable def c_s8452 : Coverage :=
   { sec := UsLaw.Usc.T16.«s8452»,
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s8452», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary and Chief of the Forest Service", what := "enter into agreement with Secretary of Commerce for broadband infrastructure", cond := ["appropriations are available"], refs := [⟨UsLaw.Usc.T16.«s8452», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s8452», "a/2", some 2⟩], quote := "shall enter into an agreement with" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8452», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8452», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8452», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary and Chief", what := "enter into agreement with Commerce Secretary", cond := ["appropriations are available"], quote := "subject to the availability of appropriations;" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8452», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary and Chief", what := "enter into agreement with Commerce Secretary", cond := ["in accordance with applicable law"], quote := "in accordance with applicable law." }] },
       { loc := ⟨UsLaw.Usc.T16.«s8452», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary and Chief of the Forest Service", what := "make publicly available priority broadband list, cost estimates, and barrier list", when := "by 2028-01-04 and annually through fiscal year 2031", refs := [⟨UsLaw.Usc.T16.«s8452», "b/1", some 4⟩, ⟨UsLaw.Usc.T16.«s8452», "b/2", some 5⟩, ⟨UsLaw.Usc.T16.«s8452», "b/3", some 8⟩, ⟨UsLaw.Usc.T16.«s8452», "c", some 11⟩], quote := "shall make publicly available—" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8452», "b/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8452», "b/2", some 5⟩, rules := [] },
@@ -640,7 +648,7 @@ noncomputable def c_s8462 : Coverage :=
 noncomputable def c_s8463 : Coverage :=
   { sec := UsLaw.Usc.T16.«s8463»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s8463», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8463», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8463», "a/1", some 1⟩, rules := [{ kind := .definition, who := "independent evaluator", what := "individual or entity selected to make determinations and reports", refs := [⟨UsLaw.Usc.T16.«s8463», "e", some 69⟩], quote := "The term “independent evaluator” means an individual" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8463», "a/2", some 2⟩, rules := [{ kind := .definition, who := "National Forest System land", what := "land in the National Forest System", quote := "The term “National Forest System land” means land" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8463», "a/3", some 3⟩, rules := [{ kind := .definition, who := "pay-for-performance agreement", what := "mutual benefit agreement for pay-for-performance project meeting criteria", refs := [⟨UsLaw.Usc.T16.«s8463», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T16.«s8463», "a/3/B", some 7⟩], quote := "The term “pay-for-performance agreement” means a mutual benefit" }] },
@@ -843,9 +851,9 @@ noncomputable def c_s8482 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s8482», "a/2/A", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8482», "a/2/B", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8482», "b", some 10⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "select high-priority trails under specified criteria and minimum units", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s8482», "b/1", some 11⟩, ⟨UsLaw.Usc.T16.«s8482», "b/2", some 12⟩, ⟨UsLaw.Usc.T16.«s8482», "b/3", some 13⟩], quote := "Secretary concerned shall select high-priority trails" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/1", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/2", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/3", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "select high-priority trails in consultation with stakeholders", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩], quote := "in consultation with stakeholders, including veterans" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "select high-priority trails geographically equitably", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩], quote := "in a geographically equitable manner; and" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8482», "b/3", some 13⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "select high-priority trails in at least 15 units", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩], quote := "in no fewer than 15 units" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8482», "c", some 14⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "rely on prior assessments or gathered data for trail assessment", when := "prior to January 4, 2025", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩], quote := "Secretary concerned may, to the extent" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8482», "d", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8482», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "identify opportunities to replace trail signage and publicly available information", when := "not later than 7 years after January 4, 2025", refs := [⟨UsLaw.Usc.T16.«s8482», "a/1", some 1⟩], quote := "Secretary concerned shall identify opportunities to replace" }] },
@@ -1124,8 +1132,8 @@ noncomputable def c_s8542 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s8542», "b/4/B", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8542», "c", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8542», "c/1", some 11⟩, rules := [{ kind := .permission, who := "recreation service provider holding specified permit", what := "notify of inability to use days and surrender unused days", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8542», "c/1/A", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s8542», "c/1/B", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8542», "c/1/A", some 12⟩, rules := [{ kind := .permission, who := "recreation service provider", what := "notify Secretary of inability to use visitor-use days", refs := [⟨UsLaw.Usc.T16.«s8542», "c/1", some 11⟩], quote := "notify the Secretary concerned of an" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s8542», "c/1/B", some 13⟩, rules := [{ kind := .permission, who := "recreation service provider", what := "surrender unused visitor-use days for reassignment", refs := [⟨UsLaw.Usc.T16.«s8542», "c/1", some 11⟩], quote := "surrender to the Secretary concerned the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8542», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "determine and notify provider whether unused day meets requirement", when := "before surrender on provider's request", refs := [⟨UsLaw.Usc.T16.«s8542», "c/1/B", some 13⟩], quote := "shall, on the request of the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8542», "d", some 15⟩, rules := [{ kind := .effect, who := "section", what := "does not affect authority, regulations, or decisions regarding electric bicycles", quote := "Nothing in this section affects any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
@@ -1234,7 +1242,7 @@ noncomputable def c_s8548 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s8548», "b/3", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8548», "c", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8548», "c/1", some 10⟩, rules := [{ kind := .prohibition, who := "Federal land management agency", what := "prohibit exculpatory agreements between recreation service provider and customer", exc := ["exculpatory agreement violates paragraph (2)"], refs := [⟨UsLaw.Usc.T16.«s8548», "c/2", some 11⟩], quote := "shall not implement, administer, or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s8548», "c/2", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s8548», "c/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s8548», "c/2/A", some 12⟩, rules := [{ kind := .duty, who := "exculpatory agreement", what := "shield United States from liability if allowable under Federal law", quote := "shall shield the United States from" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8548», "c/2/B", some 13⟩, rules := [{ kind := .prohibition, who := "exculpatory agreement", what := "waive liability non-waivable under State law or for gross negligence", quote := "shall not waive any liability of" }] },
       { loc := ⟨UsLaw.Usc.T16.«s8548», "c/3", some 14⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "review and revise policies on exculpatory agreements for consistency", when := "by January 4, 2027", refs := [⟨UsLaw.Usc.T16.«s8548», "c/3/A", some 15⟩, ⟨UsLaw.Usc.T16.«s8548», "c/3/B", some 16⟩], quote := "review the policies of the Secretaries" }] },
@@ -1880,17 +1888,11 @@ noncomputable def c_s402c : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s402c», "", none⟩, rules := [{ kind := .effect, who := "United States", what := "add specified lands to Bryce Canyon National Park", refs := [⟨UsLaw.Usc.T16.«s346», "", none⟩, ⟨UsLaw.Usc.T16.«s401», "", none⟩, ⟨UsLaw.Usc.T16.«s402», "", none⟩], quote := "added to and made a part" }] }],
     worded := [none] }
 
-noncomputable def c_s402d : Coverage :=
-  { sec := UsLaw.Usc.T16.«s402d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s402d», "", none⟩, rules := [{ kind := .power, who := "President of the United States", what := "add specified lands by Executive proclamation", cond := ["joint recommendation of Interior and Agriculture"], scope := "Utah", quote := "authorized, upon the joint recommendation of" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s8212, c_s8213, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8401, c_s8411, c_s8412, c_s8413, c_s8421, c_s8422, c_s8423, c_s8424, c_s8425, c_s8426, c_s8441, c_s8442, c_s8443, c_s8451, c_s8452, c_s8453, c_s8461, c_s8462, c_s8463, c_s8464, c_s8471, c_s8481, c_s8482, c_s8483, c_s8484, c_s8485, c_s8486, c_s8487, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8521, c_s8531, c_s8541, c_s8542, c_s8543, c_s8544, c_s8545, c_s8546, c_s8547, c_s8548, c_s8549, c_s8550, c_s8561, c_s8571, c_s8572, c_s8573, c_s8574, c_s355, c_s355a, c_s361, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s362, c_s363, c_s364, c_s365, c_s366, c_s367, c_s368, c_s369, c_s370a, c_s371, c_s372, c_s372a, c_s373, c_s374, c_s391, c_s391a, c_s391b, c_s391b_1, c_s391c, c_s391d, c_s392, c_s392a, c_s392b, c_s392c, c_s393, c_s394, c_s395, c_s395c, c_s395d, c_s396, c_s396a, c_s396b, c_s396c, c_s396d, c_s396e, c_s396f, c_s397, c_s397a, c_s397b, c_s397c, c_s397d, c_s398, c_s398a, c_s398c, c_s398d, c_s398e, c_s398f, c_s401, c_s402, c_s402a, c_s402b, c_s402c, c_s402d]
+noncomputable def all : List Coverage := [c_s8211, c_s8212, c_s8213, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8401, c_s8411, c_s8412, c_s8413, c_s8421, c_s8422, c_s8423, c_s8424, c_s8425, c_s8426, c_s8441, c_s8442, c_s8443, c_s8451, c_s8452, c_s8453, c_s8461, c_s8462, c_s8463, c_s8464, c_s8471, c_s8481, c_s8482, c_s8483, c_s8484, c_s8485, c_s8486, c_s8487, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8521, c_s8531, c_s8541, c_s8542, c_s8543, c_s8544, c_s8545, c_s8546, c_s8547, c_s8548, c_s8549, c_s8550, c_s8561, c_s8571, c_s8572, c_s8573, c_s8574, c_s355, c_s355a, c_s361, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s362, c_s363, c_s364, c_s365, c_s366, c_s367, c_s368, c_s369, c_s370a, c_s371, c_s372, c_s372a, c_s373, c_s374, c_s391, c_s391a, c_s391b, c_s391b_1, c_s391c, c_s391d, c_s392, c_s392a, c_s392b, c_s392c, c_s393, c_s394, c_s395, c_s395c, c_s395d, c_s396, c_s396a, c_s396b, c_s396c, c_s396d, c_s396e, c_s396f, c_s397, c_s397a, c_s397b, c_s397c, c_s397d, c_s398, c_s398a, c_s398c, c_s398d, c_s398e, c_s398f, c_s401, c_s402, c_s402a, c_s402b, c_s402c]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s8212, c_s8213, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8401, c_s8411, c_s8412, c_s8413, c_s8421, c_s8422, c_s8423, c_s8424, c_s8425, c_s8426, c_s8441].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s8211, c_s8212, c_s8213, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8401, c_s8411, c_s8412, c_s8413, c_s8421, c_s8422, c_s8423, c_s8424, c_s8425, c_s8426, c_s8441].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s8442, c_s8443, c_s8451, c_s8452, c_s8453, c_s8461, c_s8462, c_s8463, c_s8464].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s8471, c_s8481, c_s8482, c_s8483, c_s8484, c_s8485, c_s8486, c_s8487, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8521, c_s8531, c_s8541, c_s8542, c_s8543, c_s8544, c_s8545, c_s8546].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s8547, c_s8548, c_s8549, c_s8550, c_s8561, c_s8571, c_s8572, c_s8573, c_s8574, c_s355, c_s355a, c_s361, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s362, c_s363, c_s364, c_s365, c_s366, c_s367, c_s368, c_s369, c_s370a, c_s371, c_s372, c_s372a, c_s373, c_s374, c_s391, c_s391a, c_s391b, c_s391b_1, c_s391c, c_s391d, c_s392, c_s392a, c_s392b, c_s392c, c_s393, c_s394, c_s395, c_s395c, c_s395d, c_s396, c_s396a, c_s396b, c_s396c, c_s396d, c_s396e, c_s396f, c_s397, c_s397a, c_s397b, c_s397c, c_s397d, c_s398, c_s398a, c_s398c, c_s398d, c_s398e, c_s398f, c_s401, c_s402, c_s402a, c_s402b, c_s402c, c_s402d].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s8547, c_s8548, c_s8549, c_s8550, c_s8561, c_s8571, c_s8572, c_s8573, c_s8574, c_s355, c_s355a, c_s361, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s362, c_s363, c_s364, c_s365, c_s366, c_s367, c_s368, c_s369, c_s370a, c_s371, c_s372, c_s372a, c_s373, c_s374, c_s391, c_s391a, c_s391b, c_s391b_1, c_s391c, c_s391d, c_s392, c_s392a, c_s392b, c_s392c, c_s393, c_s394, c_s395, c_s395c, c_s395d, c_s396, c_s396a, c_s396b, c_s396c, c_s396d, c_s396e, c_s396f, c_s397, c_s397a, c_s397b, c_s397c, c_s397d, c_s398, c_s398a, c_s398c, c_s398d, c_s398e, c_s398f, c_s401, c_s402, c_s402a, c_s402b, c_s402c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N19

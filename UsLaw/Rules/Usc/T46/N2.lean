@@ -251,10 +251,10 @@ noncomputable def c_s8103 : Coverage :=
       { loc := ⟨UsLaw.Usc.T46.«s8103», "j", some 36⟩, rules := [{ kind := .exemption, who := "riding gang member", what := "section does not apply", quote := "This section does not apply to an individual" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8103», "k", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1", some 38⟩, rules := [{ kind := .duty, who := "unlicensed seaman", what := "be qualified citizen, national, permanent resident, authorized alien, or USMMA enrollee", scope := "large passenger vessel", refs := [⟨UsLaw.Usc.T46.«s8103», "k/1/A", some 39⟩, ⟨UsLaw.Usc.T46.«s8103», "k/1/B", some 40⟩, ⟨UsLaw.Usc.T46.«s8103», "k/1/C", some 41⟩, ⟨UsLaw.Usc.T46.«s8103», "k/1/D", some 42⟩], quote := "Each unlicensed seaman on a large" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/A", some 39⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/B", some 40⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/C", some 41⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/D", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/A", some 39⟩, rules := [{ kind := .right, who := "citizen or noncitizen national", what := "serve as unlicensed seaman on large passenger vessel", quote := "a citizen or noncitizen national of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/B", some 40⟩, rules := [{ kind := .right, who := "permanent resident alien", what := "serve as unlicensed seaman on large passenger vessel", quote := "an alien lawfully admitted to the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/C", some 41⟩, rules := [{ kind := .right, who := "authorized alien employee", what := "serve as unlicensed seaman on large passenger vessel", cond := ["meets requirements of paragraph (3)(A)"], refs := [⟨UsLaw.Usc.T46.«s8103», "k/3/A", some 47⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/D/i", some 35⟩], quote := "an alien allowed to be employed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s8103», "k/1/D", some 42⟩, rules := [{ kind := .right, who := "enrolled foreign national", what := "serve as unlicensed seaman on large passenger vessel", quote := "a foreign national who is enrolled" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8103», "k/2", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T46.«s8103», "k/2/A", some 44⟩, rules := [{ kind := .effect, who := "large passenger vessel", what := "at most 25 percent unlicensed seamen may be subparagraph (B) or (C) aliens", exc := ["period under subparagraph (B) applies"], amt := "25 percent", refs := [⟨UsLaw.Usc.T46.«s8103», "k/1/B", some 40⟩, ⟨UsLaw.Usc.T46.«s8103», "k/1/C", some 41⟩, ⟨UsLaw.Usc.T46.«s8103», "k/2/B", some 45⟩], quote := "Not more than 25 percent of the unlicensed" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8103», "k/2/B", some 45⟩, rules := [{ kind := .effect, who := "large passenger vessel", what := "at most 50 percent unlicensed seamen may be subparagraph (B) or (C) aliens", amt := "50 percent", refs := [⟨UsLaw.Usc.T46.«s8103», "k/1/B", some 40⟩, ⟨UsLaw.Usc.T46.«s8103», "k/1/C", some 41⟩], quote := "not more than 50 percent of the unlicensed" }] },
@@ -406,7 +406,7 @@ noncomputable def c_s8301 : Coverage :=
       { loc := ⟨UsLaw.Usc.T46.«s8301», "b/2", some 10⟩, rules := [{ kind := .duty, who := "offshore supply vessel of at least 6,000 gross tons", what := "engage 2 mates if under 600 miles, 3 mates if 600+ miles", refs := [⟨UsLaw.Usc.T46.«s8104», "g/2", some 17⟩], quote := "shall have at least two licensed mates" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8301», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate offshore supply vessel over 200 tons without licensed engineer", quote := "may not be operated without a licensed" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8301», "c", some 12⟩, rules := [{ kind := .exemption, who := "fishing vessel, whaling vessel, on-location MODU, yacht", what := "subsection (a) does not apply", refs := [⟨UsLaw.Usc.T46.«s8301», "a", some 0⟩], quote := "Subsection (a) of this section does" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s8301», "d", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T46.«s8301», "d", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T46.«s8301», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend any part of chapter during proclaimed national emergency", quote := "suspend any part of this chapter during" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8301», "d/2", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "increase number of licensed individuals if vessel insufficiently manned", quote := "increase the number of licensed individuals" }] },
       { loc := ⟨UsLaw.Usc.T46.«s8301», "e", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe minimum number of licensed individuals for oil spill response vessel", quote := "prescribe the minimum number of licensed individuals" }] }],
@@ -1287,13 +1287,16 @@ noncomputable def c_s11505 : Coverage :=
 noncomputable def c_s11506 : Coverage :=
   { sec := UsLaw.Usc.T46.«s11506»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s11506», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T46.«s11506», "", none⟩, rules := [{ kind := .prohibition, who := "seaman", what := "wear sheath knife on board vessel", exc := ["with consent of the master"], quote := "may not wear a sheath knife" },
+        { kind := .duty, who := "master", what := "inform each seaman of prohibition before engagement", refs := [⟨UsLaw.Usc.T46.«s11506», "", none⟩], quote := "shall inform each seaman of this" },
+        { kind := .penalty, who := "master", what := "civil penalty of $50 for failing to advise", amt := "$50", quote := "liable to the United States Government" }] }],
     worded := [none] }
 
 noncomputable def c_s11507 : Coverage :=
   { sec := UsLaw.Usc.T46.«s11507»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s11507», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T46.«s11507», "", none⟩, rules := [{ kind := .duty, who := "master", what := "surrender offending officer to proper authorities", cond := ["actual knowledge or complaint within 3 days"], refs := [⟨UsLaw.Usc.T18.«s2191», "", none⟩], quote := "the master shall surrender the offending" },
+        { kind := .effect, who := "owner, master, and vessel", what := "liable for damages to individual unlawfully punished", cond := ["master fails diligence and offender escapes"], refs := [⟨UsLaw.Usc.T46.«s11507», "", none⟩], quote := "the owner, the master, and" }] }],
     worded := [none] }
 
 noncomputable def c_s12101 : Coverage :=

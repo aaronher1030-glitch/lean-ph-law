@@ -12,6 +12,39 @@ import UsLaw.Usc.T5.S3
 namespace UsLaw.Rules.Usc.T5.N9
 open UsLaw
 
+noncomputable def c_s9003 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s9003»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "contract with qualified carriers for long-term care insurance based on qualifications, price, competition", refs := [⟨UsLaw.Usc.T41.«s6101», "b", some 3⟩, ⟨UsLaw.Usc.T5.«s9001», "7", some 23⟩], quote := "shall, without regard to section" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "master contract", what := "contain detailed statement of benefits offered", quote := "statement of the benefits offered" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "master contract", what := "contain premiums charged", quote := "the premiums charged (including any" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "master contract", what := "contain terms of enrollment period", quote := "terms of the enrollment period;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/D", some 6⟩, rules := [{ kind := .duty, who := "master contract", what := "contain other terms agreed to by OPM and carrier", quote := "such other terms and conditions" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/2", some 7⟩, rules := [{ kind := .effect, who := "premiums", what := "reflect cost of benefits and not be adjusted mid-term unless mutually agreed", quote := "Premiums charged under each master" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "master contract", what := "be made automatically renewable", quote := "may not be made automatically" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/A", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to provide payments or benefits to entitled eligible individual", refs := [⟨UsLaw.Usc.T5.«s9001», "6", some 22⟩], quote := "provide payments or benefits to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B/i", some 13⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to establish internal procedures to resolve claims disputes expeditiously", quote := "establish internal procedures designed to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B/ii", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to establish third-party dispute resolution procedures for unresolved claims", quote := "establish, for disputes not resolved" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/2", some 15⟩, rules := [{ kind := .effect, who := "carrier eligibility determination", what := "subject to review only to extent and manner provided in master contract", quote := "subject to review only to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3/A", some 17⟩, rules := [{ kind := .effect, who := "agency board", what := "board of contract appeals specified in writing by Director of OPM", quote := "shall be such board of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3/B", some 18⟩, rules := [{ kind := .effect, who := "district courts of the United States", what := "original jurisdiction concurrent with Court of Federal Claims over disputes under ref", quote := "shall have original jurisdiction, concurrent" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/4", some 19⟩, rules := [{ kind := .effect, who := "chapter", what := "does not grant authority to OPM or third-party reviewer to alter contract terms", quote := "grant authority for the Office" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/1", some 21⟩, rules := [{ kind := .effect, who := "master contract", what := "term of 7 years unless terminated earlier by OPM", exc := ["d/2"], amt := "7 years", quote := "shall be for a term" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2/A", some 23⟩, rules := [{ kind := .effect, who := "master contract", what := "term ends on last day of 7-year period under subparagraph (B)", cond := ["entered into before end of period under subparagraph (B)"], refs := [⟨UsLaw.Usc.T5.«s9003», "d/2/B", some 24⟩], quote := "ending on the last day" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2/B", some 24⟩, rules := [{ kind := .definition, who := "period described in this subparagraph", what := "7-year period beginning when any coverage under chapter first becomes effective", amt := "7 years", quote := "7-year period beginning on the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/3", some 25⟩, rules := [{ kind := .duty, who := "President", what := "submit recommendation on continuing, terminating, or restructuring program", when := "within 180 days after receiving second section 9006(c) report", refs := [⟨UsLaw.Usc.T5.«s9006», "c", some 4⟩], quote := "shall submit to the Committees" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/4", some 26⟩, rules := [{ kind := .duty, who := "master contract", what := "ensure enrolled individual's coverage does not terminate due to change in status", refs := [⟨UsLaw.Usc.T5.«s9001», "5", some 17⟩], quote := "coverage obtained by such individual" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s9003», "e", some 27⟩, rules := [{ kind := .right, who := "employee or member of the uniformed services", what := "coverage continues during government shutdown lapse in appropriations", quote := "shall continue during such lapse" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
 noncomputable def c_s9004 : Coverage :=
   { sec := UsLaw.Usc.T5.«s9004»,
     items := [
@@ -684,7 +717,7 @@ noncomputable def c_s9810 : Coverage :=
 noncomputable def c_s9811 : Coverage :=
   { sec := UsLaw.Usc.T5.«s9811»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s9811», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s9811», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s9811», "a/1", some 1⟩, rules := [{ kind := .definition, who := "new appointee", what := "person newly appointed or reinstated to Administration", refs := [⟨UsLaw.Usc.T5.«s9811», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T5.«s9811», "a/1/G", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s9811», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s9811», "a/1/B", some 3⟩, rules := [] },
@@ -722,7 +755,7 @@ noncomputable def c_s9812 : Coverage :=
 noncomputable def c_s9813 : Coverage :=
   { sec := UsLaw.Usc.T5.«s9813»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s9813», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s9813», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s9813», "a/1", some 1⟩, rules := [{ kind := .definition, who := "career reserved position", what := "position filled only by specified appointees", refs := [⟨UsLaw.Usc.T5.«s3132», "b", some 25⟩, ⟨UsLaw.Usc.T5.«s9813», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T5.«s9813», "a/1/B", some 3⟩], quote := "“career reserved position” means a position" }] },
       { loc := ⟨UsLaw.Usc.T5.«s9813», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s9813», "a/1/B", some 3⟩, rules := [] },
@@ -970,9 +1003,9 @@ noncomputable def c_s9905 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s9905», "c/4", some 22⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def all : List Coverage := [c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9101, c_s9201, c_s9202, c_s9203, c_s9204, c_s9205, c_s9206, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507, c_s9508, c_s9509, c_s9510, c_s9601, c_s9602, c_s9701, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9806, c_s9807, c_s9808, c_s9809, c_s9810, c_s9811, c_s9812, c_s9813, c_s9814, c_s9815, c_s9901, c_s9902, c_s9903, c_s9904, c_s9905]
+noncomputable def all : List Coverage := [c_s9003, c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9101, c_s9201, c_s9202, c_s9203, c_s9204, c_s9205, c_s9206, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507, c_s9508, c_s9509, c_s9510, c_s9601, c_s9602, c_s9701, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9806, c_s9807, c_s9808, c_s9809, c_s9810, c_s9811, c_s9812, c_s9813, c_s9814, c_s9815, c_s9901, c_s9902, c_s9903, c_s9904, c_s9905]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9101, c_s9201, c_s9202, c_s9203, c_s9204, c_s9205, c_s9206, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507, c_s9508, c_s9509, c_s9510, c_s9601, c_s9602, c_s9701].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s9003, c_s9004, c_s9005, c_s9006, c_s9007, c_s9008, c_s9009, c_s9101, c_s9201, c_s9202, c_s9203, c_s9204, c_s9205, c_s9206, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507, c_s9508, c_s9509, c_s9510, c_s9601, c_s9602, c_s9701].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9806, c_s9807, c_s9808, c_s9809, c_s9810, c_s9811, c_s9812, c_s9813, c_s9814, c_s9815, c_s9901, c_s9902].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s9903, c_s9904, c_s9905].all (fun c => c.ok && c.complete) = true := by decide +kernel
 

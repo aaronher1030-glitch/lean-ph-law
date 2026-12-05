@@ -177,7 +177,7 @@ noncomputable def c_s304 : Coverage :=
 noncomputable def c_s305 : Coverage :=
   { sec := UsLaw.Usc.T9.«s305»,
     items := [
-      { loc := ⟨UsLaw.Usc.T9.«s305», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T9.«s305», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T9.«s305», "1", some 0⟩, rules := [{ kind := .effect, who := "Inter-American Convention", what := "applies if majority of parties are citizens of ratifying OAS States", cond := ["both Conventions' application requirements met", "unless otherwise agreed"], quote := "the Inter-American Convention shall apply" }] },
       { loc := ⟨UsLaw.Usc.T9.«s305», "2", some 1⟩, rules := [{ kind := .effect, who := "Convention on Foreign Arbitral Awards", what := "applies in all other cases when both Conventions' requirements met", cond := ["unless otherwise expressly agreed"], refs := [⟨UsLaw.Usc.T9.«s305», "1", some 0⟩], quote := "In all other cases the Convention" }] }],
     worded := [none, some 0, some 1] }

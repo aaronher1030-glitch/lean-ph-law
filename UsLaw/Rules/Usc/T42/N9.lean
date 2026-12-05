@@ -9,6 +9,66 @@ import UsLaw.Usc.T42.S13
 namespace UsLaw.Rules.Usc.T42.N9
 open UsLaw
 
+noncomputable def c_s3604 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s3604»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "refusing to sell, rent, or negotiate dwelling", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩], quote := "To refuse to sell or rent after" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminating in terms, conditions, privileges, or services", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩], quote := "To discriminate against any person in the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "publishing discriminatory notice, statement, or advertisement", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩], quote := "To make, print, or publish, or" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "representing dwelling is not available when available", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩], quote := "To represent to any person because of" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "inducing sale or rental by discriminatory representations", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩], quote := "For profit, to induce or attempt to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/1", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminating in sale or rental regarding handicap", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩, ⟨UsLaw.Usc.T42.«s3604», "f/1/A", some 7⟩, ⟨UsLaw.Usc.T42.«s3604», "f/1/B", some 8⟩, ⟨UsLaw.Usc.T42.«s3604», "f/1/C", some 9⟩], quote := "To discriminate in the sale or rental," }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/2", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminating in terms or services regarding handicap", refs := [⟨UsLaw.Usc.T42.«s3603», "b", some 7⟩, ⟨UsLaw.Usc.T42.«s3607», "", none⟩, ⟨UsLaw.Usc.T42.«s3604», "f/2/A", some 11⟩, ⟨UsLaw.Usc.T42.«s3604», "f/2/B", some 12⟩, ⟨UsLaw.Usc.T42.«s3604», "f/2/C", some 13⟩], quote := "To discriminate against any person in the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/2/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/2/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/2/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/A", some 15⟩, rules := [{ kind := .effect, who := "landlord", what := "may condition modifications on restoration of interior", refs := [⟨UsLaw.Usc.T42.«s3604», "f", some 5⟩], quote := "a refusal to permit, at the expense" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/B", some 16⟩, rules := [{ kind := .effect, who := "discrimination", what := "includes refusal to make reasonable accommodations", refs := [⟨UsLaw.Usc.T42.«s3604», "f", some 5⟩], quote := "a refusal to make reasonable accommodations in" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C", some 17⟩, rules := [{ kind := .effect, who := "discrimination", what := "includes failing to meet accessible design standards", refs := [⟨UsLaw.Usc.T42.«s3604», "f", some 5⟩, ⟨UsLaw.Usc.T42.«s3604», "f/3/C/i", some 18⟩, ⟨UsLaw.Usc.T42.«s3604», "f/3/C/ii", some 19⟩, ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii", some 20⟩], quote := "in connection with the design and construction" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii/I", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii/II", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii/III", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii/IV", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/4", some 25⟩, rules := [{ kind := .effect, who := "builder", what := "compliance with ANSI A117.1 satisfies adaptive design", refs := [⟨UsLaw.Usc.T42.«s3604», "f/3/C/iii", some 20⟩], quote := "Compliance with the appropriate requirements of the" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/5/A", some 27⟩, rules := [{ kind := .effect, who := "builder", what := "compliance with incorporated local laws satisfies requirements", refs := [⟨UsLaw.Usc.T42.«s3604», "f/3/C", some 17⟩], quote := "If a State or unit of general" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/5/B", some 28⟩, rules := [{ kind := .permission, who := "State or local government", what := "review and approve newly constructed dwellings", refs := [⟨UsLaw.Usc.T42.«s3604», "f/3/C", some 17⟩], quote := "A State or unit of general local" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/5/C", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "encourage State review and provide technical assistance", refs := [⟨UsLaw.Usc.T42.«s3604», "f/3/C", some 17⟩], quote := "The Secretary shall encourage, but may not" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/5/D", some 30⟩, rules := [{ kind := .effect, who := "Secretary", what := "not required to review or approve plans", refs := [⟨UsLaw.Usc.T42.«s3604», "f/3/C", some 17⟩], quote := "Nothing in this subchapter shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/6/A", some 32⟩, rules := [{ kind := .effect, who := "Secretary or local agency", what := "enforcement authority and responsibility unaffected", refs := [⟨UsLaw.Usc.T42.«s3604», "f/5", some 26⟩], quote := "Nothing in paragraph (5) shall be" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/6/B", some 33⟩, rules := [{ kind := .effect, who := "determinations", what := "State or local determinations not conclusive in proceedings", refs := [⟨UsLaw.Usc.T42.«s3604», "f/5/A", some 27⟩, ⟨UsLaw.Usc.T42.«s3604», "f/5/B", some 28⟩], quote := "Determinations by a State or a unit" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/7", some 34⟩, rules := [{ kind := .definition, who := "“covered multifamily dwellings”", what := "buildings with 4+ units and elevators or ground", refs := [⟨UsLaw.Usc.T42.«s3604», "f/7/A", some 35⟩, ⟨UsLaw.Usc.T42.«s3604», "f/7/B", some 36⟩], quote := "As used in this subsection, the term" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/7/A", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/7/B", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/8", some 37⟩, rules := [{ kind := .effect, who := "State law", what := "state laws requiring greater accessibility remain valid", quote := "Nothing in this subchapter shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3604», "f/9", some 38⟩, rules := [{ kind := .exemption, who := "dwelling provider", what := "making dwelling available to threatening individual", quote := "Nothing in this subsection requires that a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s3605 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s3605»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "a", some 0⟩, rules := [{ kind := .prohibition, who := "entity", what := "discriminating in residential real estate-related transactions", refs := [⟨UsLaw.Usc.T42.«s3605», "b", some 1⟩], quote := "It shall be unlawful for any person" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "b", some 1⟩, rules := [{ kind := .definition, who := "“residential real estate-related transaction”", what := "financing, selling, brokering, or appraising residential property", refs := [⟨UsLaw.Usc.T42.«s3605», "b/1", some 2⟩, ⟨UsLaw.Usc.T42.«s3605», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T42.«s3605», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T42.«s3605», "b/2", some 5⟩], quote := "“residential real estate-related transaction” means any" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T42.«s3605», "c", some 6⟩, rules := [{ kind := .exemption, who := "appraiser", what := "taking into consideration factors other than protected classes", quote := "Nothing in this subchapter prohibits a person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3606 : Coverage :=
+  { sec := UsLaw.Usc.T42.«s3606»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s3606», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "discriminating in brokerage services or organization access", when := "after December 31, 1968", quote := "it shall be unlawful to deny any" }] }],
+    worded := [none] }
+
 noncomputable def c_s3607 : Coverage :=
   { sec := UsLaw.Usc.T42.«s3607»,
     items := [
@@ -209,17 +269,17 @@ noncomputable def c_s3612 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s3612», "g/6", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "send copy of each order to Attorney General", cond := ["respondent had another order in preceding 5 years"], refs := [⟨UsLaw.Usc.T42.«s3612», "g", some 9⟩], quote := "Secretary shall send a copy of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "g/7", some 21⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "enter order dismissing the charge", cond := ["respondent has not engaged in discriminatory practice"], refs := [⟨UsLaw.Usc.T42.«s3612», "g", some 9⟩], quote := "administrative law judge shall enter an" },
         { kind := .duty, who := "Secretary", what := "make public disclosure of dismissal", refs := [⟨UsLaw.Usc.T42.«s3612», "g/7", some 21⟩], quote := "Secretary shall make public disclosure of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s3612», "h", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s3612», "h", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "h/1", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "review finding, conclusion, or order issued under (g)", when := "not later than 30 days after issuance", refs := [⟨UsLaw.Usc.T42.«s3612», "g", some 9⟩, ⟨UsLaw.Usc.T42.«s3612», "h/1", some 23⟩], quote := "Secretary may review any finding, conclusion" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "h/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "serve findings, conclusions, and final order on parties", refs := [⟨UsLaw.Usc.T42.«s3612», "h", some 22⟩], quote := "Secretary shall cause the findings of" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "i/1", some 26⟩, rules := [{ kind := .right, who := "aggrieved party", what := "obtain judicial review under chapter 158 of title 28", refs := [⟨UsLaw.Usc.T42.«s3612», "i/2", some 27⟩], quote := "Any party aggrieved by a final" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "i/2", some 27⟩, rules := [{ kind := .procedure, who := "petition for review", what := "filed in judicial circuit of violation within 30 days", when := "not later than 30 days after order", refs := [⟨UsLaw.Usc.T42.«s3612», "i/1", some 26⟩], quote := "filing of the petition for review" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "j/1", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "petition court of appeals for enforcement and temporary relief", refs := [⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩], quote := "Secretary may petition any United States" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "j/2", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "file record in court with petition", refs := [⟨UsLaw.Usc.T42.«s3612», "j/1", some 29⟩], quote := "Secretary shall file in court with" },
         { kind := .duty, who := "clerk of court", what := "transmit copy of petition to parties forthwith", refs := [⟨UsLaw.Usc.T42.«s3612», "j/1", some 29⟩], quote := "copy of such petition shall be" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s3612», "k", some 31⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s3612», "k", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "k/1", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "k/1/A", some 33⟩, rules := [{ kind := .power, who := "court of appeals", what := "grant temporary relief or restraining order", refs := [⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, ⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩], quote := "grant to the petitioner, or any" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "k/1/B", some 34⟩, rules := [{ kind := .power, who := "court of appeals", what := "affirm, modify, set aside, or remand order", refs := [⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, ⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩], quote := "affirm, modify, or set aside" }] },
@@ -227,8 +287,8 @@ noncomputable def c_s3612 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s3612», "k/2", some 36⟩, rules := [{ kind := .right, who := "party before administrative law judge", what := "intervene in court of appeals", refs := [⟨UsLaw.Usc.T42.«s3612», "k", some 31⟩], quote := "Any party to the proceeding before" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "k/3", some 37⟩, rules := [{ kind := .prohibition, who := "court", what := "consider objection not made before administrative law judge", exc := ["excused because of extraordinary circumstances"], refs := [⟨UsLaw.Usc.T42.«s3612», "k", some 31⟩], quote := "No objection not made before the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "l", some 38⟩, rules := [{ kind := .effect, who := "findings and order of administrative law judge", what := "conclusive in enforcement petition if no review petition", when := "45 days after order entered", refs := [⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, ⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩, ⟨UsLaw.Usc.T42.«s3612», "m", some 41⟩], quote := "administrative law judge’s findings of fact" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s3612», "l/1", some 39⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s3612», "l/2", some 40⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s3612», "l/1", some 39⟩, rules := [{ kind := .effect, who := "findings and order", what := "conclusive in enforcement petition filed by Secretary", cond := ["no petition filed within 45 days"], refs := [⟨UsLaw.Usc.T42.«s3612», "l", some 38⟩], quote := "which is filed by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3612», "l/2", some 40⟩, rules := [{ kind := .effect, who := "findings and order", what := "conclusive in enforcement petition under subsection (m)", cond := ["no petition filed within 45 days"], refs := [⟨UsLaw.Usc.T42.«s3612», "l", some 38⟩], quote := "under subsection (m)" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "m", some 41⟩, rules := [{ kind := .right, who := "person entitled to relief", what := "petition court of appeals for enforcement decree", cond := ["no review petition within 60 days", "Secretary has not sought enforcement"], when := "60 days after order entered", refs := [⟨UsLaw.Usc.T42.«s3612», "i", some 25⟩, ⟨UsLaw.Usc.T42.«s3612», "j", some 28⟩], quote := "any person entitled to relief under" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "n", some 42⟩, rules := [{ kind := .duty, who := "clerk of court of appeals", what := "enter enforcement decree and transmit copy to parties", refs := [⟨UsLaw.Usc.T42.«s3612», "l", some 38⟩, ⟨UsLaw.Usc.T42.«s3612», "m", some 41⟩], quote := "clerk of the court of appeals" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3612», "o", some 43⟩, rules := [] },
@@ -290,8 +350,8 @@ noncomputable def c_s3614_1 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/A", some 5⟩, rules := [{ kind := .effect, who := "report or results of qualified self-test", what := "privileged", cond := ["conditions of paragraph (1) are met"], refs := [⟨UsLaw.Usc.T42.«s3614–1», "a/1", some 1⟩], quote := "shall be privileged; and" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B", some 6⟩, rules := [{ kind := .prohibition, who := "applicant, department, or agency", what := "obtain or use privileged self-test report or results", refs := [⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/i", some 7⟩, ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/ii", some 8⟩], quote := "may not be obtained or used" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/i", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/ii", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/i", some 7⟩, rules := [{ kind := .prohibition, who := "applicant, department, or agency", what := "obtain or use privileged self-test in violation proceeding", refs := [⟨UsLaw.Usc.T42.«s3614–1», "a/2", some 4⟩], quote := "proceeding or civil action in which" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s3614–1», "a/2/B/ii", some 8⟩, rules := [{ kind := .prohibition, who := "applicant, department, or agency", what := "obtain or use privileged self-test in compliance investigation", refs := [⟨UsLaw.Usc.T42.«s3614–1», "a/2", some 4⟩], quote := "examination or investigation relating to compliance" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "b", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "b/1", some 10⟩, rules := [{ kind := .right, who := "aggrieved person, complainant, department, or agency", what := "obtain or use self-test results", cond := ["voluntary disclosure or defense use or penalty determination"], refs := [⟨UsLaw.Usc.T42.«s3614–1», "b/1/A", some 11⟩, ⟨UsLaw.Usc.T42.«s3614–1», "b/1/B", some 14⟩], quote := "No provision of this section may" }] },
       { loc := ⟨UsLaw.Usc.T42.«s3614–1», "b/1/A", some 11⟩, rules := [] },
@@ -2029,30 +2089,12 @@ noncomputable def c_s4277 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s4277», "b", some 1⟩, rules := [{ kind := .right, who := "other Commission members", what := "receive compensation of $50 per day and necessary travel and subsistence expenses", exc := ["prohibited by State or local law"], amt := "$50 per day", refs := [⟨UsLaw.Usc.T42.«s4277», "a", some 0⟩], quote := "shall receive compensation at the rate" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s4278 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4278»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4278», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriation of necessary sums", quote := "authorized to be appropriated such sums" }] }],
-    worded := [none] }
-
-noncomputable def c_s4279 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4279»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4279», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "receive and expend grant, contract, and contribution funds for chapter purposes", quote := "authorized to receive funds through grants" }] }],
-    worded := [none] }
-
-noncomputable def c_s4321 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s4321»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s4321», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "declare national environmental policy, promote environmental protection, and establish CEQ", quote := "purposes of this chapter are" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s3607, c_s3608, c_s3608a, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3614_1, c_s3614a, c_s3615, c_s3616, c_s3616a, c_s3617, c_s3618, c_s3619, c_s3631, c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3939, c_s3940, c_s3941, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4011, c_s4012, c_s4012a, c_s4013, c_s4013a, c_s4014, c_s4015, c_s4015a, c_s4016, c_s4017, c_s4017a, c_s4018, c_s4019, c_s4020, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4026, c_s4027, c_s4027a, c_s4027b, c_s4028, c_s4029, c_s4031, c_s4032, c_s4033, c_s4041, c_s4051, c_s4052, c_s4053, c_s4054, c_s4055, c_s4056, c_s4057, c_s4071, c_s4072, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4101a, c_s4101b, c_s4101c, c_s4101d, c_s4101e, c_s4102, c_s4104, c_s4104_1, c_s4104a, c_s4104b, c_s4104c, c_s4104d, c_s4105, c_s4106, c_s4107, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4126, c_s4127, c_s4128, c_s4129, c_s4130, c_s4131, c_s4151, c_s4152, c_s4153, c_s4154, c_s4154a, c_s4155, c_s4156, c_s4271, c_s4272, c_s4273, c_s4274, c_s4275, c_s4276, c_s4277, c_s4278, c_s4279, c_s4321]
+noncomputable def all : List Coverage := [c_s3604, c_s3605, c_s3606, c_s3607, c_s3608, c_s3608a, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3614_1, c_s3614a, c_s3615, c_s3616, c_s3616a, c_s3617, c_s3618, c_s3619, c_s3631, c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3939, c_s3940, c_s3941, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4011, c_s4012, c_s4012a, c_s4013, c_s4013a, c_s4014, c_s4015, c_s4015a, c_s4016, c_s4017, c_s4017a, c_s4018, c_s4019, c_s4020, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4026, c_s4027, c_s4027a, c_s4027b, c_s4028, c_s4029, c_s4031, c_s4032, c_s4033, c_s4041, c_s4051, c_s4052, c_s4053, c_s4054, c_s4055, c_s4056, c_s4057, c_s4071, c_s4072, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4101a, c_s4101b, c_s4101c, c_s4101d, c_s4101e, c_s4102, c_s4104, c_s4104_1, c_s4104a, c_s4104b, c_s4104c, c_s4104d, c_s4105, c_s4106, c_s4107, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4126, c_s4127, c_s4128, c_s4129, c_s4130, c_s4131, c_s4151, c_s4152, c_s4153, c_s4154, c_s4154a, c_s4155, c_s4156, c_s4271, c_s4272, c_s4273, c_s4274, c_s4275, c_s4276, c_s4277]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3607, c_s3608, c_s3608a, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3614_1, c_s3614a, c_s3615, c_s3616, c_s3616a, c_s3617, c_s3618, c_s3619, c_s3631, c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s3937, c_s3938, c_s3939, c_s3940, c_s3941, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4011, c_s4012, c_s4012a, c_s4013, c_s4013a, c_s4014, c_s4015].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s4015a, c_s4016, c_s4017, c_s4017a, c_s4018, c_s4019, c_s4020, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4026, c_s4027, c_s4027a, c_s4027b, c_s4028, c_s4029, c_s4031, c_s4032, c_s4033, c_s4041, c_s4051, c_s4052, c_s4053, c_s4054, c_s4055, c_s4056, c_s4057, c_s4071].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s4072, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4101a, c_s4101b, c_s4101c, c_s4101d, c_s4101e, c_s4102, c_s4104, c_s4104_1, c_s4104a, c_s4104b, c_s4104c, c_s4104d].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s4105, c_s4106, c_s4107, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4126, c_s4127, c_s4128, c_s4129, c_s4130, c_s4131, c_s4151, c_s4152, c_s4153, c_s4154, c_s4154a, c_s4155, c_s4156, c_s4271, c_s4272, c_s4273, c_s4274, c_s4275, c_s4276, c_s4277, c_s4278, c_s4279, c_s4321].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3604, c_s3605, c_s3606, c_s3607, c_s3608, c_s3608a, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3614_1, c_s3614a, c_s3615, c_s3616, c_s3616a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s3617, c_s3618, c_s3619, c_s3631, c_s3931, c_s3932, c_s3933, c_s3934, c_s3935, c_s3936, c_s3937, c_s3938, c_s3939, c_s3940, c_s3941, c_s4001, c_s4002, c_s4003, c_s4004, c_s4005, c_s4011, c_s4012, c_s4012a, c_s4013, c_s4013a, c_s4014].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s4015, c_s4015a, c_s4016, c_s4017, c_s4017a, c_s4018, c_s4019, c_s4020, c_s4021, c_s4022, c_s4023, c_s4024, c_s4025, c_s4026, c_s4027, c_s4027a, c_s4027b, c_s4028, c_s4029, c_s4031, c_s4032, c_s4033, c_s4041, c_s4051, c_s4052, c_s4053, c_s4054, c_s4055, c_s4056, c_s4057].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s4071, c_s4072, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4101a, c_s4101b, c_s4101c, c_s4101d, c_s4101e, c_s4102, c_s4104, c_s4104_1, c_s4104a, c_s4104b, c_s4104c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s4104d, c_s4105, c_s4106, c_s4107, c_s4121, c_s4122, c_s4123, c_s4124, c_s4125, c_s4126, c_s4127, c_s4128, c_s4129, c_s4130, c_s4131, c_s4151, c_s4152, c_s4153, c_s4154, c_s4154a, c_s4155, c_s4156, c_s4271, c_s4272, c_s4273, c_s4274, c_s4275, c_s4276, c_s4277].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N9

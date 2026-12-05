@@ -4,6 +4,14 @@ import UsLaw.Usc.T12.S6
 namespace UsLaw.Rules.Usc.T12.N14
 open UsLaw
 
+noncomputable def c_s5912 : Coverage :=
+  { sec := UsLaw.Usc.T12.«s5912»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T12.«s5912», "", none⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "assess and prescribe compatibility and interoperability standards for issuers", quote := "assess and, if necessary, may" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5912», "1", some 0⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "prescribe standards promoting compatibility with other permitted issuers", refs := [⟨UsLaw.Usc.T12.«s5912», "", none⟩], quote := "other permitted payment stablecoin issuers" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5912», "2", some 1⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "prescribe standards promoting compatibility with broader digital finance ecosystem", refs := [⟨UsLaw.Usc.T12.«s5912», "", none⟩], quote := "the broader digital finance ecosystem, including" }] }],
+    worded := [none, some 0, some 1] }
+
 noncomputable def c_s5913 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5913»,
     items := [
@@ -16,9 +24,9 @@ noncomputable def c_s5914 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5914»,
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s5914», "a", some 0⟩, rules := [{ kind := .duty, who := "primary Federal payment stablecoin regulators", what := "submit annual report on payment stablecoin industry", when := "beginning 1 year after July 18, 2025 and annually thereafter", quote := "shall submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/1", some 1⟩, rules := [{ kind := .duty, who := "primary Federal payment stablecoin regulators", what := "submit summary of trends in payment stablecoin activities", when := "annually beginning 1 year after July 18, 2025", quote := "summary of trends in payment stablecoin activities" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/2", some 2⟩, rules := [{ kind := .duty, who := "primary Federal payment stablecoin regulators", what := "submit summary of application counts, approvals, and rejections", when := "annually beginning 1 year after July 18, 2025", quote := "summary of the number of applications" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5914», "a/3", some 3⟩, rules := [{ kind := .duty, who := "primary Federal payment stablecoin regulators", what := "submit description of potential financial stability risks posed", when := "annually beginning 1 year after July 18, 2025", quote := "description of the potential financial stability risks" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5914», "b", some 4⟩, rules := [{ kind := .duty, who := "Financial Stability Oversight Council", what := "incorporate findings from subsection (a) report into annual report", refs := [⟨UsLaw.Usc.T12.«s5914», "a", some 0⟩], quote := "shall incorporate the findings in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
@@ -92,8 +100,8 @@ noncomputable def c_s5916 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5916», "d/3", some 39⟩, rules := [{ kind := .purpose, who := "Secretary of the Treasury", what := "should complete reciprocal arrangements within 2 years after July 18, 2025", when := "not later than 2 years after July 18, 2025", refs := [⟨UsLaw.Usc.T12.«s5916», "d/1", some 34⟩], quote := "should complete the arrangements under this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
-noncomputable def all : List Coverage := [c_s5913, c_s5914, c_s5915, c_s5916]
+noncomputable def all : List Coverage := [c_s5912, c_s5913, c_s5914, c_s5915, c_s5916]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5913, c_s5914, c_s5915, c_s5916].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5912, c_s5913, c_s5914, c_s5915, c_s5916].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T12.N14

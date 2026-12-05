@@ -7,6 +7,21 @@ import UsLaw.Usc.T50.S1
 namespace UsLaw.Rules.Usc.T21.N5
 open UsLaw
 
+noncomputable def c_s1905 : Coverage :=
+  { sec := UsLaw.Usc.T21.«s1905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "investigate, regulate, or prohibit foreign exchange, currency, securities", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "investigate, regulate, or prohibit banking credit transfers or payments", quote := "transfers of credit or payments between" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "investigate, block, regulate, or prohibit transactions involving foreign property", quote := "investigate, block during the pendency" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "require recordkeeping, reporting, and production of documents", refs := [⟨UsLaw.Usc.T21.«s1905», "a", some 0⟩], quote := "may require recordkeeping, reporting, and production" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "c/1", some 7⟩, rules := [{ kind := .right, who := "person complying", what := "compliance with rules constitutes defense in proceeding", quote := "Full and actual compliance with any regulation" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "person acting in good faith", what := "no liability in court for actions under chapter", quote := "No person shall be held liable" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s1905», "d", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "issue necessary regulations, orders, licenses, instructions, or directions", quote := "may issue such other regulations or orders" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
 noncomputable def c_s1906 : Coverage :=
   { sec := UsLaw.Usc.T21.«s1906»,
     items := [
@@ -421,7 +436,7 @@ noncomputable def c_s2204 : Coverage :=
 noncomputable def c_s2205 : Coverage :=
   { sec := UsLaw.Usc.T21.«s2205»,
     items := [
-      { loc := ⟨UsLaw.Usc.T21.«s2205», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2205», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2205», "a/1", some 1⟩, rules := [{ kind := .definition, who := "early childhood education program", what := "Head Start program, licensed child care, or State prekindergarten program", quote := "term “early childhood education program” means" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2205», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2205», "a/1/B", some 3⟩, rules := [] },
@@ -574,49 +589,49 @@ noncomputable def c_s2223 : Coverage :=
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/1/M", some 34⟩, rules := [{ kind := .effect, who := "high-risk food recordkeeping requirements", what := "include process to remove high-risk food designations", refs := [⟨UsLaw.Usc.T21.«s2223», "d/2", some 35⟩], quote := "include a process by which the" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A", some 36⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "designate high-risk foods based on specified safety criteria", when := "within 1 year after January 4, 2011", refs := [⟨UsLaw.Usc.T21.«s2223», "d/1", some 18⟩], quote := "shall designate high-risk foods for which" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/i", some 37⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/ii", some 38⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/iii", some 39⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/iv", some 40⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/v", some 41⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/vi", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/i", some 37⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on safety risks and outbreaks", quote := "known safety risks of a particular food" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/ii", some 38⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on contamination or pathogen risk", quote := "likelihood that a particular food has" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/iii", some 39⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on manufacturing contamination points", quote := "point in the manufacturing process" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/iv", some 40⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on contamination likelihood and reduction", quote := "likelihood of contamination and steps taken" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/v", some 41⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on illness likelihood from consumption", quote := "likelihood that consuming a particular food" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/A/vi", some 42⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base high-risk food designation on severity of foodborne illness", quote := "likely or known severity, including health" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/2/B", some 43⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "publish high-risk food list online and update via Federal Register", refs := [⟨UsLaw.Usc.T21.«s2223», "d/1", some 18⟩, ⟨UsLaw.Usc.T21.«s2223», "d/2/A", some 36⟩], quote := "publish the list of the foods" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3", some 44⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "establish procedures protecting trade secrets and confidential information", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩], quote := "take appropriate measures to ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/A", some 45⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/B", some 46⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/C", some 47⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/A", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "control to prevent unauthorized reproduction of sensitive info", quote := "prevent unauthorized reproduction of trade secret" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/B", some 46⟩, rules := [{ kind := .duty, who := "Secretary", what := "control to prevent unauthorized access to sensitive info", quote := "prevent unauthorized access to trade secret" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/3/C", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain records of access to sensitive information", quote := "maintain records with respect to access" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/4", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "conduct at least 3 geographically diverse public meetings", amt := ">= 3 public meetings", refs := [⟨UsLaw.Usc.T21.«s2223», "d/1", some 18⟩], quote := "conduct not less than 3 public" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/5", some 49⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "require high-risk food record retention up to 2 years", amt := "<= 2 years", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩], quote := "require that a facility retain records" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6", some 50⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/A", some 51⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "consider and modify requirements to prevent farm-to-school burdens", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩], quote := "modify the requirements under this subsection" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/B", some 52⟩, rules := [{ kind := .exemption, who := "on-farm produced and packaged food", what := "subsection d requirements", cond := ["packaging maintains integrity", "labeling contains farm address and phone"], exc := ["phone number requirement waived for religious belief"], refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩], quote := "requirements under this subsection shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/B/i", some 53⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/B/ii", some 54⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/B/i", some 53⟩, rules := [{ kind := .effect, who := "food produced and packaged on farm", what := "exempt from subsection if packaging maintains product integrity", refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/B/ii", some 54⟩], quote := "packaging of the food maintains the integrity" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/B/ii", some 54⟩, rules := [{ kind := .effect, who := "food produced and packaged on farm", what := "exempt from subsection if labeling includes farm details", exc := ["Secretary waives farm phone number requirement"], refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/B/i", some 53⟩], quote := "labeling of the food includes the name" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/C", some 55⟩, rules := [{ kind := .effect, who := "fishing vessel produced food", what := "subsection d requirements limited to subparagraph F until sold", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/F", some 63⟩], quote := "limited to the requirements under subparagraph (F)" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D", some 56⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/i", some 57⟩, rules := [{ kind := .effect, who := "commingled raw agricultural commodity", what := "recordkeeping requirements limited to subparagraph F requirements", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/F", some 63⟩], quote := "Recordkeeping requirements under this subsection with" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii", some 58⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii/I", some 59⟩, rules := [{ kind := .definition, who := "commingled raw agricultural commodity", what := "commodity combined or mixed after harvesting but before processing", exc := ["raw fruit or vegetable under standards"], refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii/II", some 60⟩], quote := "“commingled raw agricultural commodity” means any" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii/II", some 60⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii/II", some 60⟩, rules := [{ kind := .definition, who := "commingled raw agricultural commodity", what := "excludes certain fruits and vegetables minimizing serious health risk", quote := "term “commingled raw agricultural commodity” shall" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/D/ii/III", some 61⟩, rules := [{ kind := .definition, who := "processing", what := "operations that alter general state of the commodity", quote := "“processing” means operations that alter the" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/E", some 62⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "modify requirements or exempt food or facility types", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/F", some 63⟩], quote := "modify the requirements under this subsection" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/F", some 63⟩, rules := [{ kind := .duty, who := "registered manufacturing, processing, packing, holding person", what := "maintain records identifying immediate previous source and subsequent recipient", cond := ["limitation or exemption under C, D, or E applies"], refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/C", some 55⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/D", some 56⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/E", some 62⟩], quote := "maintain records that identify the immediate" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/G", some 64⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "require grocery store source records beyond farm or past 180 days", amt := "<= 180 days", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/H", some 65⟩], quote := "not require such grocery store to" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/H", some 65⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "require farm distribution records for direct-to-consumer sales", refs := [⟨UsLaw.Usc.T21.«s2223», "d", some 17⟩, ⟨UsLaw.Usc.T21.«s2223», "d/6/I", some 66⟩], quote := "not require a farm to maintain" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/I", some 66⟩, rules := [{ kind := .definition, who := "sale of a food", what := "direct sale of farm-produced food to consumer or grocery", quote := "sale of a food described in" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/I/i", some 67⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/I/ii", some 68⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/I/i", some 67⟩, rules := [{ kind := .effect, who := "sale of a food", what := "condition that food is produced on a farm", refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/I/ii", some 68⟩], quote := "food is produced on a farm" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "d/6/I/ii", some 68⟩, rules := [{ kind := .effect, who := "sale of a food", what := "condition that sale is directly to consumer or grocery", refs := [⟨UsLaw.Usc.T21.«s2223», "d/6/I/i", some 67⟩], quote := "sale is made by the owner" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "d/7", some 69⟩, rules := [{ kind := .effect, who := "non-high-risk foods", what := "high-risk recordkeeping inapplicable and subject solely to specified rules", refs := [⟨UsLaw.Usc.T21.«s2223», "d/1", some 18⟩, ⟨UsLaw.Usc.T21.«s2223», "d/2", some 35⟩], quote := "shall have no effect on foods" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "e", some 70⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "e/1", some 71⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "report to Congress evaluating tracing limitations", when := "within 1 year after rule effective date", refs := [⟨UsLaw.Usc.T21.«s2223», "d/1", some 18⟩, ⟨UsLaw.Usc.T21.«s2223», "d/2", some 35⟩], quote := "submit to Congress a report, taking" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "e/1/A", some 72⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "e/1/B", some 73⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "e/1/A", some 72⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "evaluate in report limiting tracing to designated foods", when := "not later than 1 year after rule", refs := [⟨UsLaw.Usc.T21.«s2223», "e/1/B", some 73⟩], quote := "product tracing requirements under subsection (d)" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "e/1/B", some 73⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "evaluate in report limiting participation of restaurants", when := "not later than 1 year after rule", refs := [⟨UsLaw.Usc.T21.«s2223», "e/1/A", some 72⟩], quote := "participation of restaurants in the recordkeeping" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "e/2", some 74⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "submit recordkeeping recommendations for restaurants and foods", cond := ["limitations do not adequately protect public health"], refs := [⟨UsLaw.Usc.T21.«s2223», "e/1", some 71⟩], quote := "submit to Congress recommendations, if appropriate" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "f", some 75⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1", some 76⟩, rules := [{ kind := .power, who := "Secretary of Health and Human Services", what := "request farm identify potential immediate non-consumer recipients", cond := ["during active outbreak investigation", "food believed adulterated on farm"], refs := [⟨UsLaw.Usc.T21.«s2223», "f/2", some 80⟩], quote := "request that the owner, operator, or" }] },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/A", some 77⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/B", some 78⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/C", some 79⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/A", some 77⟩, rules := [{ kind := .power, who := "Secretary", what := "request farm identify recipients if food is adulterated", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1/B", some 78⟩, ⟨UsLaw.Usc.T21.«s2223», "f/1/C", some 79⟩], quote := "is adulterated under" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/B", some 78⟩, rules := [{ kind := .power, who := "Secretary", what := "request farm identify recipients if food poses serious threat", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1/A", some 77⟩, ⟨UsLaw.Usc.T21.«s2223», "f/1/C", some 79⟩], quote := "presents a threat of serious adverse" }] },
+      { loc := ⟨UsLaw.Usc.T21.«s2223», "f/1/C", some 79⟩, rules := [{ kind := .power, who := "Secretary", what := "request farm identify recipients if food adulterated on farm", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1/A", some 77⟩, ⟨UsLaw.Usc.T21.«s2223», "f/1/B", some 78⟩], quote := "was adulterated as described in subparagraph" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "f/2", some 80⟩, rules := [{ kind := .procedure, who := "Secretary of Health and Human Services", what := "deliver written notice with credentials at reasonable times", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1", some 76⟩], quote := "issue a written notice to the" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "f/3", some 81⟩, rules := [{ kind := .duty, who := "farm owner, operator, or agent", what := "deliver requested recipient information in prompt and reasonable manner", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1", some 76⟩], quote := "deliver the information requested under paragraph" }] },
       { loc := ⟨UsLaw.Usc.T21.«s2223», "f/4", some 82⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "request finances, commodity pricing, personnel, research, or confidential info", refs := [⟨UsLaw.Usc.T21.«s2223», "f/1", some 76⟩], quote := "shall not include a request for" }] },
@@ -1134,9 +1149,9 @@ noncomputable def c_s2404 : Coverage :=
       { loc := ⟨UsLaw.Usc.T21.«s2404», "", none⟩, rules := [{ kind := .duty, who := "DOJ, DHS, and FDA", what := "coordinate and share relevant information with USADA regarding doping violations", exc := ["prohibited by law or affecting integrity of criminal investigation"], refs := [⟨UsLaw.Usc.T21.«s2402», "", none⟩], quote := "shall coordinate with USADA with" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2011, c_s2012, c_s2013, c_s2014, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205, c_s2206, c_s2221, c_s2222, c_s2223, c_s2224, c_s2225, c_s2241, c_s2242, c_s2243, c_s2251, c_s2252, c_s2301, c_s2302, c_s2311, c_s2312, c_s2313, c_s2313a, c_s2314, c_s2315, c_s2316, c_s2331, c_s2332, c_s2333, c_s2334, c_s2335, c_s2341, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2361, c_s2371, c_s2401, c_s2402, c_s2403, c_s2404]
+noncomputable def all : List Coverage := [c_s1905, c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2011, c_s2012, c_s2013, c_s2014, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205, c_s2206, c_s2221, c_s2222, c_s2223, c_s2224, c_s2225, c_s2241, c_s2242, c_s2243, c_s2251, c_s2252, c_s2301, c_s2302, c_s2311, c_s2312, c_s2313, c_s2313a, c_s2314, c_s2315, c_s2316, c_s2331, c_s2332, c_s2333, c_s2334, c_s2335, c_s2341, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2361, c_s2371, c_s2401, c_s2402, c_s2403, c_s2404]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2011, c_s2012, c_s2013, c_s2014, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1905, c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2011, c_s2012, c_s2013, c_s2014, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s2206, c_s2221, c_s2222, c_s2223, c_s2224, c_s2225, c_s2241, c_s2242, c_s2243, c_s2251, c_s2252, c_s2301, c_s2302, c_s2311, c_s2312, c_s2313, c_s2313a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s2314, c_s2315, c_s2316, c_s2331, c_s2332, c_s2333, c_s2334, c_s2335, c_s2341, c_s2351, c_s2352, c_s2353, c_s2354, c_s2355, c_s2361, c_s2371, c_s2401, c_s2402, c_s2403, c_s2404].all (fun c => c.ok && c.complete) = true := by decide +kernel
 

@@ -1,10 +1,50 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T29.S2
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S22
 
 namespace UsLaw.Rules.Usc.T29.N4
 open UsLaw
+
+noncomputable def c_s793 : Coverage :=
+  { sec := UsLaw.Usc.T29.«s793»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T29.«s793», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal department or agency", what := "include affirmative action provision in procurement contracts exceeding $10,000", amt := "$10,000", quote := "Any contract in excess of $10,000" },
+        { kind := .effect, who := "subcontracts exceeding $10,000 under Federal procurement contracts", what := "covered by affirmative action requirements", amt := "$10,000", quote := "apply to any subcontract in excess" },
+        { kind := .duty, who := "President", what := "promulgate implementing regulations within ninety days after September 26, 1973", when := "within ninety days after September 26, 1973", quote := "President shall implement the provisions of" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "b", some 1⟩, rules := [{ kind := .permission, who := "individual with a disability", what := "file complaint with Department of Labor against noncomplying contractor", quote := "may file a complaint with the" },
+        { kind := .duty, who := "Department of Labor", what := "promptly investigate complaint and take warranted action", quote := "Department shall promptly investigate such complaint" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "c/1", some 3⟩, rules := [{ kind := .power, who := "President", what := "waive requirements for particular contract or subcontract in national interest", quote := "requirements of this section may be" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "c/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "waive affirmative action clause for separate and distinct facilities", refs := [⟨UsLaw.Usc.T29.«s793», "a", some 0⟩], quote := "Secretary of Labor may waive the" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "c/2/B", some 6⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "request waiver of affirmative action clause", quote := "considered only upon the request of" },
+        { kind := .duty, who := "Secretary of Labor", what := "promulgate regulations setting standards for granting facility waivers", quote := "Secretary of Labor shall promulgate regulations" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "d", some 7⟩, rules := [{ kind := .effect, who := "nonaffirmative action employment discrimination complaint", what := "governed by ADA title I and employment-related standards", refs := [⟨UsLaw.Usc.T42.«s12111», "", none⟩, ⟨UsLaw.Usc.T42.«s12201», "", none⟩, ⟨UsLaw.Usc.T42.«s12202», "", none⟩, ⟨UsLaw.Usc.T42.«s12203», "", none⟩, ⟨UsLaw.Usc.T42.«s12204», "", none⟩, ⟨UsLaw.Usc.T42.«s12210», "", none⟩], quote := "standards used to determine whether this" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s793», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "develop procedures to avoid duplication and inconsistent standards with ADA", refs := [⟨UsLaw.Usc.T42.«s12101», "", none⟩], quote := "Secretary shall develop procedures to ensure" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s794 : Coverage :=
+  { sec := UsLaw.Usc.T29.«s794»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T29.«s794», "a", some 0⟩, rules := [{ kind := .prohibition, who := "covered entity", what := "not exclude, deny benefits to, or discriminate against disabled individual", quote := "shall, solely by reason of her" },
+        { kind := .duty, who := "head of each executive agency", what := "promulgate necessary regulations to carry out 1978 amendments", refs := [⟨UsLaw.Usc.T29.«s794», "a", some 0⟩], quote := "shall promulgate such regulations as may" },
+        { kind := .procedure, who := "head of each executive agency", what := "submit proposed regulations to congressional authorizing committees 30 days before effective", refs := [⟨UsLaw.Usc.T29.«s794», "a", some 0⟩], quote := "Copies of any proposed regulation shall" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of department, agency, district, or instrumentality of State/local government", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "a department, agency, special purpose district" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/1/B", some 4⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of distributing entity and recipient entities of State/local government", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "the entity of such State or" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/2/A", some 6⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of college, university, postsecondary institution, or public higher education system", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "a college, university, or other postsecondary" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/2/B", some 7⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of local educational agency, career/technical system, or school system", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "a local educational agency (as defined" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/3/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/3/A/i", some 10⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of entire private entity if assistance extended as whole", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "if assistance is extended to such" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/3/A/ii", some 11⟩, rules := [{ kind := .definition, who := "program or activity", what := "operations of entire private entity principally providing education, healthcare, housing, services, recreation", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "which is principally engaged in the" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/3/B", some 12⟩, rules := [{ kind := .definition, who := "program or activity", what := "entire plant or comparable separate facility receiving assistance", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "the entire plant or other comparable" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "b/4", some 13⟩, rules := [{ kind := .definition, who := "program or activity", what := "any other entity established by two or more covered entities", refs := [⟨UsLaw.Usc.T29.«s794», "b", some 1⟩], quote := "any other entity which is established" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "c", some 14⟩, rules := [{ kind := .exemption, who := "small providers", what := "need not make significant structural alterations to facilities", cond := ["alternative means of providing services are available"], refs := [⟨UsLaw.Usc.T29.«s794», "a", some 0⟩], quote := "Small providers are not required by" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s794», "d", some 15⟩, rules := [{ kind := .effect, who := "standards", what := "ADA title I and related standards apply to employment discrimination complaints", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "standards used to determine whether this" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s794a : Coverage :=
   { sec := UsLaw.Usc.T29.«s794a»,
@@ -355,11 +395,11 @@ noncomputable def c_s796_1 : Coverage :=
 noncomputable def c_s796a : Coverage :=
   { sec := UsLaw.Usc.T29.«s796a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T29.«s796a», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s796a», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s796a», "1", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Administration for Community Living", quote := "Administrator” means the Administrator of the Administration" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796a», "2", some 1⟩, rules := [{ kind := .definition, who := "center for independent living", what := "consumer-controlled community-based nonresidential nonprofit agency meeting specified criteria", refs := [⟨UsLaw.Usc.T29.«s796a», "2/A", some 2⟩, ⟨UsLaw.Usc.T29.«s796a», "2/B", some 3⟩], quote := "center for independent living” means a consumer-controlled" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s796a», "2/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T29.«s796a», "2/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s796a», "2/A", some 2⟩, rules := [{ kind := .definition, who := "center for independent living", what := "agency designed and operated within local community by individuals with disabilities", refs := [⟨UsLaw.Usc.T29.«s796a», "2", some 1⟩], quote := "designed and operated within a local" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s796a», "2/B", some 3⟩, rules := [{ kind := .definition, who := "center for independent living", what := "agency providing array of independent living services including core services", refs := [⟨UsLaw.Usc.T29.«s796a», "2", some 1⟩, ⟨UsLaw.Usc.T29.«s705», "17", some 112⟩], quote := "provides an array of independent living" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796a», "3", some 4⟩, rules := [{ kind := .definition, who := "consumer control", what := "center vests power and authority in individuals with disabilities", quote := "consumer control” means, with respect to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
@@ -466,7 +506,7 @@ noncomputable def c_s796d : Coverage :=
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6/A", some 30⟩, rules := [{ kind := .duty, who := "member of Council", what := "serve for a term of 3 years", exc := ["filling vacancy or initial staggered term"], amt := "3 years", refs := [⟨UsLaw.Usc.T29.«s796d», "b/6/A/i", some 31⟩, ⟨UsLaw.Usc.T29.«s796d», "b/6/A/ii", some 32⟩], quote := "Each member of the Council shall" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6/A/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6/A/ii", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6/A/ii", some 32⟩, rules := [{ kind := .procedure, who := "appointing authority", what := "specify fewer years for initial appointments to provide staggered terms", refs := [⟨UsLaw.Usc.T29.«s796d», "b/3", some 7⟩], quote := "terms of service of the members" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/6/B", some 33⟩, rules := [{ kind := .prohibition, who := "member of Council", what := "serve more than two consecutive full terms", exc := ["paragraph (2)(A) representative and only one center"], amt := "2 consecutive full terms", refs := [⟨UsLaw.Usc.T29.«s796d», "b/2/A", some 4⟩], quote := "No member of the Council, other" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/7", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s796d», "b/7/A", some 35⟩, rules := [{ kind := .duty, who := "appointing authority", what := "fill Council vacancy in same manner as original appointment", exc := ["authority delegated under subparagraph (B)"], refs := [⟨UsLaw.Usc.T29.«s796d», "b/7/B", some 36⟩], quote := "any vacancy occurring in the membership" },
@@ -551,7 +591,7 @@ noncomputable def c_s796e_1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T29.«s796e–1», "a", some 0⟩, rules := [{ kind := .right, who := "State", what := "receive Federal share of expenditures under approved plan", quote := "the State shall be paid" },
         { kind := .permission, who := "Administrator", what := "pay in advance, reimbursement, or installments", quote := "Such payments may be made" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s796e–1», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s796e–1», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s796e–1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Federal share", what := "90 percent of State expenditures under approved plan", amt := "90%", quote := "shall be 90 percent of the expenditures" }] },
       { loc := ⟨UsLaw.Usc.T29.«s796e–1», "b/2", some 3⟩, rules := [{ kind := .permission, who := "State", what := "provide non-Federal share in cash or in kind", quote := "may be provided in cash or" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1423,7 +1463,7 @@ noncomputable def c_s2006 : Coverage :=
       { loc := ⟨UsLaw.Usc.T29.«s2006», "e/2", some 34⟩, rules := [{ kind := .effect, who := "private employer providing security services", what := "exemption under subsection (e) does not apply", cond := ["employee not protecting specified assets"], refs := [⟨UsLaw.Usc.T29.«s2006», "e/1", some 27⟩], quote := "The exemption provided under this subsection" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2006», "f", some 35⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2006», "f/1", some 36⟩, rules := [{ kind := .exemption, who := "employer authorized regarding controlled substances", what := "use polygraph test", cond := ["f/2"], refs := [⟨UsLaw.Usc.T29.«s2007», "", none⟩, ⟨UsLaw.Usc.T29.«s2009», "", none⟩], quote := "this chapter shall not prohibit the" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2006», "f/2", some 37⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2006», "f/2", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2006», "f/2/A", some 38⟩, rules := [{ kind := .effect, who := "employer authorized regarding controlled substances", what := "exemption applies to prospective employee with direct access", refs := [⟨UsLaw.Usc.T29.«s2006», "f/1", some 36⟩], quote := "if the test is administered to" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2006», "f/2/B", some 39⟩, rules := [{ kind := .effect, who := "employer authorized regarding controlled substances", what := "exemption applies to current employee under investigation", cond := ["f/2/B/i", "f/2/B/ii"], refs := [⟨UsLaw.Usc.T29.«s2006», "f/1", some 36⟩], quote := "in the case of a test" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2006», "f/2/B/i", some 40⟩, rules := [] },
@@ -1872,13 +1912,13 @@ noncomputable def c_s2614 : Coverage :=
       { loc := ⟨UsLaw.Usc.T29.«s2614», "a/3/B", some 7⟩, rules := [{ kind := .effect, who := "restored employee", what := "is not entitled to unearned rights or positions", quote := "any right, benefit, or position" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "a/4", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "require fitness-for-duty certification as condition of restoration", refs := [⟨UsLaw.Usc.T29.«s2614», "a/1", some 1⟩], quote := "employer may have a uniformly applied" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "a/5", some 9⟩, rules := [{ kind := .effect, who := "employer", what := "may require periodic reports on status and intent", quote := "Nothing in this subsection shall be" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2614», "b", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2614», "b", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "b/1", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "deny restoration to highly compensated employee", cond := ["b/1/A", "b/1/B", "b/1/C"], refs := [⟨UsLaw.Usc.T29.«s2614», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s2614», "b/2", some 15⟩], quote := "An employer may deny restoration under" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "b/1/A", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "b/1/B", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "b/1/C", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "b/2", some 15⟩, rules := [{ kind := .definition, who := "eligible employee described in paragraph (1)", what := "salaried eligible employee among highest paid 10 percent", quote := "is a salaried eligible employee who" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2614», "c", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2614», "c", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "c/1", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "maintain group health plan coverage during leave", exc := ["c/2"], quote := "the employer shall maintain coverage under" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "c/2", some 18⟩, rules := [{ kind := .permission, who := "employer", what := "recover group health plan premiums paid during unpaid leave", cond := ["c/2/A", "c/2/B"], quote := "The employer may recover the premium" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2614», "c/2/A", some 19⟩, rules := [] },
@@ -1956,7 +1996,7 @@ noncomputable def c_s2618 : Coverage :=
   { sec := UsLaw.Usc.T29.«s2618»,
     items := [
       { loc := ⟨UsLaw.Usc.T29.«s2618», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T29.«s2618», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2618», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "local educational agency and employee", what := "are subject to rights, remedies, and procedures", refs := [⟨UsLaw.Usc.T29.«s2618», "a/1", some 1⟩], quote := "any “local educational agency” (as defined" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "private elementary or secondary school and employee", what := "are subject to rights, remedies, and procedures", refs := [⟨UsLaw.Usc.T29.«s2618», "a/1", some 1⟩], quote := "any private elementary or secondary school" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "a/2", some 4⟩, rules := [] },
@@ -1972,11 +2012,11 @@ noncomputable def c_s2618 : Coverage :=
       { loc := ⟨UsLaw.Usc.T29.«s2618», "c/2", some 14⟩, rules := [{ kind := .effect, who := "elections", what := "apply only to employee who complies with notice", refs := [⟨UsLaw.Usc.T29.«s2618», "c/1", some 9⟩], quote := "shall apply only with respect to" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "d", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "d/1", some 16⟩, rules := [{ kind := .permission, who := "agency or school", what := "require employee continue leave until end of term", cond := ["d/1/A", "d/1/B"], quote := "may require the employee to continue" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/1/A", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/1/B", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/1/A", some 17⟩, rules := [{ kind := .permission, who := "agency or school", what := "require continuing leave until term end", cond := ["leave began over 5 weeks prior", "leave duration is at least 3 weeks", "return would occur within 3 weeks before end"], quote := "leave is of at least 3 weeks" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/1/B", some 18⟩, rules := [{ kind := .permission, who := "agency or school", what := "require continuing leave until term end", cond := ["leave began over 5 weeks prior", "leave duration is at least 3 weeks", "return would occur within 3 weeks before end"], quote := "return to employment would occur during" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "d/2", some 19⟩, rules := [{ kind := .permission, who := "agency or school", what := "require employee continue leave until end of term", cond := ["d/2/A", "d/2/B"], quote := "agency or school may require the employee to continue taking" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/2/A", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/2/B", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/2/A", some 20⟩, rules := [{ kind := .permission, who := "agency or school", what := "require continuing leave until term end", cond := ["leave began within 5 weeks of end", "leave duration is greater than 2 weeks", "return would occur within 2 weeks before end"], quote := "leave is of greater than 2" }] },
+      { loc := ⟨UsLaw.Usc.T29.«s2618», "d/2/B", some 21⟩, rules := [{ kind := .permission, who := "agency or school", what := "require continuing leave until term end", cond := ["leave began within 5 weeks of end", "leave duration is greater than 2 weeks", "return would occur within 2 weeks before end"], quote := "return to employment would occur during the" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "d/3", some 22⟩, rules := [{ kind := .permission, who := "agency or school", what := "require employee continue leave until end of term", cond := ["duration of leave is greater than 5 working days"], quote := "agency or school may require the" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "e", some 23⟩, rules := [{ kind := .procedure, who := "decisionmaker", what := "determine equivalent position based on established policies and agreements", quote := "such determination shall be made on" }] },
       { loc := ⟨UsLaw.Usc.T29.«s2618», "f", some 24⟩, rules := [{ kind := .power, who := "court", what := "reduce liability amount for good faith violation", quote := "such court may, in the discretion" }] }],
@@ -2087,29 +2127,12 @@ noncomputable def c_s2634 : Coverage :=
       { loc := ⟨UsLaw.Usc.T29.«s2634», "b", some 1⟩, rules := [{ kind := .right, who := "Members of the Commission", what := "reasonable travel expenses including per diem allowance", quote := "allowed reasonable travel expenses, including a per" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2635 : Coverage :=
-  { sec := UsLaw.Usc.T29.«s2635»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "hold first meeting within 30 days after appointments, then upon call", when := "<= 30 days after all members appointed", quote := "The Commission shall first meet not later" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "hold hearings, take testimony, receive evidence, and administer oaths", quote := "The Commission may hold such hearings" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "secure agency information necessary to carry out subchapter", quote := "secure directly from any Federal agency information" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "d", some 3⟩, rules := [{ kind := .permission, who := "head of any Federal agency", what := "make agency facilities and services available to Commission", quote := "may make available to the Commission any" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "e", some 4⟩, rules := [{ kind := .permission, who := "head of any Federal agency", what := "detail personnel to serve as Executive Director or assist Commission", quote := "may detail any of the personnel of" }] },
-      { loc := ⟨UsLaw.Usc.T29.«s2635», "f", some 5⟩, rules := [{ kind := .permission, who := "chairperson of the Commission", what := "accept voluntary services provided by Commission member", quote := "may accept for the Commission voluntary services" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2636 : Coverage :=
-  { sec := UsLaw.Usc.T29.«s2636»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T29.«s2636», "", none⟩, rules := [{ kind := .effect, who := "Commission", what := "terminate 30 days after submission of report to Congress", when := "30 days after report submission", quote := "The Commission shall terminate 30 days after" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s794a, c_s794b, c_s794c, c_s794d, c_s794d_1, c_s794e, c_s794f, c_s794g, c_s795g, c_s795h, c_s795i, c_s795j, c_s795k, c_s795l, c_s795m, c_s795n, c_s795o, c_s796, c_s796_1, c_s796a, c_s796b, c_s796c, c_s796d, c_s796d_1, c_s796e, c_s796e_0, c_s796e_1, c_s796e_2, c_s796e_3, c_s796f, c_s796f_1, c_s796f_2, c_s796f_3, c_s796f_4, c_s796f_5, c_s796f_6, c_s796j, c_s796j_1, c_s796k, c_s796l, c_s1801, c_s1802, c_s1803, c_s1811, c_s1812, c_s1813, c_s1814, c_s1815, c_s1821, c_s1822, c_s1823, c_s1831, c_s1832, c_s1841, c_s1842, c_s1843, c_s1844, c_s1851, c_s1852, c_s1853, c_s1854, c_s1855, c_s1856, c_s1861, c_s1862, c_s1863, c_s1871, c_s1872, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007, c_s2008, c_s2009, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2601, c_s2611, c_s2612, c_s2613, c_s2614, c_s2615, c_s2616, c_s2617, c_s2618, c_s2619, c_s2620, c_s2631, c_s2632, c_s2633, c_s2634, c_s2635, c_s2636]
+noncomputable def all : List Coverage := [c_s793, c_s794, c_s794a, c_s794b, c_s794c, c_s794d, c_s794d_1, c_s794e, c_s794f, c_s794g, c_s795g, c_s795h, c_s795i, c_s795j, c_s795k, c_s795l, c_s795m, c_s795n, c_s795o, c_s796, c_s796_1, c_s796a, c_s796b, c_s796c, c_s796d, c_s796d_1, c_s796e, c_s796e_0, c_s796e_1, c_s796e_2, c_s796e_3, c_s796f, c_s796f_1, c_s796f_2, c_s796f_3, c_s796f_4, c_s796f_5, c_s796f_6, c_s796j, c_s796j_1, c_s796k, c_s796l, c_s1801, c_s1802, c_s1803, c_s1811, c_s1812, c_s1813, c_s1814, c_s1815, c_s1821, c_s1822, c_s1823, c_s1831, c_s1832, c_s1841, c_s1842, c_s1843, c_s1844, c_s1851, c_s1852, c_s1853, c_s1854, c_s1855, c_s1856, c_s1861, c_s1862, c_s1863, c_s1871, c_s1872, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004, c_s2005, c_s2006, c_s2007, c_s2008, c_s2009, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2601, c_s2611, c_s2612, c_s2613, c_s2614, c_s2615, c_s2616, c_s2617, c_s2618, c_s2619, c_s2620, c_s2631, c_s2632, c_s2633, c_s2634]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s794a, c_s794b, c_s794c, c_s794d, c_s794d_1, c_s794e, c_s794f, c_s794g, c_s795g, c_s795h, c_s795i, c_s795j, c_s795k, c_s795l, c_s795m, c_s795n, c_s795o, c_s796, c_s796_1, c_s796a, c_s796b, c_s796c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s793, c_s794, c_s794a, c_s794b, c_s794c, c_s794d, c_s794d_1, c_s794e, c_s794f, c_s794g, c_s795g, c_s795h, c_s795i, c_s795j, c_s795k, c_s795l, c_s795m, c_s795n, c_s795o, c_s796, c_s796_1, c_s796a, c_s796b, c_s796c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s796d, c_s796d_1, c_s796e, c_s796e_0, c_s796e_1, c_s796e_2, c_s796e_3, c_s796f, c_s796f_1, c_s796f_2, c_s796f_3, c_s796f_4, c_s796f_5, c_s796f_6, c_s796j, c_s796j_1, c_s796k].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s796l, c_s1801, c_s1802, c_s1803, c_s1811, c_s1812, c_s1813, c_s1814, c_s1815, c_s1821, c_s1822, c_s1823, c_s1831, c_s1832, c_s1841, c_s1842, c_s1843, c_s1844, c_s1851, c_s1852, c_s1853, c_s1854, c_s1855, c_s1856, c_s1861, c_s1862, c_s1863, c_s1871, c_s1872, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s2001, c_s2002, c_s2003, c_s2004].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s2005, c_s2006, c_s2007, c_s2008, c_s2009, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2507, c_s2508, c_s2509, c_s2601, c_s2611, c_s2612].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s2613, c_s2614, c_s2615, c_s2616, c_s2617, c_s2618, c_s2619, c_s2620, c_s2631, c_s2632, c_s2633, c_s2634, c_s2635, c_s2636].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s2613, c_s2614, c_s2615, c_s2616, c_s2617, c_s2618, c_s2619, c_s2620, c_s2631, c_s2632, c_s2633, c_s2634].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T29.N4

@@ -521,7 +521,7 @@ noncomputable def c_s1901 : Coverage :=
 noncomputable def c_s1901a : Coverage :=
   { sec := UsLaw.Usc.T2.«s1901a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s1901a», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T2.«s1901a», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T2.«s1901a», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Capitol Police Board", what := "oversee and support Capitol Police and advance coordination", quote := "The purpose of the Capitol Police Board" },
         { kind := .duty, who := "Capitol Police Board", what := "establish general goals and objectives for major functions", quote := "the Capitol Police Board shall establish general" }] },
       { loc := ⟨UsLaw.Usc.T2.«s1901a», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Capitol Police Board", what := "composed of Sergeants at Arms, Chief, and Architect", quote := "The Capitol Police Board shall consist of" },
@@ -649,7 +649,7 @@ noncomputable def c_s1907 : Coverage :=
         { kind := .effect, who := "references in law", what := "deemed to refer to Chief of Capitol Police", when := "before 2003-02-20", quote := "shall be deemed to refer to" }] },
       { loc := ⟨UsLaw.Usc.T2.«s1907», "a/2", some 2⟩, rules := [{ kind := .effect, who := "statutory disbursing functions", what := "transfer to Chief of Capitol Police", quote := "shall transfer to the Chief of" }] },
       { loc := ⟨UsLaw.Usc.T2.«s1907», "a/3", some 3⟩, rules := [{ kind := .duty, who := "House and Senate", what := "continue disbursing authority until Chief gives transition notice", quote := "shall continue to serve as the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s1907», "b", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T2.«s1907», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1/A", some 6⟩, rules := [{ kind := .establishment, who := "salaries account", what := "Treasury separate account for Capitol Police salary appropriations", quote := "There is established in the Treasury" }] },
       { loc := ⟨UsLaw.Usc.T2.«s1907», "b/1/B", some 7⟩, rules := [{ kind := .power, who := "Chief of Capitol Police", what := "transfer account amounts to House and Senate during transition", refs := [⟨UsLaw.Usc.T2.«s1907», "a/3", some 3⟩], quote := "shall have the authority to transfer" }] },

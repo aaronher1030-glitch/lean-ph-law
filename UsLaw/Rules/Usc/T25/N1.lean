@@ -361,7 +361,7 @@ noncomputable def c_s309b : Coverage :=
 noncomputable def c_s310 : Coverage :=
   { sec := UsLaw.Usc.T25.«s310»,
     items := [
-      { loc := ⟨UsLaw.Usc.T25.«s310», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s310», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s310», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "enter thirty-year cooperative agreement with College of Santa Fe for educational facilities", cond := ["funds are available"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s310», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "conduct activities to improve Institute facilities at College of Santa Fe", cond := ["funds are available"], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T25.«s310», "a/2", some 4⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "take effect on October 1, 1984", refs := [⟨UsLaw.Usc.T25.«s310», "a/1", some 1⟩], quote := "" }] },
@@ -721,9 +721,9 @@ noncomputable def c_s81 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s81», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse to approve covered agreement", cond := ["violates Federal law", "lacks breach remedies or immunity terms"], refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩, ⟨UsLaw.Usc.T25.«s81», "d/1", some 7⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/A", some 9⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/B", some 10⟩, ⟨UsLaw.Usc.T25.«s81», "d/2/C", some 11⟩], quote := "shall refuse to approve an agreement" }] },
       { loc := ⟨UsLaw.Usc.T25.«s81», "d/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s81», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/A", some 9⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/B", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/C", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking breach remedies provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "provides for remedies in the case" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/B", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking tribal sovereign immunity disclosure provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "references a tribal code, ordinance, or" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s81», "d/2/C", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "refuse covered agreement lacking express sovereign immunity waiver provision", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "includes an express waiver of the" }] },
       { loc := ⟨UsLaw.Usc.T25.«s81», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations identifying agreements not covered under subsection (b)", when := "not later than 180 days after March 14, 2000", refs := [⟨UsLaw.Usc.T25.«s81», "b", some 4⟩], quote := "shall issue regulations for identifying types" }] },
       { loc := ⟨UsLaw.Usc.T25.«s81», "f", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s81», "f/1", some 14⟩, rules := [{ kind := .effect, who := "section", what := "not construed to require Secretary approval of attorney legal services contract", quote := "require the Secretary to approve a" }] },

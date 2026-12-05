@@ -266,7 +266,7 @@ noncomputable def c_s262c : Coverage :=
 noncomputable def c_s262d : Coverage :=
   { sec := UsLaw.Usc.T22.«s262d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s262d», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s262d», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s262d», "a/1", some 1⟩, rules := [{ kind := .duty, who := "United States Government", what := "advance human rights and channel assistance away from gross violators", quote := "shall advance the cause of human" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262d», "a/2", some 2⟩, rules := [{ kind := .duty, who := "United States Government", what := "advance human rights and channel assistance away from terrorism refuges", quote := "provide refuge to individuals committing acts" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262d», "b", some 3⟩, rules := [] },
@@ -420,17 +420,17 @@ noncomputable def c_s262l : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s262l», "a/8", some 22⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct Executive Directors to promote EDI environmental training component", refs := [⟨UsLaw.Usc.T22.«s262l», "a", some 0⟩], quote := "vigorously promote the establishment within" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262l», "a/9", some 23⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct Executive Directors to raise environmental performance progress at board", refs := [⟨UsLaw.Usc.T22.«s262l», "a", some 0⟩], quote := "regularly raise, at meetings of" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262l», "a/10", some 24⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct Executive Directors to require four-week review period before action", refs := [⟨UsLaw.Usc.T22.«s262l», "a", some 0⟩], quote := "require at least a four" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "b", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "c", some 26⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "d", some 27⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "e", some 28⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "f", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "b", some 25⟩, rules := [{ kind := .duty, who := "Secretaries of Treasury, State, and AID Administrator", what := "evaluate environmental problems and remedies for proposed project loans", quote := "ensure and coordinate a thorough evaluation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "c", some 26⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury and Secretary of State", what := "undertake initiatives on multilateral bank environmental performance", quote := "regularly undertake and continue diplomatic and" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "d", some 27⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury and Secretary of State", what := "propose special Boards of Governors meeting within 12 months", quote := "propose formally that the Boards of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "e", some 28⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "submit annual report on multilateral bank environmental reforms", when := "by January 15, 1987, and annually", quote := "prepare and submit to the Committees" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "f", some 29⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "discuss IBRD regional office environmental staffing in report", refs := [⟨UsLaw.Usc.T22.«s262l», "e", some 28⟩], quote := "specifically discuss the progress of the" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262l», "g", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/1", some 31⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/2", some 32⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/3", some 33⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "h", some 34⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s262l», "i", some 35⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/1", some 31⟩, rules := [{ kind := .duty, who := "Administrator of the Agency for International Development", what := "instruct overseas missions to analyze proposed bank projects", quote := "instruct overseas missions of the Agency" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/2", some 32⟩, rules := [{ kind := .duty, who := "Administrator of the Agency for International Development", what := "compile list of project categories with adverse impacts", when := "by December 31, 1986 and semiannually", quote := "compile a list of categories of" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "g/3", some 33⟩, rules := [{ kind := .duty, who := "Administrator of the Agency for International Development", what := "study feasibility of cooperative early warning system", quote := "study the feasibility of creating a" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "h", some 34⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct Executive Director to seek project changes", cond := ["review identifies adverse impacts"], refs := [⟨UsLaw.Usc.T22.«s262l», "g/1", some 31⟩], quote := "instruct the United States Executive Director" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s262l», "i", some 35⟩, rules := [{ kind := .duty, who := "Administrator of the Agency for International Development", what := "appoint Committee on Health and the Environment", quote := "appoint a Committee on Health and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
 noncomputable def c_s262l_1 : Coverage :=
@@ -487,7 +487,7 @@ noncomputable def c_s262l_3 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s262l–3», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct US Executive Directors to promote environmental and energy initiatives", quote := "shall instruct the United States Executive" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262l–3», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "submit report to Congress containing requested information", when := "not later than March 1, 1993", quote := "submit a report to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s262l–3», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s262l–3», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s262l–3», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "instruct US Executive Directors to encourage MDBs to meet benchmarks", refs := [⟨UsLaw.Usc.T22.«s262l–3», "c/2", some 4⟩], quote := "shall instruct the United States Executive" }] },
       { loc := ⟨UsLaw.Usc.T22.«s262l–3», "c/2", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s262l–3», "c/2/A", some 5⟩, rules := [] },

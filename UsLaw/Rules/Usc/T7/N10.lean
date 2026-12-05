@@ -1,9 +1,11 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T13.S0
 import UsLaw.Usc.T15.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S3
 import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T7.S5
 
@@ -146,8 +148,8 @@ noncomputable def c_s2143 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/1/C", some 40⟩, rules := [{ kind := .prohibition, who := "chief executive officer", what := "appoint more than three members from same administrative unit", cond := ["Committee consists of more than three members"], refs := [⟨UsLaw.Usc.T7.«s2143», "b/1", some 34⟩], quote := "not more than three members shall" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/2", some 41⟩, rules := [{ kind := .procedure, who := "Committee", what := "require quorum for all formal actions including inspections", refs := [⟨UsLaw.Usc.T7.«s2143», "b/3", some 42⟩], quote := "quorum shall be required for all" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/3", some 42⟩, rules := [{ kind := .duty, who := "Committee", what := "inspect semiannually animal study areas, facilities, practices, and condition", refs := [⟨UsLaw.Usc.T7.«s2143», "b/3/A", some 43⟩, ⟨UsLaw.Usc.T7.«s2143», "b/3/B", some 44⟩], quote := "inspect at least semiannually all animal" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2143», "b/3/A", some 43⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s2143», "b/3/B", some 44⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2143», "b/3/A", some 43⟩, rules := [{ kind := .duty, who := "Committee", what := "review practices involving pain to animals", quote := "practices involving pain to animals" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2143», "b/3/B", some 44⟩, rules := [{ kind := .duty, who := "Committee", what := "review condition of animals", quote := "the condition of animals" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/4/A", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/4/A/i", some 47⟩, rules := [{ kind := .duty, who := "Committee", what := "have inspection report signed by majority of inspecting members", refs := [⟨UsLaw.Usc.T7.«s2143», "b/4/A", some 46⟩], quote := "signed by a majority of the" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "b/4/A/ii", some 48⟩, rules := [{ kind := .duty, who := "Committee", what := "include violations deficient conditions deviations notifications and corrections in report", refs := [⟨UsLaw.Usc.T7.«s2143», "b/4/A", some 46⟩], quote := "include reports of any violation of" }] },
@@ -170,7 +172,11 @@ noncomputable def c_s2143 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2143», "e/3", some 65⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "e/3/A", some 66⟩, rules := [{ kind := .duty, who := "information service", what := "provide information on methods reducing or replacing animal use", refs := [⟨UsLaw.Usc.T7.«s2143», "e", some 62⟩, ⟨UsLaw.Usc.T7.«s2143», "e/3", some 65⟩], quote := "reduce or replace animal use" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "e/3/B", some 67⟩, rules := [{ kind := .duty, who := "information service", what := "provide information on methods minimizing animal pain and distress", refs := [⟨UsLaw.Usc.T7.«s2143», "e", some 62⟩, ⟨UsLaw.Usc.T7.«s2143», "e/3", some 65⟩], quote := "minimize pain and distress to animals" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2143», "f", some 68⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2143», "f", some 68⟩, rules := [{ kind := .duty, who := "Federal agency", what := "suspend or revoke Federal support for project", cond := ["noncompliance with standards continues after notice"], quote := "" },
+        { kind := .right, who := "research facility", what := "appeal suspension or revocation of support", refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩, ⟨UsLaw.Usc.T5.«s706», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "person or entity", what := "not deliver or receive animal without certificate", exc := ["accompanied by veterinarian certificate", "exception applies"], quote := "No dogs or cats, or additional" },
+        { kind := .power, who := "Secretary", what := "provide exceptions to certification requirement", quote := "Secretary may by regulation provide exceptions" },
+        { kind := .duty, who := "intermediate handlers and carriers", what := "retain received certificates", quote := "Such certificates received by the intermediate" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "g", some 70⟩, rules := [{ kind := .prohibition, who := "person", what := "deliver underage covered animals for transport except to registered facilities", quote := "No dogs or cats, or additional" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2143», "h", some 71⟩, rules := [{ kind := .prohibition, who := "intermediate handler or carrier", what := "participate in C.O.D. transportation arrangements", exc := ["consignor guarantees in writing transportation charges"], quote := "No intermediate handler or carrier involved" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 70, some 71] }
@@ -302,7 +308,7 @@ noncomputable def c_s2156 : Coverage :=
         { kind := .penalty, who := "animal involved in violation", what := "forfeiture to United States on court complaint", quote := "liable to be proceeded against and" },
         { kind := .duty, who := "custodian", what := "provide necessary care including veterinary treatment to seized animals", quote := "Necessary care including veterinary treatment shall" },
         { kind := .right, who := "United States", what := "recover care costs from animal owner", quote := "Costs incurred for care of animals" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2156», "f", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2156», "f", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2156», "f/1", some 10⟩, rules := [{ kind := .definition, who := "animal fighting venture", what := "interstate fight between 2+ animals for sport/wagering/entertainment", quote := "term “animal fighting venture” means any" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2156», "f/2", some 11⟩, rules := [{ kind := .definition, who := "instrumentality of interstate commerce", what := "communication in or facility of interstate commerce", quote := "term “instrumentality of interstate commerce” means" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2156», "f/3", some 12⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, Puerto Rico, or US territory or possession", quote := "term “State” means any State of" }] },
@@ -336,7 +342,7 @@ noncomputable def c_s2158 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T7.«s2158», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2158», "a/1", some 1⟩, rules := [{ kind := .duty, who := "entity under paragraph (2)", what := "hold and care for acquired dog/cat at least five days", refs := [⟨UsLaw.Usc.T7.«s2158», "a/2", some 2⟩], quote := "shall hold and care for such" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2158», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2158», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2158», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "entity subject to paragraph (1)", what := "State, county, or city owned and operated pound/shelter", refs := [⟨UsLaw.Usc.T7.«s2158», "a/1", some 1⟩], quote := "State, county, or city owned and" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2158», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "entity subject to paragraph (1)", what := "private animal-caring entity operating as voluntary pound or shelter", refs := [⟨UsLaw.Usc.T7.«s2158», "a/1", some 1⟩], quote := "each private entity established for the" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2158», "a/2/C", some 5⟩, rules := [{ kind := .definition, who := "entity subject to paragraph (1)", what := "USDA-licensed research facility", refs := [⟨UsLaw.Usc.T7.«s2158», "a/1", some 1⟩], quote := "each research facility licensed by the" }] },
@@ -485,11 +491,11 @@ noncomputable def c_s2204b : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/1/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "prepare strategy increasing coordination of Federal programs", quote := "increase the coordination of Federal programs" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/1/C", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "prepare strategy achieving effective combination of resources", quote := "achieve the most effective combinations of" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "ensure strategy addresses specified rural development needs", quote := "take into account the need to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/A", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/B", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/C", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/D", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/E", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider improving rural well-being and disadvantaged groups", quote := "improve the economic well-being of all" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/B", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider improving employment, infrastructure, and services", quote := "improve the business and employment opportunities" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/C", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider improving local government capabilities and training", quote := "improve State and local government management" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/D", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider strengthening family farm system", quote := "strengthen the family farm system" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/2/E", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider protecting rural environment and natural resources", quote := "maintain and protect the environment and" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/3", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "update rural development strategy for each fiscal year", quote := "updated for each fiscal year thereafter" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/4", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "hold public hearings during strategy preparation and updates", quote := "hold public hearings and receive such" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204b», "c/5", some 22⟩, rules := [{ kind := .procedure, who := "Secretary of Agriculture", what := "transmit strategy and updates to congressional committees", when := "by January 31", quote := "transmitted to the House Committee on" }] },
@@ -620,7 +626,11 @@ noncomputable def c_s2204b_3 : Coverage :=
 noncomputable def c_s2204b_4 : Coverage :=
   { sec := UsLaw.Usc.T7.«s2204b–4»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s2204b–4», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T7.«s2204b–4», "", none⟩, rules := [{ kind := .appropriation, who := "Office of the Secretary", what := "funds to establish Institute for Rural Partnerships", amt := "$30,000,000", quote := "For an additional amount for the" },
+        { kind := .duty, who := "Secretary", what := "establish grant program for three universities", quote := "Secretary shall establish a grant program" },
+        { kind := .duty, who := "Institute for Rural Partnerships", what := "dedicate resources to rural research and partnerships", quote := "shall dedicate resources to researching the" },
+        { kind := .prohibition, who := "grantee", what := "fees not exceed one percent", amt := "1%", quote := "fees shall not exceed one percent" },
+        { kind := .duty, who := "Institute for Rural Partnerships", what := "coordinate and publish annual report", quote := "such partnership shall coordinate and publish" }] }],
     worded := [none] }
 
 noncomputable def c_s2204c : Coverage :=
@@ -675,7 +685,7 @@ noncomputable def c_s2204e : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2204e», "b/2", some 7⟩, rules := [{ kind := .purpose, who := "Secretary of Agriculture", what := "regulatory analysis should state evaluation of risk reduction effectiveness", refs := [⟨UsLaw.Usc.T7.«s2204e», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T7.«s2204e», "b/2/B", some 9⟩], quote := "regulatory analysis referred to in paragraph" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204e», "b/2/A", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2204e», "b/2/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s2204e», "b/3", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2204e», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "perform analyses without delaying mandated regulations", quote := "perform the analyses required in this" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204e», "c", some 11⟩, rules := [{ kind := .definition, who := "major regulation", what := "regulation estimated to impact economy by $100,000,000 in 1994 dollars", amt := "$100,000,000", quote := "term “major regulation” means any regulation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
@@ -699,7 +709,8 @@ noncomputable def c_s2204g : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "f", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "f/1", some 15⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "provide title 13 information to Secretary of Agriculture", quote := "Secretary of Commerce may provide to" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "f/2", some 16⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "provide census information to Secretary of Commerce", quote := "Secretary of Agriculture may provide to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s2204g», "f/3", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s2204g», "f/3", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "not use information for non-statistical purpose", quote := "Information obtained under this subsection may" },
+        { kind := .effect, who := "information under (2)", what := "deemed information furnished under title 13", refs := [⟨UsLaw.Usc.T13.«s9», "", none⟩, ⟨UsLaw.Usc.T13.«s214», "", none⟩, ⟨UsLaw.Usc.T7.«s2204g», "f/2", some 16⟩], quote := "shall be considered information furnished under" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "g", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "g/1", some 19⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "promulgate necessary regulations within jurisdiction", quote := "Secretary of Agriculture, to the extent" }] },
       { loc := ⟨UsLaw.Usc.T7.«s2204g», "g/2", some 20⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "promulgate necessary regulations within jurisdiction", quote := "Secretary of Commerce, to the extent" }] }],

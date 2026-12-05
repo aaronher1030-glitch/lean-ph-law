@@ -305,7 +305,7 @@ noncomputable def c_s284c : Coverage :=
   { sec := UsLaw.Usc.T16.«s284c»,
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s284c», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make grant to Foundation for Center reconstruction", cond := ["Foundation agrees to provide timely non-Federal contributions"], amt := "$9,000,000", quote := "authorized to make available to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s284c», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s284c», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s284c», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make reconstruction and noise mitigation loans to Foundation", amt := "<= $8,000,000", quote := "Secretary may make loans to the" },
         { kind := .duty, who := "Foundation", what := "repay loans in full with interest within five years", quote := "Loans made under this subsection shall" }] },
       { loc := ⟨UsLaw.Usc.T16.«s284c», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Foundation", what := "pay remaining loan obligations in annual installments", when := "commencing June 1, 1991", quote := "remaining obligation of such loans shall" },

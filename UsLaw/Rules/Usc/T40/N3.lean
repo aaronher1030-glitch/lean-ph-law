@@ -5,6 +5,37 @@ import UsLaw.Usc.T40.S1
 namespace UsLaw.Rules.Usc.T40.N3
 open UsLaw
 
+noncomputable def c_s15304 : Coverage :=
+  { sec := UsLaw.Usc.T40.«s15304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "hold hearings, take testimony, receive evidence, and distribute reports", quote := "hold such hearings, sit and act" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "authorize designated member to administer oaths for testimony or evidence", quote := "authorize, through the Federal or State" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "request available information from Federal, State, or local agencies", quote := "request from any Federal, State, or" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/4", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "adopt, amend, and repeal bylaws and rules", quote := "adopt, amend, and repeal bylaws and" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/5", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "request agency or local government detail personnel without reimbursement requirement", quote := "request the head of any Federal" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/6", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "provide retirement and benefit coverage for Commission employees", quote := "provide for coverage of Commission employees" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/7", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "accept, use, and dispose of gifts, donations, or property", quote := "accept, use, and dispose of gifts" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/8", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "collect, retain, and expend fees for services provided", quote := "collect fees for services provided and" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/9", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "enter into contracts and transactions to carry out duties", quote := "enter into and perform such contracts" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "a/10", some 10⟩, rules := [{ kind := .power, who := "Commission", what := "establish and maintain central office in region", quote := "establish and maintain a central office" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "b/1", some 12⟩, rules := [{ kind := .duty, who := "Federal agency", what := "cooperate with Commission", quote := "cooperate with a Commission; and" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "b/2", some 13⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide appropriate assistance on request of Federal Cochairperson", quote := "provide, to the extent practicable, on" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/1/A", some 16⟩, rules := [{ kind := .duty, who := "Federal Government", what := "pay 50 percent of Commission administrative expenses", amt := "50%", quote := "by the Federal Government, in an" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/1/B", some 17⟩, rules := [{ kind := .duty, who := "participating States", what := "pay 50 percent of Commission administrative expenses", amt := "50%", quote := "by the States participating in the" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/2", some 18⟩, rules := [{ kind := .duty, who := "Federal Government", what := "pay all expenses of Federal Cochairperson, alternate, and staff", quote := "All expenses of the Federal Cochairperson" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3/A", some 20⟩, rules := [{ kind := .duty, who := "State members", what := "determine each State's share of expenses by majority vote", quote := "determined by a majority vote of" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3/B", some 21⟩, rules := [{ kind := .prohibition, who := "Federal Cochairperson", what := "participate or vote in determining State shares of expenses", refs := [⟨UsLaw.Usc.T40.«s15304», "c/3/A", some 20⟩], quote := "shall not participate or vote in" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3/C", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3/C/i", some 23⟩, rules := [{ kind := .prohibition, who := "Commission", what := "provide assistance for unapproved project to State delinquent over one year", when := "during delinquency > 1 year", quote := "no assistance under this subtitle shall" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/3/C/ii", some 24⟩, rules := [{ kind := .prohibition, who := "member from delinquent State", what := "participate or vote in Commission action", when := "during delinquency > 1 year", quote := "no member of the Commission from" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15304», "c/4", some 25⟩, rules := [{ kind := .effect, who := "State share of administrative expenses", what := "not considered when determining subtitle assistance to State", quote := "shall not be taken into consideration" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
 noncomputable def c_s15305 : Coverage :=
   { sec := UsLaw.Usc.T40.«s15305»,
     items := [
@@ -323,8 +354,8 @@ noncomputable def c_s15901 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s15901», "e/2", some 28⟩, rules := [{ kind := .prohibition, who := "Commission", what := "provide grant unless Commission approved State annual work plan", quote := "No grant under a program shall" }] },
       { loc := ⟨UsLaw.Usc.T40.«s15901», "f", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s15901», "f/1", some 30⟩, rules := [{ kind := .effect, who := "Commission", what := "grant amount based on proportion of administrative expenses paid", refs := [⟨UsLaw.Usc.T40.«s15304», "c", some 14⟩, ⟨UsLaw.Usc.T40.«s15901», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T40.«s15901», "f/1/B", some 32⟩], quote := "The amount of a grant provided" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s15901», "f/1/A", some 31⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s15901», "f/1/B", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s15901», "f/1/A", some 31⟩, rules := [{ kind := .effect, who := "grant amount", what := "based on proportion of State administrative expenses to all States", refs := [⟨UsLaw.Usc.T40.«s15901», "f/1/B", some 32⟩, ⟨UsLaw.Usc.T40.«s15304», "c", some 14⟩], quote := "amount of a grant provided to" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s15901», "f/1/B", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s15901», "f/2", some 33⟩, rules := [{ kind := .duty, who := "Commission State", what := "pay administrative expenses to be eligible for grant", refs := [⟨UsLaw.Usc.T40.«s15304», "c", some 14⟩], quote := "shall pay the amount of administrative" }] },
       { loc := ⟨UsLaw.Usc.T40.«s15901», "f/3", some 34⟩, rules := [{ kind := .procedure, who := "Commission", what := "approve grant as part of annual budget approval", when := "each fiscal year", quote := "a grant provided under a program" }] },
       { loc := ⟨UsLaw.Usc.T40.«s15901», "g", some 35⟩, rules := [{ kind := .effect, who := "grant funds", what := "available only during fiscal year for which provided", quote := "Funds from a grant under a" }] },
@@ -407,8 +438,8 @@ noncomputable def c_s17301 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s17301», "2/B", some 3⟩, rules := [{ kind := .definition, who := "shipment", what := "includes shipments to executive departments, agencies, and Government corporations", scope := "/us/usc/t40/t173", quote := "includes shipments made to any executive" }] },
       { loc := ⟨UsLaw.Usc.T40.«s17301», "3", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s17301», "3/A", some 5⟩, rules := [{ kind := .definition, who := "valuables", what := "Government-interested articles declared valuables by Secretary of the Treasury", scope := "/us/usc/t40/t173", refs := [⟨UsLaw.Usc.T40.«s17301», "3/A/i", some 6⟩, ⟨UsLaw.Usc.T40.«s17301», "3/A/ii", some 7⟩], quote := "valuables” means any articles or things" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s17301», "3/A/i", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s17301», "3/A/ii", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s17301», "3/A/i", some 6⟩, rules := [{ kind := .definition, who := "valuables", what := "articles in which Government has interest or obligation and Treasury declares", refs := [⟨UsLaw.Usc.T40.«s17301», "3/A/ii", some 7⟩], quote := "term “valuables” means any articles" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s17301», "3/A/ii", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s17301», "3/B", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary of the Treasury", what := "declare lost articles valuables unless replacement serves public interest", scope := "/us/usc/t40/t173", quote := "The Secretary shall not declare articles" }] },
       { loc := ⟨UsLaw.Usc.T40.«s17301», "4", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s17301», "4/A", some 10⟩, rules := [{ kind := .definition, who := "wholly owned Government corporation", what := "corporation capital entirely owned by Government", scope := "/us/usc/t40/t173", quote := "means any corporation, regardless of the" }] },
@@ -487,11 +518,11 @@ noncomputable def c_s17501 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T40.«s17501», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s17501», "1", some 0⟩, rules := [{ kind := .definition, who := "executive agency", what := "executive agency operating at least 300 motor vehicles, excluding TVA", scope := "/us/usc/t40/t175", refs := [⟨UsLaw.Usc.T40.«s17501», "1/A", some 1⟩, ⟨UsLaw.Usc.T40.«s17501», "1/B", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s17501», "1/A", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s17501», "1/B", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s17501», "1/A", some 1⟩, rules := [{ kind := .definition, who := "executive agency", what := "agency under [ref] operating at least 300 motor vehicles", exc := ["Tennessee Valley Authority"], refs := [⟨UsLaw.Usc.T40.«s17501», "1/B", some 2⟩], quote := "means an executive agency (as that" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s17501», "1/B", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s17501», "2", some 3⟩, rules := [{ kind := .definition, who := "motor vehicle", what := "self-propelled or drawn vehicle, excluding military and exempted special vehicles", scope := "/us/usc/t40/t175", refs := [⟨UsLaw.Usc.T40.«s17501», "2/A", some 4⟩, ⟨UsLaw.Usc.T40.«s17501», "2/B", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T40.«s17501», "2/A", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T40.«s17501», "2/B", some 5⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T40.«s17501», "2/A", some 4⟩, rules := [{ kind := .definition, who := "motor vehicle", what := "vehicle self-propelled or drawn by mechanical power", exc := ["vehicle for military purposes or exempted special purpose vehicle"], refs := [⟨UsLaw.Usc.T40.«s17501», "2/B", some 5⟩], quote := "vehicle self-propelled or drawn by mechanical" }] },
+      { loc := ⟨UsLaw.Usc.T40.«s17501», "2/B", some 5⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s17502 : Coverage :=
@@ -794,7 +825,7 @@ noncomputable def c_s8902 : Coverage :=
 noncomputable def c_s8903 : Coverage :=
   { sec := UsLaw.Usc.T40.«s8903»,
     items := [
-      { loc := ⟨UsLaw.Usc.T40.«s8903», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T40.«s8903», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T40.«s8903», "a/1", some 1⟩, rules := [{ kind := .permission, who := "sponsor", what := "establish commemorative work on specified federal lands", cond := ["specifically authorized by law"], quote := "may be established on federal lands" }] },
       { loc := ⟨UsLaw.Usc.T40.«s8903», "a/2", some 2⟩, rules := [{ kind := .effect, who := "commemorative works", what := "subject to applicable provisions of this chapter", quote := "are subject to applicable provisions of" }] },
       { loc := ⟨UsLaw.Usc.T40.«s8903», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Congress", what := "authorize military commemorative work except for major conflict or branch", quote := "may be authorized only to commemorate" },
@@ -1024,9 +1055,9 @@ noncomputable def c_s9507 : Coverage :=
       { loc := ⟨UsLaw.Usc.T40.«s9507», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "direct expenditure of appropriations for Aqueduct and public works", exc := ["expressly provided for by law"], quote := "shall direct the expenditure of amounts" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s15305, c_s15306, c_s15307, c_s15308, c_s15309, c_s15501, c_s15502, c_s15503, c_s15504, c_s15505, c_s15506, c_s15507, c_s15701, c_s15702, c_s15703, c_s15704, c_s15705, c_s15731, c_s15732, c_s15733, c_s15734, c_s15735, c_s15736, c_s15751, c_s15901, c_s15902, c_s17101, c_s17102, c_s17103, c_s17301, c_s17302, c_s17303, c_s17304, c_s17305, c_s17306, c_s17307, c_s17308, c_s17309, c_s17501, c_s17502, c_s17503, c_s17504, c_s17505, c_s17506, c_s17507, c_s17508, c_s17509, c_s17510, c_s17701, c_s17702, c_s17703, c_s17704, c_s17705, c_s17706, c_s17707, c_s17708, c_s17901, c_s17902, c_s17903, c_s17904, c_s18101, c_s18102, c_s18103, c_s18104, c_s18301, c_s18302, c_s18303, c_s18304, c_s8902, c_s8903, c_s8904, c_s8905, c_s8906, c_s8907, c_s8908, c_s8909, c_s9101, c_s9102, c_s9103, c_s9104, c_s9301, c_s9302, c_s9303, c_s9304, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507]
+noncomputable def all : List Coverage := [c_s15304, c_s15305, c_s15306, c_s15307, c_s15308, c_s15309, c_s15501, c_s15502, c_s15503, c_s15504, c_s15505, c_s15506, c_s15507, c_s15701, c_s15702, c_s15703, c_s15704, c_s15705, c_s15731, c_s15732, c_s15733, c_s15734, c_s15735, c_s15736, c_s15751, c_s15901, c_s15902, c_s17101, c_s17102, c_s17103, c_s17301, c_s17302, c_s17303, c_s17304, c_s17305, c_s17306, c_s17307, c_s17308, c_s17309, c_s17501, c_s17502, c_s17503, c_s17504, c_s17505, c_s17506, c_s17507, c_s17508, c_s17509, c_s17510, c_s17701, c_s17702, c_s17703, c_s17704, c_s17705, c_s17706, c_s17707, c_s17708, c_s17901, c_s17902, c_s17903, c_s17904, c_s18101, c_s18102, c_s18103, c_s18104, c_s18301, c_s18302, c_s18303, c_s18304, c_s8902, c_s8903, c_s8904, c_s8905, c_s8906, c_s8907, c_s8908, c_s8909, c_s9101, c_s9102, c_s9103, c_s9104, c_s9301, c_s9302, c_s9303, c_s9304, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s15305, c_s15306, c_s15307, c_s15308, c_s15309, c_s15501, c_s15502, c_s15503, c_s15504, c_s15505, c_s15506, c_s15507, c_s15701, c_s15702, c_s15703, c_s15704, c_s15705, c_s15731, c_s15732, c_s15733, c_s15734, c_s15735, c_s15736, c_s15751, c_s15901, c_s15902, c_s17101, c_s17102, c_s17103, c_s17301, c_s17302, c_s17303, c_s17304, c_s17305, c_s17306, c_s17307, c_s17308, c_s17309, c_s17501, c_s17502, c_s17503].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s17504, c_s17505, c_s17506, c_s17507, c_s17508, c_s17509, c_s17510, c_s17701, c_s17702, c_s17703, c_s17704, c_s17705, c_s17706, c_s17707, c_s17708, c_s17901, c_s17902, c_s17903, c_s17904, c_s18101, c_s18102, c_s18103, c_s18104, c_s18301, c_s18302, c_s18303, c_s18304, c_s8902, c_s8903, c_s8904, c_s8905, c_s8906, c_s8907, c_s8908, c_s8909, c_s9101, c_s9102, c_s9103, c_s9104, c_s9301, c_s9302, c_s9303, c_s9304, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s15304, c_s15305, c_s15306, c_s15307, c_s15308, c_s15309, c_s15501, c_s15502, c_s15503, c_s15504, c_s15505, c_s15506, c_s15507, c_s15701, c_s15702, c_s15703, c_s15704, c_s15705, c_s15731, c_s15732, c_s15733, c_s15734, c_s15735, c_s15736, c_s15751, c_s15901, c_s15902, c_s17101, c_s17102, c_s17103, c_s17301, c_s17302, c_s17303, c_s17304].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s17305, c_s17306, c_s17307, c_s17308, c_s17309, c_s17501, c_s17502, c_s17503, c_s17504, c_s17505, c_s17506, c_s17507, c_s17508, c_s17509, c_s17510, c_s17701, c_s17702, c_s17703, c_s17704, c_s17705, c_s17706, c_s17707, c_s17708, c_s17901, c_s17902, c_s17903, c_s17904, c_s18101, c_s18102, c_s18103, c_s18104, c_s18301, c_s18302, c_s18303, c_s18304, c_s8902, c_s8903, c_s8904, c_s8905, c_s8906, c_s8907, c_s8908, c_s8909, c_s9101, c_s9102, c_s9103, c_s9104, c_s9301, c_s9302, c_s9303, c_s9304, c_s9501, c_s9502, c_s9503, c_s9504, c_s9505, c_s9506, c_s9507].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T40.N3

@@ -24,6 +24,15 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Rules.Usc.T26.N7
 open UsLaw
 
+noncomputable def c_s2624 : Coverage :=
+  { sec := UsLaw.Usc.T26.«s2624»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T26.«s2624», "a", some 0⟩, rules := [{ kind := .effect, who := "property", what := "valued as of time of generation-skipping transfer", exc := ["otherwise provided in chapter"], quote := "valued as of the time of the" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2624», "b", some 1⟩, rules := [{ kind := .effect, who := "direct skip property in gross estate", what := "value determined under chapter 11 including sections 2032/2032A", refs := [⟨UsLaw.Usc.T26.«s2032», "", none⟩, ⟨UsLaw.Usc.T26.«s2032A», "", none⟩], quote := "value of such property for purposes of" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2624», "c", some 2⟩, rules := [{ kind := .permission, who := "taxpayer", what := "elect section 2032 valuation for taxable terminations at death", refs := [⟨UsLaw.Usc.T26.«s2032», "", none⟩], quote := "election may be made to value all" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2624», "d", some 3⟩, rules := [{ kind := .effect, who := "value of transferred property", what := "reduced by consideration provided by transferee", quote := "reduced by the amount of any consideration" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s2631 : Coverage :=
   { sec := UsLaw.Usc.T26.«s2631»,
     items := [
@@ -142,7 +151,7 @@ noncomputable def c_s2642 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2642», "c/3", some 36⟩, rules := [{ kind := .definition, who := "nontaxable gift", what := "transfer not treated as taxable gift by section 2503(b) or (e)", refs := [⟨UsLaw.Usc.T26.«s2503», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s2503», "e", some 12⟩], quote := "means any transfer of property to" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "c/3/A", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "c/3/B", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s2642», "d", some 39⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2642», "d", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "d/1", some 40⟩, rules := [{ kind := .duty, who := "trust", what := "recompute applicable fraction as of transfer time", cond := ["transfer made to existing trust"], refs := [⟨UsLaw.Usc.T26.«s2642», "d/2", some 41⟩], quote := "applicable fraction for such trust shall" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "d/2", some 41⟩, rules := [{ kind := .definition, who := "recomputed applicable fraction", what := "sum of allocated exemption and nontax portion over total trust values", refs := [⟨UsLaw.Usc.T26.«s2642», "d/2/A", some 42⟩, ⟨UsLaw.Usc.T26.«s2642», "d/2/B", some 45⟩, ⟨UsLaw.Usc.T26.«s2642», "d/3", some 50⟩], quote := "recomputed applicable fraction is a fraction" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "d/2/A", some 42⟩, rules := [] },
@@ -161,8 +170,8 @@ noncomputable def c_s2642 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s2642», "d/4/B", some 55⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "e", some 56⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "e/1", some 57⟩, rules := [{ kind := .definition, who := "applicable fraction", what := "adjusted GST exemption divided by trust value after annuity termination", scope := "charitable lead annuity trust", refs := [⟨UsLaw.Usc.T26.«s2642», "e/2", some 60⟩, ⟨UsLaw.Usc.T26.«s2642», "e/3/A", some 64⟩], quote := "applicable fraction shall be a fraction" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s2642», "e/1/A", some 58⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s2642», "e/1/B", some 59⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s2642», "e/1/A", some 58⟩, rules := [{ kind := .effect, who := "applicable fraction numerator", what := "is the adjusted GST exemption", refs := [⟨UsLaw.Usc.T26.«s2642», "e/1", some 57⟩], quote := "numerator of which is the adjusted GST" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s2642», "e/1/B", some 59⟩, rules := [{ kind := .effect, who := "applicable fraction denominator", what := "is value of trust property immediately after annuity termination", refs := [⟨UsLaw.Usc.T26.«s2642», "e/1", some 57⟩], quote := "denominator of which is the value of" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "e/2", some 60⟩, rules := [{ kind := .definition, who := "adjusted GST exemption", what := "allocated exemption increased by interest at section 2055/2522 deduction rate", refs := [⟨UsLaw.Usc.T26.«s2642», "e/1/A", some 58⟩, ⟨UsLaw.Usc.T26.«s2055», "", none⟩, ⟨UsLaw.Usc.T26.«s2522», "", none⟩], quote := "equal to the GST exemption allocated" }] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "e/2/A", some 61⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s2642», "e/2/B", some 62⟩, rules := [] },
@@ -593,7 +602,7 @@ noncomputable def c_s3111 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3111», "e/5/A", some 13⟩, rules := [{ kind := .definition, who := "qualified tax-exempt organization", what := "employer described in section 501(c) and exempt under 501(a)", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c", some 2⟩], quote := "the term “qualified tax-exempt organization”" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3111», "e/5/B", some 14⟩, rules := [{ kind := .definition, who := "qualified veteran", what := "has meaning given by section 51(d)(3)", refs := [⟨UsLaw.Usc.T26.«s51», "d/3", some 30⟩], quote := "has the meaning given such term" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3111», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s3111», "f/1", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3111», "f/1", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3111», "f/1/A", some 17⟩, rules := [{ kind := .right, who := "electing taxpayer", what := "credit against subsection (a) tax for payroll research expenditures", refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s41», "h", some 242⟩, ⟨UsLaw.Usc.T26.«s3111», "f/2", some 19⟩], quote := "credit against the tax imposed by" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3111», "f/1/B", some 18⟩, rules := [{ kind := .right, who := "electing taxpayer", what := "credit against subsection (b) tax for excess research expenditures", refs := [⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s41», "h", some 242⟩, ⟨UsLaw.Usc.T26.«s3111», "f/1/A", some 17⟩, ⟨UsLaw.Usc.T26.«s3111», "f/2", some 19⟩], quote := "credit against the tax imposed by" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3111», "f/2", some 19⟩, rules := [{ kind := .effect, who := "research expenditure credits", what := "capped at calendar quarter tax imposed under (a) or (b)", refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3111», "f/1/A", some 17⟩, ⟨UsLaw.Usc.T26.«s3111», "f/1/B", some 18⟩], quote := "shall not exceed the tax imposed" }] },
@@ -643,8 +652,8 @@ noncomputable def c_s3121 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/12/A", some 34⟩, rules := [{ kind := .effect, who := "noncash tips", what := "excluded from wages", quote := "tips paid in any medium other" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/12/B", some 35⟩, rules := [{ kind := .effect, who := "cash tips", what := "excluded from wages under $20 monthly", amt := "less than $20", quote := "cash tips received by an employee" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/13", some 36⟩, rules := [{ kind := .effect, who := "termination payments", what := "excluded from wages on disability retirement", exc := ["payable if relationship had not terminated"], refs := [⟨UsLaw.Usc.T26.«s3121», "a/13/A", some 37⟩, ⟨UsLaw.Usc.T26.«s3121», "a/13/B", some 38⟩], quote := "any payment or series of payments" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "a/13/A", some 37⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "a/13/B", some 38⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "a/13/A", some 37⟩, rules := [{ kind := .exemption, who := "payment to employee or dependents", what := "excluded from wages", cond := ["paid upon or after termination for death or disability"], exc := ["would have been paid absent employment termination"], refs := [⟨UsLaw.Usc.T26.«s3121», "a/13", some 36⟩, ⟨UsLaw.Usc.T26.«s3121», "a/13/B", some 38⟩], quote := "upon or after the termination of an" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "a/13/B", some 38⟩, rules := [{ kind := .exemption, who := "payment to employee or dependents", what := "excluded from wages", cond := ["paid under plan for employees or classes thereof"], exc := ["would have been paid absent employment termination"], refs := [⟨UsLaw.Usc.T26.«s3121», "a/13", some 36⟩, ⟨UsLaw.Usc.T26.«s3121», "a/13/A", some 37⟩], quote := "under a plan established by the employer" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/14", some 39⟩, rules := [{ kind := .effect, who := "post-death payment", what := "excluded from wages after death year", quote := "any payment made by an employer" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/15", some 40⟩, rules := [{ kind := .effect, who := "disability payments", what := "excluded from wages under section 223a", cond := ["employee performed no services during period"], refs := [⟨UsLaw.Usc.T42.«s423», "a", some 0⟩], quote := "any payment made by an employer to an employee, if at" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "a/16", some 41⟩, rules := [{ kind := .effect, who := "exempt organization remuneration", what := "excluded from wages below threshold", amt := "less than $100", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s521», "", none⟩], quote := "remuneration paid by an organization exempt" }] },
@@ -743,7 +752,7 @@ noncomputable def c_s3121 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3121», "b/21/B", some 139⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "b/22", some 140⟩, rules := [{ kind := .effect, who := "Indian tribal council member", what := "excluded from employment", exc := ["included under section 218A agreement"], refs := [⟨UsLaw.Usc.T42.«s418a», "", none⟩], quote := "service performed by members of Indian" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "c", some 141⟩, rules := [{ kind := .effect, who := "pay period service", what := "deemed employment if half or more employment", exc := ["excepted by subsection b9"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/9", some 110⟩], quote := "all the services of such employee" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "d", some 142⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "d", some 142⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "d/1", some 143⟩, rules := [{ kind := .definition, who := "employee", what := "officer of a corporation", quote := "any officer of a corporation; or" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "d/2", some 144⟩, rules := [{ kind := .definition, who := "employee", what := "common law employee", quote := "usual common law rules applicable in" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "d/3", some 145⟩, rules := [{ kind := .definition, who := "employee", what := "statutory independent contractor performing specified services", exc := ["substantial facilities investment or single transaction"], refs := [⟨UsLaw.Usc.T26.«s3121», "d/3/A", some 146⟩, ⟨UsLaw.Usc.T26.«s3121», "d/3/D", some 149⟩], quote := "any individual (other than an individual" }] },
@@ -800,8 +809,8 @@ noncomputable def c_s3121 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/2", some 196⟩, rules := [{ kind := .effect, who := "foreign affiliate agreement", what := "effective for specified quarters; terminates when affiliate status ceases", refs := [⟨UsLaw.Usc.T26.«s3121», "l/1", some 193⟩, ⟨UsLaw.Usc.T26.«s3121», "l/6", some 204⟩], quote := "An agreement entered into pursuant to" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/3", some 197⟩, rules := [{ kind := .prohibition, who := "American employer", what := "terminate agreement under subsection on or after June 15, 1989", when := "on or after June 15, 1989", quote := "No agreement under this subsection may" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/4", some 198⟩, rules := [{ kind := .effect, who := "remuneration", what := "considered wages subject to chapter taxes for trust fund deposits", refs := [⟨UsLaw.Usc.T26.«s3121», "l/1", some 193⟩], quote := "considered wages subject to the taxes" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "l/4/A", some 199⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "l/4/B", some 200⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "l/4/A", some 199⟩, rules := [{ kind := .effect, who := "remuneration", what := "considered wages subject to taxes imposed by chapter", cond := ["paid for services under agreement as would be wages"], refs := [⟨UsLaw.Usc.T26.«s3121», "l/4", some 198⟩, ⟨UsLaw.Usc.T26.«s3121», "l/1", some 193⟩, ⟨UsLaw.Usc.T42.«s401», "", none⟩], quote := "paid for services covered by an agreement" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "l/4/B", some 200⟩, rules := [{ kind := .effect, who := "remuneration", what := "considered wages subject to taxes imposed by chapter", cond := ["reported to Secretary pursuant to agreement or regulations"], refs := [⟨UsLaw.Usc.T26.«s3121», "l/4", some 198⟩, ⟨UsLaw.Usc.T42.«s401», "", none⟩], quote := "as is reported to the Secretary pursuant" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/5", some 201⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/5/A", some 202⟩, rules := [{ kind := .duty, who := "Secretary", what := "make proper adjustments without interest for overpayments or underpayments", quote := "proper adjustments with respect to the" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/5/B", some 203⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay overpayment if claim filed within two years", cond := ["claim filed within two years of payment"], quote := "amount thereof shall be paid by" }] },
@@ -813,7 +822,7 @@ noncomputable def c_s3121 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/7", some 209⟩, rules := [{ kind := .effect, who := "American employer", what := "considered separate employer in capacity as party to agreement", refs := [⟨UsLaw.Usc.T26.«s3121», "l/1", some 193⟩, ⟨UsLaw.Usc.T26.«s6413», "c/2/C", some 12⟩], quote := "considered an employer in its capacity" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "l/8", some 210⟩, rules := [{ kind := .power, who := "Secretary", what := "issue regulations aligning foreign affiliate agreement requirements with employers", quote := "Regulations of the Secretary to carry" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "m", some 211⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s3121», "m/1", some 212⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3121», "m/1", some 212⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "m/1/A", some 213⟩, rules := [{ kind := .definition, who := "employment", what := "includes uniformed service on active duty excluding leave without pay", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "service performed by an individual as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "m/1/B", some 214⟩, rules := [{ kind := .definition, who := "employment", what := "includes uniformed service on inactive duty training", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "service performed by an individual as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3121», "m/2", some 215⟩, rules := [{ kind := .definition, who := "active duty", what := "active duty or active duty for training under 38 USC 101", refs := [⟨UsLaw.Usc.T38.«s101», "", none⟩], quote := "The term “active duty” means" }] },
@@ -1158,7 +1167,7 @@ noncomputable def c_s3134 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A", some 12⟩, rules := [{ kind := .effect, who := "eligible employer", what := "substitute 2020 for 2019 if employer not in existence in 2019 quarter", cond := ["not in existence in same 2019 quarter"], refs := [⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii/II", some 16⟩], quote := "applied by substituting “2020” for “2019”" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/i", some 13⟩, rules := [{ kind := .definition, who := "eligible employer", what := "employer carrying on trade or business during calendar quarter", refs := [⟨UsLaw.Usc.T26.«s3134», "a", some 0⟩], quote := "carrying on a trade or business" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii/I", some 15⟩, rules := [{ kind := .definition, who := "eligible employer", what := "employer whose trade or business operation is suspended due to COVID-19 orders", refs := [⟨UsLaw.Usc.T26.«s3134», "c/2/A/i", some 13⟩], quote := "fully or partially suspended during the calendar quarter" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii/II", some 16⟩, rules := [{ kind := .definition, who := "eligible employer", what := "employer whose gross receipts are less than 80 percent of 2019 quarter", refs := [⟨UsLaw.Usc.T26.«s448», "c", some 8⟩], quote := "less than 80 percent of the gross receipts" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "c/2/A/ii/III", some 17⟩, rules := [{ kind := .definition, who := "eligible employer", what := "employer that is a recovery startup business", refs := [⟨UsLaw.Usc.T26.«s3134», "c/5", some 42⟩], quote := "employer is a recovery startup business" }] },
@@ -1201,7 +1210,7 @@ noncomputable def c_s3134 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3134», "f/2/B/ii", some 54⟩, rules := [{ kind := .exemption, who := "medical or hospital entity", what := "paragraph (1) governmental exclusion does not apply", refs := [⟨UsLaw.Usc.T26.«s3134», "f/1", some 49⟩], quote := "principal purpose or function of such entity" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "g", some 55⟩, rules := [{ kind := .permission, who := "eligible employer", what := "elect not to take qualified wages into account", refs := [⟨UsLaw.Usc.T26.«s3134», "", none⟩], quote := "elects (at such time and in such" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "h", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s3134», "h/1", some 57⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3134», "h/1", some 57⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "h/1/A", some 58⟩, rules := [{ kind := .exemption, who := "qualified wages", what := "section does not apply to wages taken as PPP covered loan payroll", refs := [⟨UsLaw.Usc.T15.«s636», "a/37", some 545⟩, ⟨UsLaw.Usc.T15.«s636m», "", none⟩], quote := "covered loan under section 7(a)(37)" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "h/1/B", some 59⟩, rules := [{ kind := .exemption, who := "qualified wages", what := "section does not apply to wages taken under Economic Aid Act grants", refs := [⟨UsLaw.Usc.T15.«s9009a», "", none⟩], quote := "grant under section 324 of the" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3134», "h/1/C", some 60⟩, rules := [{ kind := .exemption, who := "qualified wages", what := "section does not apply to wages taken as restaurant revitalization grant costs", refs := [⟨UsLaw.Usc.T15.«s9009c», "", none⟩], quote := "restaurant revitalization grant under section 5003" }] },
@@ -1258,7 +1267,7 @@ noncomputable def c_s3202 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/A", some 12⟩, rules := [{ kind := .exemption, who := "employer", what := "subsection (a) tax deduction requirement does not apply", cond := ["group-term life insurance payment under subsection (d)"], refs := [⟨UsLaw.Usc.T26.«s3202», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3202», "d/2", some 17⟩], quote := "subsection (a) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/B", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/B", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/B/i", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "separately include post-employment group-term life insurance compensation on statement", cond := ["group-term life insurance payment under subsection (d)"], refs := [⟨UsLaw.Usc.T26.«s3202», "d/2", some 17⟩, ⟨UsLaw.Usc.T26.«s6051», "", none⟩], quote := "separately include on the statement required" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/B/ii", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "separately include section 3201 tax amount on statement", cond := ["group-term life insurance payment under subsection (d)"], refs := [⟨UsLaw.Usc.T26.«s3202», "d/2", some 17⟩, ⟨UsLaw.Usc.T26.«s3201», "", none⟩, ⟨UsLaw.Usc.T26.«s6051», "", none⟩], quote := "amount of the tax imposed by" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3202», "d/1/C", some 16⟩, rules := [{ kind := .duty, who := "employee", what := "pay section 3201 tax on post-employment group-term life insurance payments", cond := ["group-term life insurance payment under subsection (d)"], refs := [⟨UsLaw.Usc.T26.«s3202», "d/2", some 17⟩, ⟨UsLaw.Usc.T26.«s3201», "", none⟩], quote := "shall be paid by the employee" }] },
@@ -1439,7 +1448,7 @@ noncomputable def c_s3302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/5/D", some 60⟩, rules := [{ kind := .effect, who := "percentage", what := "reduce to nearest multiple of .1 percent", scope := "f/5/A", quote := "reduced to the nearest multiple of .1 percent" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/6", some 61⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "require State by regulations to furnish needed information", scope := "f", quote := "require a State to furnish such information" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/7", some 62⟩, rules := [{ kind := .effect, who := "definitions and special rules", what := "subsection (d) applies to subsection (f)", refs := [⟨UsLaw.Usc.T26.«s3302», "d", some 22⟩, ⟨UsLaw.Usc.T26.«s3302», "f", some 39⟩], quote := "definitions and special rules set forth in subsection (d)" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3302», "f/8", some 63⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3302», "f/8", some 63⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/8/A", some 64⟩, rules := [{ kind := .effect, who := "credit reduction", what := "reduce by 0.1 percentage point", cond := ["State meets f requirements for pre-1986 year except (2)(C) or (D)"], amt := "0.1 percentage point", refs := [⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩, ⟨UsLaw.Usc.T26.«s3302», "f/2/C", some 46⟩, ⟨UsLaw.Usc.T26.«s3302», "f/2/D", some 47⟩], quote := "reduced by 0.1 percentage point" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/8/B", some 65⟩, rules := [{ kind := .effect, who := "credit reduction", what := "reduce further by additional 0.1 percentage point", cond := ["State meets f/2/A, f/2/B, and SSA s1202(b)(8)(B)"], amt := "0.1 percentage point", refs := [⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩, ⟨UsLaw.Usc.T26.«s3302», "f/2/A", some 44⟩, ⟨UsLaw.Usc.T26.«s3302», "f/2/B", some 45⟩], quote := "further reduced by an additional 0.1 percentage point" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3302», "f/8/C", some 66⟩, rules := [{ kind := .effect, who := "credit reduction", what := "reductions under (A) and (B) cannot fall below paragraph (1) limit", refs := [⟨UsLaw.Usc.T26.«s3302», "f/1", some 40⟩, ⟨UsLaw.Usc.T26.«s3302», "f/8/A", some 64⟩, ⟨UsLaw.Usc.T26.«s3302», "f/8/B", some 65⟩, ⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩], quote := "In no case shall the application of subparagraphs (A) and (B)" }] },
@@ -1494,8 +1503,8 @@ noncomputable def c_s3303 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3303», "e", some 28⟩, rules := [{ kind := .permission, who := "State", what := "permit section 501(c)(3) organization to elect reimbursement payments", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3303», "a", some 0⟩], quote := "permit an organization (or a group" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3303», "f", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3303», "f/1", some 30⟩, rules := [{ kind := .effect, who := "State law", what := "meets subsection (a)(1) only if noncharging restricted", refs := [⟨UsLaw.Usc.T26.«s3303», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s3303», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T26.«s3303», "f/1/B", some 32⟩], quote := "State law shall be treated as" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3303», "f/1/A", some 31⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s3303», "f/1/B", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3303», "f/1/A", some 31⟩, rules := [{ kind := .effect, who := "State law", what := "meets subsection (a)(1) only if noncharging barred for employer fault", refs := [⟨UsLaw.Usc.T26.«s3303», "a/1", some 1⟩], quote := "payment was made because the employer, or" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s3303», "f/1/B", some 32⟩, rules := [{ kind := .effect, who := "State law", what := "meets subsection (a)(1) only if noncharging barred for pattern failure", refs := [⟨UsLaw.Usc.T26.«s3303», "a/1", some 1⟩], quote := "employer or agent has established a pattern" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3303», "f/2", some 33⟩, rules := [{ kind := .power, who := "State", what := "provide employer account not relieved for other reasons", refs := [⟨UsLaw.Usc.T26.«s3303», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T26.«s3303», "f/1/B", some 32⟩], quote := "Nothing in paragraph (1) shall limit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
@@ -1953,7 +1962,7 @@ noncomputable def c_s3402 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/A", some 32⟩, rules := [{ kind := .effect, who := "withholding allowance certificate", what := "takes effect first payroll period ending on or after furnishing", cond := ["no previous certificate in effect"], quote := "shall take effect as of the" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/B/i", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/B/i", some 34⟩, rules := [{ kind := .effect, who := "withholding allowance certificate", what := "takes effect first payroll period on or after 30th day", exc := ["provided in clauses (ii) and (iii)"], refs := [⟨UsLaw.Usc.T26.«s3402», "f/3/B/ii", some 35⟩, ⟨UsLaw.Usc.T26.«s3402», "f/3/B/iii", some 36⟩], quote := "withholding allowance certificate furnished to the employer" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/B/ii", some 35⟩, rules := [{ kind := .permission, who := "employer", what := "make replacement certificate effective before 30th day", refs := [⟨UsLaw.Usc.T26.«s3402», "f/3/B/i", some 34⟩], quote := "certificate described in clause (i) may" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/3/B/iii", some 36⟩, rules := [{ kind := .prohibition, who := "employer", what := "make next-year certificate effective in calendar year furnished", refs := [⟨UsLaw.Usc.T26.«s3402», "f/2/C", some 30⟩], quote := "shall not take effect, and may" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "f/4", some 37⟩, rules := [{ kind := .effect, who := "withholding allowance certificate", what := "continues in effect until another certificate takes effect", quote := "shall continue in effect with respect" }] },
@@ -1985,7 +1994,9 @@ noncomputable def c_s3402 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3402», "i/1", some 63⟩, rules := [{ kind := .power, who := "Secretary", what := "provide by regulations for increased withholding upon employee request", quote := "provide for increases in the amount" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "i/2", some 64⟩, rules := [{ kind := .effect, who := "increased withholding", what := "considered tax required to be deducted and withheld", refs := [⟨UsLaw.Usc.T26.«s3402», "i/1", some 63⟩], quote := "considered tax required to be deducted" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "j", some 65⟩, rules := [{ kind := .exemption, who := "employer", what := "not required to withhold on retail commission salesman noncash remuneration", cond := ["service ordinarily performed solely for cash commission", "files info"], quote := "employer shall not be required to" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3402», "k", some 66⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3402», "k", some 66⟩, rules := [{ kind := .effect, who := "employer", what := "subsection (a) applies only to tips in written statement", refs := [⟨UsLaw.Usc.T26.«s3402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩], quote := "subsection (a) shall be applicable only to" },
+        { kind := .permission, who := "employer", what := "may deduct and withhold tax with respect to tips from wages", cond := ["written statement of tips received in calendar month furnished"], refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3401», "a/16/B", some 33⟩], quote := "may deduct and withhold the tax with" },
+        { kind := .prohibition, who := "employer", what := "must not deduct and withhold tax exceeding aggregate wages less taxes", refs := [⟨UsLaw.Usc.T26.«s3102», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3102», "c/2", some 4⟩, ⟨UsLaw.Usc.T26.«s3202», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3202», "c/2", some 4⟩], quote := "Such tax shall not at any time" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "l", some 67⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "l/1", some 68⟩, rules := [{ kind := .duty, who := "employer", what := "treat employee as single unless married certificate in effect", refs := [⟨UsLaw.Usc.T26.«s3402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3402», "c", some 10⟩], quote := "employer shall treat the employee as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3402», "l/2", some 69⟩, rules := [{ kind := .right, who := "employee", what := "furnish married certificate only if married under rules", refs := [⟨UsLaw.Usc.T26.«s3402», "l/3", some 70⟩], quote := "entitled to furnish the employer with" }] },
@@ -2098,7 +2109,7 @@ noncomputable def c_s3405 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3405», "b/1", some 6⟩, rules := [{ kind := .duty, who := "payor", what := "withhold 10 percent of nonperiodic distribution", amt := "10%", refs := [⟨UsLaw.Usc.T26.«s3405», "e/3", some 41⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2/A", some 8⟩, rules := [{ kind := .right, who := "individual", what := "elect out of nonperiodic distribution withholding", refs := [⟨UsLaw.Usc.T26.«s3405», "b/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2/B", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2/B", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2/B/i", some 10⟩, rules := [{ kind := .procedure, who := "individual", what := "make election on distribution-by-distribution basis", exc := ["provided in clause (ii)"], refs := [⟨UsLaw.Usc.T26.«s3405», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T26.«s3405», "b/2/B/ii", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "b/2/B/ii", some 11⟩, rules := [{ kind := .permission, who := "individual", what := "apply election to subsequent nonperiodic distributions", scope := "to extent provided in regulations", refs := [⟨UsLaw.Usc.T26.«s3405», "b/2/A", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "c", some 12⟩, rules := [] },
@@ -2111,8 +2122,8 @@ noncomputable def c_s3405 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/1", some 19⟩, rules := [{ kind := .duty, who := "payor", what := "withhold and be liable for required tax", exc := ["provided in paragraph (2)"], refs := [⟨UsLaw.Usc.T26.«s3405», "d/2", some 20⟩, ⟨UsLaw.Usc.T26.«s3405», "e/1", some 30⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/A", some 21⟩, rules := [{ kind := .duty, who := "plan administrator", what := "withhold and be liable for tax", exc := ["directs payor and provides required information"], refs := [⟨UsLaw.Usc.T26.«s3405», "d/1", some 19⟩, ⟨UsLaw.Usc.T26.«s3405», "d/2/A/i", some 22⟩, ⟨UsLaw.Usc.T26.«s3405», "d/2/A/ii", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/A/i", some 22⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/A/ii", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/A/i", some 22⟩, rules := [{ kind := .duty, who := "plan administrator", what := "withhold and be liable for tax unless directing payor to withhold", refs := [⟨UsLaw.Usc.T26.«s3405», "d/1", some 19⟩, ⟨UsLaw.Usc.T26.«s3405», "d/2/A/ii", some 23⟩], quote := "directs the payor to withhold such tax" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/A/ii", some 23⟩, rules := [{ kind := .duty, who := "plan administrator", what := "withhold and be liable for tax unless providing required information", refs := [⟨UsLaw.Usc.T26.«s3405», "d/1", some 19⟩, ⟨UsLaw.Usc.T26.«s3405», "d/2/A/i", some 22⟩], quote := "provides the payor with such information as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/B", some 24⟩, rules := [{ kind := .effect, who := "plan to which paragraph applies", what := "plan described in 401(a), 403(a), 301(d), or 457(b)", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s403», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s457», "b", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/B/i", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3405», "d/2/B/ii", some 26⟩, rules := [] },
@@ -2252,7 +2263,7 @@ noncomputable def c_s3406 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/2/C", some 84⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/2/C/i", some 85⟩, rules := [{ kind := .permission, who := "payee", what := "certify to broker after account established before acquisition", refs := [⟨UsLaw.Usc.T26.«s3406», "d/1", some 72⟩, ⟨UsLaw.Usc.T26.«s3406», "d/2/C", some 84⟩], quote := "at any time after the payee’s" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/2/C/ii", some 86⟩, rules := [{ kind := .permission, who := "payee", what := "certify to broker in connection with instrument acquisition", refs := [⟨UsLaw.Usc.T26.«s3406», "d/1", some 72⟩, ⟨UsLaw.Usc.T26.«s3406», "d/2/C", some 84⟩], quote := "in connection with the acquisition of" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3406», "d/3", some 87⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3406», "d/3", some 87⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/3/A", some 88⟩, rules := [{ kind := .exemption, who := "pre-1984 interest accounts or instruments", what := "exempt from subsection (d) and subsection (a)(1)(D)", refs := [⟨UsLaw.Usc.T26.«s3406», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T26.«s3406», "d", some 71⟩, ⟨UsLaw.Usc.T26.«s6049», "", none⟩], quote := "established before January 1, 1984" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/3/B", some 89⟩, rules := [{ kind := .exemption, who := "pre-1984 stock or dividend instruments", what := "exempt from subsection (d) and subsection (a)(1)(D)", refs := [⟨UsLaw.Usc.T26.«s3406», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T26.«s3406», "d", some 71⟩, ⟨UsLaw.Usc.T26.«s6042», "", none⟩], quote := "acquired before January 1, 1984" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "d/3/C", some 90⟩, rules := [{ kind := .exemption, who := "pre-1984 patronage dividend memberships or contracts", what := "exempt from subsection (d) and subsection (a)(1)(D)", refs := [⟨UsLaw.Usc.T26.«s3406», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T26.«s3406», "d", some 71⟩, ⟨UsLaw.Usc.T26.«s6044», "", none⟩], quote := "entered into, before January 1, 1984" }] },
@@ -2271,7 +2282,7 @@ noncomputable def c_s3406 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/B", some 103⟩, rules := [{ kind := .definition, who := "stop date", what := "determination effective date or later stop notification day", refs := [⟨UsLaw.Usc.T26.«s3406», "c/3/B", some 54⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/B/i", some 104⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/B/ii", some 105⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/C", some 106⟩], quote := "determination effective date or, if later" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/B/i", some 104⟩, rules := [{ kind := .effect, who := "stop notification date", what := "day payor received Secretary notification to stop", refs := [⟨UsLaw.Usc.T26.«s3406», "c/3/B", some 54⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/B", some 103⟩], quote := "day on which the payor received" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/B/ii", some 105⟩, rules := [{ kind := .effect, who := "stop certification date", what := "day payor receives Secretary certification from payee", refs := [⟨UsLaw.Usc.T26.«s3406», "c/3/B", some 54⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/B", some 103⟩], quote := "day on which the payor receives" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/C", some 106⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/C", some 106⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/C/i", some 107⟩, rules := [{ kind := .definition, who := "determination effective date", what := "following January 1 for determinations before October 15", exc := ["clause (ii) applies"], refs := [⟨UsLaw.Usc.T26.«s3406», "c/3/A", some 49⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/C", some 106⟩], quote := "first January 1 following such October" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/3/C/ii", some 108⟩, rules := [{ kind := .definition, who := "determination effective date", what := "date of determination for no-underreporting or hardship", refs := [⟨UsLaw.Usc.T26.«s3406», "c/3/A/i", some 50⟩, ⟨UsLaw.Usc.T26.«s3406», "c/3/A/iii", some 52⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/C", some 106⟩], quote := "date on which the Secretary’s determination" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/4", some 109⟩, rules := [] },
@@ -2281,11 +2292,11 @@ noncomputable def c_s3406 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/5/A", some 113⟩, rules := [{ kind := .permission, who := "payor", what := "elect to apply backup withholding during 30-day grace", refs := [⟨UsLaw.Usc.T26.«s3406», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3406», "e/2/A", some 97⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/A/i", some 101⟩, ⟨UsLaw.Usc.T26.«s3406», "e/4/B", some 111⟩], quote := "If the payor elects the application" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/5/B", some 114⟩, rules := [{ kind := .effect, who := "withholding stopping grace period", what := "withholding applies up to 30 days after period", exc := ["payor elects out"], refs := [⟨UsLaw.Usc.T26.«s3406», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3406», "e/1", some 95⟩, ⟨UsLaw.Usc.T26.«s3406», "e/2", some 96⟩, ⟨UsLaw.Usc.T26.«s3406», "e/3/A", some 100⟩, ⟨UsLaw.Usc.T26.«s3406», "e/4", some 109⟩], quote := "Unless the payor elects not to" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "e/5/C", some 115⟩, rules := [{ kind := .permission, who := "payor", what := "elect period shorter than grace period", refs := [⟨UsLaw.Usc.T26.«s3406», "e/5/A", some 113⟩, ⟨UsLaw.Usc.T26.«s3406», "e/5/B", some 114⟩], quote := "payor may elect a period shorter" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s3406», "f", some 116⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3406», "f", some 116⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "f/1", some 117⟩, rules := [{ kind := .prohibition, who := "person", what := "use section information except for statutory or 6103 purposes", refs := [⟨UsLaw.Usc.T26.«s3406», "d", some 71⟩, ⟨UsLaw.Usc.T26.«s6103», "", none⟩], quote := "No person may use any information" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "f/2", some 118⟩, rules := [{ kind := .other, who := "person", what := "cross reference to section 7431 civil damages", refs := [⟨UsLaw.Usc.T26.«s3406», "f/1", some 117⟩, ⟨UsLaw.Usc.T26.«s7431», "", none⟩], quote := "civil damages for violation of paragraph" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "g", some 119⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s3406», "g/1", some 120⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s3406», "g/1", some 120⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "g/1/A", some 121⟩, rules := [{ kind := .exemption, who := "exempt entities", what := "payments exempt from subsection (a) withholding", refs := [⟨UsLaw.Usc.T26.«s3406», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6049», "b/4", some 28⟩], quote := "any organization or governmental unit described" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "g/1/B", some 122⟩, rules := [{ kind := .exemption, who := "persons specified in regulations", what := "payments exempt from subsection (a) withholding", refs := [⟨UsLaw.Usc.T26.«s3406», "a", some 0⟩], quote := "any other person specified in regulations" }] },
       { loc := ⟨UsLaw.Usc.T26.«s3406», "g/2", some 123⟩, rules := [{ kind := .exemption, who := "payments with other withholding", what := "exempt from subsection (a) backup withholding", refs := [⟨UsLaw.Usc.T26.«s3406», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] },
@@ -2609,15 +2620,15 @@ noncomputable def c_s4042 : Coverage :=
 noncomputable def c_s4043 : Coverage :=
   { sec := UsLaw.Usc.T26.«s4043»,
     items := [
-      { loc := ⟨UsLaw.Usc.T26.«s4043», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s4043», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "a/1", some 1⟩, rules := [{ kind := .effect, who := "person", what := "surtax imposed on liquid used for qualified owner transportation", quote := "There is hereby imposed a tax" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "a/2", some 2⟩, rules := [{ kind := .effect, who := "person", what := "surtax imposed on liquid used on account of qualified owner", quote := "with respect to the use of" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "b", some 3⟩, rules := [{ kind := .effect, who := "tax rate", what := "tax rate is 14.1 cents per gallon", amt := "$0.141/gal", refs := [⟨UsLaw.Usc.T26.«s4043», "a", some 0⟩], quote := "rate of tax imposed by subsection" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s4043», "c/1", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s4043», "c/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c/1/A", some 6⟩, rules := [{ kind := .definition, who := "fractional program aircraft", what := "aircraft listed in management specifications issued under 14 CFR part 91 subpart K", quote := "listed as a fractional program aircraft" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c/1/B", some 7⟩, rules := [{ kind := .definition, who := "fractional program aircraft", what := "aircraft registered in the United States", quote := "is registered in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s4043», "c/2", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s4043», "c/2", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c/2/A", some 9⟩, rules := [{ kind := .definition, who := "fractional ownership aircraft program", what := "single program manager provides management services for owners", quote := "single fractional ownership program manager provides" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c/2/B", some 10⟩, rules := [{ kind := .definition, who := "fractional ownership aircraft program", what := "program has 1+ owners per aircraft, 1+ aircraft with multiple owners", quote := "1 or more fractional owners per" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4043», "c/2/C", some 11⟩, rules := [] },
@@ -2975,8 +2986,8 @@ noncomputable def c_s4103 : Coverage :=
   { sec := UsLaw.Usc.T26.«s4103»,
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s4103», "", none⟩, rules := [{ kind := .effect, who := "person willfully failing or causing failure", what := "jointly and severally liable with taxpayer for tax", cond := ["willful failure to pay 4041(a)(1) or 4081 tax"], refs := [⟨UsLaw.Usc.T26.«s4041», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4081», "", none⟩, ⟨UsLaw.Usc.T26.«s4103», "1", some 0⟩, ⟨UsLaw.Usc.T26.«s4103», "2", some 1⟩], quote := "shall be jointly and severally liable" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s4103», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s4103», "2", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T26.«s4103», "1", some 0⟩, rules := [{ kind := .effect, who := "officer, employee, or agent of taxpayer", what := "jointly and severally liable with taxpayer for tax willfully unpaid", refs := [⟨UsLaw.Usc.T26.«s4041», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4081», "", none⟩], quote := "who is an officer, employee, or" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s4103», "2", some 1⟩, rules := [{ kind := .effect, who := "person willfully causing nonpayment", what := "jointly and severally liable with taxpayer for tax willfully unpaid", refs := [⟨UsLaw.Usc.T26.«s4041», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4081», "", none⟩], quote := "who willfully causes the taxpayer to fail" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s4104 : Coverage :=
@@ -3346,7 +3357,7 @@ noncomputable def c_s4251 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s4251», "b/2", some 8⟩, rules := [{ kind := .definition, who := "applicable percentage", what := "3 percent", amt := "3%", quote := "means 3 percent" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4251», "c", some 9⟩, rules := [{ kind := .effect, who := "unbilled communications services rendered before Nov 1", what := "bill treated as first rendered on December 31", refs := [⟨UsLaw.Usc.T26.«s4251», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4251», "b", some 3⟩], quote := "a bill shall be treated as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4251», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s4251», "d/1", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s4251», "d/1", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4251», "d/1/A", some 12⟩, rules := [{ kind := .effect, who := "communications services via prepaid telephone card", what := "face amount treated as amount paid for services", quote := "the face amount of such card" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4251», "d/1/B", some 13⟩, rules := [{ kind := .effect, who := "prepaid telephone card amount", what := "treated as paid upon transfer to non-carrier", quote := "that amount shall be treated as" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4251», "d/2", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations determining face amount absent specified dollar amount", quote := "the face amount shall be determined" }] },
@@ -3525,7 +3536,7 @@ noncomputable def c_s4271 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s4271», "a", some 0⟩, rules := [{ kind := .effect, who := "taxpayer", what := "tax of 6.25 percent on amount paid for taxable property transportation", cond := ["paid to person in business of air transport for hire"], amt := "6.25%", refs := [⟨UsLaw.Usc.T26.«s4272», "", none⟩], quote := "a tax equal to 6.25 percent" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4271», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4271», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person making payment", what := "pay property air transportation tax", exc := ["b/2 applies"], refs := [⟨UsLaw.Usc.T26.«s4271», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4271», "b/2", some 3⟩], quote := "shall be paid by the person making" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s4271», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s4271», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s4271», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "recipient of property", what := "pay property air transportation tax", cond := ["payment made outside US and tax unpaid by payor"], refs := [⟨UsLaw.Usc.T26.«s4271», "a", some 0⟩], quote := "shall be paid by the person to whom" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4271», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "final segment carrier", what := "collect property air transportation tax", cond := ["payment made outside US and tax unpaid by payor"], refs := [⟨UsLaw.Usc.T26.«s4271», "a", some 0⟩], quote := "shall be collected by the person furnishing" }] },
       { loc := ⟨UsLaw.Usc.T26.«s4271», "c", some 6⟩, rules := [{ kind := .effect, who := "amount paid", what := "sum of portion of receipts received plus certain attributable expenses", refs := [⟨UsLaw.Usc.T26.«s4271», "a", some 0⟩], quote := "amount paid for the taxable transportation shall be treated" }] },
@@ -3580,18 +3591,9 @@ noncomputable def c_s4293 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s4293», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "authorize exemption from specified taxes for US exclusive use", quote := "may authorize exemption from the taxes" }] }],
     worded := [none] }
 
-noncomputable def c_s4371 : Coverage :=
-  { sec := UsLaw.Usc.T26.«s4371»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T26.«s4371», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T26.«s4371», "1", some 0⟩, rules := [{ kind := .effect, who := "casualty policy or indemnity bond", what := "tax of 4 cents per dollar of premium paid", cond := ["issued to, for, or in name of insured"], amt := "$0.04 per $1.00", refs := [⟨UsLaw.Usc.T26.«s4372», "d", some 3⟩], quote := "4 cents on each dollar, or fractional" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s4371», "2", some 1⟩, rules := [{ kind := .effect, who := "foreign life, accident, or annuity policy", what := "tax of 1 cent per dollar of premium paid", amt := "$0.01 per $1.00", quote := "1 cent on each dollar, or fractional" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s4371», "3", some 2⟩, rules := [{ kind := .effect, who := "reinsurance policy", what := "tax of 1 cent per dollar of premium paid", amt := "$0.01 per $1.00", refs := [⟨UsLaw.Usc.T26.«s4371», "1", some 0⟩, ⟨UsLaw.Usc.T26.«s4371», "2", some 1⟩], quote := "1 cent on each dollar, or fractional" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s2631, c_s2632, c_s2641, c_s2642, c_s2651, c_s2652, c_s2653, c_s2654, c_s2661, c_s2662, c_s2663, c_s2701, c_s2702, c_s2703, c_s2704, c_s2801, c_s3101, c_s3102, c_s3111, c_s3112, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3127, c_s3128, c_s3131, c_s3132, c_s3133, c_s3134, c_s3201, c_s3202, c_s3211, c_s3212, c_s3221, c_s3231, c_s3232, c_s3233, c_s3241, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s3306, c_s3307, c_s3308, c_s3309, c_s3310, c_s3311, c_s3321, c_s3322, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3501, c_s3502, c_s3503, c_s3504, c_s3505, c_s3506, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s4041, c_s4042, c_s4043, c_s4051, c_s4052, c_s4053, c_s4064, c_s4071, c_s4072, c_s4073, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4121, c_s4131, c_s4132, c_s4161, c_s4162, c_s4181, c_s4182, c_s4216, c_s4217, c_s4218, c_s4219, c_s4221, c_s4222, c_s4223, c_s4225, c_s4227, c_s4251, c_s4252, c_s4253, c_s4254, c_s4261, c_s4262, c_s4263, c_s4271, c_s4272, c_s4281, c_s4282, c_s4291, c_s4293, c_s4371]
+noncomputable def all : List Coverage := [c_s2624, c_s2631, c_s2632, c_s2641, c_s2642, c_s2651, c_s2652, c_s2653, c_s2654, c_s2661, c_s2662, c_s2663, c_s2701, c_s2702, c_s2703, c_s2704, c_s2801, c_s3101, c_s3102, c_s3111, c_s3112, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3127, c_s3128, c_s3131, c_s3132, c_s3133, c_s3134, c_s3201, c_s3202, c_s3211, c_s3212, c_s3221, c_s3231, c_s3232, c_s3233, c_s3241, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s3306, c_s3307, c_s3308, c_s3309, c_s3310, c_s3311, c_s3321, c_s3322, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3501, c_s3502, c_s3503, c_s3504, c_s3505, c_s3506, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s4041, c_s4042, c_s4043, c_s4051, c_s4052, c_s4053, c_s4064, c_s4071, c_s4072, c_s4073, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101, c_s4102, c_s4103, c_s4104, c_s4105, c_s4121, c_s4131, c_s4132, c_s4161, c_s4162, c_s4181, c_s4182, c_s4216, c_s4217, c_s4218, c_s4219, c_s4221, c_s4222, c_s4223, c_s4225, c_s4227, c_s4251, c_s4252, c_s4253, c_s4254, c_s4261, c_s4262, c_s4263, c_s4271, c_s4272, c_s4281, c_s4282, c_s4291, c_s4293]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2631, c_s2632, c_s2641, c_s2642, c_s2651, c_s2652, c_s2653, c_s2654, c_s2661, c_s2662, c_s2663, c_s2701].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2624, c_s2631, c_s2632, c_s2641, c_s2642, c_s2651, c_s2652, c_s2653, c_s2654, c_s2661, c_s2662, c_s2663, c_s2701].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s2702, c_s2703, c_s2704, c_s2801, c_s3101, c_s3102, c_s3111, c_s3112, c_s3121].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3127, c_s3128, c_s3131, c_s3132, c_s3133, c_s3134, c_s3201, c_s3202, c_s3211, c_s3212, c_s3221, c_s3231].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s3232, c_s3233, c_s3241, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s3306].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -3599,6 +3601,6 @@ theorem ok4 : [c_s3307, c_s3308, c_s3309, c_s3310, c_s3311, c_s3321, c_s3322, c_
 theorem ok5 : [c_s3406, c_s3501, c_s3502, c_s3503, c_s3504, c_s3505, c_s3506, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s4041].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok6 : [c_s4042, c_s4043, c_s4051, c_s4052, c_s4053, c_s4064, c_s4071, c_s4072, c_s4073, c_s4081, c_s4082, c_s4083, c_s4084, c_s4101].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok7 : [c_s4102, c_s4103, c_s4104, c_s4105, c_s4121, c_s4131, c_s4132, c_s4161, c_s4162, c_s4181, c_s4182, c_s4216, c_s4217, c_s4218, c_s4219, c_s4221, c_s4222, c_s4223, c_s4225, c_s4227, c_s4251, c_s4252, c_s4253].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok8 : [c_s4254, c_s4261, c_s4262, c_s4263, c_s4271, c_s4272, c_s4281, c_s4282, c_s4291, c_s4293, c_s4371].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok8 : [c_s4254, c_s4261, c_s4262, c_s4263, c_s4271, c_s4272, c_s4281, c_s4282, c_s4291, c_s4293].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T26.N7

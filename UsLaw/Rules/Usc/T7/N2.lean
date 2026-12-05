@@ -1086,8 +1086,8 @@ noncomputable def c_s499b_1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use unique geographic name to promote similar commodity outside area", cond := ["commodity is subject to marketing order, traditionally identified, and promoted"], refs := [⟨UsLaw.Usc.T7.«s499b–1», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s499b–1», "a/3", some 3⟩], quote := "no person may use the unique name" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s499b–1», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s499b–1», "b", some 4⟩, rules := [{ kind := .effect, who := "violator of section", what := "violation is considered a violation of 7 U.S.C. 499b(4) and (5)", refs := [⟨UsLaw.Usc.T7.«s499b», "4", some 3⟩, ⟨UsLaw.Usc.T7.«s499b», "5", some 4⟩], quote := "considered a violation of paragraphs (4) and (5)" }] },
       { loc := ⟨UsLaw.Usc.T7.«s499b–1», "c", some 5⟩, rules := [{ kind := .duty, who := "person bringing complaint", what := "reimburse Secretary of Agriculture for all enforcement costs", quote := "person bringing a complaint under this section shall reimburse" }] },
       { loc := ⟨UsLaw.Usc.T7.«s499b–1», "d", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "increase PACA fees to offset costs under this section", quote := "shall not increase any fees charged under" }] },

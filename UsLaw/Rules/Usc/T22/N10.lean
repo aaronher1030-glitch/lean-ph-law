@@ -260,7 +260,7 @@ noncomputable def c_s1465ff : Coverage :=
 noncomputable def c_s1469 : Coverage :=
   { sec := UsLaw.Usc.T22.«s1469»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s1469», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s1469», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s1469», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "United States", what := "establishes United States Advisory Commission on Public Diplomacy", quote := "There is established an advisory" }] },
       { loc := ⟨UsLaw.Usc.T22.«s1469», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "appoint seven members with advice and consent of Senate", quote := "Commission shall consist of seven" }] },
       { loc := ⟨UsLaw.Usc.T22.«s1469», "a/3", some 3⟩, rules := [{ kind := .effect, who := "member term", what := "term is 3 years, with staggered original appointments", quote := "term of each member shall" }] },

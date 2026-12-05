@@ -9,6 +9,15 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Usc.T12.N13
 open UsLaw
 
+noncomputable def c_s5394 : Coverage :=
+  { sec := UsLaw.Usc.T12.«s5394»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T12.«s5394», "a", some 0⟩, rules := [{ kind := .duty, who := "liquidator", what := "liquidate all financial companies put into receivership under this subchapter", quote := "All financial companies put into" },
+        { kind := .prohibition, who := "anyone", what := "not use taxpayer funds to prevent liquidation under this subchapter", quote := "No taxpayer funds shall be used" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5394», "b", some 1⟩, rules := [{ kind := .duty, who := "liquidator", what := "recover all liquidation funds from asset disposition or financial sector assessments", quote := "All funds expended in the liquidation" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5394», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "impose no losses on taxpayers from exercise of authority under subchapter", quote := "Taxpayers shall bear no losses" }] }],
+    worded := [some 0, some 1, some 2] }
+
 noncomputable def c_s5401 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5401»,
     items := [
@@ -166,7 +175,7 @@ noncomputable def c_s5432 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5432», "g/2/C", some 31⟩, rules := [{ kind := .right, who := "OCC or Corporation", what := "reassign employee outside locality pay area for efficiency", refs := [⟨UsLaw.Usc.T12.«s5432», "g/1", some 23⟩], quote := "reassign an employee outside such employee’s" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5432», "h", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5432», "h/1", some 33⟩, rules := [{ kind := .right, who := "transferred employee", what := "receive pay not less than pre-transfer rate", exc := ["h/2"], when := "30-month period beginning transfer date", refs := [⟨UsLaw.Usc.T12.«s5432», "h/3", some 37⟩], quote := "transferred employee shall be paid at" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5432», "h/2", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5432», "h/2", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5432», "h/2/A", some 35⟩, rules := [{ kind := .power, who := "Comptroller or Corporation", what := "reduce pay for cause or unacceptable performance", refs := [⟨UsLaw.Usc.T12.«s5432», "h/1", some 33⟩], quote := "reduce the rate of basic pay" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5432», "h/2/B", some 36⟩, rules := [{ kind := .power, who := "Comptroller or Corporation", what := "reduce pay with employee consent", refs := [⟨UsLaw.Usc.T12.«s5432», "h/1", some 33⟩], quote := "with the consent of the transferred" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5432», "h/3", some 37⟩, rules := [{ kind := .effect, who := "subsection h", what := "applies only while transferred employee remains employed", scope := "h", quote := "apply to a transferred employee only" }] },
@@ -212,7 +221,7 @@ noncomputable def c_s5433 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5433»,
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s5433», "a", some 0⟩, rules := [{ kind := .definition, who := "property", what := "all real and personal property and information materials", scope := "/us/usc/t12/s5433", quote := "“property” includes all real property" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5433», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5433», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5433», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller and Chairperson", what := "transfer OTS OCC/FDIC-related property to OCC or Corporation", exc := ["b/2"], when := "no later than 90 days after", refs := [⟨UsLaw.Usc.T12.«s5433», "b/2", some 3⟩], quote := "shall be transferred to the Office" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5433», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Comptroller, Chairperson, and Chairman", what := "transfer OTS Board-related property to Board of Governors", quote := "shall be transferred to the Board" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5433», "c", some 4⟩, rules := [{ kind := .duty, who := "OCC or Corporation", what := "receive transferred contracts relating to transferred property", refs := [⟨UsLaw.Usc.T12.«s5433», "", none⟩], quote := "shall be transferred to the Office" }] },
@@ -454,11 +463,11 @@ noncomputable def c_s5464 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5464»,
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5464», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5464», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Board of Governors", what := "prescribe risk management standards for utilities", exc := ["a/2 applies"], refs := [⟨UsLaw.Usc.T12.«s5464», "a/1", some 1⟩], quote := "shall prescribe risk management standards, taking" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Board of Governors", what := "prescribe risk management standards for activities", exc := ["a/2 applies"], refs := [⟨UsLaw.Usc.T12.«s5464», "a/1", some 1⟩], quote := "conduct of designated activities by financial" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2/A", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2/A", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2/A/i", some 6⟩, rules := [{ kind := .power, who := "CFTC and SEC", what := "prescribe risk management standards for clearing operations", refs := [⟨UsLaw.Usc.T12.«s5464», "a/2/A", some 5⟩], quote := "may each prescribe regulations, in consultation" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2/A/ii", some 7⟩, rules := [{ kind := .power, who := "CFTC and SEC", what := "prescribe risk management standards for institution conduct", refs := [⟨UsLaw.Usc.T12.«s5464», "a/2/A", some 5⟩], quote := "conduct of designated activities by such" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5464», "a/2/B", some 8⟩, rules := [{ kind := .power, who := "Board of Governors", what := "determine existing prudential requirements insufficient", refs := [⟨UsLaw.Usc.T12.«s5464», "a/2/A", some 5⟩], quote := "may determine that existing prudential requirements" }] },
@@ -602,7 +611,7 @@ noncomputable def c_s5467 : Coverage :=
 noncomputable def c_s5468 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5468»,
     items := [
-      { loc := ⟨UsLaw.Usc.T12.«s5468», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5468», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5468», "a/1", some 1⟩, rules := [{ kind := .power, who := "Council", what := "require financial market utility to submit assessment information", quote := "Council is authorized to require any financial" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5468», "a/2", some 2⟩, rules := [{ kind := .power, who := "Council", what := "require financial institution to submit assessment information", quote := "Council is authorized to require any financial" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5468», "b", some 3⟩, rules := [] },
@@ -863,7 +872,7 @@ noncomputable def c_s5493 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Director", what := "fix number of, appoint, and direct Bureau employees", quote := "Director may fix the number of" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Director", what := "employ attorneys, examiners, analysts, and other employees", quote := "Director is authorized to employ attorneys" },
         { kind := .effect, who := "individual appointed under section", what := "be employee of Executive agency", exc := ["otherwise provided expressly by law"], quote := "shall be an employee as defined" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/C", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/C", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/C/i", some 5⟩, rules := [{ kind := .power, who := "Director", what := "waive requirements of title 5 chapter 33", quote := "Director may waive the requirements of" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/C/i/I", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5493», "a/1/C/i/II", some 7⟩, rules := [] },
@@ -1057,7 +1066,7 @@ noncomputable def c_s5497 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5497», "a/5/A", some 21⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "annually audit financial transactions of Bureau with access to records", quote := "Comptroller General shall annually audit the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5497», "a/5/B", some 22⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit report of annual audit to Congress, President, and Bureau", refs := [⟨UsLaw.Usc.T12.«s5497», "a", some 0⟩], quote := "Comptroller General shall submit to the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5497», "a/5/C", some 23⟩, rules := [{ kind := .power, who := "Comptroller General", what := "contract for CPA services and obtain reimbursement of audit costs", quote := "Comptroller General may, in the discretion" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5497», "b", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5497», "b", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5497», "b/1", some 25⟩, rules := [{ kind := .establishment, who := "Bureau Fund", what := "established in Federal Reserve at a Federal reserve bank", quote := "established in the Federal Reserve a" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5497», "b/2", some 26⟩, rules := [{ kind := .duty, who := "Bureau", what := "deposit all amounts transferred under subsection (a) into Bureau Fund", refs := [⟨UsLaw.Usc.T12.«s5497», "a", some 0⟩], quote := "shall be deposited into the Bureau" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5497», "b/3", some 27⟩, rules := [] },
@@ -1130,7 +1139,7 @@ noncomputable def c_s5512 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "Bureau", what := "include description of objection and basis for Bureau decision", cond := ["prudential regulator provides written objection"], quote := "Bureau shall include in the adopting" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/A", some 10⟩, rules := [{ kind := .power, who := "Bureau", what := "conditionally or unconditionally exempt any class from title or rule", refs := [⟨UsLaw.Usc.T12.«s5512», "b/3/B", some 11⟩], quote := "Bureau, by rule, may conditionally" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/B", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/B", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/B/i", some 12⟩, rules := [{ kind := .duty, who := "Bureau", what := "consider total assets of class of covered persons", when := "issuing exemption under subparagraph (A)", refs := [⟨UsLaw.Usc.T12.«s5512», "b/3/A", some 10⟩], quote := "total assets of the class of" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/B/ii", some 13⟩, rules := [{ kind := .duty, who := "Bureau", what := "consider volume of consumer financial transactions of class", when := "issuing exemption under subparagraph (A)", refs := [⟨UsLaw.Usc.T12.«s5512», "b/3/A", some 10⟩], quote := "volume of transactions involving consumer financial" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5512», "b/3/B/iii", some 14⟩, rules := [{ kind := .duty, who := "Bureau", what := "consider existing applicable law and adequacy of consumer protections", when := "issuing exemption under subparagraph (A)", refs := [⟨UsLaw.Usc.T12.«s5512», "b/3/A", some 10⟩], quote := "existing provisions of law which are" }] },
@@ -2216,9 +2225,9 @@ noncomputable def c_s5584 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C", some 91⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/i", some 92⟩, rules := [{ kind := .right, who := "Federal Reserve System transferred employees", what := "participate in Federal Reserve Retirement and Thrift Plans with identical terms", exc := ["election under subparagraph (A)(vi) or (B)"], refs := [⟨UsLaw.Usc.T12.«s5584», "i/1/A/vi", some 87⟩, ⟨UsLaw.Usc.T12.«s5584», "i/1/B", some 88⟩], quote := "continue to be eligible to participate" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii", some 93⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "amend, administer, or ensure legal compliance of existing retirement plan", quote := "shall not have responsibility or authority" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/I", some 94⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/II", some 95⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/III", some 96⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/I", some 94⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "amend an existing retirement plan", quote := "to amend an existing retirement plan" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/II", some 95⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "administer an existing retirement plan", quote := "for administering an existing retirement plan" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/ii/III", some 96⟩, rules := [{ kind := .prohibition, who := "Bureau", what := "ensure retirement plans comply with applicable laws", quote := "for ensuring the plans comply with" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/iii", some 97⟩, rules := [{ kind := .effect, who := "existing retirement plan", what := "retain tax-qualified status notwithstanding benefits provided under this part", refs := [⟨UsLaw.Usc.T12.«s5584», "i/1/A/iii", some 84⟩], quote := "not cause any existing retirement plan" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/iv", some 98⟩, rules := [{ kind := .duty, who := "Bureau", what := "pay employer contributions to existing plan for participating FRS transferred employees", when := "after the designated transfer date", quote := "Bureau shall pay any employer contributions" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5584», "i/1/C/v", some 99⟩, rules := [{ kind := .effect, who := "Bureau", what := "treated as same employer as Federal Reserve System for specified tax provisions", quote := "Bureau is the same employer as" }] },
@@ -2542,7 +2551,7 @@ noncomputable def c_s5641 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5641»,
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s5641», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5641», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5641», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5641», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "appropriate Federal regulators", what := "prescribe regulations requiring disclosure of excessive compensation arrangements", refs := [⟨UsLaw.Usc.T12.«s5641», "a/1", some 1⟩], quote := "the appropriate Federal regulators jointly shall" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5641», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "appropriate Federal regulators", what := "prescribe regulations requiring disclosure of arrangements risking material loss", refs := [⟨UsLaw.Usc.T12.«s5641», "a/1", some 1⟩], quote := "could lead to material financial loss" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5641», "a/2", some 4⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "does not require reporting individual actual compensation", refs := [⟨UsLaw.Usc.T12.«s5641», "a/1", some 1⟩, ⟨UsLaw.Usc.T12.«s5641», "a/2", some 4⟩], quote := "Nothing in this section shall be" },
@@ -2629,8 +2638,8 @@ noncomputable def c_s5702 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C", some 6⟩, rules := [{ kind := .definition, who := "2020 State employment decline", what := "excess of employed individuals in December 2019 over December 2020", refs := [⟨UsLaw.Usc.T12.«s5702», "b/2/C/i", some 7⟩, ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/i", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii/I", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii/II", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii/I", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "require Tribal governments file notice of intent", when := "not later than 30 days after March 11, 2021", quote := "require Tribal governments that individually or" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/C/ii/II", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "allocate Federal funds to participating Tribal governments", when := "not later than 60 days after March 11, 2021", quote := "allocate Federal funds to participating Tribal" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5702», "b/2/D", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider other available data if BLS employment data unavailable", cond := ["BLS employment data is unavailable"], quote := "Secretary shall consider such other economic" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5702», "c", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5702», "c/1", some 16⟩, rules := [] },
@@ -2800,7 +2809,7 @@ noncomputable def c_s5707 : Coverage :=
   { sec := UsLaw.Usc.T12.«s5707»,
     items := [
       { loc := ⟨UsLaw.Usc.T12.«s5707», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5707», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5707», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5707», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "reduce Federal funds allocated to State", cond := ["causal event listed in paragraph (2) occurs"], refs := [⟨UsLaw.Usc.T12.«s5707», "a/2", some 4⟩], quote := "reduce the amount of Federal funds allocated" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5707», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate further transfers of untransferred allocated amounts to State", cond := ["causal event listed in paragraph (2) occurs"], refs := [⟨UsLaw.Usc.T12.«s5707», "a/2", some 4⟩], quote := "terminate any further transfers of allocated amounts" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5707», "a/2", some 4⟩, rules := [] },
@@ -3098,7 +3107,7 @@ noncomputable def c_s5902 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5902», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5902», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "digital asset service provider", what := "must not offer or sell stablecoin to US person", exc := ["payment stablecoin is issued by permitted issuer", "provided in subsection (c) or [ref]"], when := "beginning 3 years after July 18, 2025", refs := [⟨UsLaw.Usc.T12.«s5902», "c", some 4⟩], quote := "unlawful for a digital asset service" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5902», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "digital asset service provider", what := "must not offer, sell, or make available foreign stablecoin", exc := ["foreign issuer capable of and will comply"], scope := "in the United States", quote := "unlawful for any digital asset service" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5902», "c", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5902», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5902», "c/1", some 5⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "issue safe harbors from subsection (a)", refs := [⟨UsLaw.Usc.T12.«s5902», "a", some 0⟩, ⟨UsLaw.Usc.T12.«s5902», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T12.«s5902», "c/1/B", some 7⟩, ⟨UsLaw.Usc.T12.«s5902», "c/1/C", some 8⟩], quote := "may issue regulations providing safe harbors" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5902», "c/1/A", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5902», "c/1/B", some 7⟩, rules := [] },
@@ -3157,22 +3166,22 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/A", some 29⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "have previous month-end report examined monthly by registered public accounting firm", quote := "have the information disclosed in the" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/B", some 30⟩, rules := [{ kind := .duty, who := "Chief Executive Officer and Chief Financial Officer", what := "submit monthly certification of accuracy of report to applicable regulator", quote := "submit a certification as to the" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/B/i", some 31⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/B/ii", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/B/i", some 31⟩, rules := [{ kind := .duty, who := "Chief Executive Officer and Chief Financial Officer", what := "submit certification to primary Federal payment stablecoin regulator", when := "monthly", refs := [⟨UsLaw.Usc.T12.«s5903», "a/3/B", some 30⟩], quote := "the primary Federal payment stablecoin regulator" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/B/ii", some 32⟩, rules := [{ kind := .duty, who := "Chief Executive Officer and Chief Financial Officer", what := "submit certification to State payment stablecoin regulator", when := "monthly", refs := [⟨UsLaw.Usc.T12.«s5903», "a/3/B", some 30⟩], quote := "the State payment stablecoin regulator of" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/3/C", some 33⟩, rules := [{ kind := .penalty, who := "person submitting false certification", what := "face same criminal penalties as specified under referenced law", cond := ["knowing that certification is false"], refs := [⟨UsLaw.Usc.T12.«s5903», "a/3/B", some 30⟩], quote := "Any person who submits a certification" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A", some 35⟩, rules := [{ kind := .duty, who := "primary Federal or State payment stablecoin regulators", what := "issue regulations implementing capital, liquidity, and risk management requirements", quote := "issue regulations implementing—" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/I", some 37⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/II", some 38⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/III", some 39⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/I", some 37⟩, rules := [{ kind := .duty, who := "regulators", what := "tailor capital requirements to business and risk profile", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/i", some 36⟩], quote := "are tailored to the business model" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/II", some 38⟩, rules := [{ kind := .prohibition, who := "regulators", what := "exceed capital requirements sufficient for ongoing operations", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/i", some 36⟩], quote := "do not exceed requirements that are" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/i/III", some 39⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "include tailored capital buffers for permitted issuers", cond := ["regulators determine capital buffer is necessary"], refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/i", some 36⟩], quote := "may include capital buffers that are" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/ii", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii/I", some 42⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii/II", some 43⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii/I", some 42⟩, rules := [{ kind := .duty, who := "regulators", what := "tailor reserve asset and interest standards to profile", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii", some 41⟩], quote := "are tailored to the business model" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii/II", some 43⟩, rules := [{ kind := .prohibition, who := "regulators", what := "exceed standards sufficient to ensure ongoing operations", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/iii", some 41⟩], quote := "do not exceed standards that are" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv/I", some 45⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv/II", some 46⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv/I", some 45⟩, rules := [{ kind := .duty, who := "regulators", what := "tailor operational and compliance risk management requirements", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv", some 44⟩], quote := "are tailored to the business model" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv/II", some 46⟩, rules := [{ kind := .duty, who := "regulators", what := "issue operational and compliance standards consistent with law", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/A/iv", some 44⟩], quote := "are consistent with applicable law" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/B", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/B/i", some 48⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "tailor or differentiate standards among issuers by individual or category", quote := "tailor or differentiate among issuers on" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/B/ii", some 49⟩, rules := [{ kind := .effect, who := "primary Federal payment stablecoin regulator", what := "retain supervisory, regulatory, or enforcement authority for institution safety", quote := "any supervisory, regulatory, or enforcement authority" }] },
@@ -3183,12 +3192,12 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/4/C/iv", some 54⟩, rules := [{ kind := .duty, who := "appropriate Federal banking agency", what := "amend regulations to comply with clause (iii) by earlier of deadlines", refs := [⟨UsLaw.Usc.T12.«s5903», "a/4/C/iii", some 53⟩], quote := "each appropriate Federal banking agency shall" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5", some 55⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩, rules := [{ kind := .effect, who := "permitted payment stablecoin issuer", what := "treated as financial institution under Bank Secrecy Act and sanctions laws", quote := "treated as a financial institution for" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/i", some 57⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/ii", some 58⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/iii", some 59⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/iv", some 60⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/v", some 61⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/vi", some 62⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/i", some 57⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "maintain effective anti-money laundering program", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "maintenance of an effective anti-money laundering" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/ii", some 58⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "retain appropriate records", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "retention of appropriate records" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/iii", some 59⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "monitor and report suspicious transactions", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "monitoring and reporting of any suspicious" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/iv", some 60⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "maintain capabilities to block freeze and reject transactions", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "technical capabilities, policies, and procedures to" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/v", some 61⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "maintain effective customer identification program", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "maintenance of an effective customer identification" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/A/vi", some 62⟩, rules := [{ kind := .duty, who := "permitted payment stablecoin issuer", what := "maintain effective economic sanctions compliance program", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "maintenance of an effective economic sanctions" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/B", some 63⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "adopt rules tailored to size and complexity implementing subparagraph (A)", refs := [⟨UsLaw.Usc.T12.«s5903», "a/5/A", some 56⟩], quote := "The Secretary of the Treasury shall" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/5/C", some 64⟩, rules := [{ kind := .effect, who := "Secretary of the Treasury", what := "retains authority to implement, administer, and enforce title 31 provisions", quote := "Nothing in this chapter shall restrict" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/6", some 65⟩, rules := [] },
@@ -3200,11 +3209,11 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/6/D", some 71⟩, rules := [{ kind := .effect, who := "State payment stablecoin regulators", what := "authority regarding foreign-issued digital assets offered in foreign jurisdiction unaltered", quote := "Nothing in this paragraph shall be construed" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7", some 72⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "engage in activities other than issuing, redeeming, reserves, and support", quote := "A permitted payment stablecoin issuer may" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/i", some 74⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/ii", some 75⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/iii", some 76⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/iv", some 77⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/v", some 78⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/i", some 74⟩, rules := [{ kind := .permission, who := "permitted payment stablecoin issuer", what := "issue payment stablecoins", refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "issue payment stablecoins" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/ii", some 75⟩, rules := [{ kind := .permission, who := "permitted payment stablecoin issuer", what := "redeem payment stablecoins", refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "redeem payment stablecoins" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/iii", some 76⟩, rules := [{ kind := .permission, who := "permitted payment stablecoin issuer", what := "manage related reserves", refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "manage related reserves, including purchasing, selling" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/iv", some 77⟩, rules := [{ kind := .permission, who := "permitted payment stablecoin issuer", what := "provide custodial or safekeeping services", refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "provide custodial or safekeeping services for" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/A/v", some 78⟩, rules := [{ kind := .permission, who := "permitted payment stablecoin issuer", what := "undertake activities directly supporting authorized activities", refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "undertake other activities that directly support" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/7/B", some 79⟩, rules := [{ kind := .effect, who := "permitted payment stablecoin issuer", what := "authorized stablecoin or digital asset service provider activities not limited", cond := ["claims of stablecoin holders rank senior"], refs := [⟨UsLaw.Usc.T12.«s5903», "a/7/A", some 73⟩], quote := "Nothing in subparagraph (A) shall limit" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/8", some 80⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/8/A", some 81⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "provide services conditioned on obtaining additional products or not using competitor", quote := "provide services to a customer on" }] },
@@ -3213,9 +3222,9 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A", some 84⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/i", some 85⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "use terms relating to United States Government in stablecoin name", quote := "use any combination of terms relating" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii", some 86⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "market stablecoin to appear legal tender, US-issued, or US-guaranteed", quote := "market a payment stablecoin in such" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/I", some 87⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/II", some 88⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/III", some 89⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/I", some 87⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "market payment stablecoin reasonably perceived as legal tender", refs := [⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii", some 86⟩], quote := "legal tender, as described in" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/II", some 88⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "market payment stablecoin reasonably perceived as US-issued", refs := [⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii", some 86⟩], quote := "issued by the United States" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii/III", some 89⟩, rules := [{ kind := .prohibition, who := "permitted payment stablecoin issuer", what := "market stablecoin reasonably perceived as guaranteed by US", refs := [⟨UsLaw.Usc.T12.«s5903», "a/9/A/ii", some 86⟩], quote := "guaranteed or approved by the Government" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/9/B", some 90⟩, rules := [{ kind := .exemption, who := "permitted payment stablecoin issuer", what := "abbreviations directly relating to pegged currency not prohibited", refs := [⟨UsLaw.Usc.T12.«s5903», "a/9/A", some 84⟩], quote := "Abbreviations directly relating to the currency" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/10", some 91⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/10/A", some 92⟩, rules := [] },
@@ -3231,8 +3240,8 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12", some 102⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A", some 103⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/i", some 104⟩, rules := [{ kind := .definition, who := "financial activities", what := "meaning given under referenced law and including specified activities", scope := "/us/usc/t12/s5903/a/12", quote := "The term “financial activities”" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/i/I", some 105⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/i/II", some 106⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/i/I", some 105⟩, rules := [{ kind := .definition, who := "financial activities", what := "meaning given that term in referenced section", refs := [⟨UsLaw.Usc.T12.«s5903», "a/12/A/i", some 104⟩], quote := "has the meaning given that term" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/i/II", some 106⟩, rules := [{ kind := .definition, who := "financial activities", what := "include specified statutory activities", refs := [⟨UsLaw.Usc.T12.«s5903», "a/12/A/i", some 104⟩], quote := "includes those activities described in subparagraphs" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/A/ii", some 107⟩, rules := [{ kind := .definition, who := "public company", what := "issuer required to file reports under section 78m(a) or 78o(d)", scope := "/us/usc/t12/s5903/a/12", quote := "issuer that is required to file" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/B", some 108⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "a/12/B/i", some 109⟩, rules := [{ kind := .prohibition, who := "non-financial public company", what := "issue payment stablecoin without unanimous Committee vote on required findings", exc := ["unanimous vote of Stablecoin Certification Review Committee"], refs := [⟨UsLaw.Usc.T12.«s5903», "a/8", some 80⟩], quote := "A public company that is not" }] },
@@ -3281,8 +3290,8 @@ noncomputable def c_s5903 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/B/ii", some 152⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C", some 153⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/i", some 154⟩, rules := [{ kind := .duty, who := "Stablecoin Certification Review Committee", what := "provide regulator at least 180 days to cure and resubmit", refs := [⟨UsLaw.Usc.T12.«s5903», "c/5/A/ii", some 149⟩, ⟨UsLaw.Usc.T12.«s5903», "c/5/B", some 150⟩], quote := "provide the State payment stablecoin regulator" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/i/I", some 155⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/i/II", some 156⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/i/I", some 155⟩, rules := [{ kind := .right, who := "State payment stablecoin regulator", what := "make changes to ensure regime meets standards", when := "not less than 180 days", refs := [⟨UsLaw.Usc.T12.«s5903», "c/5/C/i", some 154⟩], quote := "make such changes as may be" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/i/II", some 156⟩, rules := [{ kind := .right, who := "State payment stablecoin regulator", what := "resubmit initial certification or recertification", when := "not less than 180 days", refs := [⟨UsLaw.Usc.T12.«s5903», "c/5/C/i", some 154⟩], quote := "resubmit the initial certification or recertification" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/C/ii", some 157⟩, rules := [{ kind := .duty, who := "Stablecoin Certification Review Committee", what := "provide written explanation within 30 days of subsequent denial", when := "not later than 30 days after determination", refs := [⟨UsLaw.Usc.T12.«s5903», "c/5/C/i", some 154⟩], quote := "provide the State payment stablecoin regulator" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/D", some 158⟩, rules := [{ kind := .right, who := "State payment stablecoin regulator", what := "appeal certification denial to DC Circuit Court of Appeals", refs := [⟨UsLaw.Usc.T12.«s5903», "c/5/C/ii", some 157⟩], quote := "appeal the denial to the United" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5903», "c/5/E", some 159⟩, rules := [{ kind := .right, who := "State payment stablecoin regulator", what := "resubmit new certification under paragraph (4) after denial", refs := [⟨UsLaw.Usc.T12.«s5903», "c/4", some 142⟩], quote := "shall not be prohibited from resubmitting" }] },
@@ -3506,10 +3515,10 @@ noncomputable def c_s5907 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5907», "b/4/D/iii", some 22⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "commence civil action seeking injunction stopping platform offering of stablecoins", quote := "seek an injunction to stop a digital" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c/1", some 24⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "offer case-by-case waiver or license to US persons engaging in secondary trading", cond := ["adverse effect on financial system or tangible remedial steps taken"], refs := [⟨UsLaw.Usc.T12.«s5907», "b/1/B", some 9⟩, ⟨UsLaw.Usc.T12.«s5907», "a", some 0⟩], quote := "may offer a waiver, general license, or" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/1/A", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/1/B", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/1/A", some 25⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "grant waiver or license for secondary trading", cond := ["prohibiting trading adversely affects US financial system"], refs := [⟨UsLaw.Usc.T12.«s5907», "c/1", some 24⟩], quote := "prohibiting secondary trading would adversely affect" }] },
+      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/1/B", some 26⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "grant waiver or license for secondary trading", cond := ["issuer takes tangible steps to remedy noncompliance"], refs := [⟨UsLaw.Usc.T12.«s5907», "c/1", some 24⟩], quote := "the foreign payment stablecoin issuer is" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c/2", some 27⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "waive secondary trading restrictions in national security interest", refs := [⟨UsLaw.Usc.T12.«s5907», "b/1/B", some 9⟩], quote := "may waive the application of the secondary" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/3", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T12.«s5907», "c/3", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c/3/A", some 29⟩, rules := [{ kind := .power, who := "head of a department or agency", what := "waive section for intelligence activities", refs := [⟨UsLaw.Usc.T12.«s5907», "", none⟩], quote := "may waive the application of this section" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c/3/B", some 30⟩, rules := [{ kind := .power, who := "head of a department or agency", what := "waive section for activities assisting US law enforcement", refs := [⟨UsLaw.Usc.T12.«s5907», "", none⟩], quote := "activities necessary to carry out or assist" }] },
       { loc := ⟨UsLaw.Usc.T12.«s5907», "c/4", some 31⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "submit report and briefing to congressional committees", when := "not later than 7 days after waiver", refs := [⟨UsLaw.Usc.T12.«s5907», "c/1", some 24⟩, ⟨UsLaw.Usc.T12.«s5907», "c/2", some 27⟩, ⟨UsLaw.Usc.T12.«s5907», "c/3", some 28⟩], quote := "shall submit to the chairs and ranking" }] },
@@ -3595,17 +3604,9 @@ noncomputable def c_s5911 : Coverage :=
       { loc := ⟨UsLaw.Usc.T12.«s5911», "2", some 1⟩, rules := [{ kind := .effect, who := "subsidiary of depository institution or nonbank entity", what := "may be considered a debtor under title 11", quote := "may be considered a debtor under" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s5912 : Coverage :=
-  { sec := UsLaw.Usc.T12.«s5912»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T12.«s5912», "", none⟩, rules := [{ kind := .power, who := "primary Federal payment stablecoin regulators", what := "assess and prescribe compatibility and interoperability standards for issuers", quote := "assess and, if necessary, may" }] },
-      { loc := ⟨UsLaw.Usc.T12.«s5912», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T12.«s5912», "2", some 1⟩, rules := [], read := false }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s5401, c_s5402, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5431, c_s5432, c_s5433, c_s5434, c_s5435, c_s5436, c_s5437, c_s5451, c_s5452, c_s5461, c_s5462, c_s5463, c_s5464, c_s5465, c_s5466, c_s5467, c_s5468, c_s5469, c_s5470, c_s5471, c_s5472, c_s5481, c_s5491, c_s5492, c_s5493, c_s5494, c_s5495, c_s5496, c_s5496a, c_s5496b, c_s5497, c_s5498, c_s5499, c_s5511, c_s5512, c_s5513, c_s5514, c_s5515, c_s5516, c_s5517, c_s5518, c_s5519, c_s5531, c_s5532, c_s5533, c_s5534, c_s5535, c_s5536, c_s5537, c_s5538, c_s5551, c_s5552, c_s5553, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5581, c_s5582, c_s5583, c_s5584, c_s5585, c_s5586, c_s5587, c_s5601, c_s5602, c_s5603, c_s5611, c_s5612, c_s5613, c_s5614, c_s5621, c_s5622, c_s5623, c_s5624, c_s5625, c_s5626, c_s5627, c_s5628, c_s5641, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5710, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s5901, c_s5902, c_s5903, c_s5904, c_s5905, c_s5906, c_s5907, c_s5908, c_s5909, c_s5910, c_s5911, c_s5912]
+noncomputable def all : List Coverage := [c_s5394, c_s5401, c_s5402, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5431, c_s5432, c_s5433, c_s5434, c_s5435, c_s5436, c_s5437, c_s5451, c_s5452, c_s5461, c_s5462, c_s5463, c_s5464, c_s5465, c_s5466, c_s5467, c_s5468, c_s5469, c_s5470, c_s5471, c_s5472, c_s5481, c_s5491, c_s5492, c_s5493, c_s5494, c_s5495, c_s5496, c_s5496a, c_s5496b, c_s5497, c_s5498, c_s5499, c_s5511, c_s5512, c_s5513, c_s5514, c_s5515, c_s5516, c_s5517, c_s5518, c_s5519, c_s5531, c_s5532, c_s5533, c_s5534, c_s5535, c_s5536, c_s5537, c_s5538, c_s5551, c_s5552, c_s5553, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5581, c_s5582, c_s5583, c_s5584, c_s5585, c_s5586, c_s5587, c_s5601, c_s5602, c_s5603, c_s5611, c_s5612, c_s5613, c_s5614, c_s5621, c_s5622, c_s5623, c_s5624, c_s5625, c_s5626, c_s5627, c_s5628, c_s5641, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5710, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s5901, c_s5902, c_s5903, c_s5904, c_s5905, c_s5906, c_s5907, c_s5908, c_s5909, c_s5910, c_s5911]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5401, c_s5402, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5431, c_s5432, c_s5433, c_s5434, c_s5435, c_s5436, c_s5437, c_s5451, c_s5452, c_s5461, c_s5462].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5394, c_s5401, c_s5402, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5431, c_s5432, c_s5433, c_s5434, c_s5435, c_s5436, c_s5437, c_s5451, c_s5452, c_s5461, c_s5462].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s5463, c_s5464, c_s5465, c_s5466, c_s5467, c_s5468, c_s5469, c_s5470, c_s5471, c_s5472, c_s5481].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s5491, c_s5492, c_s5493, c_s5494, c_s5495, c_s5496, c_s5496a, c_s5496b, c_s5497, c_s5498, c_s5499, c_s5511, c_s5512].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s5513, c_s5514, c_s5515, c_s5516, c_s5517, c_s5518, c_s5519, c_s5531, c_s5532].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -3614,6 +3615,6 @@ theorem ok5 : [c_s5566, c_s5567, c_s5581, c_s5582, c_s5583, c_s5584, c_s5585, c_
 theorem ok6 : [c_s5601, c_s5602, c_s5603, c_s5611, c_s5612, c_s5613, c_s5614, c_s5621, c_s5622, c_s5623, c_s5624, c_s5625, c_s5626, c_s5627, c_s5628, c_s5641, c_s5701, c_s5702, c_s5703, c_s5704].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok7 : [c_s5705, c_s5706, c_s5707, c_s5708, c_s5709, c_s5710, c_s5801, c_s5802, c_s5803, c_s5804, c_s5805, c_s5806, c_s5807, c_s5901, c_s5902].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok8 : [c_s5903, c_s5904, c_s5905, c_s5906].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok9 : [c_s5907, c_s5908, c_s5909, c_s5910, c_s5911, c_s5912].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok9 : [c_s5907, c_s5908, c_s5909, c_s5910, c_s5911].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T12.N13

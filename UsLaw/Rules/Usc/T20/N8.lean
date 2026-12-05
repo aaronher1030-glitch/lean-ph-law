@@ -157,7 +157,7 @@ noncomputable def c_s4014 : Coverage :=
       { loc := ⟨UsLaw.Usc.T20.«s4014», "c/2/B/iii", some 14⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider extent proposed action reduces school exposure", quote := "extent to which the corrective action" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4014», "c/2/B/iv", some 15⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider whether action uses least burdensome protective methods", quote := "corrective action proposed by the applicant" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4014», "c/3", some 16⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider certified financial resources for eligibility and amount", quote := "consider the financial resources available to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4014», "d", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4014», "d", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4014», "d/1", some 18⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "provide assistance if applicant has adequate resources", quote := "applicant has resources adequate to support" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4014», "d/2", some 19⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "provide assistance if applicant violates TSCA title II", quote := "applicant is not in compliance with" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4014», "e", some 20⟩, rules := [] },
@@ -367,7 +367,7 @@ noncomputable def c_s4302 : Coverage :=
   { sec := UsLaw.Usc.T20.«s4302»,
     items := [
       { loc := ⟨UsLaw.Usc.T20.«s4302», "a", some 0⟩, rules := [{ kind := .right, who := "Gallaudet University", what := "vested with property, privileges, rights, and obligations", quote := "Gallaudet University is vested with all" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4302», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4302», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4302», "b/1", some 2⟩, rules := [{ kind := .power, who := "Board of Trustees of Gallaudet University", what := "dispose of real property with Secretary's approval", quote := "Board of Trustees of Gallaudet University" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4302», "b/2", some 3⟩, rules := [{ kind := .effect, who := "real property proceeds", what := "capital structure funds usable solely for specified uses", quote := "proceeds of any such disposition shall" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -397,7 +397,7 @@ noncomputable def c_s4303 : Coverage :=
 noncomputable def c_s4304 : Coverage :=
   { sec := UsLaw.Usc.T20.«s4304»,
     items := [
-      { loc := ⟨UsLaw.Usc.T20.«s4304», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4304», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4304», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Board of Trustees of Gallaudet University", what := "maintain and operate Clerc Center", quote := "authorized, in accordance with the agreement" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4304», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "elementary and secondary education programs", what := "serve students with broad spectrum of needs", quote := "programs described in subparagraph (A) shall" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4304», "a/1/C", some 4⟩, rules := [{ kind := .effect, who := "elementary and secondary education programs", what := "include Kendall Elementary School and Model Secondary School", refs := [⟨UsLaw.Usc.T20.«s4304», "a/1/C/i", some 5⟩, ⟨UsLaw.Usc.T20.«s4304», "a/1/C/ii", some 6⟩], quote := "programs described in subparagraph (A) shall" }] },
@@ -784,7 +784,7 @@ noncomputable def c_s4412 : Coverage :=
         { kind := .procedure, who := "members of Board appointed under (a)(1)(A)", what := "elect Chairman and Vice Chairman for 2-year terms", refs := [⟨UsLaw.Usc.T20.«s4412», "a/1/A", some 2⟩], quote := "Chairman and Vice Chairman shall be" },
         { kind := .procedure, who := "members of Board appointed under (a)(1)(A)", what := "fill vacancy in Chairman or Vice Chairman office", refs := [⟨UsLaw.Usc.T20.«s4412», "a/1/A", some 2⟩], quote := "vacancy shall be filled by the" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4412», "f", some 27⟩, rules := [{ kind := .effect, who := "majority of members appointed under (a)(1)(A)", what := "constitutes a quorum", exc := ["bylaws provide otherwise"], refs := [⟨UsLaw.Usc.T20.«s4412», "a/1/A", some 2⟩], quote := "shall constitute a quorum" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4412», "g", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4412», "g", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4412», "g/1", some 29⟩, rules := [{ kind := .power, who := "Board of Trustees", what := "formulate policy of the Institute", quote := "to formulate the policy of the" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4412», "g/2", some 30⟩, rules := [{ kind := .power, who := "Board of Trustees", what := "direct management of the Institute", quote := "to direct the management of the" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4412», "g/3", some 31⟩, rules := [{ kind := .power, who := "Board of Trustees", what := "make necessary bylaws and rules", quote := "to make such bylaws and rules" }] },
@@ -905,8 +905,8 @@ noncomputable def c_s4417 : Coverage :=
       { loc := ⟨UsLaw.Usc.T20.«s4417», "c/1/A", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4417», "c/1/B", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4417», "c/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T20.«s4417», "c/2", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T20.«s4417», "c/3", some 13⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T20.«s4417», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Institute", what := "develop programs complementing tribal programs", refs := [⟨UsLaw.Usc.T20.«s4417», "c", some 7⟩], quote := "complement existing tribal programs for the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s4417», "c/3", some 13⟩, rules := [{ kind := .duty, who := "Institute", what := "develop programs coordinating efforts to preserve culture", refs := [⟨UsLaw.Usc.T20.«s4417», "c", some 7⟩], quote := "coordinate efforts to preserve, support, revitalize" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s4418 : Coverage :=
@@ -988,10 +988,10 @@ noncomputable def c_s4424 : Coverage :=
 noncomputable def c_s4425 : Coverage :=
   { sec := UsLaw.Usc.T20.«s4425»,
     items := [
-      { loc := ⟨UsLaw.Usc.T20.«s4425», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4425», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "Institute", what := "deposit appropriated funds into trust fund at federally insured institution", refs := [⟨UsLaw.Usc.T20.«s4451», "a", some 0⟩], quote := "funds may be deposited into a trust" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B/i", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B/i/I", some 5⟩, rules := [{ kind := .duty, who := "President of the Institute", what := "provide for deposit of matching capital contribution into trust fund", refs := [⟨UsLaw.Usc.T20.«s4425», "a/1/A", some 2⟩], quote := "deposit into the trust fund referred to" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B/i/II", some 6⟩, rules := [{ kind := .duty, who := "President of the Institute", what := "provide for deposit of earnings into trust fund", refs := [⟨UsLaw.Usc.T20.«s4425», "a/1/A", some 2⟩], quote := "any earnings on the funds deposited under" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4425», "a/1/B/ii", some 7⟩, rules := [{ kind := .duty, who := "President of the Institute", what := "reserve noncash in-kind contributions for Institute convertible to trust fund cash", refs := [⟨UsLaw.Usc.T20.«s4425», "a/1/A", some 2⟩], quote := "reservation for the sole use of the" }] },
@@ -1030,12 +1030,12 @@ noncomputable def c_s4441 : Coverage :=
   { sec := UsLaw.Usc.T20.«s4441»,
     items := [
       { loc := ⟨UsLaw.Usc.T20.«s4441», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "make grants for Native Hawaiian or Alaska Native culture and arts", refs := [⟨UsLaw.Usc.T20.«s4441», "a/1", some 1⟩, ⟨UsLaw.Usc.T20.«s4441», "a/2", some 2⟩], quote := "Secretary of the Interior is authorized to" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4441», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T20.«s4441», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4441», "a/1", some 1⟩, rules := [{ kind := .effect, who := "organization or institution", what := "eligible for grants if serving Native populations", refs := [⟨UsLaw.Usc.T20.«s4441», "a", some 0⟩], quote := "primarily serves and represents Native Hawaiians" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s4441», "a/2", some 2⟩, rules := [{ kind := .effect, who := "organization or institution", what := "eligible for grants if recognized by Governor", refs := [⟨UsLaw.Usc.T20.«s4441», "a", some 0⟩], quote := "has been recognized by the Governor" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4441», "b", some 3⟩, rules := [{ kind := .duty, who := "grant recipient", what := "use grants for scholarly study, degree programs, or cultural centers", refs := [⟨UsLaw.Usc.T20.«s4441», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s4417», "b", some 3⟩, ⟨UsLaw.Usc.T20.«s4417», "c", some 7⟩], quote := "Grants made under subsection (a) shall" }] },
-      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/1", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/2", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/3", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/1", some 4⟩, rules := [{ kind := .purpose, who := "recipient", what := "provide scholarly study and instruction in culture", scope := "/us/usc/t20/s4441/b", quote := "provide scholarly study of, and instruction" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/2", some 5⟩, rules := [{ kind := .purpose, who := "recipient", what := "establish programs culminating in degrees in culture", scope := "/us/usc/t20/s4441/b", quote := "establish programs which culminate in the" }] },
+      { loc := ⟨UsLaw.Usc.T20.«s4441», "b/3", some 6⟩, rules := [{ kind := .purpose, who := "recipient", what := "establish centers and programs similar to cited sections", scope := "/us/usc/t20/s4441/b", quote := "establish centers and programs with respect" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4441», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T20.«s4441», "c/1", some 8⟩, rules := [{ kind := .duty, who := "grant recipient", what := "establish governing board to manage and control program", refs := [⟨UsLaw.Usc.T20.«s4441», "a", some 0⟩], quote := "recipient of a grant made under subsection" }] },
       { loc := ⟨UsLaw.Usc.T20.«s4441», "c/2", some 9⟩, rules := [] },

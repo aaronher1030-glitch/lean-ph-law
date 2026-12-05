@@ -20,6 +20,13 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Usc.T15.N11
 open UsLaw
 
+noncomputable def c_s1693 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1693»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1693», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "electronic fund transfer systems leave rights and liabilities undefined", quote := "application of existing consumer protection legislation is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1693», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide basic framework for rights, liabilities, and consumer protections", quote := "purpose of this subchapter to provide a" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s1693a : Coverage :=
   { sec := UsLaw.Usc.T15.«s1693a»,
     items := [
@@ -286,8 +293,8 @@ noncomputable def c_s1693l_1 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/3/A/iv", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/3/B", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/4", some 44⟩, rules := [{ kind := .exemption, who := "gift certificate", what := "exempt from fee prohibition", cond := ["award/loyalty/promotional program", "no money or value exchanged"], refs := [⟨UsLaw.Usc.T15.«s1693l–1», "b/4/A", some 45⟩, ⟨UsLaw.Usc.T15.«s1693l–1», "b/4/B", some 46⟩], quote := "prohibition under paragraph (1) shall not" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/4/A", some 45⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/4/B", some 46⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/4/A", some 45⟩, rules := [{ kind := .exemption, who := "gift certificate", what := "paragraph (1) fee prohibition inapplicable to award or loyalty certificate", refs := [⟨UsLaw.Usc.T15.«s1693l–1», "b/1", some 31⟩], quote := "distributed pursuant to an award, loyalty" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "b/4/B", some 46⟩, rules := [{ kind := .exemption, who := "gift certificate", what := "paragraph (1) fee prohibition inapplicable where no value exchanged", refs := [⟨UsLaw.Usc.T15.«s1693l–1», "b/1", some 31⟩], quote := "with respect to which, there is" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "c", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "c/1", some 48⟩, rules := [{ kind := .prohibition, who := "person", what := "must not sell or issue card with expiration date", exc := ["exceptions under paragraph (2)"], refs := [⟨UsLaw.Usc.T15.«s1693l–1», "c/2", some 49⟩], quote := "unlawful for any person to sell" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1693l–1», "c/2", some 49⟩, rules := [{ kind := .permission, who := "person", what := "may include expiration date on card", cond := ["expiration at least 5 years", "terms clearly stated"], refs := [⟨UsLaw.Usc.T15.«s1693l–1», "c/2/A", some 50⟩, ⟨UsLaw.Usc.T15.«s1693l–1», "c/2/B", some 51⟩], quote := "may contain an expiration date if" }] },
@@ -1080,7 +1087,7 @@ noncomputable def c_s1843 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1843», "a/1", some 1⟩, rules := [{ kind := .other, who := "Board", what := "find borrower need, lack of credit, repayment", refs := [⟨UsLaw.Usc.T15.«s1843», "a", some 0⟩], quote := "the Board finds that (A) the loan" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1843», "a/2", some 2⟩, rules := [{ kind := .other, who := "lender", what := "certify it would not lend without guarantee", refs := [⟨UsLaw.Usc.T15.«s1843», "a", some 0⟩], quote := "lender certifies that it would not make" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1843», "b", some 3⟩, rules := [{ kind := .effect, who := "guaranteed loan", what := "payable in <= 5 years, renewable <= 3", amt := "payable <= 5 years, renewal <= 3 years", quote := "payable in not more than five years" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1843», "c", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1843», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1843», "c/1", some 5⟩, rules := [{ kind := .effect, who := "guaranteed loan", what := "bears interest at rate determined by Board", quote := "bear interest payable to the lending institutions" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1843», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "prescribe and collect guarantee fee", quote := "Board shall prescribe and collect a guarantee" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
@@ -1110,7 +1117,7 @@ noncomputable def c_s1845 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1845», "e/2/B", some 12⟩, rules := [{ kind := .duty, who := "lender", what := "certify borrower not in default", refs := [⟨UsLaw.Usc.T15.«s1845», "e/2", some 10⟩], quote := "lender certifies to the Board before an" },
         { kind := .power, who := "Board", what := "waive default in writing", refs := [⟨UsLaw.Usc.T15.«s1845», "e/2", some 10⟩], quote := "Board may expressly and in writing waive" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1845», "e/2/C", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "provide plan and report non-expenditures", refs := [⟨UsLaw.Usc.T15.«s1845», "e/2", some 10⟩], quote := "borrower provides the Board with a plan" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1845», "f", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1845», "f", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1845», "f/1", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "include collateral priority and assure against others", quote := "Board shall have a priority with respect" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1845», "f/2", some 16⟩, rules := [{ kind := .definition, who := "collateral", what := "includes pledged assets and setoff bank sums", quote := "term “collateral” includes all assets pledged" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
@@ -1642,7 +1649,7 @@ noncomputable def c_s2056e : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "b/1", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "b/2", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "c", some 11⟩, rules := [{ kind := .effect, who := "consumer product safety standard", what := "treated as consumer product safety rule", refs := [⟨UsLaw.Usc.T15.«s2056e», "a", some 0⟩], quote := "shall be treated as a consumer" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2056e», "d", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2056e», "d", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "d/1", some 13⟩, rules := [{ kind := .exemption, who := "Commission", what := "subsection a standard requirement does not apply", cond := ["Commission makes voluntary standard determination"], refs := [⟨UsLaw.Usc.T15.«s2056e», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s2056e», "d/1/A", some 14⟩, ⟨UsLaw.Usc.T15.«s2056e», "d/1/B", some 15⟩], quote := "Subsection (a) shall not apply if" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "d/1/A", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2056e», "d/1/B", some 15⟩, rules := [] },
@@ -1825,7 +1832,7 @@ noncomputable def c_s2058 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2058», "d/2", some 21⟩, rules := [{ kind := .procedure, who := "Commission", what := "provide opportunity for oral presentations and keep transcript", refs := [⟨UsLaw.Usc.T15.«s2058», "d", some 17⟩], quote := "give interested persons an opportunity for" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "e", some 22⟩, rules := [{ kind := .duty, who := "Commission", what := "express risk of injury in consumer product safety rule", refs := [⟨UsLaw.Usc.T15.«s2058», "e", some 22⟩], quote := "express in the rule itself the" },
         { kind := .duty, who := "Commission", what := "consider available product data and elderly and handicapped needs", when := "in promulgating rule", refs := [⟨UsLaw.Usc.T15.«s2058», "e", some 22⟩], quote := "consider relevant available product data including" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2058», "f", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2058», "f", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "f/1", some 24⟩, rules := [{ kind := .duty, who := "Commission", what := "make findings for inclusion in rule on specified matters", when := "prior to promulgating rule", refs := [⟨UsLaw.Usc.T15.«s2058», "f/1/A", some 25⟩, ⟨UsLaw.Usc.T15.«s2058», "f/1/B", some 26⟩, ⟨UsLaw.Usc.T15.«s2058», "f/1/C", some 27⟩, ⟨UsLaw.Usc.T15.«s2058», "f/1/D", some 28⟩], quote := "consider, and shall make appropriate findings" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "f/1/A", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "f/1/B", some 26⟩, rules := [] },
@@ -1848,7 +1855,7 @@ noncomputable def c_s2058 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2058», "f/4/A", some 43⟩, rules := [{ kind := .effect, who := "regulatory analysis", what := "not subject to independent judicial review", refs := [⟨UsLaw.Usc.T15.«s2058», "c", some 12⟩, ⟨UsLaw.Usc.T15.«s2058», "f/2", some 29⟩], quote := "not be subject to independent judicial" },
         { kind := .effect, who := "regulatory analysis", what := "constitutes part of rulemaking record for judicial review", when := "action for review instituted", refs := [⟨UsLaw.Usc.T15.«s2058», "c", some 12⟩, ⟨UsLaw.Usc.T15.«s2058», "f/2", some 29⟩], quote := "constitute part of the whole rulemaking" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "f/4/B", some 44⟩, rules := [{ kind := .effect, who := "subparagraph (A)", what := "does not alter substantive or procedural judicial review standards", refs := [⟨UsLaw.Usc.T15.«s2058», "f/4/A", some 43⟩], quote := "not be construed to alter the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2058», "g", some 45⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2058», "g", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2058», "g/1", some 46⟩, rules := [{ kind := .duty, who := "Commission", what := "specify effective date not exceeding 180 days from promulgation", exc := ["Commission finds later date in public interest"], amt := "at most 180 days", quote := "specify the date such rule is" },
         { kind := .duty, who := "Commission", what := "set effective date at least 30 days after promulgation", exc := ["Commission determines earlier date in public interest"], amt := "at least 30 days", quote := "effective date of a consumer product" },
         { kind := .prohibition, who := "Commission", what := "set effective date earlier than date of promulgation", quote := "In no case may the effective" },
@@ -1957,7 +1964,7 @@ noncomputable def c_s2063 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/2/B/ii", some 39⟩, rules := [{ kind := .duty, who := "Commission", what := "establish protocols and standards for representative sample testing", when := "not later than 15 months after August 14, 2008", quote := "for the testing of representative samples" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/2/B/iii", some 40⟩, rules := [{ kind := .duty, who := "Commission", what := "establish protocols for verifying compliance of tested products", when := "not later than 15 months after August 14, 2008", quote := "for verifying that a children’s product" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/2/B/iv", some 41⟩, rules := [{ kind := .duty, who := "Commission", what := "establish protocols safeguarding against undue influence on assessment bodies", when := "not later than 15 months after August 14, 2008", quote := "for safeguarding against the exercise of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/A", some 43⟩, rules := [{ kind := .duty, who := "Commission", what := "seek public comment on reducing third-party testing burdens", when := "not later than 60 days after August 12, 2011", refs := [⟨UsLaw.Usc.T15.«s2063», "d/3/A/i", some 44⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/ii", some 45⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/iii", some 46⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/iv", some 47⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/v", some 48⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/vi", some 49⟩, ⟨UsLaw.Usc.T15.«s2063», "d/3/A/vii", some 50⟩], quote := "Commission shall seek public comment on" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/A/i", some 44⟩, rules := [{ kind := .other, who := "Commission", what := "request comment regarding reliance on other agency testing", refs := [⟨UsLaw.Usc.T15.«s2063», "d/3/A", some 43⟩], quote := "use of materials subject to regulations" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/A/ii", some 45⟩, rules := [{ kind := .other, who := "Commission", what := "request comment regarding reducing redundant testing by multiple importers", refs := [⟨UsLaw.Usc.T15.«s2063», "d/3/A", some 43⟩], quote := "reducing redundant third party testing by" }] },
@@ -1968,7 +1975,7 @@ noncomputable def c_s2063 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/A/vii", some 50⟩, rules := [{ kind := .other, who := "Commission", what := "request comment regarding other cost-lowering techniques", refs := [⟨UsLaw.Usc.T15.«s2063», "d/3/A", some 43⟩], quote := "Other techniques for lowering the cost" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/B", some 51⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe new or revised third party testing regulations", when := "not later than 1 year after August 12, 2011", refs := [⟨UsLaw.Usc.T15.«s2063», "d/3/A", some 43⟩], quote := "Commission shall review the public comments" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/3/C", some 52⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit report to Congress if authority is lacking", quote := "shall transmit a report to Congress" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2063», "d/4", some 53⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2063», "d/4", some 53⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/4/A", some 54⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/4/A/i", some 55⟩, rules := [{ kind := .duty, who := "Commission", what := "provide alternative testing requirements for small batch manufacturers", exc := ["d/4/C"], refs := [⟨UsLaw.Usc.T15.«s2063», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s2063», "b", some 27⟩, ⟨UsLaw.Usc.T15.«s2063», "d/4/C", some 60⟩], quote := "shall, after notice and a hearing" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2063», "d/4/A/ii", some 56⟩, rules := [{ kind := .duty, who := "Commission", what := "exempt small batch manufacturers from third party testing", cond := ["no alternative requirement available or economically practicable"], refs := [⟨UsLaw.Usc.T15.«s2063», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s2063», "b", some 27⟩], quote := "it shall exempt small batch manufacturers" }] },
@@ -2051,7 +2058,7 @@ noncomputable def c_s2064 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2064», "c/1/F", some 15⟩, rules := [{ kind := .permission, who := "manufacturer, distributor, or retailer", what := "mail notice to known delivery or sale recipients", refs := [⟨UsLaw.Usc.T15.«s2064», "c/1", some 9⟩], quote := "mail notice to every person to whom the person" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "c/2", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "require notice under paragraph (1) in language other than English", refs := [⟨UsLaw.Usc.T15.«s2064», "c/1", some 9⟩], quote := "require a notice described in paragraph (1) to be distributed" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "c/3", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "rescind order issued under subsection if court determines product not imminently hazardous", refs := [⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩], quote := "Commission shall rescind any order issued under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "d/1", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "order manufacturer, distributor, or retailer to provide notice and take actions", refs := [⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s2064», "d/1/A", some 20⟩, ⟨UsLaw.Usc.T15.«s2064», "d/1/B", some 21⟩, ⟨UsLaw.Usc.T15.«s2064», "d/1/C", some 22⟩], quote := "order the manufacturer or any distributor or retailer of such product" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "d/1/A", some 20⟩, rules := [{ kind := .permission, who := "manufacturer, distributor, or retailer", what := "bring product into conformity or repair defect", refs := [⟨UsLaw.Usc.T15.«s2064», "d/1", some 19⟩], quote := "bring such product into conformity with the requirements" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "d/1/B", some 21⟩, rules := [{ kind := .permission, who := "manufacturer, distributor, or retailer", what := "replace product with complying or non-defective like product", refs := [⟨UsLaw.Usc.T15.«s2064», "d/1", some 19⟩], quote := "replace such product with a like or equivalent" }] },
@@ -2063,21 +2070,21 @@ noncomputable def c_s2064 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2064», "d/3/B", some 26⟩, rules := [{ kind := .power, who := "Commission", what := "amend or require amendment of approved action plan by order", quote := "amend, or require amendment of, the action plan." }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "d/3/C", some 27⟩, rules := [{ kind := .power, who := "Commission", what := "revoke approval of action plan after notice and comment", quote := "revoke its approval of the action plan." },
         { kind := .prohibition, who := "manufacturer, retailer, or distributor", what := "distribute product after receiving notice of action plan revocation", quote := "may not distribute in commerce the product" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2064», "e", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2064», "e", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "e/1", some 29⟩, rules := [{ kind := .prohibition, who := "ordered person", what := "make charge to person availing himself of subsection (d) remedy", exc := ["person is manufacturer, distributor, or retailer"], refs := [⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩], quote := "No charge shall be made to any person" },
         { kind := .duty, who := "person subject to order", what := "reimburse consumer expenses incurred in availing remedy", exc := ["person availing is manufacturer, distributor, or retailer"], refs := [⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩], quote := "reimburse each person (other than a manufacturer, distributor" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "e/2", some 30⟩, rules := [{ kind := .power, who := "Commission", what := "require reimbursement among manufacturers, distributors, or retailers carrying out order", refs := [⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩], quote := "require any person who is a manufacturer, distributor" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2064», "f", some 31⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2064», "f", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "f/1", some 32⟩, rules := [{ kind := .procedure, who := "Commission", what := "issue subsection (c) or (d) order only after hearing opportunity", exc := ["f/2"], refs := [⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩, ⟨UsLaw.Usc.T15.«s2064», "f/2", some 33⟩], quote := "issued only after an opportunity for a hearing" },
         { kind := .duty, who := "presiding officer", what := "transmit non-frivolous settlement offer to Commission", quote := "shall be transmitted by the officer to the Commission" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "f/2", some 33⟩, rules := [{ kind := .exemption, who := "Commission", what := "hearing requirement inapplicable to imminently hazardous product action", refs := [⟨UsLaw.Usc.T15.«s2064», "f/1", some 32⟩, ⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩], quote := "requirement for a hearing in paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2064», "g", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2064», "g", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "g/1", some 35⟩, rules := [{ kind := .power, who := "Commission or Attorney General", what := "apply for preliminary injunction to restrain product distribution", refs := [⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩], quote := "apply to a district court of the United States" },
         { kind := .power, who := "Commission or Attorney General", what := "apply for extensions of preliminary injunction", refs := [⟨UsLaw.Usc.T15.«s2064», "g/1", some 35⟩], quote := "apply to the issuing court for extensions" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "g/2", some 36⟩, rules := [{ kind := .effect, who := "preliminary injunction or extension", what := "remains in effect until court period, 30 days, or proceeding completes", refs := [⟨UsLaw.Usc.T15.«s2064», "g/1", some 35⟩], quote := "shall be in effect for such period as the issuing court prescribes" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "g/3", some 37⟩, rules := [{ kind := .exemption, who := "district court", what := "amount in controversy requirement inapplicable to preliminary injunction jurisdiction", refs := [⟨UsLaw.Usc.T15.«s2064», "g/1", some 35⟩], quote := "amount in controversy requirement of [ref] does not apply" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "h", some 38⟩, rules := [{ kind := .effect, who := "Commission", what := "cost-benefit comparison not required for notification or other action determinations", quote := "Nothing in this section shall be construed to require" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2064», "i", some 39⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2064», "i", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "i/1", some 40⟩, rules := [{ kind := .duty, who := "Commission", what := "establish by rule guidelines for recall notice content", refs := [⟨UsLaw.Usc.T15.«s2064», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s2064», "d", some 18⟩, ⟨UsLaw.Usc.T15.«s2064», "i/1/A", some 41⟩, ⟨UsLaw.Usc.T15.«s2064», "i/1/B", some 42⟩, ⟨UsLaw.Usc.T15.«s2064», "i/1/C", some 43⟩], quote := "Commission shall, by rule, establish guidelines setting forth" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "i/1/A", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2064», "i/1/B", some 42⟩, rules := [] },
@@ -2167,9 +2174,9 @@ noncomputable def c_s2067 : Coverage :=
 noncomputable def c_s2068 : Coverage :=
   { sec := UsLaw.Usc.T15.«s2068»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s2068», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2068», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or import nonconforming product or substance", refs := [⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩], quote := "It shall be unlawful for any person to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/2/B", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or import product subject to voluntary corrective action", refs := [⟨UsLaw.Usc.T15.«s2068», "a/2/B", some 3⟩], quote := "It shall be unlawful for any person to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/2/C", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or import product subject to order under section 2061 or 2064", refs := [⟨UsLaw.Usc.T15.«s2061», "", none⟩, ⟨UsLaw.Usc.T15.«s2064», "", none⟩], quote := "It shall be unlawful for any person to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/2/D", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or import banned hazardous substance", refs := [⟨UsLaw.Usc.T15.«s2068», "a/2/D", some 5⟩], quote := "It shall be unlawful for any person to" }] },
@@ -2185,7 +2192,7 @@ noncomputable def c_s2068 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/12", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or import product bearing unauthorized registered safety certification mark", refs := [⟨UsLaw.Usc.T15.«s2068», "a/12", some 15⟩], quote := "sell, offer for sale, distribute in commerce" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/13", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "misrepresent product scope or make material misrepresentation to Commission officer", refs := [⟨UsLaw.Usc.T15.«s2061», "", none⟩, ⟨UsLaw.Usc.T15.«s2064», "", none⟩], quote := "misrepresent to any officer or employee" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/14", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "exert undue influence on assessment body or subdivide children's products", refs := [⟨UsLaw.Usc.T15.«s2068», "a/14", some 17⟩], quote := "exercise, or attempt to exercise, undue influence" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2068», "a/15", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2068», "a/15", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/15/A", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "export product subject to section 2061 or 2064 order or banned substance", exc := ["export permitted by Secretary of Treasury"], refs := [⟨UsLaw.Usc.T15.«s2061», "", none⟩, ⟨UsLaw.Usc.T15.«s2064», "", none⟩], quote := "export from the United States for purpose" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/15/B", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "export product subject to public voluntary corrective action", exc := ["export permitted by Secretary of Treasury"], refs := [⟨UsLaw.Usc.T15.«s2068», "a/15/B", some 20⟩], quote := "export from the United States for purpose" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2068», "a/16", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "violate Commission order", refs := [⟨UsLaw.Usc.T15.«s2068», "a/16", some 21⟩], quote := "violate an order of the Commission issued" }] },
@@ -2195,12 +2202,12 @@ noncomputable def c_s2068 : Coverage :=
 noncomputable def c_s2069 : Coverage :=
   { sec := UsLaw.Usc.T15.«s2069»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "civil penalty up to $100,000 per violation; max $15,000,000 series", amt := "max $100000; max $15000000", refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩], quote := "subject to a civil penalty not to exceed" },
         { kind := .effect, who := "violation", what := "violation per product; or per failure or day for recordkeeping", amt := "max $15000000", refs := [⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s2068», "a/4", some 7⟩, ⟨UsLaw.Usc.T15.«s2068», "a/5", some 8⟩, ⟨UsLaw.Usc.T15.«s2068», "a/6", some 9⟩, ⟨UsLaw.Usc.T15.«s2068», "a/7", some 10⟩, ⟨UsLaw.Usc.T15.«s2068», "a/8", some 11⟩, ⟨UsLaw.Usc.T15.«s2068», "a/9", some 12⟩, ⟨UsLaw.Usc.T15.«s2068», "a/10", some 13⟩, ⟨UsLaw.Usc.T15.«s2068», "a/11", some 14⟩, ⟨UsLaw.Usc.T15.«s2068», "a/3", some 6⟩], quote := "constitute a separate offense with respect to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "non-manufacturer violator", what := "per-product penalty rule does not apply", cond := ["not manufacturer, labeler, or distributor", "and lacked actual knowledge or notice"], refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩], quote := "The second sentence of paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/2/A", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/2/B", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/2/A", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "second sentence inapplicable if not manufacturer, labeler, or distributor", refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩], quote := "person who violated such paragraphs is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/2/B", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "second sentence inapplicable if person lacked knowledge or notice", refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩], quote := "person did not have either" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/A", some 6⟩, rules := [{ kind := .effect, who := "maximum penalty amounts", what := "adjusted for inflation", refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩], quote := "authorized in paragraph (1) shall be adjusted" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/B", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "publish inflation-adjusted penalty schedule", when := "by December 1 every fifth year", refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/B", some 7⟩], quote := "Commission shall prescribe and publish" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/C", some 8⟩, rules := [{ kind := .procedure, who := "Commission", what := "increase paragraph (1) amounts by 5-year COLA with rounding", refs := [⟨UsLaw.Usc.T15.«s2069», "a/1", some 1⟩], quote := "prescribed by increasing each of the amounts" }] },
@@ -2208,11 +2215,11 @@ noncomputable def c_s2069 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/C/ii", some 10⟩, rules := [{ kind := .procedure, who := "Commission", what := "round to nearest multiple of $5,000", cond := ["penalty between $10,000 and $100,000"], refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/C", some 8⟩], quote := "the nearest multiple of $5,000" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/C/iii", some 11⟩, rules := [{ kind := .procedure, who := "Commission", what := "round to nearest multiple of $10,000", cond := ["penalty between $100,000 and $200,000"], refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/C", some 8⟩], quote := "the nearest multiple of $10,000" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/C/iv", some 12⟩, rules := [{ kind := .procedure, who := "Commission", what := "round to nearest multiple of $25,000", cond := ["penalty greater than $200,000"], refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/C", some 8⟩], quote := "the nearest multiple of $25,000" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/i", some 14⟩, rules := [{ kind := .definition, who := "Consumer Price Index", what := "Consumer Price Index for all-urban consumers published by DOL", refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/D/i", some 14⟩], quote := "Consumer Price Index for all-urban consumers" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii", some 15⟩, rules := [{ kind := .definition, who := "cost-of-living adjustment for the preceding five years", what := "percentage June prior calendar CPI exceeds June last adjustment CPI", refs := [⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/I", some 16⟩, ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/II", some 17⟩], quote := "means the percentage by which" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/I", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/II", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/I", some 16⟩, rules := [{ kind := .effect, who := "cost-of-living adjustment", what := "measured using CPI for June of preceding calendar year", quote := "Consumer Price Index for the month" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2069», "a/3/D/ii/II", some 17⟩, rules := [{ kind := .effect, who := "cost-of-living adjustment", what := "measured against CPI for June preceding last adjustment date", quote := "Consumer Price Index for the month" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "b", some 18⟩, rules := [{ kind := .duty, who := "Commission", what := "consider statutory mitigating and aggravating factors when determining penalty", refs := [⟨UsLaw.Usc.T15.«s2069», "b", some 18⟩], quote := "Commission shall consider the nature, circumstances" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2069», "c", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "compromise civil penalties considering statutory factors", refs := [⟨UsLaw.Usc.T15.«s2069», "c", some 19⟩], quote := "Any civil penalty under this section may" },
         { kind := .power, who := "United States", what := "deduct penalty from sums owed to person charged", refs := [⟨UsLaw.Usc.T15.«s2069», "c", some 19⟩], quote := "may be deducted from any sums owing" }] },
@@ -2223,9 +2230,9 @@ noncomputable def c_s2070 : Coverage :=
   { sec := UsLaw.Usc.T15.«s2070»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s2070», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "imprisonment up to 5 years, fine, or both", cond := ["knowing and willful violation"], amt := "max 5 years", refs := [⟨UsLaw.Usc.T15.«s2070», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2070», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s2070», "a/3", some 3⟩], quote := "Violation of [ref] is punishable by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to 5 years for knowing and willful violation", amt := "up to 5 years", quote := "imprisonment for not more than 5" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "fine determined under title 18", quote := "fine determined under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2070», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "both fine and imprisonment", quote := "both." }] },
       { loc := ⟨UsLaw.Usc.T15.«s2070», "b", some 4⟩, rules := [{ kind := .penalty, who := "corporate director, officer, or agent", what := "subject to individual penalties", cond := ["knowingly and willfully authorizes, orders, or performs violation"], refs := [⟨UsLaw.Usc.T15.«s2070», "a", some 0⟩], quote := "shall be subject to penalties under this" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2070», "c/1", some 6⟩, rules := [{ kind := .penalty, who := "criminal violator", what := "penalty may include forfeiture of assets associated with violation", refs := [⟨UsLaw.Usc.T15.«s2070», "c/1", some 6⟩], quote := "forfeiture of assets associated with the violation" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2070», "c/2", some 7⟩, rules := [{ kind := .definition, who := "criminal violation", what := "violation for which violator is sentenced to fine, imprisonment, both", refs := [⟨UsLaw.Usc.T15.«s2070», "c/2", some 7⟩], quote := "the term “criminal violation” means a violation" }] }],
@@ -2237,12 +2244,12 @@ noncomputable def c_s2071 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2071», "a", some 0⟩, rules := [{ kind := .power, who := "United States district courts", what := "jurisdiction to restrain violations and noncompliant products", refs := [⟨UsLaw.Usc.T15.«s2071», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2071», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s2071», "a/3", some 3⟩], quote := "United States district courts shall have jurisdiction" },
         { kind := .right, who := "Commission or Attorney General", what := "bring injunctive actions where violation occurred or defendant found", refs := [⟨UsLaw.Usc.T15.«s2071», "a", some 0⟩], quote := "Such actions may be brought by the" },
         { kind := .procedure, who := "court", what := "process served in any district where defendant resides or found", refs := [⟨UsLaw.Usc.T15.«s2071», "a", some 0⟩], quote := "process may be served on a defendant" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/3", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States district courts", what := "restrain any violation", quote := "Restrain any violation of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/2", some 2⟩, rules := [{ kind := .power, who := "United States district courts", what := "restrain product distribution in violation of order", quote := "Restrain any person from manufacturing for" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2071», "a/3", some 3⟩, rules := [{ kind := .power, who := "United States district courts", what := "restrain distribution of noncomplying product", quote := "Restrain any person from distributing in" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2071», "b", some 4⟩, rules := [{ kind := .effect, who := "nonconforming or prohibited consumer product", what := "liable to seizure, condemnation, and consolidation across districts", refs := [⟨UsLaw.Usc.T15.«s2071», "b/1", some 5⟩, ⟨UsLaw.Usc.T15.«s2071», "b/2", some 6⟩], quote := "liable to be proceeded against on libel" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2071», "b/1", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2071», "b/2", some 6⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T15.«s2071», "b/1", some 5⟩, rules := [{ kind := .effect, who := "consumer product", what := "liable to condemnation if failing to conform with safety rule", quote := "fails to conform with an applicable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2071», "b/2", some 6⟩, rules := [{ kind := .effect, who := "consumer product", what := "liable to condemnation if prohibited by order", quote := "manufacture for sale, offering for sale" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s2072 : Coverage :=
@@ -2259,27 +2266,27 @@ noncomputable def c_s2073 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2073», "a", some 0⟩, rules := [{ kind := .right, who := "interested person", what := "sue in district court to enforce safety rule or order", exc := ["identical violation subject of pending US civil or criminal action"], refs := [⟨UsLaw.Usc.T15.«s2073», "a", some 0⟩], quote := "Any interested person (including any individual" },
         { kind := .duty, who := "interested person", what := "give 30 days notice to Commission, AG, and defendant", when := "not less than 30 days prior", refs := [⟨UsLaw.Usc.T15.«s2073», "a", some 0⟩], quote := "such interested person shall give notice" },
         { kind := .power, who := "court", what := "award costs, reasonable attorneys' fees, and expert fees", refs := [⟨UsLaw.Usc.T15.«s2073», "a", some 0⟩], quote := "court may in the interest of justice" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/1", some 2⟩, rules := [{ kind := .right, who := "State attorney general", what := "sue in district court for injunctive relief for specified violations", exc := ["barred by pending US action under paragraph (5)"], refs := [⟨UsLaw.Usc.T15.«s2073», "b/5", some 17⟩, ⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s2068», "a/5", some 8⟩, ⟨UsLaw.Usc.T15.«s2068», "a/6", some 9⟩, ⟨UsLaw.Usc.T15.«s2068», "a/7", some 10⟩, ⟨UsLaw.Usc.T15.«s2068», "a/9", some 12⟩, ⟨UsLaw.Usc.T15.«s2068», "a/12", some 15⟩], quote := "attorney general of a State, or other" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "State", what := "provide written notice to Commission", exc := ["proceeding under subparagraph (C)"], when := "at least 30 days before filing", refs := [⟨UsLaw.Usc.T15.«s2073», "b/2/C", some 8⟩], quote := "State shall provide written notice to the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/B", some 5⟩, rules := [{ kind := .permission, who := "State", what := "file complaint after 30 days or earlier with Commission consent", refs := [⟨UsLaw.Usc.T15.«s2073», "b/2/B", some 5⟩], quote := "State may initiate the civil action by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/B/i", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/B/ii", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/B/i", some 6⟩, rules := [{ kind := .permission, who := "State", what := "file civil complaint after 30-day period ends", quote := "at any time after the date" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/B/ii", some 7⟩, rules := [{ kind := .permission, who := "State", what := "file civil complaint earlier if Commission consents", quote := "earlier than such date if the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/C", some 8⟩, rules := [{ kind := .permission, who := "State", what := "file complaint immediately upon notice if substantial product hazard", refs := [⟨UsLaw.Usc.T15.«s2073», "b/2/C", some 8⟩], quote := "filing a complaint immediately after notifying" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/D", some 9⟩, rules := [{ kind := .procedure, who := "State", what := "provide notice by email, fax, or Commission-accepted means", refs := [⟨UsLaw.Usc.T15.«s2073», "b/2/D", some 9⟩], quote := "written notice required by this paragraph may" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/2/E", some 10⟩, rules := [{ kind := .duty, who := "State", what := "provide copy of complaint to Commission upon filing", refs := [⟨UsLaw.Usc.T15.«s2073», "b/2/E", some 10⟩], quote := "provide a copy of the complaint to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/3", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "intervene, be heard on all matters, and appeal", refs := [⟨UsLaw.Usc.T15.«s2073», "b/3/A", some 12⟩, ⟨UsLaw.Usc.T15.«s2073», "b/3/B", some 13⟩], quote := "Commission may intervene in such civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/3/A", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/3/B", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/3/A", some 12⟩, rules := [{ kind := .right, who := "Commission", what := "be heard on all matters upon intervening", quote := "be heard on all matters arising" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/3/B", some 13⟩, rules := [{ kind := .right, who := "Commission", what := "file appeal petitions upon intervening", quote := "file petitions for appeal of a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/4", some 14⟩, rules := [{ kind := .effect, who := "section", what := "does not prevent State officers exercising powers under State laws", refs := [⟨UsLaw.Usc.T15.«s2073», "b/4/A", some 15⟩, ⟨UsLaw.Usc.T15.«s2073», "b/4/B", some 16⟩], quote := "Nothing in this section, [ref], [ref]" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/4/A", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/4/B", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/4/A", some 15⟩, rules := [{ kind := .effect, who := "State attorney general", what := "powers under State law not prevented", quote := "prevent the attorney general of a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/4/B", some 16⟩, rules := [{ kind := .effect, who := "State attorney general", what := "State or Federal proceedings on State statutes not prohibited", quote := "prohibit the attorney general of a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/5", some 17⟩, rules := [{ kind := .prohibition, who := "State attorney general", what := "bring suit if same violation pending in US suit", exc := ["suit alleges violation of section 2068(a)(1) or (2)"], refs := [⟨UsLaw.Usc.T15.«s2068», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s2068», "a/2", some 2⟩], quote := "No separate suit shall be brought under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/A", some 19⟩, rules := [{ kind := .prohibition, who := "private counsel", what := "share privileged discovery information with participants in other actions", refs := [⟨UsLaw.Usc.T15.«s2073», "b/6/A/i", some 20⟩, ⟨UsLaw.Usc.T15.«s2073», "b/6/A/ii", some 21⟩], quote := "private counsel retained to assist the State" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/A/i", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/A/ii", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/A/i", some 20⟩, rules := [{ kind := .prohibition, who := "private counsel", what := "sharing privileged information with participants in other private actions", refs := [⟨UsLaw.Usc.T15.«s2073», "b/1", some 2⟩], quote := "subject to attorney-client or work product" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/A/ii", some 21⟩, rules := [{ kind := .prohibition, who := "private counsel", what := "sharing information obtained during discovery with other participants", refs := [⟨UsLaw.Usc.T15.«s2073», "b/1", some 2⟩], quote := "was obtained during discovery in the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2073», "b/6/B", some 22⟩, rules := [{ kind := .prohibition, who := "private counsel", what := "use privileged information from State assistance in other actions", refs := [⟨UsLaw.Usc.T15.«s2073», "b/6/B", some 22⟩], quote := "use any information that is subject to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
@@ -2396,7 +2403,7 @@ noncomputable def c_s2077 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2077», "e", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "provide Panel with required administrative support services", quote := "shall provide each Panel with such" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2077», "f", some 7⟩, rules := [{ kind := .right, who := "member of a Panel", what := "receive compensation up to daily equivalent of GS-18 rate", amt := "<= GS-18 daily rate", quote := "shall be paid at a rate" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2077», "g", some 8⟩, rules := [{ kind := .procedure, who := "Panel", what := "request and disclose information to public only through Commission", refs := [⟨UsLaw.Usc.T15.«s2077», "h", some 9⟩], quote := "only through the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2077», "h", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s2077», "h", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s2077», "h/1", some 10⟩, rules := [{ kind := .duty, who := "Federal agencies and departments", what := "provide requested information and data to Panel through Commission", quote := "shall provide the Panel with such" },
         { kind := .power, who := "Panel", what := "request information through Commission from States and private sources", quote := "may request information, through the Commission" }] },
       { loc := ⟨UsLaw.Usc.T15.«s2077», "h/2", some 11⟩, rules := [{ kind := .effect, who := "statutory disclosure rules", what := "apply to disclosures by Panel but not to disclosures to Panel", quote := "shall apply to the disclosure of" }] }],
@@ -2636,24 +2643,13 @@ noncomputable def c_s2087 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s2087», "d", some 33⟩, rules := [{ kind := .exemption, who := "employee who deliberately causes violation", what := "subsection (a) does not apply", refs := [⟨UsLaw.Usc.T15.«s2087», "a", some 0⟩], quote := "Subsection (a) shall not apply with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 8, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 30, some 31, some 32, some 33] }
 
-noncomputable def c_s2088 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s2088»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "identify products and recommend bond amount sufficient for destruction", quote := "The Commission, in consultation with U.S." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "conduct study on feasibility of requiring escrow for destruction", quote := "conduct a study to determine the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "conduct study on feasibility of requiring escrow for recall", quote := "the posting of an escrow, proof" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s2088», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "transmit report on study to appropriate Congressional committees", when := "not later than 180 days after August 14, 2008", refs := [⟨UsLaw.Usc.T15.«s2088», "b/1", some 2⟩], quote := "the Comptroller General shall transmit to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s1693a, c_s1693b, c_s1693c, c_s1693d, c_s1693e, c_s1693f, c_s1693g, c_s1693h, c_s1693i, c_s1693j, c_s1693k, c_s1693l, c_s1693l_1, c_s1693m, c_s1693n, c_s1693o, c_s1693o_1, c_s1693o_2, c_s1693p, c_s1693q, c_s1693r, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1711, c_s1712, c_s1713, c_s1714, c_s1715, c_s1716, c_s1717, c_s1717a, c_s1718, c_s1719, c_s1720, c_s1801, c_s1802, c_s1803, c_s1804, c_s1821, c_s1822, c_s1823, c_s1824, c_s1824a, c_s1825, c_s1826, c_s1827, c_s1828, c_s1829, c_s1831, c_s1841, c_s1842, c_s1843, c_s1844, c_s1845, c_s1846, c_s1847, c_s1848, c_s1849, c_s1850, c_s1851, c_s1852, c_s2051, c_s2052, c_s2053, c_s2053a, c_s2054, c_s2055, c_s2055a, c_s2056, c_s2056a, c_s2056b, c_s2056c, c_s2056d, c_s2056e, c_s2056f, c_s2057, c_s2057a, c_s2057b, c_s2057c, c_s2057d, c_s2057e, c_s2058, c_s2060, c_s2061, c_s2063, c_s2064, c_s2065, c_s2066, c_s2067, c_s2068, c_s2069, c_s2070, c_s2071, c_s2072, c_s2073, c_s2074, c_s2075, c_s2076, c_s2076a, c_s2076b, c_s2077, c_s2078, c_s2079, c_s2080, c_s2081, c_s2082, c_s2083, c_s2084, c_s2085, c_s2086, c_s2087, c_s2088]
+noncomputable def all : List Coverage := [c_s1693, c_s1693a, c_s1693b, c_s1693c, c_s1693d, c_s1693e, c_s1693f, c_s1693g, c_s1693h, c_s1693i, c_s1693j, c_s1693k, c_s1693l, c_s1693l_1, c_s1693m, c_s1693n, c_s1693o, c_s1693o_1, c_s1693o_2, c_s1693p, c_s1693q, c_s1693r, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1711, c_s1712, c_s1713, c_s1714, c_s1715, c_s1716, c_s1717, c_s1717a, c_s1718, c_s1719, c_s1720, c_s1801, c_s1802, c_s1803, c_s1804, c_s1821, c_s1822, c_s1823, c_s1824, c_s1824a, c_s1825, c_s1826, c_s1827, c_s1828, c_s1829, c_s1831, c_s1841, c_s1842, c_s1843, c_s1844, c_s1845, c_s1846, c_s1847, c_s1848, c_s1849, c_s1850, c_s1851, c_s1852, c_s2051, c_s2052, c_s2053, c_s2053a, c_s2054, c_s2055, c_s2055a, c_s2056, c_s2056a, c_s2056b, c_s2056c, c_s2056d, c_s2056e, c_s2056f, c_s2057, c_s2057a, c_s2057b, c_s2057c, c_s2057d, c_s2057e, c_s2058, c_s2060, c_s2061, c_s2063, c_s2064, c_s2065, c_s2066, c_s2067, c_s2068, c_s2069, c_s2070, c_s2071, c_s2072, c_s2073, c_s2074, c_s2075, c_s2076, c_s2076a, c_s2076b, c_s2077, c_s2078, c_s2079, c_s2080, c_s2081, c_s2082, c_s2083, c_s2084, c_s2085, c_s2086, c_s2087]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1693a, c_s1693b, c_s1693c, c_s1693d, c_s1693e, c_s1693f, c_s1693g, c_s1693h, c_s1693i, c_s1693j, c_s1693k, c_s1693l, c_s1693l_1, c_s1693m, c_s1693n, c_s1693o, c_s1693o_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1693, c_s1693a, c_s1693b, c_s1693c, c_s1693d, c_s1693e, c_s1693f, c_s1693g, c_s1693h, c_s1693i, c_s1693j, c_s1693k, c_s1693l, c_s1693l_1, c_s1693m, c_s1693n, c_s1693o, c_s1693o_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1693o_2, c_s1693p, c_s1693q, c_s1693r, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1711, c_s1712, c_s1713, c_s1714, c_s1715, c_s1716, c_s1717, c_s1717a, c_s1718, c_s1719, c_s1720, c_s1801, c_s1802, c_s1803, c_s1804, c_s1821, c_s1822, c_s1823].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1824, c_s1824a, c_s1825, c_s1826, c_s1827, c_s1828, c_s1829, c_s1831, c_s1841, c_s1842, c_s1843, c_s1844, c_s1845, c_s1846, c_s1847, c_s1848, c_s1849, c_s1850, c_s1851, c_s1852, c_s2051, c_s2052, c_s2053, c_s2053a, c_s2054, c_s2055, c_s2055a, c_s2056].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s2056a, c_s2056b, c_s2056c, c_s2056d, c_s2056e, c_s2056f, c_s2057, c_s2057a, c_s2057b, c_s2057c, c_s2057d, c_s2057e, c_s2058].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s2060, c_s2061, c_s2063, c_s2064, c_s2065, c_s2066, c_s2067, c_s2068, c_s2069, c_s2070, c_s2071, c_s2072, c_s2073].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s2074, c_s2075, c_s2076, c_s2076a, c_s2076b, c_s2077, c_s2078, c_s2079, c_s2080, c_s2081, c_s2082, c_s2083, c_s2084, c_s2085, c_s2086, c_s2087, c_s2088].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s2074, c_s2075, c_s2076, c_s2076a, c_s2076b, c_s2077, c_s2078, c_s2079, c_s2080, c_s2081, c_s2082, c_s2083, c_s2084, c_s2085, c_s2086, c_s2087].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N11

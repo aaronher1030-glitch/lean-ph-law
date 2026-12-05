@@ -16,6 +16,7 @@ from pathlib import Path
 B, L = Path(sys.argv[1]), Path(sys.argv[2])
 ONLY = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
 PER_FILE = 120
+CHUNK_ITEMS = 400     # items in one coverage value: the kernel checks a coverage in one piece
 KIND = {"duty", "prohibition", "permission", "power", "right", "exemption", "definition", "penalty", "effect", "establishment",
         "appropriation", "procedure", "purpose", "other"}
 SECRE = re.compile(r"^(/us/(?:usc/t[^/]+/s[^/]+|cfr/t\d+/s[^/]+|cfr/t\d+/p[^/]+/app-[^/]+|const/[^/]+(?:/s\d+)?))(?:/(.*))?$")
@@ -124,28 +125,41 @@ def norm_text(n, sid, imports):
 def coverage(sid, rows, imports):
     name = index[sid][0]
     by_path, none_ = defaultdict(list), set()
-    for row in rows:
+    first = [r for r in rows if not str(r.get("part", "")).startswith("fill")]
+    for row in first + [r for r in rows if str(r.get("part", "")).startswith("fill")]:
+        fill = row not in first
+        placed = set(by_path) | none_        # a second reading only fills what the first left unaccounted for
         for n in row.get("norms", []):
             stats["norms read"] += 1
             p = n.get("p", "")
             if not has(sid, p):
                 stats["dropped: place not in section"] += 1
                 continue
+            if fill and p in placed:
+                stats["second reading of a placed subdivision (dropped)"] += 1
+                continue
             by_path[p].append(norm_text(n, sid, imports))
-        none_ |= {x for x in row.get("none", []) if has(sid, x)}
+        none_ |= {x for x in row.get("none", []) if has(sid, x) and not (fill and x in placed)}
     w = [p for p in worded.get(sid, []) if has(sid, p)]
     stats["subdivisions with words, not in the structure (left out)"] += len(worded.get(sid, [])) - len(w)
-    items = []
+    items = []      # (path, Lean text, worded?)
+    wset = set(w)
     for p in w + sorted((p for p in by_path if p not in w), key=lambda p: pos[sid].get(p, -1)):
         read = bool(by_path.get(p)) or p in none_
-        if p in w:
+        if p in wset:
             stats["subdivisions with words"] += 1
             stats["subdivisions not yet read (todo)"] += not read
         rules = ",\n        ".join(by_path.get(p, []))
-        items.append(f"{{ loc := {lloc(name, sid, p)}, rules := [{rules}]{'' if read else ', read := false'} }}")
-    wl = ", ".join("none" if p == "" else f"some {pos[sid][p]}" for p in w)
+        items.append((p, f"{{ loc := {lloc(name, sid, p)}, rules := [{rules}]{'' if read else ', read := false'} }}", p in wset))
     stats["sections"] += 1
-    return (f"  {{ sec := {name},\n    items := [\n      " + ",\n      ".join(items) + f"],\n    worded := [{wl}] }}")
+    # A section with very many subdivisions is stated as several coverages of the same section, each with its run of
+    # items and the subdivisions with words among them (in order, so together they are the section's whole list).
+    out = []
+    for k in range(0, max(len(items), 1), CHUNK_ITEMS):
+        part = items[k:k + CHUNK_ITEMS]
+        wl = ", ".join("none" if p == "" else f"some {pos[sid][p]}" for p, _, isw in part if isw)
+        out.append(f"  {{ sec := {name},\n    items := [\n      " + ",\n      ".join(t for _, t, _ in part) + f"],\n    worded := [{wl}] }}")
+    return out
 
 
 def gen(corpus, rows_by_title):
@@ -161,9 +175,12 @@ def gen(corpus, rows_by_title):
             for sid in sids[k:k + PER_FILE]:
                 imports.add(index[sid][1])
                 lname = "c_" + re.sub(r"[^0-9A-Za-z]", "_", sid[len("/us/const/"):] if corpus == "const" else sid.split("/", 4)[4])
-                names.append(lname)
-                defs.append(f"noncomputable def {lname} : Coverage :=\n" + coverage(sid, rows[sid], imports))
-                sizes.append(defs[-1].count("{ loc := "))
+                parts = coverage(sid, rows[sid], imports)
+                for j, body in enumerate(parts):
+                    nm = lname if len(parts) == 1 else f"{lname}__part{j + 1}"
+                    names.append(nm)
+                    defs.append(f"noncomputable def {nm} : Coverage :=\n" + body)
+                    sizes.append(defs[-1].count("{ loc := "))
             mod = f"{ns}.N{k // PER_FILE}"
             lines = ["import UsLaw.Kernel.Norm"] + [f"import {m}" for m in sorted(imports)] + ["", f"namespace {mod}", "open UsLaw", ""]
             lines += [x + "\n" for x in defs]
@@ -182,12 +199,18 @@ def gen(corpus, rows_by_title):
         print(corpus, t, len(sids), flush=True)
 
 
+def lines_of(corpus):
+    """The first reading, then the second reading of what it left unaccounted for (fill.py)."""
+    for f in (B / f"rules/{corpus}.jsonl", B / f"rules/{corpus}_fill.jsonl"):
+        if f.exists():
+            yield from open(f, encoding="utf-8")
+
+
 for corpus in CORPORA:
-    f = B / f"rules/{corpus}.jsonl"
-    if not f.exists():
+    if not (B / f"rules/{corpus}.jsonl").exists():
         continue
     by = defaultdict(lambda: defaultdict(list))
-    for ln in open(f, encoding="utf-8"):
+    for ln in lines_of(corpus):
         try:
             r = json.loads(ln)
         except Exception:

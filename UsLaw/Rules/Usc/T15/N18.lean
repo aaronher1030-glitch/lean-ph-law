@@ -24,6 +24,18 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Rules.Usc.T15.N18
 open UsLaw
 
+noncomputable def c_s7312 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s7312»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s7312», "", none⟩, rules := [{ kind := .effect, who := "National Institute of Standards and Technology", what := "chapter does not confer authority to require adoption of building standards", quote := "Nothing in this chapter shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s7313 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s7313»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s7313», "", none⟩, rules := [{ kind := .power, who := "National Institute of Standards and Technology", what := "use funds otherwise authorized by law to carry out chapter", quote := "is authorized to use funds otherwise" }] }],
+    worded := [none] }
+
 noncomputable def c_s7401 : Coverage :=
   { sec := UsLaw.Usc.T15.«s7401»,
     items := [
@@ -377,7 +389,7 @@ noncomputable def c_s7431 : Coverage :=
 noncomputable def c_s7432 : Coverage :=
   { sec := UsLaw.Usc.T15.«s7432»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s7432», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s7432», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s7432», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "establish specified national cybersecurity challenges", quote := "Secretary of Commerce shall establish the following" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7432», "a/1/A", some 2⟩, rules := [{ kind := .establishment, who := "national cybersecurity challenge", what := "Economics of a cyber attack challenge", quote := "Economics of a cyber attack. Building more" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7432», "a/1/B", some 3⟩, rules := [] },
@@ -415,7 +427,7 @@ noncomputable def c_s7441 : Coverage :=
   { sec := UsLaw.Usc.T15.«s7441»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s7441», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s7441», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s7441», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s7441», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Commerce, NSF Director, and DHS Secretary", what := "support competitions and challenges to recruit cyber talent", quote := "support competitions and challenges under" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7441», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Commerce, NSF Director, and DHS Secretary", what := "support competitions and challenges to stimulate innovation in cybersecurity", quote := "to stimulate innovation in basic and applied" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7441», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Commerce, NSF Director, and DHS Secretary", what := "ensure effective operation of competitions and challenges", quote := "ensure the effective operation of the competitions" }] },
@@ -483,7 +495,7 @@ noncomputable def c_s7442 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s7442», "f/5", some 31⟩, rules := [{ kind := .duty, who := "an individual", what := "enter agreement accepting and acknowledging post-award employment obligations", refs := [⟨UsLaw.Usc.T15.«s7442», "d", some 14⟩], quote := "enter into an agreement accepting and" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7442», "f/6", some 32⟩, rules := [{ kind := .duty, who := "an individual", what := "accept and acknowledge conditions of support under section (g)", refs := [⟨UsLaw.Usc.T15.«s7442», "g", some 34⟩], quote := "accept and acknowledge the conditions of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7442», "f/7", some 33⟩, rules := [{ kind := .duty, who := "an individual", what := "accept all terms and conditions of a scholarship", quote := "accept all terms and conditions of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s7442», "g", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s7442», "g", some 34⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s7442», "g/1", some 35⟩, rules := [{ kind := .duty, who := "scholarship recipient", what := "provide annual verifiable post-award employment documentation and contact info", quote := "recipient shall agree to provide the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7442», "g/2", some 36⟩, rules := [{ kind := .effect, who := "scholarship recipient", what := "liable to United States under subsection (i) upon specified triggers", refs := [⟨UsLaw.Usc.T15.«s7442», "i", some 46⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/A", some 37⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/B", some 38⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/C", some 39⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/D", some 40⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/E", some 41⟩, ⟨UsLaw.Usc.T15.«s7442», "g/2/F", some 42⟩], quote := "shall be liable to the United" }] },
       { loc := ⟨UsLaw.Usc.T15.«s7442», "g/2/A", some 37⟩, rules := [] },
@@ -1507,7 +1519,7 @@ noncomputable def c_s8005 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8005», "c/2", some 18⟩, rules := [{ kind := .other, who := "Commission", what := "consider self-closing self-latching gate requirement", refs := [⟨UsLaw.Usc.T15.«s8005», "c", some 16⟩], quote := "A gate with direct access to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8005», "c/3", some 19⟩, rules := [{ kind := .other, who := "Commission", what := "consider door audible alert device requirement", refs := [⟨UsLaw.Usc.T15.«s8005», "c", some 16⟩], quote := "Any door with direct access to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8005», "c/4", some 20⟩, rules := [{ kind := .other, who := "Commission", what := "consider pool alarm requirement", refs := [⟨UsLaw.Usc.T15.«s8005», "c", some 16⟩], quote := "A device designed to provide rapid" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8005», "d", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s8005», "d", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s8005», "d/1", some 22⟩, rules := [{ kind := .duty, who := "Commission", what := "require at least 1 specified entrapment prevention device for pools", exc := ["pools constructed without a single main drain"], refs := [⟨UsLaw.Usc.T15.«s8005», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/A", some 23⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/B", some 24⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/C", some 25⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/D", some 26⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/E", some 27⟩, ⟨UsLaw.Usc.T15.«s8005», "d/1/F", some 28⟩], quote := "the Commission shall require, at a minimum" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8005», "d/1/A", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s8005», "d/1/B", some 24⟩, rules := [] },
@@ -1874,7 +1886,7 @@ noncomputable def c_s8302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/1/B", some 39⟩, rules := [{ kind := .duty, who := "United States Court of Appeals for the District of Columbia Circuit", what := "expedite proceeding described in subparagraph (A)", refs := [⟨UsLaw.Usc.T15.«s8302», "c/1/A", some 38⟩], quote := "proceeding described in subparagraph (A) shall be" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2/A", some 41⟩, rules := [{ kind := .duty, who := "complaining Commission", what := "transmit petition copy to responding Commission's Secretary", when := "not later than 1 business day", refs := [⟨UsLaw.Usc.T15.«s8302», "c/1", some 37⟩], quote := "transmitted not later than 1 business day" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2/B", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2/B", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2/B/i", some 43⟩, rules := [{ kind := .duty, who := "responding Commission", what := "file copy of rule, regulation, or order with DC Circuit", when := "on receipt of petition copy", refs := [⟨UsLaw.Usc.T15.«s8302», "c/1", some 37⟩], quote := "responding Commission shall file with the United" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/2/B/ii", some 44⟩, rules := [{ kind := .duty, who := "responding Commission", what := "file court-prescribed materials with DC Circuit", when := "on receipt of petition copy", refs := [⟨UsLaw.Usc.T15.«s8302», "c/1", some 37⟩], quote := "responding Commission shall file with the United" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "c/3", some 45⟩, rules := [] },
@@ -1891,9 +1903,9 @@ noncomputable def c_s8302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8302», "d/2/E", some 56⟩, rules := [{ kind := .duty, who := "CFTC and SEC", what := "require record maintenance for uncleared security-based swap agreements", refs := [⟨UsLaw.Usc.T15.«s8302», "d/2/A", some 52⟩], quote := "require the maintenance of records of all" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "d/2/F", some 57⟩, rules := [{ kind := .duty, who := "Commodity Futures Trading Commission", what := "make uncleared security-based swap agreement information available to SEC", refs := [⟨UsLaw.Usc.T15.«s8302», "d/2/A", some 52⟩], quote := "make available to the Securities and Exchange" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3", some 58⟩, rules := [{ kind := .duty, who := "Financial Stability Oversight Council", what := "resolve dispute between CFTC and SEC regarding joint rules", cond := ["requested by either Commission"], refs := [⟨UsLaw.Usc.T15.«s8302», "d/1", some 50⟩, ⟨UsLaw.Usc.T15.«s8302», "d/2", some 51⟩], quote := "Financial Stability Oversight Council shall resolve the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/A", some 59⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/B", some 60⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/C", some 61⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/A", some 59⟩, rules := [{ kind := .procedure, who := "Financial Stability Oversight Council", what := "resolve dispute within reasonable time after request", quote := "within a reasonable time after receiving" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/B", some 60⟩, rules := [{ kind := .procedure, who := "Financial Stability Oversight Council", what := "resolve dispute after considering information from each Commission", quote := "after consideration of relevant information provided" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s8302», "d/3/C", some 61⟩, rules := [{ kind := .power, who := "Financial Stability Oversight Council", what := "resolve dispute by agreeing entirely or determining compromise", quote := "by agreeing with 1 of the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "d/4", some 62⟩, rules := [{ kind := .effect, who := "interpretation or guidance under title", what := "effective only if issued jointly after consulting Board of Governors", cond := ["title requires joint implementation regulations"], quote := "effective only if issued jointly by the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "e", some 63⟩, rules := [{ kind := .duty, who := "CFTC and SEC individually", what := "promulgate required rules not later than 360 days after enactment", exc := ["otherwise provided"], when := "not later than 360 days after July 21, 2010", quote := "individually, and not jointly, promulgate rules" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8302», "f", some 64⟩, rules := [] },
@@ -2241,8 +2253,8 @@ noncomputable def c_s8512a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Administrator", what := "Under Secretary and NOAA Administrator", quote := "“Administrator” means the Under Secretary of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Earth Prediction Innovation Center", what := "community global weather research modeling system", refs := [⟨UsLaw.Usc.T15.«s8512», "b/5/E", some 22⟩], quote := "“Earth Prediction Innovation Center” means the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/4", some 4⟩, rules := [{ kind := .definition, who := "model", what := "vetted numerical Earth system model", quote := "“model” means any vetted numerical model" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/4/A", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/4/B", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/4/A", some 5⟩, rules := [{ kind := .definition, who := "model", what := "vetted numerical model developed by Administration scientists and engineers", quote := "developed, in whole or in part," }] },
+      { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/4/B", some 6⟩, rules := [{ kind := .definition, who := "model", what := "vetted numerical model developed using Federal funds", quote := "otherwise developed, in whole or in" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/5", some 7⟩, rules := [{ kind := .definition, who := "open license", what := "open license defined in referenced section", refs := [⟨UsLaw.Usc.T44.«s3502», "", none⟩], quote := "“open license” has the same meaning" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/6", some 8⟩, rules := [{ kind := .definition, who := "operational model", what := "model with output used for NOAA operations", quote := "“operational model” means any model that" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "a/7", some 9⟩, rules := [{ kind := .definition, who := "suitable model", what := "model meeting public computer requirements", refs := [⟨UsLaw.Usc.T15.«s8512», "b/5/E/ii", some 24⟩], quote := "“suitable model” means a model that" }] },
@@ -2276,9 +2288,9 @@ noncomputable def c_s8512a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1", some 37⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit report on implementation", when := "by 2024-12-23", quote := "Administrator shall submit to the appropriate" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/A", some 38⟩, rules := [{ kind := .duty, who := "Administrator", what := "report on plan implementation", refs := [⟨UsLaw.Usc.T15.«s8512a», "c", some 13⟩], quote := "implementation of the plan required by" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B", some 39⟩, rules := [{ kind := .duty, who := "Administrator", what := "report on stakeholder engagement and innovation processes", refs := [⟨UsLaw.Usc.T15.«s8512a», "d", some 33⟩], quote := "process of the Administration under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/i", some 40⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/ii", some 41⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/iii", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/i", some 40⟩, rules := [{ kind := .procedure, who := "Administrator", what := "describe process for engaging stakeholders on innovations", when := "not later than 2 years after December 23, 2022", refs := [⟨UsLaw.Usc.T15.«s8512a», "d", some 33⟩], quote := "for engaging with interested stakeholders to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/ii", some 41⟩, rules := [{ kind := .procedure, who := "Administrator", what := "describe process for reviewing stakeholder innovations", when := "not later than 2 years after December 23, 2022", refs := [⟨UsLaw.Usc.T15.«s8512a», "d", some 33⟩], quote := "for reviewing those innovations; and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/B/iii", some 42⟩, rules := [{ kind := .procedure, who := "Administrator", what := "describe process for operationalizing innovations to improve suitable models", when := "not later than 2 years after December 23, 2022", refs := [⟨UsLaw.Usc.T15.«s8512a», "d", some 33⟩], quote := "for operationalizing innovations to improve suitable" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/1/C", some 43⟩, rules := [{ kind := .duty, who := "Administrator", what := "report on use of federal financial assistance", refs := [⟨UsLaw.Usc.T15.«s3724», "", none⟩, ⟨UsLaw.Usc.T15.«s3719», "", none⟩], quote := "use of any Federal financial assistance" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/2", some 44⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Commerce and Appropriations, House Science and Appropriations", quote := "“appropriate congressional committees” means" }] },
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "e/2/A", some 45⟩, rules := [] },
@@ -2289,35 +2301,13 @@ noncomputable def c_s8512a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s8512a», "g", some 50⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out section", when := "FY 2023 through FY 2027", amt := "$2,000,000/year", quote := "authorized to be appropriated to carry" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
 
-noncomputable def c_s8513 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s8513»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s8513», "a", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary", what := "establish tornado warning program", quote := "Under Secretary, in collaboration with the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8513», "b", some 1⟩, rules := [{ kind := .purpose, who := "tornado program", what := "reduce loss of life from tornadoes", quote := "goal of such program shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8513», "c", some 2⟩, rules := [{ kind := .duty, who := "Under Secretary", what := "examine value of innovative observations", quote := "Under Secretary shall ensure that the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8513», "d", some 3⟩, rules := [{ kind := .duty, who := "Assistant Administrator for OAR", what := "develop program plan", when := "by 2017-10-15", quote := "develop a program plan that details" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8513», "e", some 4⟩, rules := [{ kind := .duty, who := "Under Secretary", what := "submit annual budget for program plan", quote := "submit to Congress a proposed budget" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s8514 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s8514»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "a", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary", what := "maintain project to improve hurricane forecasting", quote := "Under Secretary, in collaboration with the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "b", some 1⟩, rules := [{ kind := .purpose, who := "hurricane project", what := "reduce loss of life from hurricanes", quote := "goal of the project maintained under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s8514», "c", some 6⟩, rules := [{ kind := .duty, who := "Under Secretary", what := "develop hurricane project plan", when := "by 2018-04-18", refs := [⟨UsLaw.Usc.T15.«s8514», "b", some 1⟩], quote := "develop a plan for the project" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def all : List Coverage := [c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410, c_s7411, c_s7421, c_s7422, c_s7423, c_s7431, c_s7432, c_s7441, c_s7442, c_s7443, c_s7461, c_s7462, c_s7463, c_s7464, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s7508, c_s7509, c_s7601, c_s7602, c_s7603, c_s7604, c_s7605, c_s7606, c_s7607, c_s7608, c_s7609, c_s7610, c_s7701, c_s7702, c_s7703, c_s7704, c_s7705, c_s7706, c_s7707, c_s7708, c_s7709, c_s7710, c_s7711, c_s7712, c_s7713, c_s7801, c_s7802, c_s7803, c_s7804, c_s7805, c_s7806, c_s7807, c_s7901, c_s7902, c_s7903, c_s8001, c_s8002, c_s8003, c_s8004, c_s8005, c_s8006, c_s8007, c_s8008, c_s8101, c_s8111, c_s8112, c_s8113, c_s8114, c_s8115, c_s8116, c_s8131, c_s8201, c_s8202, c_s8203, c_s8204, c_s8205, c_s8206, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8306, c_s8307, c_s8308, c_s8321, c_s8322, c_s8323, c_s8324, c_s8325, c_s8341, c_s8342, c_s8343, c_s8344, c_s8401, c_s8402, c_s8403, c_s8404, c_s8405, c_s8501, c_s8511, c_s8512, c_s8512a, c_s8513, c_s8514]
+noncomputable def all : List Coverage := [c_s7312, c_s7313, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410, c_s7411, c_s7421, c_s7422, c_s7423, c_s7431, c_s7432, c_s7441, c_s7442, c_s7443, c_s7461, c_s7462, c_s7463, c_s7464, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s7508, c_s7509, c_s7601, c_s7602, c_s7603, c_s7604, c_s7605, c_s7606, c_s7607, c_s7608, c_s7609, c_s7610, c_s7701, c_s7702, c_s7703, c_s7704, c_s7705, c_s7706, c_s7707, c_s7708, c_s7709, c_s7710, c_s7711, c_s7712, c_s7713, c_s7801, c_s7802, c_s7803, c_s7804, c_s7805, c_s7806, c_s7807, c_s7901, c_s7902, c_s7903, c_s8001, c_s8002, c_s8003, c_s8004, c_s8005, c_s8006, c_s8007, c_s8008, c_s8101, c_s8111, c_s8112, c_s8113, c_s8114, c_s8115, c_s8116, c_s8131, c_s8201, c_s8202, c_s8203, c_s8204, c_s8205, c_s8206, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8306, c_s8307, c_s8308, c_s8321, c_s8322, c_s8323, c_s8324, c_s8325, c_s8341, c_s8342, c_s8343, c_s8344, c_s8401, c_s8402, c_s8403, c_s8404, c_s8405, c_s8501, c_s8511, c_s8512, c_s8512a]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410, c_s7411, c_s7421, c_s7422, c_s7423, c_s7431, c_s7432].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s7312, c_s7313, c_s7401, c_s7402, c_s7403, c_s7404, c_s7405, c_s7406, c_s7407, c_s7408, c_s7409, c_s7410, c_s7411, c_s7421, c_s7422, c_s7423, c_s7431, c_s7432].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s7441, c_s7442, c_s7443, c_s7461, c_s7462, c_s7463, c_s7464, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s7506, c_s7507, c_s7508, c_s7509, c_s7601, c_s7602, c_s7603, c_s7604, c_s7605, c_s7606, c_s7607, c_s7608, c_s7609, c_s7610, c_s7701, c_s7702, c_s7703, c_s7704, c_s7705, c_s7706, c_s7707, c_s7708, c_s7709].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s7710, c_s7711, c_s7712, c_s7713, c_s7801, c_s7802, c_s7803, c_s7804, c_s7805, c_s7806, c_s7807, c_s7901, c_s7902, c_s7903, c_s8001, c_s8002, c_s8003, c_s8004, c_s8005, c_s8006, c_s8007, c_s8008, c_s8101, c_s8111, c_s8112, c_s8113, c_s8114, c_s8115].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s8116, c_s8131, c_s8201, c_s8202, c_s8203, c_s8204, c_s8205, c_s8206, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8306, c_s8307, c_s8308, c_s8321, c_s8322, c_s8323, c_s8324, c_s8325, c_s8341, c_s8342, c_s8343].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s8344, c_s8401, c_s8402, c_s8403, c_s8404, c_s8405, c_s8501, c_s8511, c_s8512, c_s8512a, c_s8513, c_s8514].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s8344, c_s8401, c_s8402, c_s8403, c_s8404, c_s8405, c_s8501, c_s8511, c_s8512, c_s8512a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N18

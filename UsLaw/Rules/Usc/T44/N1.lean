@@ -313,7 +313,7 @@ noncomputable def c_s2208 : Coverage :=
   { sec := UsLaw.Usc.T44.«s2208»,
     items := [
       { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1/A", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Archivist", what := "promptly provide notice of disclosure determination", quote := "promptly provide notice of such determination" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1/A/i", some 3⟩, rules := [{ kind := .duty, who := "Archivist", what := "promptly notify former President of determination to make records public", refs := [⟨UsLaw.Usc.T44.«s2208», "a/1", some 1⟩], quote := "promptly provide notice of such determination to" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1/A/ii", some 4⟩, rules := [{ kind := .duty, who := "Archivist", what := "promptly notify incumbent President of determination to make records public", refs := [⟨UsLaw.Usc.T44.«s2208», "a/1", some 1⟩], quote := "the incumbent President; and" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2208», "a/1/B", some 5⟩, rules := [{ kind := .duty, who := "Archivist", what := "make the determination notice available to the public", refs := [⟨UsLaw.Usc.T44.«s2208», "a/1", some 1⟩], quote := "make the notice available to the public" }] },
@@ -1270,7 +1270,7 @@ noncomputable def c_s3506 : Coverage :=
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/3/C", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/4", some 30⟩, rules := [{ kind := .duty, who := "each agency", what := "maintain complete inventory of agency information resources", refs := [⟨UsLaw.Usc.T44.«s3511», "", none⟩], quote := "maintain a current and complete inventory" }] },
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/5", some 31⟩, rules := [{ kind := .duty, who := "each agency", what := "conduct formal IRM training programs", quote := "conduct formal training programs to educate" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s3506», "b/6", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T44.«s3506», "b/6", some 32⟩, rules := [{ kind := .duty, who := "agency", what := "carry out general information resources management functions", quote := "in accordance with guidance by the" }] },
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/6/A", some 33⟩, rules := [{ kind := .duty, who := "each agency", what := "make each agency data asset available in open format", quote := "make each data asset of the agency" }] },
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/6/B", some 34⟩, rules := [{ kind := .duty, who := "each agency", what := "make public data assets available as open licensed assets", quote := "make each public data asset of the" }] },
       { loc := ⟨UsLaw.Usc.T44.«s3506», "b/6/B/i", some 35⟩, rules := [] },

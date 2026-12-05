@@ -890,7 +890,7 @@ noncomputable def c_s277j : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s277j», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "protect against inadequacies or breakdowns of Mexican works", refs := [⟨UsLaw.Usc.T22.«s277j», "a", some 0⟩], quote := "any inadequacies or breakdowns of treatment" }] },
       { loc := ⟨UsLaw.Usc.T22.«s277j», "a/2", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "use transferred funds to operate and maintain constructed works", refs := [⟨UsLaw.Usc.T22.«s277j», "a", some 0⟩], quote := "provide treatment of the flows and" }] },
       { loc := ⟨UsLaw.Usc.T22.«s277j», "b", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "enter agreement with US and Mexican States for O&M", refs := [⟨UsLaw.Usc.T22.«s277j», "a", some 0⟩], quote := "Commission is authorized to enter into" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s277j», "c", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s277j», "c", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s277j», "c/1", some 7⟩, rules := [{ kind := .effect, who := "section", what := "does not limit Commission treaty authority under 1944 treaty", quote := "Nothing in this section modifies, amends" }] },
       { loc := ⟨UsLaw.Usc.T22.«s277j», "c/2", some 8⟩, rules := [{ kind := .effect, who := "section", what := "does not limit Commission authority under other treaties", quote := "any other applicable treaty." }] },
       { loc := ⟨UsLaw.Usc.T22.«s277j», "d", some 9⟩, rules := [{ kind := .effect, who := "transferred funds", what := "subject to regular appropriations committees notification procedures", refs := [⟨UsLaw.Usc.T22.«s277j», "a", some 0⟩], quote := "Funds transferred pursuant to subsection (a)" }] },

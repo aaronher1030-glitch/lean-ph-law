@@ -769,7 +769,7 @@ noncomputable def c_s832m : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s832m», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s832m», "a/3/A", some 4⟩, rules := [{ kind := .definition, who := "excess Federal power", what := "electric power surplus due to customer purchases elsewhere", refs := [⟨UsLaw.Usc.T16.«s839c», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s839c», "d", some 28⟩], quote := "electric power that has become surplus to the" }] },
       { loc := ⟨UsLaw.Usc.T16.«s832m», "a/3/B", some 5⟩, rules := [{ kind := .definition, who := "excess Federal power", what := "electric power surplus due to fish and wildlife operations", quote := "operations of the Federal Columbia River Power System" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s832m», "b", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s832m», "b", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s832m», "b/1", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "sell excess Federal power outside Pacific Northwest", cond := ["first offered to regional utilities and customers"], amt := "<= 7 years", refs := [⟨UsLaw.Usc.T16.«s839c», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s839c», "d/1/A", some 30⟩], quote := "sell or otherwise dispose of excess Federal power" }] },
       { loc := ⟨UsLaw.Usc.T16.«s832m», "b/2", some 8⟩, rules := [{ kind := .power, who := "Administrator", what := "sell excess Federal power in any region without resale prohibition", refs := [⟨UsLaw.Usc.T16.«s832d», "a", some 0⟩], quote := "in any region without the prohibition on resale" }] },
       { loc := ⟨UsLaw.Usc.T16.«s832m», "c", some 9⟩, rules := [] },

@@ -1865,7 +1865,7 @@ noncomputable def c_s2332a : Coverage :=
 noncomputable def c_s2332b : Coverage :=
   { sec := UsLaw.Usc.T18.«s2332b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s2332b», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s2332b», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2332b», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "committing specified acts of violence or property destruction involving transnational conduct", refs := [⟨UsLaw.Usc.T18.«s2332b», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T18.«s2332b», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T18.«s2332b», "b", some 5⟩], quote := "Whoever, involving conduct transcending national boundaries" }] },
       { loc := ⟨UsLaw.Usc.T18.«s2332b», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2332b», "a/1/B", some 3⟩, rules := [] },
@@ -2123,8 +2123,8 @@ noncomputable def c_s2334 : Coverage :=
       { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/B", some 30⟩, rules := [{ kind := .definition, who := "defendant", what := "the Palestine Liberation Organization", refs := [⟨UsLaw.Usc.T18.«s2334», "e", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/C", some 31⟩, rules := [{ kind := .definition, who := "defendant", what := "entity successor to or affiliated with PA or PLO", refs := [⟨UsLaw.Usc.T18.«s2334», "e", some 7⟩], quote := "any organization or other entity that" }] },
       { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/D", some 32⟩, rules := [{ kind := .definition, who := "defendant", what := "entity identified in (A)-(C) holding itself out as Palestine for UN", refs := [⟨UsLaw.Usc.T18.«s2334», "e", some 7⟩, ⟨UsLaw.Usc.T18.«s2334», "e/5/A", some 29⟩, ⟨UsLaw.Usc.T18.«s2334», "e/5/B", some 30⟩, ⟨UsLaw.Usc.T18.«s2334», "e/5/C", some 31⟩], quote := "self identifies as, holds itself out" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/D/i", some 33⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/D/ii", some 34⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/D/i", some 33⟩, rules := [{ kind := .definition, who := "defendant", what := "organization or entity identified in subparagraph (A), (B), or (C)", refs := [⟨UsLaw.Usc.T18.«s2334», "e/5/D/i", some 33⟩], quote := "is identified in subparagraph (A), (B)," }] },
+      { loc := ⟨UsLaw.Usc.T18.«s2334», "e/5/D/ii", some 34⟩, rules := [{ kind := .definition, who := "defendant", what := "entity self-identifying as Palestine in UN business", refs := [⟨UsLaw.Usc.T18.«s2334», "e/5/D/ii", some 34⟩], quote := "self identifies as, holds itself out" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s2335 : Coverage :=
@@ -2142,7 +2142,7 @@ noncomputable def c_s2336 : Coverage :=
         { kind := .duty, who := "court", what := "evaluate objections in camera and stay discovery if substantial interference found", quote := "The court shall evaluate any such" },
         { kind := .effect, who := "motion to dismiss under FRCP 12(b)(6) or 56", what := "barred during stay of discovery under this subsection", quote := "A stay of discovery under this" },
         { kind := .permission, who := "court", what := "stay action in interests of justice if discovery stay granted", quote := "it may stay the action in" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s2336», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T18.«s2336», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s2336», "c/1", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "intervene in civil action under section 2333 to seek stay", refs := [⟨UsLaw.Usc.T18.«s2333», "", none⟩], quote := "The Attorney General may intervene in" },
         { kind := .duty, who := "court", what := "grant stay up to 6 months if action substantially interferes", refs := [⟨UsLaw.Usc.T18.«s2333», "", none⟩], quote := "A stay shall be granted if" },
         { kind := .power, who := "Attorney General", what := "petition for extension of stay for additional 6-month periods", quote := "The Attorney General may petition the" }] },

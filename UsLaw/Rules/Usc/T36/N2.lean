@@ -177,7 +177,7 @@ noncomputable def c_s23112 : Coverage :=
 noncomputable def c_s2501 : Coverage :=
   { sec := UsLaw.Usc.T36.«s2501»,
     items := [
-      { loc := ⟨UsLaw.Usc.T36.«s2501», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s2501», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s2501», "1", some 0⟩, rules := [{ kind := .power, who := "President’s Committee on Employment of People With Disabilities", what := "accept voluntary and uncompensated services", quote := "accept voluntary and uncompensated services" }] },
       { loc := ⟨UsLaw.Usc.T36.«s2501», "2", some 1⟩, rules := [{ kind := .power, who := "President’s Committee on Employment of People With Disabilities", what := "solicit, accept, use, and dispose of money or property", quote := "solicit, accept, use, and dispose" }] }],
     worded := [none, some 0, some 1] }
@@ -195,8 +195,8 @@ noncomputable def c_s301 : Coverage :=
   { sec := UsLaw.Usc.T36.«s301»,
     items := [
       { loc := ⟨UsLaw.Usc.T36.«s301», "a", some 0⟩, rules := [{ kind := .effect, who := "Star-Spangled Banner", what := "designated as the national anthem", quote := "Star-Spangled Banner is the national anthem." }] },
-      { loc := ⟨UsLaw.Usc.T36.«s301», "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T36.«s301», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T36.«s301», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s301», "b/1/A", some 3⟩, rules := [{ kind := .procedure, who := "individuals in uniform", what := "give military salute until last note", cond := ["flag is displayed"], when := "during anthem rendition", quote := "individuals in uniform should give the" }] },
       { loc := ⟨UsLaw.Usc.T36.«s301», "b/1/B", some 4⟩, rules := [{ kind := .permission, who := "members of Armed Forces and veterans", what := "render military salute as provided for uniform", cond := ["flag is displayed", "not in uniform"], when := "during anthem rendition", refs := [⟨UsLaw.Usc.T36.«s301», "b/1/A", some 3⟩], quote := "may render the military salute in" }] },
       { loc := ⟨UsLaw.Usc.T36.«s301», "b/1/C", some 5⟩, rules := [{ kind := .procedure, who := "all other persons present", what := "face flag and stand at attention over heart", cond := ["flag is displayed"], when := "during anthem rendition", quote := "all other persons present should face" }] },
@@ -536,7 +536,7 @@ noncomputable def c_s904 : Coverage :=
       { loc := ⟨UsLaw.Usc.T36.«s904», "a", some 0⟩, rules := [{ kind := .effect, who := "Hostage and Wrongful Detainee flag", what := "designated as symbol of commitment to hostages and detainees", quote := "Hostage and Wrongful Detainee flag championed" }] },
       { loc := ⟨UsLaw.Usc.T36.«s904», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s904», "b/1", some 2⟩, rules := [{ kind := .duty, who := "covered entity", what := "display flag at specified locations on specified days", refs := [⟨UsLaw.Usc.T36.«s904», "b/2", some 3⟩, ⟨UsLaw.Usc.T36.«s904», "b/3", some 10⟩], quote := "Hostage and Wrongful Detainee flag shall" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s904», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s904», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s904», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "specified day", what := "U.S. Hostage and Wrongful Detainee Day, March 9", refs := [⟨UsLaw.Usc.T36.«s904», "b/1", some 2⟩], quote := "U.S. Hostage and Wrongful Detainee" }] },
       { loc := ⟨UsLaw.Usc.T36.«s904», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "specified day", what := "Flag Day, June 14", refs := [⟨UsLaw.Usc.T36.«s904», "b/1", some 2⟩], quote := "Flag Day, June 14." }] },
       { loc := ⟨UsLaw.Usc.T36.«s904», "b/2/C", some 6⟩, rules := [{ kind := .effect, who := "specified day", what := "Independence Day, July 4", refs := [⟨UsLaw.Usc.T36.«s904», "b/1", some 2⟩], quote := "Independence Day, July 4." }] },

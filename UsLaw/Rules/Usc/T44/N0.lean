@@ -549,7 +549,7 @@ noncomputable def c_s1506 : Coverage :=
       { loc := ⟨UsLaw.Usc.T44.«s1506», "a/5", some 5⟩, rules := [{ kind := .power, who := "Administrative Committee of the Federal Register", what := "prescribe prices for copies, subscriptions, reprints", quote := "prices to be charged for individual" }] },
       { loc := ⟨UsLaw.Usc.T44.«s1506», "a/6", some 6⟩, rules := [{ kind := .power, who := "Administrative Committee of the Federal Register", what := "prescribe manner to receive public comments", quote := "receive information and comments from the public" }] },
       { loc := ⟨UsLaw.Usc.T44.«s1506», "a/7", some 7⟩, rules := [{ kind := .power, who := "Administrative Committee of the Federal Register", what := "prescribe special editions of Federal Register", quote := "Special editions of the Federal Register" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s1506», "b", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T44.«s1506», "b", some 8⟩, rules := [{ kind := .prohibition, who := "Administrative Committee of the Federal Register", what := "distribute free printed copies except as restricted", quote := "Restrictions on Distribution of Free Printed" }] },
       { loc := ⟨UsLaw.Usc.T44.«s1506», "b/1", some 9⟩, rules := [{ kind := .prohibition, who := "Director of the Government Publishing Office", what := "provide free printed Federal Register without request", exc := ["specific issue requested", "subscription requested"], refs := [⟨UsLaw.Usc.T44.«s1506», "b/1/A", some 10⟩, ⟨UsLaw.Usc.T44.«s1506», "b/1/B", some 11⟩], quote := "may not provide a printed copy" }] },
       { loc := ⟨UsLaw.Usc.T44.«s1506», "b/1/A", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T44.«s1506», "b/1/B", some 11⟩, rules := [] },

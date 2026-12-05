@@ -10,6 +10,17 @@ import UsLaw.Usc.T27.S0
 namespace UsLaw.Rules.Usc.T26.N9
 open UsLaw
 
+noncomputable def c_s5062 : Coverage :=
+  { sec := UsLaw.Usc.T26.«s5062»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T26.«s5062», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "refund erroneously collected tax to exporter upon manufacturer waiver", quote := "may be refunded to the exporter" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s5062», "b", some 1⟩, rules := [{ kind := .right, who := "exporter", what := "receive drawback of tax paid on exported spirits or wines", quote := "allowed, under regulations prescribed by the Secretary" },
+        { kind := .power, who := "Secretary", what := "prescribe regulations governing drawback determinations, payments, notices, and bonds", quote := "authorized to prescribe regulations governing the determination" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s5062», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T26.«s5062», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "refund, remit, abate, or credit taxes on unmerchantable imports", quote := "Secretary shall, under such regulations as he" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s5062», "c/2", some 4⟩, rules := [{ kind := .permission, who := "importer", what := "destroy unmerchantable imported liquors under customs supervision for relief", quote := "may be destroyed under customs supervision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
 noncomputable def c_s5064 : Coverage :=
   { sec := UsLaw.Usc.T26.«s5064»,
     items := [
@@ -653,7 +664,7 @@ noncomputable def c_s5273 : Coverage :=
   { sec := UsLaw.Usc.T26.«s5273»,
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s5273», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "file formulas and obtain approval before using spirits", quote := "no person shall use specially denatured" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s5273», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s5273», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s5273», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "use denatured spirits in internal medicine flavoring", when := "spirits remain in finished product", quote := "No person shall use denatured distilled" }] },
       { loc := ⟨UsLaw.Usc.T26.«s5273», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "sell internal medicine or flavorings containing spirits", when := "spirits remain in finished product", quote := "No person shall sell or offer" }] },
       { loc := ⟨UsLaw.Usc.T26.«s5273», "c", some 4⟩, rules := [{ kind := .right, who := "manufacturer", what := "recover denatured distilled spirits for manufacturing reuse", refs := [⟨UsLaw.Usc.T26.«s5214», "a/1", some 1⟩], quote := "shall be permitted to recover such" }] },
@@ -722,9 +733,9 @@ noncomputable def c_s5312 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T26.«s5312», "a", some 0⟩, rules := [{ kind := .permission, who := "scientific institution", what := "produce and handle distilled spirits tax-free", exc := ["consumption or sale", "organoleptic tests"], quote := "produce, receive, blend, treat, test" }] },
       { loc := ⟨UsLaw.Usc.T26.«s5312», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "establish and operate experimental distilled spirits plant", cond := ["Secretary exercises discretion"], refs := [⟨UsLaw.Usc.T26.«s5312», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s5312», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s5312», "b/3", some 4⟩], quote := "established and operated for specific and" }] },
-      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/1", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/2", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/3", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "permit experimental distilled spirits plants for sources of materials", refs := [⟨UsLaw.Usc.T26.«s5312», "b", some 1⟩], quote := "sources of materials from which distilled" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "permit experimental distilled spirits plants for production/refining processes", refs := [⟨UsLaw.Usc.T26.«s5312», "b", some 1⟩], quote := "processes by which distilled spirits may" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s5312», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "permit experimental distilled spirits plants for industrial uses", refs := [⟨UsLaw.Usc.T26.«s5312», "b", some 1⟩], quote := "industrial uses of distilled spirits." }] },
       { loc := ⟨UsLaw.Usc.T26.«s5312», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "waive chapter provisions except this section", refs := [⟨UsLaw.Usc.T26.«s5312», "", none⟩], quote := "waiver of any provision of this" },
         { kind := .prohibition, who := "Secretary", what := "waive tax on spirits removed from institution", refs := [⟨UsLaw.Usc.T26.«s5312», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5312», "b", some 1⟩], quote := "may not waive the payment of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -1292,15 +1303,9 @@ noncomputable def c_s5559 : Coverage :=
       { loc := ⟨UsLaw.Usc.T26.«s5559», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "make or verify determinations by count, weight, measurement, statistics", quote := "determination or verification may be made" }] }],
     worded := [none] }
 
-noncomputable def c_s5560 : Coverage :=
-  { sec := UsLaw.Usc.T26.«s5560»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T26.«s5560», "", none⟩, rules := [{ kind := .effect, who := "subtitle F provisions", what := "extend to and become part of this subtitle", refs := [⟨UsLaw.Usc.T26.«stE», "", none⟩, ⟨UsLaw.Usc.T26.«stF», "", none⟩], quote := "extended to and made a part" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s5064, c_s5065, c_s5066, c_s5067, c_s5068, c_s5101, c_s5102, c_s5111, c_s5112, c_s5113, c_s5114, c_s5121, c_s5122, c_s5123, c_s5124, c_s5131, c_s5132, c_s5171, c_s5172, c_s5173, c_s5175, c_s5176, c_s5177, c_s5178, c_s5179, c_s5180, c_s5181, c_s5182, c_s5201, c_s5202, c_s5203, c_s5204, c_s5206, c_s5207, c_s5211, c_s5212, c_s5213, c_s5214, c_s5215, c_s5216, c_s5221, c_s5222, c_s5223, c_s5231, c_s5232, c_s5235, c_s5236, c_s5241, c_s5242, c_s5243, c_s5244, c_s5271, c_s5272, c_s5273, c_s5274, c_s5275, c_s5291, c_s5301, c_s5311, c_s5312, c_s5313, c_s5314, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5357, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5391, c_s5392, c_s5401, c_s5402, c_s5403, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5417, c_s5418, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5511, c_s5512, c_s5551, c_s5552, c_s5553, c_s5554, c_s5555, c_s5556, c_s5557, c_s5558, c_s5559, c_s5560]
+noncomputable def all : List Coverage := [c_s5062, c_s5064, c_s5065, c_s5066, c_s5067, c_s5068, c_s5101, c_s5102, c_s5111, c_s5112, c_s5113, c_s5114, c_s5121, c_s5122, c_s5123, c_s5124, c_s5131, c_s5132, c_s5171, c_s5172, c_s5173, c_s5175, c_s5176, c_s5177, c_s5178, c_s5179, c_s5180, c_s5181, c_s5182, c_s5201, c_s5202, c_s5203, c_s5204, c_s5206, c_s5207, c_s5211, c_s5212, c_s5213, c_s5214, c_s5215, c_s5216, c_s5221, c_s5222, c_s5223, c_s5231, c_s5232, c_s5235, c_s5236, c_s5241, c_s5242, c_s5243, c_s5244, c_s5271, c_s5272, c_s5273, c_s5274, c_s5275, c_s5291, c_s5301, c_s5311, c_s5312, c_s5313, c_s5314, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5357, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5391, c_s5392, c_s5401, c_s5402, c_s5403, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5417, c_s5418, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5511, c_s5512, c_s5551, c_s5552, c_s5553, c_s5554, c_s5555, c_s5556, c_s5557, c_s5558, c_s5559]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5064, c_s5065, c_s5066, c_s5067, c_s5068, c_s5101, c_s5102, c_s5111, c_s5112, c_s5113, c_s5114, c_s5121, c_s5122, c_s5123, c_s5124, c_s5131, c_s5132, c_s5171, c_s5172, c_s5173, c_s5175, c_s5176, c_s5177, c_s5178, c_s5179, c_s5180, c_s5181, c_s5182, c_s5201, c_s5202, c_s5203, c_s5204, c_s5206, c_s5207, c_s5211, c_s5212, c_s5213, c_s5214, c_s5215, c_s5216, c_s5221, c_s5222, c_s5223, c_s5231, c_s5232, c_s5235, c_s5236].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5241, c_s5242, c_s5243, c_s5244, c_s5271, c_s5272, c_s5273, c_s5274, c_s5275, c_s5291, c_s5301, c_s5311, c_s5312, c_s5313, c_s5314, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5357, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5391, c_s5392, c_s5401, c_s5402, c_s5403, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5417, c_s5418, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5511, c_s5512, c_s5551, c_s5552, c_s5553, c_s5554, c_s5555, c_s5556, c_s5557, c_s5558, c_s5559, c_s5560].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5062, c_s5064, c_s5065, c_s5066, c_s5067, c_s5068, c_s5101, c_s5102, c_s5111, c_s5112, c_s5113, c_s5114, c_s5121, c_s5122, c_s5123, c_s5124, c_s5131, c_s5132, c_s5171, c_s5172, c_s5173, c_s5175, c_s5176, c_s5177, c_s5178, c_s5179, c_s5180, c_s5181, c_s5182, c_s5201, c_s5202, c_s5203, c_s5204, c_s5206, c_s5207, c_s5211, c_s5212, c_s5213, c_s5214, c_s5215, c_s5216, c_s5221, c_s5222, c_s5223, c_s5231, c_s5232].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s5235, c_s5236, c_s5241, c_s5242, c_s5243, c_s5244, c_s5271, c_s5272, c_s5273, c_s5274, c_s5275, c_s5291, c_s5301, c_s5311, c_s5312, c_s5313, c_s5314, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5356, c_s5357, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s5368, c_s5369, c_s5370, c_s5371, c_s5372, c_s5373, c_s5381, c_s5382, c_s5383, c_s5384, c_s5385, c_s5386, c_s5387, c_s5388, c_s5391, c_s5392, c_s5401, c_s5402, c_s5403, c_s5411, c_s5412, c_s5413, c_s5414, c_s5415, c_s5416, c_s5417, c_s5418, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5511, c_s5512, c_s5551, c_s5552, c_s5553, c_s5554, c_s5555, c_s5556, c_s5557, c_s5558, c_s5559].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T26.N9

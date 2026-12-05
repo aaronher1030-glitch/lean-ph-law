@@ -219,13 +219,16 @@ noncomputable def c_s451f : Coverage :=
 noncomputable def c_s451g : Coverage :=
   { sec := UsLaw.Usc.T43.«s451g»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s451g», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s451g», "", none⟩, rules := [{ kind := .right, who := "ex-serviceman applicant", what := "preference in making farm unit exchange", cond := ["two or more timely applicants"], quote := "shall have a preference in making" },
+        { kind := .right, who := "timely exchange applicant", what := "preference over other applicants on same project or division", quote := "entitled to preference over any other" }] }],
     worded := [none] }
 
 noncomputable def c_s451h : Coverage :=
   { sec := UsLaw.Usc.T43.«s451h»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s451h», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s451h», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "establish farm units of family-supporting size up to 320 acres", amt := "<= 320 acres, <= 160 irrigable acres", refs := [⟨UsLaw.Usc.T43.«s434», "", none⟩, ⟨UsLaw.Usc.T43.«s448», "", none⟩, ⟨UsLaw.Usc.T43.«s544», "", none⟩], quote := "establish such units of not more" },
+        { kind := .permission, who := "Secretary", what := "permit entry, assignment, or retention under homestead or desert laws", quote := "permit entry and assignment under the" },
+        { kind := .effect, who := "farm unit lands", what := "may be contiguous or noncontiguous", cond := ["entered under homestead laws"], quote := "may be contiguous or noncontiguous" }] }],
     worded := [none] }
 
 noncomputable def c_s451i : Coverage :=
@@ -243,7 +246,8 @@ noncomputable def c_s451j : Coverage :=
 noncomputable def c_s451k : Coverage :=
   { sec := UsLaw.Usc.T43.«s451k»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s451k», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s451k», "", none⟩, rules := [{ kind := .effect, who := "Bureau of Reclamation appropriations", what := "available for credits, expenses, charges, and costs under subchapter", quote := "available for credits, expenses, charges" },
+        { kind := .effect, who := "expenses under sections 451 to 451f", what := "nonreimbursable and nonreturnable under reclamation laws", refs := [⟨UsLaw.Usc.T43.«s451», "", none⟩, ⟨UsLaw.Usc.T43.«s451f», "", none⟩], quote := "nonreimbursable and nonreturnable under the" }] }],
     worded := [none] }
 
 noncomputable def c_s455 : Coverage :=
@@ -261,13 +265,16 @@ noncomputable def c_s455a : Coverage :=
 noncomputable def c_s455b : Coverage :=
   { sec := UsLaw.Usc.T43.«s455b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s455b», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s455b», "", none⟩, rules := [{ kind := .effect, who := "assessed taxes", what := "lien upon lands enforceable by sale", quote := "lien upon the lands and may" },
+        { kind := .effect, who := "conveyed tax title", what := "subject to prior lien reserved to United States", quote := "subject to a prior lien reserved" },
+        { kind := .right, who := "holder of tax deed or title", what := "rights and privileges of entryman's assignee", quote := "entitled to all the rights and" }] }],
     worded := [none] }
 
 noncomputable def c_s455c : Coverage :=
   { sec := UsLaw.Usc.T43.«s455c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s455c», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s455c», "", none⟩, rules := [{ kind := .effect, who := "tax liens and titles", what := "extinguished upon reversion of lands to United States", when := "lands revert to United States", quote := "thereupon extinguished; and the levying of" },
+        { kind := .effect, who := "tax assessment levy", what := "deemed agreement to execute and record formal release", cond := ["lands revert to United States"], quote := "deemed to be an agreement on" }] }],
     worded := [none] }
 
 noncomputable def c_s461 : Coverage :=
@@ -279,7 +286,8 @@ noncomputable def c_s461 : Coverage :=
 noncomputable def c_s462 : Coverage :=
   { sec := UsLaw.Usc.T43.«s462»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s462», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s462», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "classify irrigable lands of approved new project or division", when := "approved after December 5, 1924", quote := "classified by the Secretary with respect" },
+        { kind := .power, who := "Secretary", what := "fix different construction charges against different classes of land", quote := "fix different construction charges against different" }] }],
     worded := [none] }
 
 noncomputable def c_s464 : Coverage :=
@@ -297,7 +305,8 @@ noncomputable def c_s465 : Coverage :=
 noncomputable def c_s466 : Coverage :=
   { sec := UsLaw.Usc.T43.«s466»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s466», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s466», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "survey facts and report recommendations to Congress on certain projects", cond := ["settlers unable to pay", "or costs misapportioned"], when := "project existed prior to December 5, 1924", quote := "undertake a comprehensive and detailed survey" },
+        { kind := .effect, who := "survey cost and expense", what := "charged to project appropriation not water users", quote := "charged to the appropriation for the" }] }],
     worded := [none] }
 
 noncomputable def c_s468 : Coverage :=
@@ -309,7 +318,11 @@ noncomputable def c_s468 : Coverage :=
 noncomputable def c_s469 : Coverage :=
   { sec := UsLaw.Usc.T43.«s469»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s469», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s469», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "increase construction charges after public notice without majority agreement", exc := ["agreed by majority of applicants"], when := "after August 13, 1914", quote := "No increase in the construction charges" },
+        { kind := .effect, who := "increased charge", what := "added to construction charge and distributed over remaining installments", quote := "added to the construction charge and" },
+        { kind := .power, who := "Secretary of the Interior", what := "agree that increased charge be paid in additional installments", quote := "agree that such increased construction charge" },
+        { kind := .effect, who := "additional installments", what := "due on December 1 of years following final installment", quote := "due and payable on December 1" },
+        { kind := .effect, who := "increased construction charges", what := "subject to conditions, penalties, and actions under cited sections", refs := [⟨UsLaw.Usc.T43.«s478», "", none⟩, ⟨UsLaw.Usc.T43.«s480», "", none⟩, ⟨UsLaw.Usc.T43.«s481», "", none⟩], quote := "subject to the same conditions, penalties" }] }],
     worded := [none] }
 
 noncomputable def c_s470 : Coverage :=
@@ -321,7 +334,11 @@ noncomputable def c_s470 : Coverage :=
 noncomputable def c_s471 : Coverage :=
   { sec := UsLaw.Usc.T43.«s471»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s471», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s471», "", none⟩, rules := [{ kind := .duty, who := "entryman or applicant", what := "pay 5 percent of construction charge upon application", amt := "5%", quote := "pay into the reclamation fund 5" },
+        { kind := .duty, who := "entryman or applicant", what := "pay balance of construction charge in annual installments", quote := "pay the balance of said charge" },
+        { kind := .effect, who := "first annual installment", what := "due on December 1 of fifth calendar year", quote := "due and payable on December 1" },
+        { kind := .permission, who := "applicant or entryman", what := "pay construction charges in shorter period", quote := "pay the whole or any part" },
+        { kind := .permission, who := "person", what := "make entry when water available and initial payment when established", quote := "entry may be made whenever water" }] }],
     worded := [none] }
 
 noncomputable def c_s472 : Coverage :=
@@ -333,19 +350,25 @@ noncomputable def c_s472 : Coverage :=
 noncomputable def c_s475 : Coverage :=
   { sec := UsLaw.Usc.T43.«s475»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s475», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s475», "", none⟩, rules := [{ kind := .duty, who := "person subject to reclamation law prior to August 13, 1914", what := "pay unpaid construction charge in twenty annual installments", when := "Dec 1 annually", quote := "shall pay the construction charge" },
+        { kind := .effect, who := "construction charge installment", what := "be calculated at specified percentage of unpaid construction charge", amt := "2% first 4; 4% next 2; 6% next 14", quote := "The first four of such installments" },
+        { kind := .procedure, who := "person seeking payment extension", what := "notify Secretary of acceptance of specified sections", when := "within six months after first notice", quote := "notify the Secretary of the Interior" },
+        { kind := .power, who := "Secretary of the Interior", what := "permit late filing of notice of acceptance", quote := "permit notice of acceptance of all" },
+        { kind := .duty, who := "applicant filing late acceptance", what := "pay past due installments plus accrued penalties", cond := ["applicant is in arrears"], when := "at time of acceptance", quote := "pay such installments of the construction" }] }],
     worded := [none] }
 
 noncomputable def c_s477 : Coverage :=
   { sec := UsLaw.Usc.T43.«s477»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s477», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s477», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "designate water-users' association or irrigation district as fiscal agent", quote := "designate and appoint, under such rules" },
+        { kind := .effect, who := "water-right applicant or entryman", what := "receive no credit until payment is delivered to designated officer", quote := "no water-right applicant or entryman" }] }],
     worded := [none] }
 
 noncomputable def c_s478 : Coverage :=
   { sec := UsLaw.Usc.T43.«s478»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s478», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s478», "", none⟩, rules := [{ kind := .penalty, who := "delinquent water-right applicant or entryman", what := "incur penalty of 1 percent plus 1 percent monthly", when := "default prior to Dec 5, 1924", quote := "there shall be added to the" },
+        { kind := .penalty, who := "delinquent water-right applicant or entryman", what := "incur penalty of one-half of 1 percent per month", when := "installments due after Dec 5, 1924", quote := "reduced to one-half of 1" }] }],
     worded := [none] }
 
 noncomputable def c_s479 : Coverage :=
@@ -357,13 +380,15 @@ noncomputable def c_s479 : Coverage :=
 noncomputable def c_s480 : Coverage :=
   { sec := UsLaw.Usc.T43.«s480»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s480», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s480», "", none⟩, rules := [{ kind := .effect, who := "water-right application and homestead entry", what := "be subject to cancellation and forfeiture to reclamation fund", cond := ["one year in default on installments"], quote := "shall be subject to cancellation, and" },
+        { kind := .exemption, who := "homestead entry", what := "not be subject to contest because of default", quote := "but no homestead entry shall be" }] }],
     worded := [none] }
 
 noncomputable def c_s481 : Coverage :=
   { sec := UsLaw.Usc.T43.«s481»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s481», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s481», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "cause suit or action for defaulted construction charges and penalties", quote := "cause suit or action to be" },
+        { kind := .effect, who := "right to declare cancellation and forfeiture", what := "be suspended pending suit or action", cond := ["suit or action is brought"], refs := [⟨UsLaw.Usc.T43.«s480», "", none⟩], quote := "shall be suspended pending such suit" }] }],
     worded := [none] }
 
 noncomputable def c_s485 : Coverage :=
@@ -381,7 +406,9 @@ noncomputable def c_s485a : Coverage :=
       { loc := ⟨UsLaw.Usc.T43.«s485a», "c", some 2⟩, rules := [{ kind := .definition, who := "project", what := "reclamation or irrigation project authorized, constructed, or operated under laws", quote := "“project” shall mean any reclamation or irrigation" }] },
       { loc := ⟨UsLaw.Usc.T43.«s485a», "d", some 3⟩, rules := [{ kind := .definition, who := "construction charges", what := "principal obligations payable to United States under Federal reclamation laws", quote := "“construction charges” shall mean the amounts of" }] },
       { loc := ⟨UsLaw.Usc.T43.«s485a», "e", some 4⟩, rules := [{ kind := .definition, who := "repayment contract", what := "contract providing for payment of construction charges to United States", quote := "“repayment contract” shall mean any contract providing" }] },
-      { loc := ⟨UsLaw.Usc.T43.«s485a», "f", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T43.«s485a», "f", some 5⟩, rules := [{ kind := .definition, who := "project contract unit", what := "project or substantial area covered or proposed for repayment contract", quote := "The term “project contract unit”" },
+        { kind := .effect, who := "area covered by repayment contract", what := "be separate project contract unit if areas partially differ", quote := "shall be a separate project contract" },
+        { kind := .permission, who := "parties", what := "merge repayment contracts or project contract units by agreement", quote := "may be merged by agreements in" }] },
       { loc := ⟨UsLaw.Usc.T43.«s485a», "g", some 6⟩, rules := [{ kind := .definition, who := "organization", what := "conservancy district, irrigation district, water users' association under State law", quote := "“organization” shall mean any conservancy district" }] },
       { loc := ⟨UsLaw.Usc.T43.«s485a», "h", some 7⟩, rules := [{ kind := .definition, who := "division of a project", what := "part of project designated as division by order of Secretary", quote := "“division of a project” shall mean any" }] },
       { loc := ⟨UsLaw.Usc.T43.«s485a», "i", some 8⟩, rules := [{ kind := .definition, who := "development unit", what := "part of project designated for engineering or reclamation development", quote := "“development unit” shall mean a part of" }] },
@@ -391,14 +418,20 @@ noncomputable def c_s485a : Coverage :=
 noncomputable def c_s485b : Coverage :=
   { sec := UsLaw.Usc.T43.«s485b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T43.«s485b», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s485b», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "amend repayment contract to spread unaccrued charges over longer period", quote := "to amend said contract or other" },
+        { kind := .effect, who := "longer repayment period", what := "not exceed forty years from original first due date", quote := "longer period shall not exceed forty" },
+        { kind := .effect, who := "unexpired part of longer period", what := "not exceed double the remaining repayment years", quote := "in no event shall the unexpired" }] }],
     worded := [none] }
 
 noncomputable def c_s485b_1 : Coverage :=
   { sec := UsLaw.Usc.T43.«s485b–1»,
     items := [
       { loc := ⟨UsLaw.Usc.T43.«s485b–1», "a", some 0⟩, rules := [{ kind := .effect, who := "modification authority", what := "authority granted in section 485b continues through December 31, 1960", refs := [⟨UsLaw.Usc.T43.«s485b», "", none⟩], quote := "shall continue through December 31, 1960" }] },
-      { loc := ⟨UsLaw.Usc.T43.«s485b–1», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T43.«s485b–1», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "defer payment of construction charge installments", quote := "defer the time for the payment" },
+        { kind := .procedure, who := "Secretary", what := "defer installments only after finding payment causes undue burden", quote := "effected only after findings by the" },
+        { kind := .power, who := "Secretary", what := "impose conditions relating to operation and maintenance on deferments", quote := "subject to such conditions and provisions" },
+        { kind := .procedure, who := "Secretary", what := "effect deferments affecting installments past twelve months by supplemental contract", quote := "effected only by a formal supplemental" },
+        { kind := .duty, who := "Secretary", what := "report all granted deferments to Congress", quote := "shall report to the Congress all" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s485d : Coverage :=
@@ -866,7 +899,7 @@ noncomputable def c_s510b : Coverage :=
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/1/A", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/1/B", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/2", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "expend Account amounts for eligible projects in report", exc := ["prohibited under paragraph (3) or (6)"], refs := [⟨UsLaw.Usc.T43.«s510b», "d/3", some 14⟩, ⟨UsLaw.Usc.T43.«s510b», "d/5/B", some 38⟩, ⟨UsLaw.Usc.T43.«s510b», "d/6", some 52⟩], quote := "expend amounts in the Account to fund" }] },
-      { loc := ⟨UsLaw.Usc.T43.«s510b», "d/3", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T43.«s510b», "d/3", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/3/A", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "expend Account funds before repayment contract entered", refs := [⟨UsLaw.Usc.T43.«s510b», "d/2", some 13⟩, ⟨UsLaw.Usc.T43.«s510b», "b/2", some 3⟩], quote := "may not expend amounts under paragraph (2)" }] },
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/3/B", some 16⟩, rules := [{ kind := .duty, who := "operating entity or beneficiary", what := "deposit repaid funds into Aging Infrastructure Account", refs := [⟨UsLaw.Usc.T43.«s510b», "d/1", some 10⟩], quote := "deposited in the Account and shall be" }] },
       { loc := ⟨UsLaw.Usc.T43.«s510b», "d/4", some 17⟩, rules := [] },

@@ -18,6 +18,20 @@ import UsLaw.Usc.T5.S3
 namespace UsLaw.Rules.Usc.T5.N8
 open UsLaw
 
+noncomputable def c_s8440a : Coverage :=
+  { sec := UsLaw.Usc.T5.«s8440a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "justice or judge", what := "elect to contribute basic pay to Thrift Savings Fund", quote := "may elect to contribute an amount" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "justice or judge", what := "make election as provided under section 8432(b)", refs := [⟨UsLaw.Usc.T5.«s8432», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s8440a», "a/1", some 1⟩], quote := "election may be made under paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/1", some 4⟩, rules := [{ kind := .effect, who := "justices and judges", what := "subject to subchapters III and VII", exc := ["otherwise provided in this subsection"], quote := "provisions of this subchapter and subchapter VII" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "justice or judge", what := "contribute amount exceeding allowable maximum percentage under section 8440f", refs := [⟨UsLaw.Usc.T5.«s8440f», "", none⟩], quote := "shall not exceed the maximum percentage" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "Government", what := "make contributions for benefit of justice or judge", quote := "No contributions shall be made for" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/4", some 7⟩, rules := [{ kind := .effect, who := "retired justice or judge", what := "subject to specified election rules; retirement constitutes separation from service", refs := [⟨UsLaw.Usc.T5.«s8433», "", none⟩], quote := "Retirement under section 371(a) or (b)" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/5", some 8⟩, rules := [{ kind := .effect, who := "resigning justice or judge", what := "subject to specified provisions", quote := "applies to any justice or judge" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/6", some 9⟩, rules := [{ kind := .effect, who := "spouses", what := "rights governed by referenced provisions", quote := "provisions of [ref] shall govern the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8440a», "b/7", some 10⟩, rules := [{ kind := .duty, who := "Executive Director", what := "pay nonforfeitable balance to participant in single payment", cond := ["account balance is below prescribed amount"], refs := [⟨UsLaw.Usc.T5.«s8440a», "b/4", some 7⟩, ⟨UsLaw.Usc.T5.«s8440a», "b/5", some 8⟩], quote := "Executive Director shall pay the nonforfeitable" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s8440b : Coverage :=
   { sec := UsLaw.Usc.T5.«s8440b»,
     items := [
@@ -559,7 +573,7 @@ noncomputable def c_s8468 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/2/E", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/2/F", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/2/G", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s8468», "i/3", some 46⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8468», "i/3", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/3/A", some 47⟩, rules := [{ kind := .prohibition, who := "head of an agency", what := "waive subsection (a) for over 520 hours in 6 months post-commencing date", amt := "520 hours", refs := [⟨UsLaw.Usc.T5.«s8468», "a", some 0⟩], quote := "for more than 520 hours" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/3/B", some 48⟩, rules := [{ kind := .prohibition, who := "head of an agency", what := "waive subsection (a) for over 1040 hours during any 12-month period", amt := "1040 hours", refs := [⟨UsLaw.Usc.T5.«s8468», "a", some 0⟩], quote := "for more than 1040 hours" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8468», "i/3/C", some 49⟩, rules := [{ kind := .prohibition, who := "head of an agency", what := "waive subsection (a) for more than total of 3120 hours", amt := "3120 hours", refs := [⟨UsLaw.Usc.T5.«s8468», "a", some 0⟩], quote := "for more than a total of 3120" }] },
@@ -636,7 +650,7 @@ noncomputable def c_s8472 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8472», "e/2/B", some 15⟩, rules := [{ kind := .effect, who := "member of Board", what := "vacancy appointee appointed for unexpired term of predecessor", quote := "appointed for the unexpired term of the" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8472», "e/3", some 16⟩, rules := [{ kind := .effect, who := "member of Board", what := "term does not expire until successor takes office", quote := "term of any member shall not expire" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8472», "f", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s8472», "f/1", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8472», "f/1", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8472», "f/1/A", some 19⟩, rules := [{ kind := .duty, who := "Board", what := "establish policies for investment and management of Thrift Savings Fund", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8472», "f/1/B", some 20⟩, rules := [{ kind := .duty, who := "Board", what := "establish policies for administration of subchapter III", quote := "the administration of subchapter III of this" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8472», "f/2", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "review performance of Thrift Savings Fund investments", quote := "review the performance of investments made" }] },
@@ -675,7 +689,7 @@ noncomputable def c_s8473 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8473», "c/3/C", some 18⟩, rules := [{ kind := .effect, who := "member of Council", what := "term does not expire until successor takes office", quote := "term of any member shall not expire" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8473», "d", some 19⟩, rules := [{ kind := .procedure, who := "Council", what := "act by resolution of majority of members", quote := "act by resolution of a majority of" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8473», "e", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s8473», "e/1", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8473», "e/1", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8473», "e/1/A", some 22⟩, rules := [{ kind := .duty, who := "Council", what := "advise Board and Executive Director on Thrift Savings Fund investment policies", quote := "advise the Board and the Executive Director" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8473», "e/1/B", some 23⟩, rules := [{ kind := .duty, who := "Council", what := "advise Board and Executive Director on administration of subchapters III and VII", quote := "administration of this subchapter and subchapter III" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8473», "e/2", some 24⟩, rules := [{ kind := .duty, who := "Council", what := "perform other duties directed by Board regarding subchapter III investment funds", quote := "perform such other duties as the Board" }] },
@@ -1408,7 +1422,7 @@ noncomputable def c_s8901 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8901», "5/B", some 30⟩, rules := [{ kind := .definition, who := "“member of family”", what := "includes stepchild or foster child living in parent-child relationship", quote := "stepchild or foster child but only" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8901», "6", some 31⟩, rules := [{ kind := .definition, who := "“health benefits plan”", what := "group arrangement provided by carrier for paying health service expenses", quote := "“health benefits plan” means a group" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8901», "7", some 32⟩, rules := [{ kind := .definition, who := "“carrier”", what := "entity lawfully providing health benefits under group insurance or arrangements", quote := "“carrier” means a voluntary association, corporation" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8901», "8", some 33⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8901», "8", some 33⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8901», "8/A", some 34⟩, rules := [{ kind := .definition, who := "employee organization", what := "national employee association applying to Office between 1978 and 1980", quote := "association or other organization of employees" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8901», "8/B", some 35⟩, rules := [{ kind := .definition, who := "employee organization", what := "national organization applying to Office within 90 days of enactment", quote := "association or other organization which is" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8901», "9", some 36⟩, rules := [{ kind := .definition, who := "“dependent”", what := "child living with or supported by employee or annuitant", quote := "“dependent”, in the case of any" }] },
@@ -1682,10 +1696,10 @@ noncomputable def c_s8903c : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/A/ii", some 108⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/A/iii", some 109⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/A/iv", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B", some 111⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B", some 111⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i", some 112⟩, rules := [{ kind := .duty, who := "Postal Service", what := "establish standards for navigators engaging in activities and avoiding conflicts", refs := [⟨UsLaw.Usc.T5.«s8903c», "l/5/A", some 106⟩], quote := "The Postal Service shall establish standards for" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i/I", some 113⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i/II", some 114⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i/I", some 113⟩, rules := [{ kind := .duty, who := "Postal Service", what := "establish standards for navigators carrying out described activities", refs := [⟨UsLaw.Usc.T5.«s8903c», "l/5/A", some 106⟩], quote := "engage in the navigator activities described" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i/II", some 114⟩, rules := [{ kind := .duty, who := "Postal Service", what := "establish standards for navigators to avoid conflicts of interest", quote := "avoid conflicts of interest" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/ii", some 115⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/ii/I", some 116⟩, rules := [{ kind := .prohibition, who := "navigator", what := "not be a health insurance carrier", refs := [⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i", some 112⟩], quote := "be a health insurance carrier; or" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8903c», "l/5/B/ii/II", some 117⟩, rules := [{ kind := .prohibition, who := "navigator", what := "not receive consideration from health insurance carrier for Program enrollment", refs := [⟨UsLaw.Usc.T5.«s8903c», "l/5/B/i", some 112⟩], quote := "receive any consideration directly or indirectly from" }] },
@@ -1824,7 +1838,7 @@ noncomputable def c_s8905a : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/3/A", some 42⟩, rules := [{ kind := .permission, who := "child electing continued coverage", what := "elect self alone, self plus one, or self and family", refs := [⟨UsLaw.Usc.T5.«s8905a», "c/2/B", some 27⟩], quote := "elect coverage either as an individual" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/3/B", some 43⟩, rules := [{ kind := .definition, who := "members of an individual's family", what := "family members determined as for enrolled employee", refs := [⟨UsLaw.Usc.T5.«s8905a», "d/3/A", some 42⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/3/C", some 44⟩, rules := [{ kind := .effect, who := "individual separated from service", what := "election not limited to coverage for self alone", refs := [⟨UsLaw.Usc.T5.«s8905a», "c/2/A", some 24⟩], quote := "Nothing in this paragraph shall be" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/4/A", some 46⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/4/A", some 46⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/4/A/i", some 47⟩, rules := [{ kind := .effect, who := "DOD or DOE RIF-separated individual", what := "liable for not more than employee contributions", cond := ["involuntary RIF or voluntary surplus separation"], refs := [⟨UsLaw.Usc.T5.«s8905a», "d/1/A/i", some 33⟩, ⟨UsLaw.Usc.T5.«s8905a», "d/4/B", some 49⟩], quote := "liable for not more than the" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/4/A/ii", some 48⟩, rules := [{ kind := .duty, who := "last employing agency", what := "pay remaining portion of continued coverage amount", cond := ["involuntary RIF or voluntary surplus separation"], refs := [⟨UsLaw.Usc.T5.«s8905a», "d/1/A", some 32⟩, ⟨UsLaw.Usc.T5.«s8905a», "d/4/B", some 49⟩], quote := "agency which last employed the individual" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8905a», "d/4/B", some 49⟩, rules := [] },
@@ -1970,8 +1984,8 @@ noncomputable def c_s8909a : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/A", some 8⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "base computation on future net claims of current Postal annuitants", quote := "current annuitants of the United States" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/B", some 9⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "base computation on future net claims of eligible Postal employees", refs := [⟨UsLaw.Usc.T5.«s8901», "3/A/i", some 18⟩, ⟨UsLaw.Usc.T5.«s8901», "3/A/ii", some 19⟩, ⟨UsLaw.Usc.T5.«s8905», "b", some 4⟩], quote := "current employees of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/B/i", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/B/ii", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/B/i", some 10⟩, rules := [{ kind := .effect, who := "computation", what := "based on Postal employees eligible to become annuitants", when := "as of September 30 of that year", refs := [⟨UsLaw.Usc.T5.«s8901», "3/A/i", some 18⟩, ⟨UsLaw.Usc.T5.«s8901», "3/A/ii", some 19⟩], quote := "be eligible to become annuitants pursuant" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/1/B/ii", some 11⟩, rules := [{ kind := .effect, who := "computation", what := "based on Postal employees meeting annuitant coverage criteria", when := "as of September 30 of that year", refs := [⟨UsLaw.Usc.T5.«s8905», "b", some 4⟩], quote := "meet the criteria for coverage of" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/2", some 12⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "use actuarial methods consistent with section 8348(h) determinations", refs := [⟨UsLaw.Usc.T5.«s8348», "h", some 15⟩], quote := "economic and actuarial methods and assumptions" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "e/3", some 13⟩, rules := [{ kind := .power, who := "Director of the Office of Personnel Management", what := "determine appropriate other methods and assumptions for computation", quote := "any other methods and assumptions, including" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8909a», "f", some 14⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "promulgate regulations under subsection after consulting Postal Service", quote := "Office shall promulgate any regulations the" }] },
@@ -2354,46 +2368,13 @@ noncomputable def c_s9002 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s9002», "f", some 12⟩, rules := [{ kind := .right, who := "eligible individual", what := "guaranteed renewable benefits and coverage under any insurance contract", refs := [⟨UsLaw.Usc.T5.«s9003», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s7702B», "g/2", some 84⟩], quote := "shall be guaranteed renewable" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s9003 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s9003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "contract with qualified carriers for long-term care insurance based on qualifications, price, competition", refs := [⟨UsLaw.Usc.T41.«s6101», "b", some 3⟩, ⟨UsLaw.Usc.T5.«s9001», "7", some 23⟩], quote := "shall, without regard to section" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "master contract", what := "contain detailed statement of benefits offered", quote := "statement of the benefits offered" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "master contract", what := "contain premiums charged", quote := "the premiums charged (including any" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "master contract", what := "contain terms of enrollment period", quote := "terms of the enrollment period;" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/1/D", some 6⟩, rules := [{ kind := .duty, who := "master contract", what := "contain other terms agreed to by OPM and carrier", quote := "such other terms and conditions" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/2", some 7⟩, rules := [{ kind := .effect, who := "premiums", what := "reflect cost of benefits and not be adjusted mid-term unless mutually agreed", quote := "Premiums charged under each master" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "master contract", what := "be made automatically renewable", quote := "may not be made automatically" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/A", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to provide payments or benefits to entitled eligible individual", refs := [⟨UsLaw.Usc.T5.«s9001», "6", some 22⟩], quote := "provide payments or benefits to" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B/i", some 13⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to establish internal procedures to resolve claims disputes expeditiously", quote := "establish internal procedures designed to" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/1/B/ii", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "agree to establish third-party dispute resolution procedures for unresolved claims", quote := "establish, for disputes not resolved" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/2", some 15⟩, rules := [{ kind := .effect, who := "carrier eligibility determination", what := "subject to review only to extent and manner provided in master contract", quote := "subject to review only to" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3/A", some 17⟩, rules := [{ kind := .effect, who := "agency board", what := "board of contract appeals specified in writing by Director of OPM", quote := "shall be such board of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/3/B", some 18⟩, rules := [{ kind := .effect, who := "district courts of the United States", what := "original jurisdiction concurrent with Court of Federal Claims over disputes under ref", quote := "shall have original jurisdiction, concurrent" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "c/4", some 19⟩, rules := [{ kind := .effect, who := "chapter", what := "does not grant authority to OPM or third-party reviewer to alter contract terms", quote := "grant authority for the Office" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/1", some 21⟩, rules := [{ kind := .effect, who := "master contract", what := "term of 7 years unless terminated earlier by OPM", exc := ["d/2"], amt := "7 years", quote := "shall be for a term" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2/A", some 23⟩, rules := [{ kind := .effect, who := "master contract", what := "term ends on last day of 7-year period under subparagraph (B)", cond := ["entered into before end of period under subparagraph (B)"], refs := [⟨UsLaw.Usc.T5.«s9003», "d/2/B", some 24⟩], quote := "ending on the last day" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/2/B", some 24⟩, rules := [{ kind := .definition, who := "period described in this subparagraph", what := "7-year period beginning when any coverage under chapter first becomes effective", amt := "7 years", quote := "7-year period beginning on the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/3", some 25⟩, rules := [{ kind := .duty, who := "President", what := "submit recommendation on continuing, terminating, or restructuring program", when := "within 180 days after receiving second section 9006(c) report", refs := [⟨UsLaw.Usc.T5.«s9006», "c", some 4⟩], quote := "shall submit to the Committees" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "d/4", some 26⟩, rules := [{ kind := .duty, who := "master contract", what := "ensure enrolled individual's coverage does not terminate due to change in status", refs := [⟨UsLaw.Usc.T5.«s9001», "5", some 17⟩], quote := "coverage obtained by such individual" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s9003», "e", some 27⟩, rules := [{ kind := .right, who := "employee or member of the uniformed services", what := "coverage continues during government shutdown lapse in appropriations", quote := "shall continue during such lapse" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def all : List Coverage := [c_s8440b, c_s8440c, c_s8440d, c_s8440e, c_s8440f, c_s8441, c_s8442, c_s8443, c_s8444, c_s8445, c_s8451, c_s8452, c_s8453, c_s8454, c_s8455, c_s8456, c_s8461, c_s8462, c_s8463, c_s8464, c_s8464a, c_s8465, c_s8466, c_s8466a, c_s8467, c_s8468, c_s8469, c_s8470, c_s8471, c_s8472, c_s8473, c_s8474, c_s8475, c_s8476, c_s8477, c_s8478, c_s8478a, c_s8479, c_s8480, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8521, c_s8522, c_s8523, c_s8525, c_s8701, c_s8702, c_s8703, c_s8704, c_s8705, c_s8706, c_s8707, c_s8708, c_s8709, c_s8710, c_s8711, c_s8712, c_s8713, c_s8714, c_s8714a, c_s8714b, c_s8714c, c_s8714d, c_s8715, c_s8716, c_s8901, c_s8902, c_s8902a, c_s8903, c_s8903a, c_s8903b, c_s8903c, c_s8904, c_s8905, c_s8905a, c_s8906, c_s8906a, c_s8907, c_s8908, c_s8909, c_s8909a, c_s8910, c_s8911, c_s8912, c_s8913, c_s8914, c_s8951, c_s8952, c_s8953, c_s8954, c_s8955, c_s8956, c_s8957, c_s8958, c_s8959, c_s8960, c_s8961, c_s8962, c_s8981, c_s8982, c_s8983, c_s8984, c_s8985, c_s8986, c_s8987, c_s8988, c_s8989, c_s8990, c_s8991, c_s8992, c_s9001, c_s9002, c_s9003]
+noncomputable def all : List Coverage := [c_s8440a, c_s8440b, c_s8440c, c_s8440d, c_s8440e, c_s8440f, c_s8441, c_s8442, c_s8443, c_s8444, c_s8445, c_s8451, c_s8452, c_s8453, c_s8454, c_s8455, c_s8456, c_s8461, c_s8462, c_s8463, c_s8464, c_s8464a, c_s8465, c_s8466, c_s8466a, c_s8467, c_s8468, c_s8469, c_s8470, c_s8471, c_s8472, c_s8473, c_s8474, c_s8475, c_s8476, c_s8477, c_s8478, c_s8478a, c_s8479, c_s8480, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8521, c_s8522, c_s8523, c_s8525, c_s8701, c_s8702, c_s8703, c_s8704, c_s8705, c_s8706, c_s8707, c_s8708, c_s8709, c_s8710, c_s8711, c_s8712, c_s8713, c_s8714, c_s8714a, c_s8714b, c_s8714c, c_s8714d, c_s8715, c_s8716, c_s8901, c_s8902, c_s8902a, c_s8903, c_s8903a, c_s8903b, c_s8903c, c_s8904, c_s8905, c_s8905a, c_s8906, c_s8906a, c_s8907, c_s8908, c_s8909, c_s8909a, c_s8910, c_s8911, c_s8912, c_s8913, c_s8914, c_s8951, c_s8952, c_s8953, c_s8954, c_s8955, c_s8956, c_s8957, c_s8958, c_s8959, c_s8960, c_s8961, c_s8962, c_s8981, c_s8982, c_s8983, c_s8984, c_s8985, c_s8986, c_s8987, c_s8988, c_s8989, c_s8990, c_s8991, c_s8992, c_s9001, c_s9002]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s8440b, c_s8440c, c_s8440d, c_s8440e, c_s8440f, c_s8441, c_s8442, c_s8443, c_s8444, c_s8445, c_s8451, c_s8452, c_s8453, c_s8454, c_s8455, c_s8456, c_s8461, c_s8462].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s8440a, c_s8440b, c_s8440c, c_s8440d, c_s8440e, c_s8440f, c_s8441, c_s8442, c_s8443, c_s8444, c_s8445, c_s8451, c_s8452, c_s8453, c_s8454, c_s8455, c_s8456, c_s8461, c_s8462].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s8463, c_s8464, c_s8464a, c_s8465, c_s8466, c_s8466a, c_s8467, c_s8468, c_s8469, c_s8470, c_s8471, c_s8472, c_s8473, c_s8474, c_s8475, c_s8476, c_s8477].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s8478, c_s8478a, c_s8479, c_s8480, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8521, c_s8522, c_s8523, c_s8525, c_s8701, c_s8702, c_s8703, c_s8704, c_s8705, c_s8706, c_s8707, c_s8708, c_s8709, c_s8710, c_s8711, c_s8712, c_s8713, c_s8714, c_s8714a, c_s8714b, c_s8714c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s8714d, c_s8715, c_s8716, c_s8901, c_s8902, c_s8902a, c_s8903, c_s8903a, c_s8903b, c_s8903c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s8904, c_s8905, c_s8905a, c_s8906, c_s8906a, c_s8907, c_s8908, c_s8909, c_s8909a, c_s8910, c_s8911, c_s8912, c_s8913, c_s8914, c_s8951, c_s8952, c_s8953, c_s8954, c_s8955, c_s8956, c_s8957].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s8958, c_s8959, c_s8960, c_s8961, c_s8962, c_s8981, c_s8982, c_s8983, c_s8984, c_s8985, c_s8986, c_s8987, c_s8988, c_s8989, c_s8990, c_s8991, c_s8992, c_s9001, c_s9002, c_s9003].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s8958, c_s8959, c_s8960, c_s8961, c_s8962, c_s8981, c_s8982, c_s8983, c_s8984, c_s8985, c_s8986, c_s8987, c_s8988, c_s8989, c_s8990, c_s8991, c_s8992, c_s9001, c_s9002].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T5.N8

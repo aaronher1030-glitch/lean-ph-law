@@ -13,6 +13,34 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Usc.T16.N13
 open UsLaw
 
+noncomputable def c_s2804 : Coverage :=
+  { sec := UsLaw.Usc.T16.«s2804»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "provide advisory, educational, and technical assistance", quote := "provide advisory, educational, and technical assistance" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "consult and cooperate with named entities", quote := "consult and cooperate with interested persons," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "encourage implementation of aquacultural technology", quote := "encourage the implementation of aquacultural technology" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "a/4", some 4⟩, rules := [{ kind := .power, who := "the Secretaries", what := "prescribe regulations necessary to carry out Plan", quote := "prescribe such regulations as may be" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b/1/A", some 7⟩, rules := [{ kind := .permission, who := "the Secretaries", what := "conduct system tests and construct testing facilities", quote := "conduct tests of the system, and," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b/1/B", some 8⟩, rules := [{ kind := .permission, who := "the Secretaries", what := "conduct necessary tests or analyses", quote := "conduct such other tests or analyses" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b/2", some 9⟩, rules := [{ kind := .permission, who := "the Secretaries", what := "develop methods to enhance seed stocks", quote := "develop methods to enhance seed stocks" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "b/3", some 10⟩, rules := [{ kind := .permission, who := "the Secretaries", what := "conduct other tests or take appropriate actions", quote := "conduct such other tests or analyses" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/A", some 13⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "collect and analyze aquaculture information", quote := "Secretaries shall collect and analyze scientific," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/B/i", some 15⟩, rules := [{ kind := .duty, who := "the Secretary", what := "establish National Aquaculture Information Center", quote := "establish, within the Department of Agriculture," }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/B/ii", some 16⟩, rules := [{ kind := .duty, who := "the Secretary", what := "arrange international information exchange and translation service", quote := "arrange with foreign nations for the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/B/iii", some 17⟩, rules := [{ kind := .duty, who := "the Secretary", what := "study and report on industry access to programs", when := "by December 31, 1986", quote := "conduct a study of the extent" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/C", some 18⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "study and report adverse effects on capture fisheries", when := "by December 31, 1987", quote := "Secretary of Commerce shall conduct a" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/1/D", some 19⟩, rules := [{ kind := .duty, who := "the Secretary of the Interior", what := "study and report exotic species introduced from aquaculture", when := "by December 31, 1987", quote := "Secretary of the Interior, in consultation" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "c/2", some 20⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "keep submitted production information confidential", exc := ["required under court order"], refs := [⟨UsLaw.Usc.T16.«s2804», "c/1/A", some 13⟩], quote := "Any production information submitted to the" },
+        { kind := .permission, who := "the Secretaries", what := "release non-identifying aggregate or summary information", quote := "Secretaries may release or make public" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s2804», "d", some 21⟩, rules := [{ kind := .duty, who := "the Secretary", what := "prepare and submit biennial aquaculture status report", when := "not later than February 1, 1988", quote := "prepare on a biennial basis, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
 noncomputable def c_s2805 : Coverage :=
   { sec := UsLaw.Usc.T16.«s2805»,
     items := [
@@ -322,7 +350,7 @@ noncomputable def c_s3103 : Coverage :=
 noncomputable def c_s3111 : Coverage :=
   { sec := UsLaw.Usc.T16.«s3111»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3111», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3111», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3111», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "declares subsistence uses by rural residents are essential", quote := "continuation of the opportunity for subsistence" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3111», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "declares Alaska unique due to lack of alternative food", quote := "situation in Alaska is unique in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3111», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "declares subsistence uses threatened by population growth and pressure", quote := "opportunity for subsistence uses of resources" }] },
@@ -333,7 +361,7 @@ noncomputable def c_s3111 : Coverage :=
 noncomputable def c_s3112 : Coverage :=
   { sec := UsLaw.Usc.T16.«s3112»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3112», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3112», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3112», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy to minimize adverse impact on rural subsistence users", quote := "utilization of the public lands in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3112», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy that nonwasteful subsistence uses have priority over other uses", quote := "priority consumptive uses of all such" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3112», "3", some 2⟩, rules := [{ kind := .duty, who := "Federal land managing agencies", what := "cooperate with adjacent landowners, State, and other nations", quote := "cooperate with adjacent landowners and land" }] }],
@@ -345,8 +373,8 @@ noncomputable def c_s3113 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s3113», "", none⟩, rules := [{ kind := .definition, who := "subsistence uses", what := "customary and traditional rural Alaska uses of wild renewable resources", quote := "customary and traditional uses by rural" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3113», "1", some 0⟩, rules := [{ kind := .definition, who := "family", what := "persons related by blood, marriage, adoption, or permanent household members", quote := "all persons related by blood, marriage" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3113», "2", some 1⟩, rules := [{ kind := .definition, who := "barter", what := "exchange of subsistence fish/wildlife for other food, game, or nonedibles", quote := "exchange of fish or wildlife or" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3113», "2/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s3113», "2/B", some 3⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s3113», "2/A", some 2⟩, rules := [{ kind := .definition, who := "barter", what := "exchange for other fish or game or parts", quote := "exchange of fish or wildlife or their" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s3113», "2/B", some 3⟩, rules := [{ kind := .definition, who := "barter", what := "exchange for food or nonmoney nonedibles noncommercially", quote := "other food or for nonedible items" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s3114 : Coverage :=
@@ -704,12 +732,12 @@ noncomputable def c_s3164 : Coverage :=
   { sec := UsLaw.Usc.T16.«s3164»,
     items := [
       { loc := ⟨UsLaw.Usc.T16.«s3164», "a", some 0⟩, rules := [{ kind := .effect, who := "agency action", what := "lacks force or effect unless provisions of section are complied with", quote := "no action by any Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3164», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3164», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior, Secretary of Agriculture, Secretary of Transportation", what := "jointly prescribe and publish consolidated application form", when := "within 180 days after December 2, 1980", quote := "shall jointly prescribe and publish a" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "b/2", some 3⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal agencies", what := "share decisionmaking responsibility for specified transportation systems", refs := [⟨UsLaw.Usc.T16.«s3162», "4/B/ii", some 7⟩, ⟨UsLaw.Usc.T16.«s3162», "4/B/iii", some 8⟩, ⟨UsLaw.Usc.T16.«s3162», "4/B/vii", some 12⟩], quote := "shall share decisionmaking responsibility in the" },
         { kind := .duty, who := "Secretary of Transportation", what := "provide planning and other assistance to concerned Federal agencies", exc := ["Secretary of Transportation has programmatic responsibility"], quote := "Secretary of Transportation shall provide to" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "file consolidated application on same day with each appropriate Federal agency", refs := [⟨UsLaw.Usc.T16.«s3164», "b", some 1⟩], quote := "Each applicant for the approval of" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3164», "d", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3164», "d", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "d/1", some 6⟩, rules := [{ kind := .duty, who := "head of each Federal agency", what := "inform applicant in writing whether application appears complete on face", when := "within 60 days after receipt", refs := [⟨UsLaw.Usc.T16.«s3164», "c", some 4⟩], quote := "Within sixty days after the receipt" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "d/1/A", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "d/1/B", some 8⟩, rules := [] },
@@ -721,7 +749,7 @@ noncomputable def c_s3164 : Coverage :=
         { kind := .power, who := "lead Federal agency head", what := "extend nine-month and one-year periods for good cause", quote := "nine-month and one-year periods may be" },
         { kind := .duty, who := "lead Federal agency", what := "hold public hearings in DC and Alaska on draft EIS", quote := "hold public hearings in the District" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "f", some 11⟩, rules := [{ kind := .duty, who := "heads of Federal agencies", what := "solicit and consider views of specified entities and public", when := "during nine-month period, succeeding three months, and extensions", refs := [⟨UsLaw.Usc.T16.«s3164», "e", some 10⟩, ⟨UsLaw.Usc.T43.«s1601», "", none⟩], quote := "heads of the Federal agencies concerned" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3164», "g", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3164», "g", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "g/1", some 13⟩, rules := [{ kind := .duty, who := "each Federal agency", what := "decide to approve or disapprove authorization", when := "within 4 months after final EIS published", refs := [⟨UsLaw.Usc.T16.«s3164», "e", some 10⟩], quote := "Within four months after the final" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "g/2", some 14⟩, rules := [{ kind := .duty, who := "head of each Federal agency", what := "consider and make detailed findings on specified factors", refs := [⟨UsLaw.Usc.T16.«s3164», "g/1", some 13⟩], quote := "consider, and make detailed findings supported" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3164», "g/2/A", some 15⟩, rules := [] },
@@ -936,8 +964,8 @@ noncomputable def c_s3183 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s3183», "c/1/E", some 15⟩, rules := [{ kind := .duty, who := "Secretary and Governor", what := "specify permitted uses and regulatory manner in each area", cond := ["Governor timely notifies Secretary"], when := "within three months after December 2, 1980", refs := [⟨UsLaw.Usc.T16.«s3183», "b", some 3⟩, ⟨UsLaw.Usc.T16.«s3183», "c/1/C", some 13⟩], quote := "specification of the uses which may" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/A", some 17⟩, rules := [{ kind := .duty, who := "plan", what := "specify elements Secretary or Governor may or may not modify alone", refs := [⟨UsLaw.Usc.T16.«s3183», "c/1", some 10⟩], quote := "specify those elements of the plan" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/A/i", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/A/ii", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/A/i", some 18⟩, rules := [{ kind := .duty, who := "plan drafters", what := "specify elements modifiable without prior mutual approval", refs := [⟨UsLaw.Usc.T16.«s3183», "c/2", some 16⟩], quote := "may modify without prior approval of" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/A/ii", some 19⟩, rules := [{ kind := .duty, who := "plan drafters", what := "specify elements not modifiable without prior approval", refs := [⟨UsLaw.Usc.T16.«s3183», "c/2", some 16⟩], quote := "may not modify without such prior" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3183», "c/2/B", some 20⟩, rules := [{ kind := .duty, who := "plan", what := "describe procedures for modifying elements not requiring prior joint approval", refs := [⟨UsLaw.Usc.T16.«s3183», "c/2/A/i", some 18⟩], quote := "description of the procedures which will" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3183», "d", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare plan and submit copies to Congress", cond := ["State does not participate or terminates participation"], when := "within three years after December 2, 1980", refs := [⟨UsLaw.Usc.T16.«s3183», "c/1", some 10⟩, ⟨UsLaw.Usc.T16.«s3183», "d/1", some 22⟩, ⟨UsLaw.Usc.T16.«s3183», "d/2", some 23⟩, ⟨UsLaw.Usc.T16.«s3183», "e/2", some 26⟩], quote := "prepare a plan containing the provisions" }] },
       { loc := ⟨UsLaw.Usc.T16.«s3183», "d/1", some 22⟩, rules := [] },
@@ -1731,28 +1759,11 @@ noncomputable def c_s3374 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s3374», "d", some 5⟩, rules := [{ kind := .effect, who := "civil forfeitures", what := "governed by chapter 46 of title 18", quote := "governed by the provisions of chapter" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s3375 : Coverage :=
-  { sec := UsLaw.Usc.T16.«s3375»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T16.«s3375», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "enforce this chapter and regulations", quote := "shall be enforced by the Secretary" },
-        { kind := .power, who := "Secretary", what := "utilize personnel, services, and facilities of other agencies by agreement", quote := "may utilize by agreement, with or without" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3375», "b", some 1⟩, rules := [{ kind := .power, who := "authorized person", what := "carry firearms, make arrests, search, seize, and serve process", quote := "may carry firearms; may, when enforcing" },
-        { kind := .duty, who := "authorized person", what := "require warrant for certain interstate felony violations", cond := ["not committed in presence or view"], quote := "shall require a warrant; may make" },
-        { kind := .power, who := "authorized person", what := "detain and inspect conveyances, containers, and inspect required documents", quote := "may detain for inspection and inspect" },
-        { kind := .duty, who := "authorized person", what := "hold seized item pending disposition or forfeiture proceedings", quote := "seized shall be held by any person" },
-        { kind := .power, who := "Secretary", what := "permit owner or consignee to post bond or surety", quote := "permit the owner or consignee to post" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3375», "c", some 2⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "exercise jurisdiction over actions arising under this chapter", quote := "shall have jurisdiction over any actions" },
-        { kind := .power, who := "judges and magistrate judges", what := "issue warrants or process showing probable cause", quote := "issue such warrants or other process as" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s3375», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay rewards and temporary care costs from penalties, fines, or forfeitures", when := "beginning in fiscal year 1983", quote := "shall pay, from sums received as" },
-        { kind := .power, who := "Secretary", what := "designate amount of reward", quote := "amount of the reward, if any, is" },
-        { kind := .exemption, who := "officer or employee of US or State or local government", what := "ineligible for reward or costs payment", cond := ["furnishing info or service in official duties"], quote := "is ineligible for payment under this subsection" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s3101, c_s3102, c_s3103, c_s3111, c_s3112, c_s3113, c_s3114, c_s3115, c_s3116, c_s3117, c_s3118, c_s3119, c_s3120, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3141, c_s3142, c_s3143, c_s3144, c_s3145, c_s3146, c_s3147, c_s3148, c_s3149, c_s3150, c_s3161, c_s3162, c_s3163, c_s3164, c_s3165, c_s3166, c_s3167, c_s3168, c_s3169, c_s3170, c_s3171, c_s3172, c_s3173, c_s3181, c_s3182, c_s3183, c_s3191, c_s3192, c_s3192a, c_s3193, c_s3194, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3212, c_s3213, c_s3214, c_s3215, c_s3231, c_s3232, c_s3233, c_s3301, c_s3302, c_s3311, c_s3312, c_s3313, c_s3314, c_s3315, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3344, c_s3345, c_s3371, c_s3372, c_s3373, c_s3374, c_s3375]
+noncomputable def all : List Coverage := [c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s3101, c_s3102, c_s3103, c_s3111, c_s3112, c_s3113, c_s3114, c_s3115, c_s3116, c_s3117, c_s3118, c_s3119, c_s3120, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3141, c_s3142, c_s3143, c_s3144, c_s3145, c_s3146, c_s3147, c_s3148, c_s3149, c_s3150, c_s3161, c_s3162, c_s3163, c_s3164, c_s3165, c_s3166, c_s3167, c_s3168, c_s3169, c_s3170, c_s3171, c_s3172, c_s3173, c_s3181, c_s3182, c_s3183, c_s3191, c_s3192, c_s3192a, c_s3193, c_s3194, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3212, c_s3213, c_s3214, c_s3215, c_s3231, c_s3232, c_s3233, c_s3301, c_s3302, c_s3311, c_s3312, c_s3313, c_s3314, c_s3315, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3344, c_s3345, c_s3371, c_s3372, c_s3373, c_s3374]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s3101, c_s3102, c_s3103, c_s3111, c_s3112, c_s3113, c_s3114, c_s3115, c_s3116, c_s3117, c_s3118, c_s3119, c_s3120, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3141, c_s3142].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2804, c_s2805, c_s2806, c_s2807, c_s2808, c_s2809, c_s2810, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s3101, c_s3102, c_s3103, c_s3111, c_s3112, c_s3113, c_s3114, c_s3115, c_s3116, c_s3117, c_s3118, c_s3119, c_s3120, c_s3121, c_s3122, c_s3123, c_s3124, c_s3125, c_s3126, c_s3141, c_s3142].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s3143, c_s3144, c_s3145, c_s3146, c_s3147, c_s3148, c_s3149, c_s3150, c_s3161, c_s3162, c_s3163, c_s3164, c_s3165, c_s3166, c_s3167, c_s3168, c_s3169, c_s3170, c_s3171, c_s3172, c_s3173, c_s3181, c_s3182, c_s3183, c_s3191, c_s3192, c_s3192a, c_s3193, c_s3194, c_s3195, c_s3196].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s3203, c_s3204, c_s3205, c_s3206, c_s3207, c_s3208, c_s3209, c_s3210, c_s3211, c_s3212, c_s3213, c_s3214, c_s3215, c_s3231, c_s3232, c_s3233, c_s3301, c_s3302, c_s3311, c_s3312, c_s3313, c_s3314, c_s3315, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3344, c_s3345, c_s3371, c_s3372].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s3373, c_s3374, c_s3375].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s3373, c_s3374].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N13

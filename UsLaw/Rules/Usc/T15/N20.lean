@@ -9,6 +9,123 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Usc.T15.N20
 open UsLaw
 
+noncomputable def c_s9058c : Coverage :=
+  { sec := UsLaw.Usc.T15.«s9058c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/1", some 1⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "payments to eligible grantees under this section", when := "FY 2021 through September 30, 2027", amt := "$21,550,000,000", quote := "there is appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve $305,000,000 for payments to specified territories", amt := "$305,000,000", quote := "$305,000,000 for making payments under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve $30,000,000 for administrative and technical assistance costs", amt := "$30,000,000", quote := "$30,000,000 for costs of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve $3,000,000 for Inspector General oversight expenses", amt := "$3,000,000", quote := "$3,000,000 for administrative expenses of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve $2,500,000,000 for payments to high-need grantees", amt := "$2,500,000,000", quote := "$2,500,000,000 for payments to high-need" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate remaining funds to States and local governments", refs := [⟨UsLaw.Usc.T15.«s9058c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s9058c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/1/A", some 46⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/1/B", some 47⟩], quote := "The amount appropriated under paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/A/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/1/B", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "make pro rata adjustments in allocation amounts", refs := [⟨UsLaw.Usc.T15.«s9058c», "b/1/A", some 9⟩], quote := "The Secretary shall make pro rata" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate reserved amount to eligible territory grantees", refs := [⟨UsLaw.Usc.T15.«s9058c», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/1/C", some 48⟩, ⟨UsLaw.Usc.T15.«s9058c», "b/2/A", some 17⟩, ⟨UsLaw.Usc.T15.«s9058c», "b/2/B", some 18⟩], quote := "The amount reserved under subsection (a)(2)(A)" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/2/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/2/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "b/3", some 19⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate reserved funds to high-need eligible grantees", refs := [⟨UsLaw.Usc.T15.«s9058c», "a/2/D", some 6⟩], quote := "The Secretary shall allocate funds reserved" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "c/1", some 21⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay eligible grantees at least 40 percent of allocation", when := "within 60 days of March 11, 2021", amt := "not less than 40 percent", refs := [⟨UsLaw.Usc.T15.«s9058c», "b", some 7⟩], quote := "The Secretary shall pay all eligible" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "c/2", some 22⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay eligible grantees remaining allocation in tranches", cond := ["grantee obligated at least 75 percent disbursed"], amt := "up to full amount", refs := [⟨UsLaw.Usc.T15.«s9058c», "c/1", some 21⟩], quote := "The Secretary shall pay to eligible" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1", some 24⟩, rules := [{ kind := .prohibition, who := "eligible grantee", what := "use funds except as provided in paragraph (1)", refs := [⟨UsLaw.Usc.T15.«s9058c», "d/1/A", some 25⟩, ⟨UsLaw.Usc.T15.«s9058c», "d/1/B", some 33⟩, ⟨UsLaw.Usc.T15.«s9058c», "d/1/C", some 34⟩, ⟨UsLaw.Usc.T15.«s9058c», "d/1/D", some 35⟩], quote := "An eligible grantee shall only use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i", some 26⟩, rules := [{ kind := .duty, who := "eligible grantee", what := "use funds to provide financial assistance to eligible households", amt := "not to exceed 18 months", refs := [⟨UsLaw.Usc.T15.«s9058c», "d/1/A/ii", some 32⟩], quote := "funds received by an eligible grantee" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i/I", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i/II", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i/III", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i/IV", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/i/V", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/A/ii", some 32⟩, rules := [{ kind := .prohibition, who := "eligible household", what := "receive combined financial assistance exceeding 18 months", amt := "not to exceed 18 months", quote := "The aggregate amount of financial assistance" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/B", some 33⟩, rules := [{ kind := .prohibition, who := "eligible grantee", what := "use more than 10 percent for housing stability services", amt := "not more than 10 percent", quote := "Not more than 10 percent of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/C", some 34⟩, rules := [{ kind := .prohibition, who := "eligible grantee", what := "use more than 15 percent for administrative costs", amt := "not more than 15 percent", quote := "Not more than 15 percent of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/D", some 35⟩, rules := [{ kind := .permission, who := "eligible grantee", what := "use unobligated funds for affordable housing and eviction prevention", cond := ["unobligated on October 1, 2022", "d/1/D/i", "d/1/D/ii"], refs := [⟨UsLaw.Usc.T15.«s9058c», "d/1/D/i", some 36⟩, ⟨UsLaw.Usc.T15.«s9058c», "d/1/D/ii", some 37⟩], quote := "An eligible grantee may use any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/D/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/1/D/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "d/2", some 38⟩, rules := [{ kind := .effect, who := "amounts appropriated under subsection (a)(1)", what := "subject to distribution terms and conditions of referenced section", refs := [⟨UsLaw.Usc.T15.«s9058c», "a/1", some 1⟩], quote := "Amounts appropriated under subsection (a)(1) of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "e", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "e/1", some 40⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reallocate unpaid allocated funds according to established procedure", when := "beginning March 31, 2022", refs := [⟨UsLaw.Usc.T15.«s9058c», "b", some 7⟩, ⟨UsLaw.Usc.T15.«s9058c», "c/2", some 22⟩], quote := "the Secretary shall reallocate funds allocated" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "e/2", some 41⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "require grantees obligate 50 percent of allocation for eligibility", amt := "50 percent", refs := [⟨UsLaw.Usc.T15.«s9058c», "b", some 7⟩, ⟨UsLaw.Usc.T15.«s9058c», "e/1", some 40⟩], quote := "The Secretary shall require an eligible" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "e/3", some 42⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "pay reallocated funds to eligible grantees under established procedure", refs := [⟨UsLaw.Usc.T15.«s9058c», "e/1", some 40⟩, ⟨UsLaw.Usc.T15.«s9058c», "e/2", some 41⟩], quote := "The Secretary shall pay to each" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "e/4", some 43⟩, rules := [{ kind := .prohibition, who := "eligible grantee", what := "use reallocated funds except for specified purposes", refs := [⟨UsLaw.Usc.T15.«s9058c», "d/1", some 24⟩], quote := "Eligible grantees may use any funds" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/1", some 45⟩, rules := [{ kind := .definition, who := "eligible grantee", what := "50 States, DC, units of local government, and territories", refs := [⟨UsLaw.Usc.T15.«s9058c», "f/1/A", some 46⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/1/B", some 47⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/1/C", some 48⟩], quote := "The term “eligible grantee” means any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/1/A", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/1/B", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/1/C", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2", some 49⟩, rules := [{ kind := .definition, who := "eligible household", what := "renter household meeting unemployment or hardship, instability, and low-income criteria", refs := [⟨UsLaw.Usc.T15.«s9058c», "f/2/A", some 50⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/2/B", some 53⟩, ⟨UsLaw.Usc.T15.«s9058c», "f/2/C", some 54⟩], quote := "The term “eligible household” means a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2/A", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2/A/i", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2/A/ii", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2/B", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/2/C", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/3", some 55⟩, rules := [{ kind := .definition, who := "Inspector General", what := "Inspector General of the Department of the Treasury", quote := "The term “Inspector General” means the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/4", some 56⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury", quote := "The term “Secretary” means the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "f/5", some 57⟩, rules := [{ kind := .definition, who := "unit of local government", what := "meaning given such term in referenced section", quote := "The term “unit of local government” has" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058c», "g", some 58⟩, rules := [{ kind := .effect, who := "funds provided to eligible grantee", what := "remain available through September 30, 2025", when := "through September 30, 2025", quote := "Funds provided to an eligible grantee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
+
+noncomputable def c_s9058d : Coverage :=
+  { sec := UsLaw.Usc.T15.«s9058d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Secretary of the Treasury", what := "Homeowner Assistance Fund for qualified expenses and administration", when := "FY 2021 through September 30, 2025", amt := "$9,961,000,000", refs := [⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/1", some 28⟩], quote := "there is appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/1", some 2⟩, rules := [{ kind := .definition, who := "conforming loan limit", what := "applicable maximum original principal obligation limitation under referenced sections", quote := "The term “conforming loan limit” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/2", some 3⟩, rules := [{ kind := .definition, who := "dwelling", what := "building or portion occupied or intended for occupancy as residence", quote := "The term “dwelling” means any building" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/3", some 4⟩, rules := [{ kind := .definition, who := "eligible entity", what := "State or entity eligible for payment under subsection (f)", refs := [⟨UsLaw.Usc.T15.«s9058d», "b/3/A", some 5⟩, ⟨UsLaw.Usc.T15.«s9058d», "b/3/B", some 6⟩, ⟨UsLaw.Usc.T15.«s9058d», "f", some 44⟩], quote := "The term “eligible entity” means—" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/3/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/3/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/4", some 7⟩, rules := [{ kind := .definition, who := "mortgage", what := "credit transaction secured by principal residence not exceeding loan limit", refs := [⟨UsLaw.Usc.T15.«s9058d», "b/4/A", some 8⟩, ⟨UsLaw.Usc.T15.«s9058d», "b/4/B", some 9⟩], quote := "The term “mortgage” means any credit" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/4/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/4/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/5", some 10⟩, rules := [{ kind := .definition, who := "Fund", what := "Homeowner Assistance Fund established under subsection (c)", refs := [⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩], quote := "The term “Fund” means the Homeowner" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/6", some 11⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury", quote := "The term “Secretary” means the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "b/7", some 12⟩, rules := [{ kind := .definition, who := "State", what := "50 States, DC, Puerto Rico, Guam, American Samoa, USVI, CNMI", quote := "The term “State” means any State" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1", some 14⟩, rules := [{ kind := .establishment, who := "Department of the Treasury", what := "Homeowner Assistance Fund to mitigate coronavirus financial hardships", refs := [⟨UsLaw.Usc.T15.«s9058d», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/A", some 15⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/B", some 16⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/C", some 17⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/D", some 18⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/E", some 19⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/F", some 24⟩, ⟨UsLaw.Usc.T15.«s9058d», "c/1/G", some 25⟩], quote := "There is established in the Department" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/C", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/D", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/E", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/E/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/E/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/E/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/E/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/F", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/1/G", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "c/2", some 26⟩, rules := [{ kind := .duty, who := "eligible entity", what := "use at least 60 percent for qualifying homeowners and prioritize remainder", amt := "not less than 60 percent", refs := [⟨UsLaw.Usc.T15.«s9058d», "d", some 27⟩, ⟨UsLaw.Usc.T15.«s9058d», "f", some 44⟩], quote := "Not less than 60 percent of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/1/A", some 29⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve up to $40,000,000 for Treasury administration and technical assistance", amt := "not to exceed $40,000,000", quote := "to the Department of the Treasury" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/1/B", some 30⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve up to $2,600,000 for Treasury Inspector General oversight", amt := "not exceed $2,600,000", quote := "to the Inspector General of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/2", some 31⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate remaining funds to States, DC, Puerto Rico on need", refs := [⟨UsLaw.Usc.T15.«s9058d», "d/1", some 28⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/4", some 39⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/5", some 40⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/3", some 36⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/2/A", some 32⟩, ⟨UsLaw.Usc.T15.«s9058d», "d/2/B", some 33⟩], quote := "the Secretary shall allocate the remaining" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/2/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/2/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/2/B/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/2/B/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/3/A", some 37⟩, rules := [{ kind := .right, who := "State of US, DC, Puerto Rico", what := "receive no less than $50,000,000 for subsection (c) purposes", amt := "no less than $50,000,000", refs := [⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩], quote := "Each State of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/3/B", some 38⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "adjust payments pro rata to comply with small State minimum", refs := [⟨UsLaw.Usc.T15.«s9058d», "d/3/A", some 37⟩], quote := "The Secretary shall adjust on a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/4", some 39⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reserve and disburse $30,000,000 to specified territories by population", amt := "$30,000,000", refs := [⟨UsLaw.Usc.T15.«s9058d», "a", some 0⟩], quote := "the Secretary shall reserve $30,000,000" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "d/5", some 40⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate funds to eligible entities designated under subsection (f)", refs := [⟨UsLaw.Usc.T15.«s9058d», "f", some 44⟩], quote := "The Secretary shall allocate funds to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "e", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "e/1", some 42⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "make payments from allocated amounts to requesting eligible entities", when := "beginning not later than 45 days after March 11, 2021", refs := [⟨UsLaw.Usc.T15.«s9058d», "d", some 27⟩], quote := "The Secretary shall make payments" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "e/2", some 43⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "reallocate unrequested funds among requesting States", when := "by 180th day after March 11, 2021", refs := [⟨UsLaw.Usc.T15.«s9058d», "d", some 27⟩], quote := "the Secretary shall, by the 180th" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "f", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "f/1", some 45⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "use 5 percent of appropriated funds for eligible tribal entities", amt := "5 percent", refs := [⟨UsLaw.Usc.T15.«s9058d», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩], quote := "the Secretary shall use 5 percent" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "f/2", some 46⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "allocate and pay set-aside funds to requesting eligible entities", when := "beginning no later than 45 days after March 11, 2021", refs := [⟨UsLaw.Usc.T15.«s9058d», "f/1", some 45⟩, ⟨UsLaw.Usc.T15.«s9058d», "c", some 13⟩], quote := "The Secretary shall allocate the funds" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9058d», "f/3", some 47⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "further adjust allocations under subsection (f) as provided by reference", refs := [⟨UsLaw.Usc.T15.«s9058d», "f/1", some 45⟩, ⟨UsLaw.Usc.T15.«s9058d», "f/2", some 46⟩], quote := "Allocations provided under this subsection may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
 noncomputable def c_s9059 : Coverage :=
   { sec := UsLaw.Usc.T15.«s9059»,
     items := [
@@ -625,7 +742,7 @@ noncomputable def c_s9141 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/1/B", some 42⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "provide financial assistance exclusively for wages/benefits to eligible contractors", amt := "$1,000,000,000", quote := "eligible contractors, in an aggregate amount" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/A", some 44⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "apportion funds to eligible recipients not later than April 15, 2021", when := "not later than April 15, 2021", quote := "apportion funds to eligible air carriers" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/B", some 45⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/B", some 45⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/B/i", some 46⟩, rules := [{ kind := .effect, who := "Secretary of the Treasury", what := "apportion air carrier funds using ratio of prior assistance received", quote := "amount received by the air carrier" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/B/ii", some 47⟩, rules := [{ kind := .effect, who := "Secretary of the Treasury", what := "apportion air carrier funds using denominator of $15,000,000,000", amt := "$15,000,000,000", quote := "$15,000,000,000." }] },
       { loc := ⟨UsLaw.Usc.T15.«s9141», "b/2/C", some 48⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "apportion each contractor amount equal to prior assistance received", quote := "amount equal to the total amount" }] },
@@ -664,7 +781,7 @@ noncomputable def c_s9203 : Coverage :=
   { sec := UsLaw.Usc.T15.«s9203»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s9203», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the National Institute of Standards and Technology", what := "support research for measurements and standards on manipulated content tools", quote := "support research for the development of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s9203», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9203», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director of the National Institute of Standards and Technology", what := "conduct stakeholder outreach on measurements and standards research for GANs", quote := "receive input from private, public, and" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9203», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director of the National Institute of Standards and Technology", what := "conduct outreach to consider feasibility of voluntary standards engagement", quote := "consider the feasibility of an ongoing" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -712,7 +829,7 @@ noncomputable def c_s9302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s9302», "c/4", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9302», "c/5", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9302», "c/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s9302», "d", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9302», "d", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9302», "d/1", some 21⟩, rules := [{ kind := .duty, who := "Entity", what := "submit report to specified congressional committees", when := "not later than 2 years after January 1, 2021", refs := [⟨UsLaw.Usc.T15.«s9302», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s9302», "b", some 8⟩], quote := "the Entity shall submit a report to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9302», "d/1/A", some 22⟩, rules := [{ kind := .duty, who := "Entity", what := "include summary of federally funded sustainable chemistry activities", refs := [⟨UsLaw.Usc.T15.«s9302», "d/1", some 21⟩], quote := "a summary of federally funded sustainable chemistry" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9302», "d/1/B", some 23⟩, rules := [{ kind := .duty, who := "Entity", what := "include summary of financial resources allocated by participating agencies", refs := [⟨UsLaw.Usc.T15.«s9302», "d/1", some 21⟩], quote := "a summary of the financial resources allocated" }] },
@@ -827,7 +944,7 @@ noncomputable def c_s9412 : Coverage :=
   { sec := UsLaw.Usc.T15.«s9412»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s9412», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Office of Science and Technology Policy", what := "establish or designate Initiative Office and appoint director", quote := "The Director of the Office of Science and Technology Policy shall establish" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s9412», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9412», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9412», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director of the Initiative Office", what := "provide technical and administrative support to committees", quote := "provide technical and administrative support to" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9412», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director of the Initiative Office", what := "serve as point of contact on Federal AI activities", quote := "serve as the point of contact on Federal" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9412», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Director of the Initiative Office", what := "conduct regular public outreach to diverse stakeholders", quote := "conduct regular public outreach to diverse" }] },
@@ -1084,8 +1201,8 @@ noncomputable def c_s9451 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4", some 56⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/A", some 57⟩, rules := [{ kind := .duty, who := "Director of the National Science Foundation", what := "select AI as initial topic for pilot program", refs := [⟨UsLaw.Usc.T15.«s9451», "f/1", some 49⟩], quote := "select artificial intelligence as the initial topic" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/B", some 58⟩, rules := [{ kind := .power, who := "Director of the National Science Foundation", what := "select additional rapidly evolving high-importance topics", refs := [⟨UsLaw.Usc.T15.«s9451», "f/1", some 49⟩], quote := "may select additional topics that the Director" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/B/i", some 59⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/B/ii", some 60⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/B/i", some 59⟩, rules := [{ kind := .power, who := "Director", what := "select additional research topics determined to be rapidly evolving", quote := "rapidly evolving; and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9451», "f/4/B/ii", some 60⟩, rules := [{ kind := .power, who := "Director", what := "select additional research topics of high importance to US", quote := "of high importance to the economy" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9451», "g", some 61⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9451», "g/1", some 62⟩, rules := [{ kind := .appropriation, who := "National Science Foundation", what := "carry out section for fiscal year 2021", when := "fiscal year 2021", amt := "$868,000,000", quote := "$868,000,000 for fiscal year 2021" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9451», "g/2", some 63⟩, rules := [{ kind := .appropriation, who := "National Science Foundation", what := "carry out section for fiscal year 2022", when := "fiscal year 2022", amt := "$911,400,000", quote := "$911,400,000 for fiscal year 2022" }] },
@@ -1384,7 +1501,7 @@ noncomputable def c_s9523 : Coverage :=
 noncomputable def c_s9524 : Coverage :=
   { sec := UsLaw.Usc.T15.«s9524»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s9524», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9524», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Center", what := "provide appropriate programs and services to minority enterprises", quote := "provide to minority business enterprises programs" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "a/1/A/i", some 3⟩, rules := [] },
@@ -1405,8 +1522,8 @@ noncomputable def c_s9524 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/A", some 19⟩, rules := [{ kind := .duty, who := "Center", what := "match not less than 1/3 of awarded assistance", exc := ["Under Secretary determines waiver is necessary"], amt := ">= 1/3", quote := "match not less than ⅓ of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/B", some 20⟩, rules := [{ kind := .permission, who := "Center", what := "meet matching requirement with cash, in-kind, or Federal funds", refs := [⟨UsLaw.Usc.T15.«s9524», "c/2/A", some 19⟩], quote := "meet the matching requirement under subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/B/i", some 21⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/B/ii", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/B/i", some 21⟩, rules := [{ kind := .permission, who := "Center", what := "meet matching requirement using cash or in-kind contributions", refs := [⟨UsLaw.Usc.T15.«s9524», "c/2/A", some 19⟩], quote := "cash or in-kind contributions, without" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s9524», "c/2/B/ii", some 22⟩, rules := [{ kind := .permission, who := "Center", what := "meet matching requirement using Federal funds from other programs", refs := [⟨UsLaw.Usc.T15.«s9524», "c/2/A", some 19⟩], quote := "Federal funds received from other Federal" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/3", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/3/A", some 24⟩, rules := [{ kind := .duty, who := "Center", what := "use all awarded financial assistance to carry out subsection (a)", refs := [⟨UsLaw.Usc.T15.«s9524», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T15.«s9524», "c/3/B", some 25⟩, rules := [] },
@@ -2241,13 +2358,13 @@ noncomputable def c_s9901 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s9901», "d", some 59⟩, rules := [{ kind := .effect, who := "this section", what := "effective 60 days after April 24, 2024", quote := "This section shall take effect on the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
 
-noncomputable def all : List Coverage := [c_s9059, c_s9060, c_s9061, c_s9062, c_s9063, c_s9071, c_s9072, c_s9073, c_s9074, c_s9075, c_s9076, c_s9077, c_s9078, c_s9079, c_s9080, c_s9091, c_s9092, c_s9093, c_s9094, c_s9095, c_s9096, c_s9097, c_s9098, c_s9099, c_s9100, c_s9101, c_s9111, c_s9121, c_s9131, c_s9132, c_s9141, c_s9201, c_s9202, c_s9203, c_s9204, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9401, c_s9411, c_s9412, c_s9413, c_s9414, c_s9415, c_s9431, c_s9441, c_s9442, c_s9451, c_s9461, c_s9462, c_s9501, c_s9502, c_s9511, c_s9512, c_s9513, c_s9521, c_s9522, c_s9523, c_s9524, c_s9525, c_s9526, c_s9541, c_s9542, c_s9543, c_s9551, c_s9552, c_s9553, c_s9554, c_s9561, c_s9571, c_s9572, c_s9573, c_s9581, c_s9582, c_s9591, c_s9592, c_s9593, c_s9594, c_s9595, c_s9596, c_s9597, c_s9598, c_s9701, c_s9702, c_s9703, c_s9704, c_s9705, c_s9706, c_s9707, c_s9708, c_s9709, c_s9710, c_s9711, c_s9712, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9901]
+noncomputable def all : List Coverage := [c_s9058c, c_s9058d, c_s9059, c_s9060, c_s9061, c_s9062, c_s9063, c_s9071, c_s9072, c_s9073, c_s9074, c_s9075, c_s9076, c_s9077, c_s9078, c_s9079, c_s9080, c_s9091, c_s9092, c_s9093, c_s9094, c_s9095, c_s9096, c_s9097, c_s9098, c_s9099, c_s9100, c_s9101, c_s9111, c_s9121, c_s9131, c_s9132, c_s9141, c_s9201, c_s9202, c_s9203, c_s9204, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9401, c_s9411, c_s9412, c_s9413, c_s9414, c_s9415, c_s9431, c_s9441, c_s9442, c_s9451, c_s9461, c_s9462, c_s9501, c_s9502, c_s9511, c_s9512, c_s9513, c_s9521, c_s9522, c_s9523, c_s9524, c_s9525, c_s9526, c_s9541, c_s9542, c_s9543, c_s9551, c_s9552, c_s9553, c_s9554, c_s9561, c_s9571, c_s9572, c_s9573, c_s9581, c_s9582, c_s9591, c_s9592, c_s9593, c_s9594, c_s9595, c_s9596, c_s9597, c_s9598, c_s9701, c_s9702, c_s9703, c_s9704, c_s9705, c_s9706, c_s9707, c_s9708, c_s9709, c_s9710, c_s9711, c_s9712, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9901]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s9059, c_s9060, c_s9061, c_s9062, c_s9063, c_s9071, c_s9072, c_s9073, c_s9074, c_s9075, c_s9076, c_s9077, c_s9078, c_s9079, c_s9080, c_s9091, c_s9092, c_s9093, c_s9094, c_s9095, c_s9096, c_s9097, c_s9098, c_s9099, c_s9100, c_s9101, c_s9111].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s9121, c_s9131, c_s9132, c_s9141, c_s9201, c_s9202, c_s9203, c_s9204, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9401, c_s9411, c_s9412, c_s9413, c_s9414].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s9415, c_s9431, c_s9441, c_s9442, c_s9451, c_s9461, c_s9462, c_s9501].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s9502, c_s9511, c_s9512, c_s9513, c_s9521, c_s9522, c_s9523, c_s9524, c_s9525, c_s9526, c_s9541, c_s9542, c_s9543, c_s9551, c_s9552, c_s9553, c_s9554, c_s9561].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s9571, c_s9572, c_s9573, c_s9581, c_s9582, c_s9591, c_s9592, c_s9593, c_s9594, c_s9595, c_s9596, c_s9597, c_s9598, c_s9701, c_s9702, c_s9703, c_s9704, c_s9705, c_s9706, c_s9707, c_s9708, c_s9709, c_s9710, c_s9711, c_s9712, c_s9801, c_s9802].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s9803, c_s9804, c_s9805, c_s9901].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s9058c, c_s9058d, c_s9059, c_s9060, c_s9061, c_s9062, c_s9063, c_s9071, c_s9072, c_s9073, c_s9074, c_s9075, c_s9076, c_s9077, c_s9078, c_s9079, c_s9080, c_s9091, c_s9092, c_s9093, c_s9094, c_s9095, c_s9096].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s9097, c_s9098, c_s9099, c_s9100, c_s9101, c_s9111, c_s9121, c_s9131, c_s9132, c_s9141, c_s9201, c_s9202, c_s9203, c_s9204, c_s9301].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9401, c_s9411, c_s9412, c_s9413, c_s9414, c_s9415, c_s9431, c_s9441, c_s9442, c_s9451].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s9461, c_s9462, c_s9501, c_s9502, c_s9511, c_s9512, c_s9513, c_s9521, c_s9522, c_s9523, c_s9524].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s9525, c_s9526, c_s9541, c_s9542, c_s9543, c_s9551, c_s9552, c_s9553, c_s9554, c_s9561, c_s9571, c_s9572, c_s9573, c_s9581, c_s9582, c_s9591, c_s9592, c_s9593, c_s9594, c_s9595, c_s9596, c_s9597, c_s9598, c_s9701, c_s9702, c_s9703, c_s9704, c_s9705].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s9706, c_s9707, c_s9708, c_s9709, c_s9710, c_s9711, c_s9712, c_s9801, c_s9802, c_s9803, c_s9804, c_s9805, c_s9901].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N20

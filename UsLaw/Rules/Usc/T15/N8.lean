@@ -15,6 +15,15 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Usc.T15.N8
 open UsLaw
 
+noncomputable def c_s1271 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1271»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1271», "", none⟩, rules := [{ kind := .duty, who := "interstate carrier or handler", what := "permit designated officer access to and copying of movement records", quote := "permit such officer or employee, at reasonable times" },
+        { kind := .prohibition, who := "interstate carrier or handler", what := "fail to permit access to records requested with written statement", quote := "unlawful for any such carrier or person to" },
+        { kind := .exemption, who := "person providing records", what := "evidence obtained not used in criminal prosecution", quote := "shall not be used in a criminal prosecution" },
+        { kind := .exemption, who := "carrier", what := "exempt from chapter for usual-course-of-business carriage", quote := "carriers shall not be subject to the other" }] }],
+    worded := [none] }
+
 noncomputable def c_s1272 : Coverage :=
   { sec := UsLaw.Usc.T15.«s1272»,
     items := [
@@ -68,7 +77,7 @@ noncomputable def c_s1274 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1274», "c/2/A", some 16⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or dealer", what := "repair or change toy or article", cond := ["repairs or changes can be made"], quote := "to make such repairs or changes." }] },
       { loc := ⟨UsLaw.Usc.T15.«s1274», "c/2/B", some 17⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or dealer", what := "replace toy or article with non-defective equivalent", quote := "To replace such toy or article with" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1274», "c/2/C", some 18⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or dealer", what := "refund purchase price less allowance for use", refs := [⟨UsLaw.Usc.T15.«s1274», "c/1/A", some 12⟩], quote := "To refund the purchase price of such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1274», "d", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1274», "d", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1274», "d/1", some 20⟩, rules := [{ kind := .prohibition, who := "person subject to order", what := "charge person availing of remedy under (b) or (c)", exc := ["person is manufacturer, distributor, or dealer"], refs := [⟨UsLaw.Usc.T15.«s1274», "b", some 4⟩, ⟨UsLaw.Usc.T15.«s1274», "c", some 10⟩], quote := "No charge shall be made to any" },
         { kind := .duty, who := "person subject to order", what := "reimburse reasonable and foreseeable expenses incurred availing remedy", exc := ["person is manufacturer, distributor, or dealer"], refs := [⟨UsLaw.Usc.T15.«s1274», "b", some 4⟩, ⟨UsLaw.Usc.T15.«s1274», "c", some 10⟩], quote := "shall reimburse each person (other than a" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1274», "d/2", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "require reimbursement among manufacturers, distributors, or dealers", cond := ["Commission determines reimbursement in public interest"], refs := [⟨UsLaw.Usc.T15.«s1274», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1274», "b", some 4⟩, ⟨UsLaw.Usc.T15.«s1274», "c", some 10⟩], quote := "An order issued under subsection (a), (b)," }] },
@@ -108,11 +117,11 @@ noncomputable def c_s1276 : Coverage :=
   { sec := UsLaw.Usc.T15.«s1276»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s1276», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit regulation copy to Senate Secretary and House Clerk", quote := "The Commission shall transmit to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1276», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1276», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1276», "b/1", some 2⟩, rules := [{ kind := .effect, who := "regulation", what := "does not take effect upon continuous session concurrent resolution", when := "within 90 continuous session days", quote := "Any regulation specified in subsection (a) shall" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1276», "b/2", some 3⟩, rules := [{ kind := .effect, who := "regulation", what := "does not take effect upon one House resolution without disapproval", when := "within 60 continuous session days", quote := "within the sixty calendar days of continuous" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1276», "c", some 4⟩, rules := [{ kind := .effect, who := "concurrent resolution inaction or rejection", what := "not construed as approval or presumption of validity", quote := "Congressional inaction on, or rejection of, a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1276», "d", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1276», "d", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1276», "d/1", some 6⟩, rules := [{ kind := .definition, who := "continuous session continuity break", what := "broken only by adjournment sine die", scope := "/us/usc/t15/s1276", quote := "continuity of session is broken only by" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1276», "d/2", some 7⟩, rules := [{ kind := .effect, who := "adjournment of more than three days to certain day", what := "excluded from continuous session computation", scope := "/us/usc/t15/s1276", quote := "the days on which either House is" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
@@ -231,12 +240,12 @@ noncomputable def c_s1278a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/1/E", some 24⟩, rules := [{ kind := .effect, who := "exception", what := "applies regardless of date of manufacture unless Commission provides otherwise", refs := [⟨UsLaw.Usc.T15.«s1278a», "b/1/A", some 11⟩], quote := "apply regardless of the date of" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/1/F", some 25⟩, rules := [{ kind := .right, who := "party seeking exception", what := "rely on materials previously submitted for exclusion petition", refs := [⟨UsLaw.Usc.T15.«s1278a», "b/1/C/i", some 17⟩], quote := "may rely on materials previously submitted" },
         { kind := .duty, who := "petitioner", what := "notify Commission of intent to rely on previously submitted materials", cond := ["petitioner relies on previously submitted materials"], quote := "petitioners must notify the Commission of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/2", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/2", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/2/A", some 27⟩, rules := [{ kind := .exemption, who := "inaccessible component part", what := "subsection (a) limits do not apply", refs := [⟨UsLaw.Usc.T15.«s1278a», "a", some 0⟩], quote := "limits established under subsection (a) shall" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/2/B", some 28⟩, rules := [{ kind := .duty, who := "Commission", what := "promulgate rule providing guidance on inaccessible product components", when := "within 1 year after August 14, 2008", refs := [⟨UsLaw.Usc.T15.«s1278a», "b/2/A", some 27⟩], quote := "promulgate a rule providing guidance with" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/2/C", some 29⟩, rules := [{ kind := .procedure, who := "determination of inaccessibility", what := "made under subparagraph (A) pending rule under subparagraph (B)", refs := [⟨UsLaw.Usc.T15.«s1278a», "b/2/A", some 27⟩, ⟨UsLaw.Usc.T15.«s1278a», "b/2/B", some 28⟩], quote := "determination of whether a product component" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/3", some 30⟩, rules := [{ kind := .prohibition, who := "paint, coatings, or electroplating", what := "may not be considered barrier rendering lead substrate inaccessible", quote := "may not be considered to be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/4", some 31⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/4", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/4/A", some 32⟩, rules := [{ kind := .duty, who := "Commission", what := "issue requirements to eliminate or minimize lead exposure in devices", cond := ["not technologically feasible for electronic devices"], refs := [⟨UsLaw.Usc.T15.«s1278a», "a", some 0⟩], quote := "issue requirements to eliminate or minimize" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/4/B", some 33⟩, rules := [{ kind := .duty, who := "Commission", what := "establish schedule for full compliance by electronic devices", cond := ["not technologically feasible for electronic devices"], exc := ["full compliance not technologically feasible within schedule"], refs := [⟨UsLaw.Usc.T15.«s1278a», "a", some 0⟩], quote := "establish a schedule by which such" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/5", some 34⟩, rules := [] },
@@ -258,7 +267,7 @@ noncomputable def c_s1278a : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/7/B/iii", some 50⟩, rules := [{ kind := .exemption, who := "Commission-determined product or category", what := "excluded from definition of used children's product", refs := [⟨UsLaw.Usc.T15.«s1278a», "b/7/B", some 47⟩], quote := "other children’s product or product category" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "b/8", some 51⟩, rules := [{ kind := .duty, who := "Commission", what := "review and revise subsection regulations downward every 5 years", quote := "review and revise the regulations promulgated" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "c", some 52⟩, rules := [{ kind := .effect, who := "Commission regulation", what := "supersedes ASTM F963 standard to extent of inconsistency", quote := "promulgated regulation shall supersede the ASTM" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1278a», "d", some 53⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1278a», "d", some 53⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "d/1", some 54⟩, rules := [{ kind := .effect, who := "technologically feasible limit", what := "product complying with limit is commercially available", refs := [⟨UsLaw.Usc.T15.«s1278a», "d", some 53⟩], quote := "complies with the limit is commercially" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "d/2", some 55⟩, rules := [{ kind := .effect, who := "technologically feasible limit", what := "technology to comply is commercially available to manufacturers", refs := [⟨UsLaw.Usc.T15.«s1278a», "d", some 53⟩], quote := "technology to comply with the limit" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1278a», "d/3", some 56⟩, rules := [{ kind := .effect, who := "technologically feasible limit", what := "industrial strategies capable of achieving limit are developed", refs := [⟨UsLaw.Usc.T15.«s1278a», "d", some 53⟩], quote := "industrial strategies or devices have been" }] },
@@ -491,8 +500,8 @@ noncomputable def c_s1333 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s1333», "c/1", some 16⟩, rules := [{ kind := .duty, who := "manufacturer, importer, distributor, or retailer", what := "randomly display labels under approved plan", when := "in each 12-month period", refs := [⟨UsLaw.Usc.T15.«s1333», "a/1", some 1⟩], quote := "randomly displayed in each 12-month period" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1333», "c/2", some 17⟩, rules := [{ kind := .duty, who := "manufacturer, importer, distributor, or retailer", what := "rotate labels quarterly in advertising under approved plan", when := "quarterly", refs := [⟨UsLaw.Usc.T15.«s1333», "a/1", some 1⟩], quote := "rotated quarterly in alternating sequence" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1333», "c/3", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "review and approve plan meeting distribution and simultaneous display rules", refs := [⟨UsLaw.Usc.T15.«s1333», "c/2", some 17⟩, ⟨UsLaw.Usc.T15.«s1333», "c/3/A", some 19⟩, ⟨UsLaw.Usc.T15.«s1333», "c/3/B", some 20⟩], quote := "Secretary shall review each plan" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s1333», "c/3/A", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s1333», "c/3/B", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s1333», "c/3/A", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve submitted plan", cond := ["provides equal distribution display and rotation"], refs := [⟨UsLaw.Usc.T15.«s1333», "c/3", some 18⟩], quote := "will provide for the equal distribution" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1333», "c/3/B", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve submitted plan", cond := ["assures all required labels displayed simultaneously"], refs := [⟨UsLaw.Usc.T15.«s1333», "c/3", some 18⟩], quote := "assures that all of the labels" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1333», "c/4", some 21⟩, rules := [{ kind := .effect, who := "retailer", what := "advertising and marketing rules apply only if directing label statements", exc := ["displays ad without warning or materially altered"], refs := [⟨UsLaw.Usc.T15.«s1333», "b", some 8⟩, ⟨UsLaw.Usc.T15.«s1333», "c", some 15⟩], quote := "subsection and subsection (b) apply" }] },
       { loc := ⟨UsLaw.Usc.T15.«s1333», "d", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations requiring color graphics depicting negative health consequences", when := "within 24 months after June 22, 2009", refs := [⟨UsLaw.Usc.T15.«s1333», "a/1", some 1⟩], quote := "" },
         { kind := .power, who := "Secretary", what := "adjust type size, text, and format of label statements", refs := [⟨UsLaw.Usc.T15.«s1333», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1333», "b/2", some 10⟩], quote := "" }] },
@@ -1284,14 +1293,14 @@ noncomputable def c_s720 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s720», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "1", some 0⟩, rules := [{ kind := .definition, who := "Alaska natural gas", what := "natural gas derived north of 64 degrees north latitude", scope := "State of Alaska", quote := "The term “Alaska natural gas” means" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "2", some 1⟩, rules := [{ kind := .definition, who := "Alaska natural gas transportation project", what := "pipeline system carrying Alaska natural gas to Canada border", refs := [⟨UsLaw.Usc.T15.«s720», "2/A", some 2⟩, ⟨UsLaw.Usc.T15.«s720», "2/B", some 3⟩], quote := "The term “Alaska natural gas transportation" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s720», "2/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s720», "2/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s720», "2/A", some 2⟩, rules := [{ kind := .definition, who := "Alaska natural gas transportation project", what := "pipeline system authorized under 1976 Act", refs := [⟨UsLaw.Usc.T15.«s720», "2", some 1⟩], quote := "the Alaska Natural Gas Transportation Act" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s720», "2/B", some 3⟩, rules := [{ kind := .definition, who := "Alaska natural gas transportation project", what := "pipeline system authorized under reference", refs := [⟨UsLaw.Usc.T15.«s720», "2", some 1⟩], quote := "authorized under—" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "3", some 4⟩, rules := [{ kind := .definition, who := "Alaska natural gas transportation system", what := "project authorized under ANGTA and described in President's decision", quote := "term “Alaska natural gas transportation system”" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "4", some 5⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Energy Regulatory Commission", quote := "The term “Commission” means the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "5", some 6⟩, rules := [{ kind := .definition, who := "Federal Coordinator", what := "head of Office of Federal Coordinator established by section", quote := "term “Federal Coordinator” means the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "6", some 7⟩, rules := [{ kind := .definition, who := "President’s decision", what := "decision and report to Congress issued September 22, 1977", refs := [⟨UsLaw.Usc.T15.«s720», "6/A", some 8⟩, ⟨UsLaw.Usc.T15.«s720», "6/B", some 9⟩], quote := "term “President’s decision” means the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s720», "6/A", some 8⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s720», "6/B", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s720», "6/A", some 8⟩, rules := [{ kind := .definition, who := "President’s decision", what := "decision and report issued September 22 1977", refs := [⟨UsLaw.Usc.T15.«s720», "6", some 7⟩], quote := "issued by the President on September" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s720», "6/B", some 9⟩, rules := [{ kind := .definition, who := "President’s decision", what := "decision and report approved by referenced resolution", refs := [⟨UsLaw.Usc.T15.«s720», "6", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "7", some 10⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Energy", quote := "The term “Secretary” means the" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720», "8", some 11⟩, rules := [{ kind := .definition, who := "State", what := "State of Alaska", quote := "The term “State” means the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
@@ -1336,7 +1345,7 @@ noncomputable def c_s720b : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s720b», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "prepare required environmental impact statement for transportation project", refs := [⟨UsLaw.Usc.T15.«s720a», "", none⟩], quote := "shall be responsible for preparing the environmental" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720b», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "prepare single environmental impact statement consolidating Federal reviews", refs := [⟨UsLaw.Usc.T15.«s720b», "b/1", some 2⟩], quote := "Commission shall prepare a single environmental impact" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720b», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s720b», "c/1", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s720b», "c/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s720b», "c/1/A", some 8⟩, rules := [{ kind := .duty, who := "Federal agency", what := "cooperate with Commission on transportation project environmental review", refs := [⟨UsLaw.Usc.T15.«s720a», "", none⟩], quote := "cooperate with the Commission; and" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720b», "c/1/B", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "comply with Commission deadlines for environmental impact statement", quote := "comply with deadlines established by the Commission" }] },
       { loc := ⟨UsLaw.Usc.T15.«s720b», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Federal agency", what := "adopt Commission environmental impact statement to satisfy NEPA responsibilities", refs := [⟨UsLaw.Usc.T15.«s720b», "c/1", some 7⟩], quote := "environmental impact statement prepared under this section" }] },
@@ -1685,7 +1694,7 @@ noncomputable def c_s772 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s772», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "require persons to file written reports or answers under oath", cond := ["person engaged in energy supply or major consumption"], quote := "may require, by general or special" },
         { kind := .duty, who := "person engaged in energy supply or consumption", what := "file reports and answers within prescribed reasonable period", quote := "shall be filed with the Administrator" }] },
       { loc := ⟨UsLaw.Usc.T15.«s772», "d", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "conduct investigations, physical inspections, inventories, record copying, and questioning", quote := "authorized to conduct investigations, and in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s772», "e", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T15.«s772», "e", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T15.«s772», "e/1", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "require by subpena attendance, testimony, and production of evidence", quote := "shall have the power to require" }] },
       { loc := ⟨UsLaw.Usc.T15.«s772», "e/2", some 6⟩, rules := [{ kind := .power, who := "United States district court", what := "order party to appear, testify, or produce subpenaed evidence", cond := ["contumacy or refusal to obey subpena"], refs := [⟨UsLaw.Usc.T15.«s772», "e/1", some 5⟩], quote := "issue an order requiring the party" },
         { kind := .penalty, who := "United States district court", what := "punish failure to obey court subpena order as contempt", quote := "punished by such court as a" }] },
@@ -1907,29 +1916,11 @@ noncomputable def c_s790 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s790», "c", some 4⟩, rules := [{ kind := .definition, who := "energy information", what := "meaning described in referenced provision", quote := "“energy information” shall have the meaning" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s790a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s790a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "establish National Energy Information System operated by Office", refs := [⟨UsLaw.Usc.T15.«s790a», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s790a», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s790a», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s790a», "a/4", some 4⟩], quote := "duty of the Director to establish" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "include specified energy information in System at earliest date", refs := [⟨UsLaw.Usc.T15.«s790a», "b/1", some 6⟩, ⟨UsLaw.Usc.T15.«s790a», "b/2", some 7⟩, ⟨UsLaw.Usc.T15.«s790a», "b/3", some 8⟩, ⟨UsLaw.Usc.T15.«s790a», "b/4", some 9⟩, ⟨UsLaw.Usc.T15.«s790a», "b/5", some 10⟩, ⟨UsLaw.Usc.T15.«s790a», "b/6", some 11⟩, ⟨UsLaw.Usc.T15.«s790a», "b/7", some 12⟩], quote := "System shall contain such energy information" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s790a», "b/7", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def all : List Coverage := [c_s1272, c_s1273, c_s1274, c_s1275, c_s1276, c_s1277, c_s1278, c_s1278a, c_s1291, c_s1292, c_s1293, c_s1294, c_s1295, c_s1311, c_s1312, c_s1313, c_s1314, c_s1331, c_s1332, c_s1333, c_s1334, c_s1335, c_s1335a, c_s1336, c_s1338, c_s1339, c_s1340, c_s1341, c_s1351, c_s1352, c_s1353, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1359, c_s1360, c_s1361, c_s1362, c_s717f, c_s717g, c_s717h, c_s717i, c_s717j, c_s717k, c_s717l, c_s717m, c_s717n, c_s717o, c_s717p, c_s717q, c_s717r, c_s717s, c_s717t, c_s717t_1, c_s717t_2, c_s717u, c_s717v, c_s717w, c_s717x, c_s717y, c_s717z, c_s719, c_s719a, c_s719b, c_s719c, c_s719d, c_s719e, c_s719f, c_s719g, c_s719h, c_s719i, c_s719j, c_s719k, c_s719l, c_s719m, c_s719n, c_s719o, c_s720, c_s720a, c_s720b, c_s720c, c_s720d, c_s720e, c_s720f, c_s720g, c_s720h, c_s720i, c_s720j, c_s720k, c_s720l, c_s720m, c_s720n, c_s761, c_s762, c_s764, c_s765, c_s766, c_s767, c_s769, c_s770, c_s771, c_s772, c_s773, c_s774, c_s775, c_s777, c_s778, c_s779, c_s780, c_s781, c_s782, c_s783, c_s784, c_s785, c_s787, c_s788, c_s790, c_s790a]
+noncomputable def all : List Coverage := [c_s1271, c_s1272, c_s1273, c_s1274, c_s1275, c_s1276, c_s1277, c_s1278, c_s1278a, c_s1291, c_s1292, c_s1293, c_s1294, c_s1295, c_s1311, c_s1312, c_s1313, c_s1314, c_s1331, c_s1332, c_s1333, c_s1334, c_s1335, c_s1335a, c_s1336, c_s1338, c_s1339, c_s1340, c_s1341, c_s1351, c_s1352, c_s1353, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1359, c_s1360, c_s1361, c_s1362, c_s717f, c_s717g, c_s717h, c_s717i, c_s717j, c_s717k, c_s717l, c_s717m, c_s717n, c_s717o, c_s717p, c_s717q, c_s717r, c_s717s, c_s717t, c_s717t_1, c_s717t_2, c_s717u, c_s717v, c_s717w, c_s717x, c_s717y, c_s717z, c_s719, c_s719a, c_s719b, c_s719c, c_s719d, c_s719e, c_s719f, c_s719g, c_s719h, c_s719i, c_s719j, c_s719k, c_s719l, c_s719m, c_s719n, c_s719o, c_s720, c_s720a, c_s720b, c_s720c, c_s720d, c_s720e, c_s720f, c_s720g, c_s720h, c_s720i, c_s720j, c_s720k, c_s720l, c_s720m, c_s720n, c_s761, c_s762, c_s764, c_s765, c_s766, c_s767, c_s769, c_s770, c_s771, c_s772, c_s773, c_s774, c_s775, c_s777, c_s778, c_s779, c_s780, c_s781, c_s782, c_s783, c_s784, c_s785, c_s787, c_s788, c_s790]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1272, c_s1273, c_s1274, c_s1275, c_s1276, c_s1277, c_s1278, c_s1278a, c_s1291, c_s1292, c_s1293, c_s1294, c_s1295, c_s1311, c_s1312, c_s1313, c_s1314, c_s1331, c_s1332].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1271, c_s1272, c_s1273, c_s1274, c_s1275, c_s1276, c_s1277, c_s1278, c_s1278a, c_s1291, c_s1292, c_s1293, c_s1294, c_s1295, c_s1311, c_s1312, c_s1313, c_s1314, c_s1331, c_s1332].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1333, c_s1334, c_s1335, c_s1335a, c_s1336, c_s1338, c_s1339, c_s1340, c_s1341, c_s1351, c_s1352, c_s1353, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1359, c_s1360, c_s1361, c_s1362, c_s717f, c_s717g, c_s717h, c_s717i, c_s717j, c_s717k, c_s717l, c_s717m, c_s717n, c_s717o, c_s717p, c_s717q, c_s717r, c_s717s, c_s717t, c_s717t_1, c_s717t_2, c_s717u, c_s717v, c_s717w, c_s717x, c_s717y, c_s717z, c_s719, c_s719a, c_s719b, c_s719c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s719d, c_s719e, c_s719f, c_s719g, c_s719h, c_s719i, c_s719j, c_s719k, c_s719l, c_s719m, c_s719n, c_s719o, c_s720, c_s720a, c_s720b, c_s720c, c_s720d, c_s720e, c_s720f, c_s720g, c_s720h, c_s720i, c_s720j, c_s720k, c_s720l, c_s720m, c_s720n, c_s761, c_s762, c_s764, c_s765].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s766, c_s767, c_s769, c_s770, c_s771, c_s772, c_s773, c_s774, c_s775, c_s777, c_s778, c_s779, c_s780, c_s781, c_s782, c_s783, c_s784, c_s785, c_s787, c_s788, c_s790, c_s790a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s766, c_s767, c_s769, c_s770, c_s771, c_s772, c_s773, c_s774, c_s775, c_s777, c_s778, c_s779, c_s780, c_s781, c_s782, c_s783, c_s784, c_s785, c_s787, c_s788, c_s790].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N8

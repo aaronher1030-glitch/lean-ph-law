@@ -255,7 +255,7 @@ noncomputable def c_s852 : Coverage :=
       { loc := ⟨UsLaw.Usc.T43.«s852», "b", some 6⟩, rules := [{ kind := .procedure, who := "State", what := "select fractional township deficiency indemnity under specified adjustment principles", quote := "selections shall be made in accordance" },
         { kind := .right, who := "State", what := "select double deficiency amounts if entitled to both sections 16 and 36", quote := "right to select double the amounts" }] },
       { loc := ⟨UsLaw.Usc.T43.«s852», "c", some 7⟩, rules := [{ kind := .right, who := "State", what := "preferred selection right during minimum 6 months preceding withdrawal revocation", exc := ["assistance in Federal land program", "valid settlement rights"], when := "revocation within 10 years of enactment", refs := [⟨UsLaw.Usc.T43.«s282», "", none⟩], quote := "preferred right of application for selection" }] },
-      { loc := ⟨UsLaw.Usc.T43.«s852», "d", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T43.«s852», "d", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T43.«s852», "d/1", some 9⟩, rules := [{ kind := .definition, who := "unappropriated public lands", what := "includes specific mineral-withdrawn lands and retained mineral interests", quote := "The term “unappropriated public lands”" }] },
       { loc := ⟨UsLaw.Usc.T43.«s852», "d/2", some 10⟩, rules := [{ kind := .procedure, who := "Secretary of the Interior", what := "determine lost mineral character as of application date on best evidence", quote := "determination, for the purposes of this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }

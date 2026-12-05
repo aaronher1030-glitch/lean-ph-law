@@ -597,7 +597,7 @@ noncomputable def c_s70904 : Coverage :=
       { loc := ⟨UsLaw.Usc.T36.«s70904», "b/1", some 12⟩, rules := [{ kind := .effect, who := "officers of FFA", what := "include a national advisor", quote := "a national advisor" }] },
       { loc := ⟨UsLaw.Usc.T36.«s70904», "b/2", some 13⟩, rules := [{ kind := .effect, who := "officers of FFA", what := "include an executive secretary", quote := "an executive secretary" }] },
       { loc := ⟨UsLaw.Usc.T36.«s70904», "b/3", some 14⟩, rules := [{ kind := .effect, who := "officers of FFA", what := "include a treasurer", quote := "a treasurer" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s70904», "c", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s70904», "c", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T36.«s70904», "c/1", some 16⟩, rules := [{ kind := .power, who := "board of directors", what := "designate governing committee of at least 3 directors", amt := "not less than 3", quote := "may designate a governing committee" }] },
       { loc := ⟨UsLaw.Usc.T36.«s70904», "c/2", some 17⟩, rules := [{ kind := .power, who := "governing committee", what := "exercise board powers when board not in session", when := "board is not in session", quote := "has the powers of the board" }] },
       { loc := ⟨UsLaw.Usc.T36.«s70904», "c/3", some 18⟩, rules := [] },

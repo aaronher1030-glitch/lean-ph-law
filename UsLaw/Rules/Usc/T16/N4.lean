@@ -689,10 +689,10 @@ noncomputable def c_s698u_3 : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "d/2/A", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "include indemnification provision in cooperative agreement", amt := "<= $3,000,000 per claimant per occurrence", refs := [⟨UsLaw.Usc.T16.«s698u–3», "f/1", some 10⟩], quote := "authorized, under such terms and conditions" }] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "d/2/B", some 7⟩, rules := [{ kind := .prohibition, who := "United States", what := "indemnify claims caused by wanton or willful misconduct", refs := [⟨UsLaw.Usc.T16.«s698u–3», "d/2/A", some 6⟩], quote := "shall not include claims for personal injury" }] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "e", some 8⟩, rules := [{ kind := .effect, who := "Preserve", what := "be unit of National Park System", quote := "Preserve shall be a unit of the National Park System" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s698u–3», "f", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s698u–3», "f", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "f/1", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "expend Federal funds for cooperative management", scope := "Preserve", quote := "Secretary may expend Federal funds for the cooperative" }] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "f/2", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "accept and expend non-real-property donations", quote := "Secretary may accept, retain, and expend donations" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s698u–3», "g", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s698u–3», "g", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "g/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit general management plan for Preserve", when := "by end of third full fiscal year after 1996-11-12", quote := "Secretary shall prepare and submit" }] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "g/2", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T16.«s698u–3», "g/2/A/i", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with appropriate officials of Trust", quote := "" }] },
@@ -1099,8 +1099,8 @@ noncomputable def c_s715h : Coverage :=
 noncomputable def c_s715i : Coverage :=
   { sec := UsLaw.Usc.T16.«s715i»,
     items := [
-      { loc := ⟨UsLaw.Usc.T16.«s715i», "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T16.«s715i», "b", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T16.«s715i», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "administer acquired or reserved lands under conservation regulations", exc := ["otherwise provided by law"], quote := "be administered by the Secretary of the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s715i», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "manage timber, range, crops, and animals, and contract", quote := "is authorized to manage timber, range, and" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s715j : Coverage :=

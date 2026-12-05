@@ -486,7 +486,7 @@ noncomputable def c_s7326 : Coverage :=
 noncomputable def c_s7342 : Coverage :=
   { sec := UsLaw.Usc.T5.«s7342»,
     items := [
-      { loc := ⟨UsLaw.Usc.T5.«s7342», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s7342», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s7342», "a/1", some 1⟩, rules := [{ kind := .definition, who := "“employee”", what := "individual defined in subparagraphs (A) through (G)", refs := [⟨UsLaw.Usc.T5.«s7342», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T5.«s7342», "a/1/G", some 8⟩], quote := "“employee” means" }] },
       { loc := ⟨UsLaw.Usc.T5.«s7342», "a/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s7342», "a/1/B", some 3⟩, rules := [] },
@@ -1712,9 +1712,9 @@ noncomputable def c_s8141 : Coverage :=
   { sec := UsLaw.Usc.T5.«s8141»,
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s8141», "a", some 0⟩, rules := [{ kind := .effect, who := "subchapter", what := "applies to Civil Air Patrol civilian volunteers", exc := ["Civil Air Patrol Cadet under 18"], quote := "this subchapter applies to a volunteer civilian member" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8141», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8141», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8141», "b/1", some 2⟩, rules := [{ kind := .effect, who := "monthly pay", what := "deemed basic pay for GS-9, step 1", quote := "deemed the rate of basic pay payable" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8141», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8141», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8141», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "monthly compensation", what := "45 percent under section 8133(a)(2) without child supplement", cond := ["member dies fully or currently insured"], amt := "45%", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8141», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "monthly compensation", what := "20 percent plus 10 percent per additional child", cond := ["member died fully or currently insured"], amt := "<= 75%", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8141», "b/2/C", some 6⟩, rules := [{ kind := .effect, who := "monthly compensation", what := "modified percentage schedule for parents under section 8133(a)(4)", quote := "" }] },
@@ -1735,7 +1735,7 @@ noncomputable def c_s8142 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s8142», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8142», "b", some 4⟩, rules := [{ kind := .effect, who := "subchapter", what := "applies to Peace Corps volunteers", quote := "this subchapter applies to a volunteer" },
         { kind := .effect, who := "disability compensation payments", what := "commence day after termination of volunteer service", quote := "entitlement to disability compensation payments does not commence" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s8142», "c", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T5.«s8142», "c", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s8142», "c/1", some 6⟩, rules := [{ kind := .effect, who := "monthly pay", what := "deemed minimum rate for GS-7", quote := "deemed receiving monthly pay at the minimum rate for GS–7" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8142», "c/2", some 7⟩, rules := [{ kind := .effect, who := "monthly pay", what := "deemed minimum rate for GS-11", cond := ["volunteer leader or volunteer with minor children"], quote := "deemed receiving monthly pay at the minimum rate for GS–11" }] },
       { loc := ⟨UsLaw.Usc.T5.«s8142», "c/3", some 8⟩, rules := [{ kind := .effect, who := "overseas injury", what := "deemed proximately caused by employment", exc := ["willful misconduct, intention to injure, or intoxication"], refs := [⟨UsLaw.Usc.T5.«s8142», "c/3/A", some 9⟩, ⟨UsLaw.Usc.T5.«s8142», "c/3/B", some 10⟩, ⟨UsLaw.Usc.T5.«s8142», "c/3/C", some 11⟩], quote := "deemed proximately caused by his employment" }] },

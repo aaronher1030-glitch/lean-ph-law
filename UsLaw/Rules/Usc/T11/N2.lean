@@ -189,7 +189,7 @@ noncomputable def c_s766 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s766», "h/1", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s766», "h/2", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s766», "h/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T11.«s766», "i", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T11.«s766», "i", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s766», "i/1", some 20⟩, rules := [{ kind := .duty, who := "the trustee", what := "distribute non-member customer property ratably to non-proprietary account customers", cond := ["debtor is clearing organization"], refs := [⟨UsLaw.Usc.T11.«s766», "i/1", some 20⟩], quote := "customer property, other than member property" }] },
       { loc := ⟨UsLaw.Usc.T11.«s766», "i/2", some 21⟩, rules := [{ kind := .duty, who := "the trustee", what := "distribute member property ratably to proprietary account customers", cond := ["debtor is clearing organization"], refs := [⟨UsLaw.Usc.T11.«s766», "i/2", some 21⟩], quote := "member property ratably to customers on" }] },
       { loc := ⟨UsLaw.Usc.T11.«s766», "j/1", some 23⟩, rules := [{ kind := .duty, who := "the trustee", what := "distribute excess customer property in accordance with specified provision", refs := [⟨UsLaw.Usc.T11.«s766», "h", some 15⟩, ⟨UsLaw.Usc.T11.«s766», "i", some 19⟩, ⟨UsLaw.Usc.T11.«s766», "j/1", some 23⟩], quote := "distribute customer property in excess of" }] },

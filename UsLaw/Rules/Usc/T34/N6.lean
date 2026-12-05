@@ -7,6 +7,12 @@ import UsLaw.Usc.T5.S0
 namespace UsLaw.Rules.Usc.T34.N6
 open UsLaw
 
+noncomputable def c_s50110 : Coverage :=
+  { sec := UsLaw.Usc.T34.«s50110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T34.«s50110», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "use assistance for civil justice matters", exc := ["directly, substantially, or inextricably intertwined with criminal matters"], quote := "may not be used with respect" }] }],
+    worded := [none] }
+
 noncomputable def c_s50111 : Coverage :=
   { sec := UsLaw.Usc.T34.«s50111»,
     items := [
@@ -222,7 +228,7 @@ noncomputable def c_s50331 : Coverage :=
   { sec := UsLaw.Usc.T34.«s50331»,
     items := [
       { loc := ⟨UsLaw.Usc.T34.«s50331», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congressional Badge of Bravery Office", what := "establish Congressional Badge of Bravery Office within Department of Justice", scope := "Department of Justice", quote := "There is established within the Department" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s50331», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s50331», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s50331», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Congressional Badge of Bravery Office", what := "receive Federal nominations and deliver to Federal Board at meetings", quote := "receive nominations from Federal agency heads" }] },
       { loc := ⟨UsLaw.Usc.T34.«s50331», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Congressional Badge of Bravery Office", what := "receive State or local nominations and deliver to State and Local Board", quote := "receive nominations from State or local" }] },
       { loc := ⟨UsLaw.Usc.T34.«s50331», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Congressional Badge of Bravery Office", what := "provide staff support to Federal Board and State and Local Board", refs := [⟨UsLaw.Usc.T34.«s50313», "b", some 1⟩], quote := "provide staff support to the Federal" }] }],
@@ -650,7 +656,7 @@ noncomputable def c_s60305 : Coverage :=
   { sec := UsLaw.Usc.T34.«s60305»,
     items := [
       { loc := ⟨UsLaw.Usc.T34.«s60305», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T34.«s60305», "a/1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T34.«s60305», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s60305», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Justice", what := "submit grant compliance evaluation report to congressional committees", when := "after end of first FY", quote := "submit to the Committee on the" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60305», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Justice", what := "specify deficiencies and recommend corrective action", cond := ["Inspector General concludes noncompliance"], quote := "specify any deficiencies and make recommendations" }] },
       { loc := ⟨UsLaw.Usc.T34.«s60305», "a/2", some 4⟩, rules := [{ kind := .procedure, who := "Inspector General of the Department of Justice", what := "give evaluation priority to highest-risk States", quote := "give priority to States that the" }] },
@@ -1169,9 +1175,9 @@ noncomputable def c_s61101 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s61101», "d", some 14⟩, rules := [{ kind := .power, who := "Attorney General", what := "provide grants for eligible activities occurring on or after 2021-01-20", quote := "Attorney General may provide grants under this section" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def all : List Coverage := [c_s50111, c_s50112, c_s50301, c_s50311, c_s50312, c_s50313, c_s50314, c_s50321, c_s50322, c_s50323, c_s50324, c_s50331, c_s50501, c_s50502, c_s50503, c_s50701, c_s50901, c_s50902, c_s51101, c_s60101, c_s60102, c_s60103, c_s60104, c_s60105, c_s60106, c_s60301, c_s60302, c_s60303, c_s60304, c_s60305, c_s60306, c_s60501, c_s60502, c_s60503, c_s60504, c_s60505, c_s60506, c_s60511, c_s60521, c_s60531, c_s60533, c_s60534, c_s60541, c_s60551, c_s60552, c_s60553, c_s60555, c_s60701, c_s60702, c_s60703, c_s60704, c_s60705, c_s60901, c_s60902, c_s60903, c_s60904, c_s60905, c_s60906, c_s60907, c_s60908, c_s60909, c_s60910, c_s60911, c_s60912, c_s61101]
+noncomputable def all : List Coverage := [c_s50110, c_s50111, c_s50112, c_s50301, c_s50311, c_s50312, c_s50313, c_s50314, c_s50321, c_s50322, c_s50323, c_s50324, c_s50331, c_s50501, c_s50502, c_s50503, c_s50701, c_s50901, c_s50902, c_s51101, c_s60101, c_s60102, c_s60103, c_s60104, c_s60105, c_s60106, c_s60301, c_s60302, c_s60303, c_s60304, c_s60305, c_s60306, c_s60501, c_s60502, c_s60503, c_s60504, c_s60505, c_s60506, c_s60511, c_s60521, c_s60531, c_s60533, c_s60534, c_s60541, c_s60551, c_s60552, c_s60553, c_s60555, c_s60701, c_s60702, c_s60703, c_s60704, c_s60705, c_s60901, c_s60902, c_s60903, c_s60904, c_s60905, c_s60906, c_s60907, c_s60908, c_s60909, c_s60910, c_s60911, c_s60912, c_s61101]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s50111, c_s50112, c_s50301, c_s50311, c_s50312, c_s50313, c_s50314, c_s50321, c_s50322, c_s50323, c_s50324, c_s50331, c_s50501, c_s50502, c_s50503, c_s50701, c_s50901, c_s50902].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s50110, c_s50111, c_s50112, c_s50301, c_s50311, c_s50312, c_s50313, c_s50314, c_s50321, c_s50322, c_s50323, c_s50324, c_s50331, c_s50501, c_s50502, c_s50503, c_s50701, c_s50901, c_s50902].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s51101, c_s60101, c_s60102, c_s60103, c_s60104, c_s60105, c_s60106, c_s60301, c_s60302, c_s60303, c_s60304, c_s60305, c_s60306, c_s60501, c_s60502, c_s60503, c_s60504, c_s60505, c_s60506, c_s60511, c_s60521].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s60531, c_s60533, c_s60534, c_s60541, c_s60551, c_s60552, c_s60553, c_s60555, c_s60701, c_s60702, c_s60703, c_s60704, c_s60705, c_s60901, c_s60902, c_s60903, c_s60904, c_s60905, c_s60906, c_s60907, c_s60908, c_s60909, c_s60910, c_s60911, c_s60912, c_s61101].all (fun c => c.ok && c.complete) = true := by decide +kernel
 

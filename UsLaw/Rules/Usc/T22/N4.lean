@@ -207,7 +207,7 @@ noncomputable def c_s7655 : Coverage :=
   { sec := UsLaw.Usc.T22.«s7655»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s7655», "a", some 0⟩, rules := [{ kind := .purpose, who := "President", what := "authorizes establishment of family survival partnerships program", quote := "The purpose of this section is to" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7655», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7655», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7655», "b/1", some 2⟩, rules := [{ kind := .power, who := "President", what := "establish grant program for mother-to-child HIV transmission prevention", refs := [⟨UsLaw.Usc.T22.«s7655», "b/2", some 3⟩], quote := "The President is authorized to establish" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7655», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grant recipients", what := "use grant funds for subgrants and administrative activities", refs := [⟨UsLaw.Usc.T22.«s7655», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/C", some 6⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/D", some 7⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/E", some 8⟩, ⟨UsLaw.Usc.T22.«s7655», "b/2/F", some 9⟩, ⟨UsLaw.Usc.T22.«s7655», "c", some 10⟩], quote := "Amounts provided under a grant awarded under" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7655», "b/2/A", some 4⟩, rules := [] },
@@ -657,7 +657,7 @@ noncomputable def c_s7716 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7716», "c", some 6⟩, rules := [{ kind := .power, who := "Corporation", what := "appoint, compensate, or remove up to 30 persons without civil service laws", amt := "<= 30 persons", quote := "not to exceed 30 persons" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7716», "d", some 7⟩, rules := [{ kind := .power, who := "Chief Executive Officer", what := "fix basic pay rate of employees without classification and General Schedule rules", exc := ["basic pay exceeds rate for Executive Schedule level II"], quote := "Chief Executive Officer may fix" },
         { kind := .prohibition, who := "employee of the Corporation", what := "receive basic pay rate exceeding Executive Schedule level II", quote := "no employee of the Corporation may" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s7716», "e", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7716», "e", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7716», "e/1", some 9⟩, rules := [{ kind := .definition, who := "agency", what := "executive agency as defined by referenced statute", quote := "the term “agency” means" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7716», "e/2", some 10⟩, rules := [{ kind := .definition, who := "detail", what := "assignment or loan of employee without position change to Corporation", quote := "the term “detail” means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
@@ -988,7 +988,7 @@ noncomputable def c_s7902 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit initial report identifying 25 largest emitting developing countries", when := "not later than 180 days after August 8, 2005", refs := [⟨UsLaw.Usc.T22.«s7902», "a/2/A/i", some 4⟩, ⟨UsLaw.Usc.T22.«s7902», "a/2/A/ii", some 5⟩, ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iii", some 6⟩, ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iv", some 7⟩, ⟨UsLaw.Usc.T22.«s7902», "a/2/A/v", some 8⟩, ⟨UsLaw.Usc.T22.«s7902», "a/2/A/vi", some 9⟩], quote := "shall submit to the appropriate authorizing" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iii", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iii", some 6⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit report describing greenhouse gas intensity reduction projects", when := "not later than 180 days after August 8, 2005", quote := "a description the progress of any" }] },
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iv", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/v", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/vi", some 9⟩, rules := [] },
@@ -1545,8 +1545,8 @@ noncomputable def c_s8143 : Coverage :=
   { sec := UsLaw.Usc.T22.«s8143»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s8143», "a", some 0⟩, rules := [{ kind := .effect, who := "district courts of the United States", what := "have jurisdiction over specified civil actions", refs := [⟨UsLaw.Usc.T22.«s8143», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8143», "a/2", some 2⟩], quote := "shall have jurisdiction over civil actions" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s8143», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s8143», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s8143», "a/1", some 1⟩, rules := [{ kind := .power, who := "United States district courts", what := "hear civil actions restraining statutory violations", refs := [⟨UsLaw.Usc.T22.«s8124», "", none⟩, ⟨UsLaw.Usc.T22.«s8141», "", none⟩], quote := "to restrain any conduct in violation" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8143», "a/2", some 2⟩, rules := [{ kind := .power, who := "United States district courts", what := "hear civil actions compelling required actions", quote := "to compel the taking of any" }] },
       { loc := ⟨UsLaw.Usc.T22.«s8143», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s8143», "b/1", some 4⟩, rules := [{ kind := .permission, who := "head of designated executive agency", what := "bring civil action in specified judicial district", refs := [⟨UsLaw.Usc.T22.«s8143», "a/1", some 1⟩, ⟨UsLaw.Usc.T22.«s8143», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s8143», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T22.«s8143», "b/1/B", some 6⟩], quote := "may be brought" }] },
       { loc := ⟨UsLaw.Usc.T22.«s8143», "b/1/A", some 5⟩, rules := [] },
@@ -1627,16 +1627,16 @@ noncomputable def c_s8173 : Coverage :=
   { sec := UsLaw.Usc.T22.«s8173»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s8173», "", none⟩, rules := [{ kind := .duty, who := "President", what := "present reasons and certify examination and protection in reports", refs := [⟨UsLaw.Usc.T22.«s8173», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s8173», "2", some 1⟩], quote := "reports required under [ref] and [ref] shall" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s8173», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s8173», "2", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T22.«s8173», "1", some 0⟩, rules := [{ kind := .duty, who := "reporting agency", what := "certify examination by each agency with national security equities", refs := [⟨UsLaw.Usc.T22.«s8171», "", none⟩, ⟨UsLaw.Usc.T22.«s8172», "", none⟩], quote := "each site, location, facility, and activity" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8173», "2", some 1⟩, rules := [{ kind := .duty, who := "reporting agency", what := "certify appropriate measures taken protecting national security information", refs := [⟨UsLaw.Usc.T22.«s8171», "", none⟩, ⟨UsLaw.Usc.T22.«s8172», "", none⟩], quote := "appropriate measures have been taken to" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s8174 : Coverage :=
   { sec := UsLaw.Usc.T22.«s8174»,
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s8174», "", none⟩, rules := [{ kind := .duty, who := "President", what := "submit report on promoting implementation of additional protocols", when := "not later than 180 days after entry into force", refs := [⟨UsLaw.Usc.T22.«s8174», "1", some 0⟩, ⟨UsLaw.Usc.T22.«s8174», "2", some 1⟩], quote := "President shall submit to the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s8174», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T22.«s8174», "2", some 1⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T22.«s8174», "1", some 0⟩, rules := [{ kind := .duty, who := "President", what := "submit report on measures achieving additional protocols", when := "not later than 180 days after entry into force", quote := "measures that have been or should" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s8174», "2", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit report on assistance provided to IAEA", when := "not later than 180 days after entry into force", quote := "assistance that has been or should" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s8175 : Coverage :=

@@ -40,5 +40,6 @@ Then:
 The structure, reference and fault layers follow from the official text by these programs alone, except where a fault's
 evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`), the readings of each section
 (`build/rules/*.jsonl`, the rules and the faults found in reading), their second review (`build/verify_*.jsonl`) and
-the review of overlapping definitions (`build/def_triage.jsonl`). Those judgments are recorded in the Lean files
+the review of overlapping definitions (`build/def_triage.jsonl`). A second reading of the subdivisions the first left
+unaccounted for (`build/rules/*_fill.jsonl`) only adds rules to those subdivisions. Those judgments are recorded in the Lean files
 themselves (each rule and each fault quotes its words and states its reason), not re-derived by the build.

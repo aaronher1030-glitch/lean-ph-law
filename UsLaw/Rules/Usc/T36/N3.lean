@@ -738,8 +738,8 @@ noncomputable def c_s40506 : Coverage :=
       { loc := ⟨UsLaw.Usc.T36.«s40506», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "issue stock or declare or pay dividend", quote := "may not issue stock or declare" }] },
       { loc := ⟨UsLaw.Usc.T36.«s40506», "b", some 1⟩, rules := [{ kind := .prohibition, who := "corporation, director, or officer", what := "contribute to political activity or influence legislation", quote := "contribute to, support, or participate in" }] },
       { loc := ⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "distribute income or assets to director, officer, member", exc := ["expenses approved by board", "aid to recipients, widows, children"], refs := [⟨UsLaw.Usc.T36.«s40506», "c/1", some 3⟩, ⟨UsLaw.Usc.T36.«s40506», "c/2", some 4⟩], quote := "income or assets of the corporation" }] },
-      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/1", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/2", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "corporation", what := "may pay approved expenses of officers", refs := [⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩], quote := "expenses of officers of the corporation" }] },
+      { loc := ⟨UsLaw.Usc.T36.«s40506», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "corporation", what := "may pay aid to Medal of Honor recipients, widows, or children", refs := [⟨UsLaw.Usc.T36.«s40506», "c", some 2⟩], quote := "appropriate aid to individuals to whom" }] },
       { loc := ⟨UsLaw.Usc.T36.«s40506», "d", some 5⟩, rules := [{ kind := .prohibition, who := "the corporation", what := "make loan to director, officer, or employee", quote := "may not make a loan to" },
         { kind := .penalty, who := "participating directors and officers", what := "jointly and severally liable for loan", cond := ["voting for, assenting, or participating"], quote := "jointly and severally liable to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }

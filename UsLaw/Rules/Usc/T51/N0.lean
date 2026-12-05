@@ -140,8 +140,8 @@ noncomputable def c_s20116 : Coverage :=
   { sec := UsLaw.Usc.T51.«s20116»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s20116», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "transmit annual report to Congress on US aeronautics and space activities", when := "May of each year", quote := "transmit to Congress in May" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s20116», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T51.«s20116», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s20116», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "include description of programmed activities and accomplishments in report", when := "in May of each year", quote := "comprehensive description of the programmed activities" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s20116», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "include evaluation of activities and accomplishments in report", when := "in May of each year", quote := "evaluation of such activities and accomplishments" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20116», "b", some 3⟩, rules := [{ kind := .duty, who := "President", what := "include legislative recommendations considered necessary or desirable in report", quote := "contain such recommendations for additional" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20116», "c", some 4⟩, rules := [{ kind := .prohibition, who := "President", what := "include national security classified information in report", exc := ["declassified by or under President authorization"], quote := "No information that has been" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
@@ -456,8 +456,8 @@ noncomputable def c_s20148 : Coverage :=
   { sec := UsLaw.Usc.T51.«s20148»,
     items := [
       { loc := ⟨UsLaw.Usc.T51.«s20148», "a", some 0⟩, rules := [{ kind := .permission, who := "Administration", what := "contract to indemnify provider against third party claims", cond := ["claims exceed insurance and under 50915 limit"], refs := [⟨UsLaw.Usc.T51.«s20148», "a/1", some 1⟩, ⟨UsLaw.Usc.T51.«s20148», "a/2", some 2⟩, ⟨UsLaw.Usc.T51.«s20148», "c/3", some 13⟩, ⟨UsLaw.Usc.T51.«s50915», "a/1/B", some 3⟩], quote := "contract between the Administration and a" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s20148», "a/1", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T51.«s20148», "a/2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s20148», "a/1", some 1⟩, rules := [{ kind := .effect, who := "contract indemnification", what := "applies only if claims exceed insurance or financial responsibility", refs := [⟨UsLaw.Usc.T51.«s20148», "c/3", some 13⟩], quote := "more than the amount of insurance" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s20148», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contract indemnification", what := "applies only if claims do not exceed specified amount", refs := [⟨UsLaw.Usc.T51.«s50915», "a/1/B", some 3⟩], quote := "not more than the amount specified in" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20148», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s20148», "b/1", some 4⟩, rules := [{ kind := .duty, who := "contract", what := "provide for notice of claim to United States", refs := [⟨UsLaw.Usc.T51.«s20148», "a", some 0⟩], quote := "notice to the United States of" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20148», "b/2", some 5⟩, rules := [{ kind := .duty, who := "contract", what := "provide for US defense control and settlement approval", refs := [⟨UsLaw.Usc.T51.«s20148», "a", some 0⟩], quote := "control of or assistance in the" }] },
@@ -512,7 +512,7 @@ noncomputable def c_s20148 : Coverage :=
 noncomputable def c_s20149 : Coverage :=
   { sec := UsLaw.Usc.T51.«s20149»,
     items := [
-      { loc := ⟨UsLaw.Usc.T51.«s20149», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s20149», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s20149», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "provide medical monitoring and diagnosis to former astronauts", quote := "medical monitoring and diagnosis of a" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20149», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "provide treatment to former astronauts for associated conditions", quote := "treatment of a former United States" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20149», "b", some 3⟩, rules := [] },
@@ -650,7 +650,7 @@ noncomputable def c_s20306 : Coverage :=
       { loc := ⟨UsLaw.Usc.T51.«s20306», "a/6/E", some 20⟩, rules := [{ kind := .procedure, who := "Administration", what := "obligate not less than $30,000,000 by FY2026 for Michoud improvements", when := "not later than fiscal year 2026", amt := "$30,000,000", quote := "$30,000,000 shall be obligated not later" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20306», "a/6/F", some 21⟩, rules := [{ kind := .procedure, who := "Administration", what := "obligate $85,000,000 for vehicle transfer and facility construction", amt := "$85,000,000", refs := [⟨UsLaw.Usc.T51.«s20306», "b", some 23⟩], quote := "$85,000,000 shall be obligated to carry" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20306», "a/7", some 22⟩, rules := [{ kind := .procedure, who := "Administration", what := "use $325,000,000 to fulfill contract number 80JSC024CA002", amt := "$325,000,000", quote := "$325,000,000 to fulfill contract number 80JSC024CA002" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s20306», "b", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s20306», "b", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s20306», "b/1", some 24⟩, rules := [{ kind := .duty, who := "Administrator", what := "identify qualifying space vehicle within 30 days of enactment", when := "not later than 30 days after", refs := [⟨UsLaw.Usc.T51.«s20306», "b/2", some 27⟩, ⟨UsLaw.Usc.T51.«s20306», "b/1/A", some 25⟩, ⟨UsLaw.Usc.T51.«s20306», "b/1/B", some 26⟩], quote := "Administrator shall identify a space vehicle" }] },
       { loc := ⟨UsLaw.Usc.T51.«s20306», "b/1/A", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s20306», "b/1/B", some 26⟩, rules := [] },
@@ -849,7 +849,7 @@ noncomputable def c_s30307 : Coverage :=
 noncomputable def c_s30308 : Coverage :=
   { sec := UsLaw.Usc.T51.«s30308»,
     items := [
-      { loc := ⟨UsLaw.Usc.T51.«s30308», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s30308», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s30308», "a/1", some 1⟩, rules := [{ kind := .definition, who := "commercial provider", what := "person providing space activities whose primary control is non-governmental", refs := [⟨UsLaw.Usc.T51.«s30308», "a", some 0⟩], quote := "person providing space transportation services or other" }] },
       { loc := ⟨UsLaw.Usc.T51.«s30308», "a/2", some 2⟩, rules := [{ kind := .definition, who := "State", what := "several States, DC, Puerto Rico, Virgin Islands, Guam, American Samoa, CNMI, possessions", refs := [⟨UsLaw.Usc.T51.«s30308», "a", some 0⟩], quote := "each of the several States of the" }] },
       { loc := ⟨UsLaw.Usc.T51.«s30308», "b", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "compare full cost accounting against commercial provider price", exc := ["otherwise required by law"], refs := [⟨UsLaw.Usc.T51.«s30308», "a/1", some 1⟩], quote := "compare the cost of the Administration engaging" }] }],
@@ -1016,9 +1016,9 @@ noncomputable def c_s31101 : Coverage :=
       { loc := ⟨UsLaw.Usc.T51.«s31101», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s31101», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Aerospace Safety Advisory Panel", what := "review safety studies and operations plans and make reports", quote := "review safety studies and operations plans" }] },
       { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Aerospace Safety Advisory Panel", what := "advise Administrator and Congress on facilities, safety standards, and culture", quote := "advise the Administrator and Congress with" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/A", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/B", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/C", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/A", some 5⟩, rules := [{ kind := .duty, who := "Panel", what := "advise Administrator and Congress on hazards of facilities and operations", quote := "hazards of proposed or existing facilities" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/B", some 6⟩, rules := [{ kind := .duty, who := "Panel", what := "advise Administrator and Congress on adequacy of safety standards", quote := "adequacy of proposed or existing safety standards" }] },
+      { loc := ⟨UsLaw.Usc.T51.«s31101», "c/2/C", some 7⟩, rules := [{ kind := .duty, who := "Panel", what := "advise Administrator and Congress on management and culture regarding safety", quote := "management and culture related to safety" }] },
       { loc := ⟨UsLaw.Usc.T51.«s31101», "c/3", some 8⟩, rules := [{ kind := .duty, who := "Aerospace Safety Advisory Panel", what := "perform other duties requested by Administrator", quote := "perform such other duties as the" }] },
       { loc := ⟨UsLaw.Usc.T51.«s31101», "d", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s31101», "d/1", some 10⟩, rules := [] },
@@ -1366,7 +1366,7 @@ noncomputable def c_s40308 : Coverage :=
       { loc := ⟨UsLaw.Usc.T51.«s40308», "b/4", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s40308», "b/5", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s40308», "c", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "make reasonable information, personnel, and administrative services available to panel", quote := "Administrator shall make available to the" }] },
-      { loc := ⟨UsLaw.Usc.T51.«s40308», "d", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T51.«s40308», "d", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T51.«s40308», "d/1", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "appoint voting members of space grant review panel", quote := "Administrator shall appoint the voting members" },
         { kind := .duty, who := "Administrator", what := "consider potential conflict of interest in appointing members", quote := "Administrator shall consider the potential conflict" }] },
       { loc := ⟨UsLaw.Usc.T51.«s40308», "d/2", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "select Chairman and Vice Chairman of panel", quote := "Administrator shall select one voting member" },

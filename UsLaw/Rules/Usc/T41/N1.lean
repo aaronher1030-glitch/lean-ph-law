@@ -64,9 +64,9 @@ noncomputable def c_s3506 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s3506», "c/4", some 10⟩, rules := [{ kind := .effect, who := "prime contractor or subcontractor", what := "failure to submit required certification is not a defense to price adjustment", refs := [⟨UsLaw.Usc.T41.«s3506», "a", some 0⟩], quote := "It is not a defense to an" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3506», "d", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s3506», "d/1", some 12⟩, rules := [{ kind := .right, who := "contractor", what := "offset amount against contract price adjustment", cond := ["contractor certifies entitlement", "proves data available before agreed date and not submitted"], refs := [⟨UsLaw.Usc.T41.«s3506», "a", some 0⟩, ⟨UsLaw.Usc.T41.«s3506», "a/2", some 2⟩, ⟨UsLaw.Usc.T41.«s3506», "d/2", some 15⟩], quote := "contractor shall be allowed to offset" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/1/A", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/1/B", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/2", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/1/A", some 13⟩, rules := [{ kind := .right, who := "contractor", what := "offset amount against price adjustment", cond := ["contractor certifies entitlement and proves data availability"], refs := [⟨UsLaw.Usc.T41.«s3506», "d/1/B", some 14⟩], quote := "allowed to offset an amount against" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T41.«s3506», "d/2", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s3506», "d/2/A", some 16⟩, rules := [{ kind := .prohibition, who := "contractor", what := "offset amount against contract price adjustment", cond := ["certification was known to be false when signed"], refs := [⟨UsLaw.Usc.T41.«s3506», "d/1", some 12⟩], quote := "contractor shall not be allowed to offset" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3506», "d/2/B", some 17⟩, rules := [{ kind := .prohibition, who := "contractor", what := "offset amount against contract price adjustment", cond := ["Government proves submission would not have increased price"], refs := [⟨UsLaw.Usc.T41.«s3506», "d/1", some 12⟩, ⟨UsLaw.Usc.T41.«s3506», "a/2", some 2⟩], quote := "contractor shall not be allowed to offset" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
@@ -74,10 +74,10 @@ noncomputable def c_s3506 : Coverage :=
 noncomputable def c_s3507 : Coverage :=
   { sec := UsLaw.Usc.T41.«s3507»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s3507», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s3507», "a", some 0⟩, rules := [{ kind := .penalty, who := "contractor", what := "liable for interest on overpayment due to defective data", refs := [⟨UsLaw.Usc.T41.«s3507», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T41.«s3507», "a/1/B", some 3⟩], quote := "contractor shall be liable to the" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3507», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "contractor", what := "liable for interest on overpayment from payment date to repayment date", cond := ["overpayment due to submission of defective cost or pricing data"], amt := "rate under IRC section 6621", refs := [⟨UsLaw.Usc.T26.«s6621», "", none⟩, ⟨UsLaw.Usc.T41.«s3507», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T41.«s3507», "a/1/B", some 3⟩], quote := "contractor shall be liable to the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s3507», "a/1/A", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s3507», "a/1/B", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s3507», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "interest", what := "computed from overpayment date until contractor repays overpayment amount", quote := "for the period beginning on the" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s3507», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "interest rate", what := "current rate prescribed by Secretary of Treasury under section 6621", refs := [⟨UsLaw.Usc.T26.«s6621», "", none⟩], quote := "current rate prescribed by the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3507», "a/2", some 4⟩, rules := [{ kind := .penalty, who := "contractor", what := "liable for additional amount equal to overpayment", cond := ["submission of defective data was knowing"], amt := "amount of the overpayment", quote := "for an additional amount equal to" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3507», "b", some 5⟩, rules := [{ kind := .effect, who := "contractor", what := "liability not affected by refusal to submit required certification", quote := "Any liability under this section of a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -173,7 +173,7 @@ noncomputable def c_s3707 : Coverage :=
 noncomputable def c_s3708 : Coverage :=
   { sec := UsLaw.Usc.T41.«s3708»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s3708», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s3708», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "a/1", some 1⟩, rules := [{ kind := .duty, who := "procuring activity", what := "establish protest file and provide reasonable access to actual or prospective offerors", cond := ["protest filed under title 31 chapter 35 subchapter V", "actual or prospective offeror requests"], quote := "file of the protest shall be established" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "a/2", some 2⟩, rules := [{ kind := .permission, who := "procuring activity", what := "redact exempt information in protest file", exc := ["applicable protective order provides otherwise"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T41.«s3708», "a/1", some 1⟩], quote := "Information exempt from disclosure under [ref] may" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "b", some 3⟩, rules := [] },
@@ -343,7 +343,7 @@ noncomputable def c_s4105 : Coverage :=
   { sec := UsLaw.Usc.T41.«s4105»,
     items := [
       { loc := ⟨UsLaw.Usc.T41.«s4105», "a", some 0⟩, rules := [{ kind := .definition, who := "advisory and assistance services", what := "has same meaning given in referenced section", quote := "term “advisory and assistance services” has" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s4105», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s4105», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "b/1", some 2⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "enter into task order contract for advisory and assistance services", quote := "head of an executive agency may enter" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "enter into advisory task order contract only under this section", quote := "services only under this section." }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "c", some 4⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "task order contract period must not exceed 5 years", exc := ["longer period specifically authorized in law"], amt := "5 years", quote := "may not exceed 5 years unless" }] },
@@ -386,8 +386,8 @@ noncomputable def c_s4106 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s4106», "d/2", some 11⟩, rules := [{ kind := .duty, who := "executive agency", what := "provide reasonable time to submit proposal", refs := [⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "reasonable period of time to provide" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4106», "d/3", some 12⟩, rules := [{ kind := .duty, who := "executive agency", what := "disclose significant evaluation factors, subfactors, and relative importance", refs := [⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "disclosure of the significant factors and" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4106», "d/4", some 13⟩, rules := [{ kind := .duty, who := "executive agency", what := "document basis for award and relative importance of factors", cond := ["award on best value basis"], refs := [⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s4106», "d/4/A", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s4106», "d/4/B", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s4106», "d/4/A", some 14⟩, rules := [{ kind := .duty, who := "executive agency", what := "provide written statement documenting the basis for the award", cond := ["award made on best value basis"], scope := "orders in excess of $5,000,000", refs := [⟨UsLaw.Usc.T41.«s4106», "c", some 4⟩, ⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "the basis for the award; and" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s4106», "d/4/B", some 15⟩, rules := [{ kind := .duty, who := "executive agency", what := "document relative importance of quality and price or cost factors", cond := ["award made on best value basis"], scope := "orders in excess of $5,000,000", refs := [⟨UsLaw.Usc.T41.«s4106», "c", some 4⟩, ⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "the relative importance of quality and price" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4106», "d/5", some 16⟩, rules := [{ kind := .duty, who := "executive agency", what := "provide opportunity for post-award debriefing", refs := [⟨UsLaw.Usc.T41.«s4106», "d", some 9⟩], quote := "opportunity for a post-award debriefing consistent" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4106», "e", some 17⟩, rules := [{ kind := .duty, who := "task or delivery order", what := "include statement of work clearly specifying tasks or property", quote := "task or delivery order shall include" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4106», "f", some 18⟩, rules := [] },
@@ -933,7 +933,7 @@ noncomputable def c_s4714 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s4714», "a/3/B/ii/II", some 13⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "ensure hiring activities under regulations comply with civil rights", refs := [⟨UsLaw.Usc.T41.«s4714», "a/3/B/i", some 10⟩], quote := "ensure that all hiring activities conducted" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4714», "b", some 14⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "establish and publish complaint procedures regarding contractor compliance", refs := [⟨UsLaw.Usc.T41.«s4714», "a/1/B", some 3⟩], quote := "shall establish and publish procedures under" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4714», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T41.«s4714», "c/1", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s4714», "c/1", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s4714», "c/1/A", some 17⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "notify contractor of first violation determination", refs := [⟨UsLaw.Usc.T41.«s4714», "a/1/B", some 3⟩], quote := "notify the contractor;" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4714», "c/1/B", some 18⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "provide 30 days for contractor to appeal", when := "within 30 days after notification", refs := [⟨UsLaw.Usc.T41.«s4714», "c/1/A", some 17⟩], quote := "provide 30 days after such notification" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4714», "c/1/C", some 19⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "issue written warning describing violation and subsequent remedies", refs := [⟨UsLaw.Usc.T41.«s4714», "a/1/B", some 3⟩], quote := "issue a written warning to the" }] },
@@ -983,7 +983,9 @@ noncomputable def c_s6102 : Coverage :=
 noncomputable def c_s6103 : Coverage :=
   { sec := UsLaw.Usc.T41.«s6103»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s6103», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T41.«s6103», "", none⟩, rules := [{ kind := .duty, who := "procuring agency", what := "notify responding parties of bid opening time and place", when := "proposals for supplies have been solicited", quote := "parties responding to the solicitation shall be" },
+        { kind := .right, who := "responding parties", what := "be permitted to be present in person or by attorney", when := "at the opening of the bids", quote := "be permitted to be present either" },
+        { kind := .duty, who := "procuring agency", what := "make a record of each bid", when := "at time and place of opening bids", quote := "A record of each bid shall be" }] }],
     worded := [none] }
 
 noncomputable def c_s6301 : Coverage :=
@@ -996,14 +998,16 @@ noncomputable def c_s6301 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s6301», "b/1/B", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s6301», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "defined Secretary", what := "authorized to contract for specified necessities without prior law/appropriation", refs := [⟨UsLaw.Usc.T41.«s6301», "a", some 0⟩, ⟨UsLaw.Usc.T41.«s6301», "b/1", some 2⟩], quote := "does not apply to a contract" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6301», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "defined Secretary", what := "contract or purchase may not exceed current year necessities", refs := [⟨UsLaw.Usc.T41.«s6301», "b/2", some 5⟩], quote := "may not exceed the necessities of" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s6301», "b/4", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s6301», "b/4", some 7⟩, rules := [{ kind := .duty, who := "defined Secretary", what := "immediately advise Congress when authority is exercised under this subsection", when := "authority is exercised under this subsection", scope := "this subsection", quote := "defined Secretary shall immediately advise Congress" },
+        { kind := .duty, who := "defined Secretary", what := "report quarterly on estimated obligations incurred pursuant to this authority", scope := "this subsection", quote := "defined Secretary shall report quarterly on" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6301», "c", some 8⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "purchase land unless authorized by law", quote := "Land may not be purchased by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s6302 : Coverage :=
   { sec := UsLaw.Usc.T41.«s6302»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s6302», "", none⟩, rules := [], read := false }],
+      { loc := ⟨UsLaw.Usc.T41.«s6302», "", none⟩, rules := [{ kind := .permission, who := "Secretary of the Army", what := "enter contracts and incur obligations for one year of fuel", cond := ["Secretary believes in interest of United States"], quote := "may enter into contracts and incur obligations" },
+        { kind := .permission, who := "Secretary of the Army", what := "use current or following fiscal year appropriations for delivered supplies", quote := "may be used to pay for supplies" }] }],
     worded := [none] }
 
 noncomputable def c_s6303 : Coverage :=
@@ -1091,14 +1095,14 @@ noncomputable def c_s6310 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "not use funds to procure US flag not 100% US made", exc := ["excepted under subsections (b) through (d)"], refs := [⟨UsLaw.Usc.T41.«s6310», "b", some 1⟩, ⟨UsLaw.Usc.T41.«s6310», "c", some 2⟩, ⟨UsLaw.Usc.T41.«s6310», "d", some 6⟩], quote := "funds appropriated or otherwise available to an" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "b", some 1⟩, rules := [{ kind := .exemption, who := "a", what := "not apply if agency head determines quality/quantity unavailable at market price", refs := [⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩], quote := "does not apply to the extent that" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s6310», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s6310», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "a", what := "not apply to procurements by vessels in foreign waters", refs := [⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩], quote := "Procurements by vessels in foreign waters" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "a", what := "not apply to procurements for resale in military commissary or exchange", refs := [⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩], quote := "Procurements for resale purposes in any" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "a", what := "not apply to procurements for amounts less than simplified acquisition threshold", refs := [⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩], quote := "Procurements for amounts less than the" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s6310», "d", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s6310», "d", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "d/1", some 7⟩, rules := [{ kind := .power, who := "President", what := "waive requirement in subsection (a) to comply with trade agreement", refs := [⟨UsLaw.Usc.T41.«s6310», "a", some 0⟩], quote := "may waive the requirement in subsection (a)" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "d/2", some 8⟩, rules := [{ kind := .duty, who := "President", what := "publish notice of waiver in Federal Register", when := "within 30 days after granting waiver", refs := [⟨UsLaw.Usc.T41.«s6310», "d/1", some 7⟩], quote := "shall publish a notice of the waiver" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s6310», "e", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s6310», "e", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "e/1", some 10⟩, rules := [{ kind := .definition, who := "agency", what := "executive agency as defined in section 133", quote := "has the meaning given the term “executive" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6310», "e/2", some 11⟩, rules := [{ kind := .definition, who := "simplified acquisition threshold", what := "meaning given that term in section 134", quote := "has the meaning given that term in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
@@ -1270,7 +1274,7 @@ noncomputable def c_s6705 : Coverage :=
   { sec := UsLaw.Usc.T41.«s6705»,
     items := [
       { loc := ⟨UsLaw.Usc.T41.«s6705», "a", some 0⟩, rules := [{ kind := .penalty, who := "responsible party", what := "is liable for deductions, rebates, refunds, or underpayments", refs := [⟨UsLaw.Usc.T41.«s6703», "1", some 0⟩, ⟨UsLaw.Usc.T41.«s6703», "2", some 1⟩, ⟨UsLaw.Usc.T41.«s6704», "", none⟩], quote := "is liable for an amount equal" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s6705», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s6705», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s6705», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Federal Government", what := "may withhold underpaid amounts from accrued contract payments", refs := [⟨UsLaw.Usc.T41.«s6705», "a", some 0⟩], quote := "may be withheld from accrued payments" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6705», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Federal Government", what := "may bring action against contractor, subcontractor, or sureties for underpayment", cond := ["accrued payments withheld are insufficient"], quote := "Federal Government may bring action against" }] },
       { loc := ⟨UsLaw.Usc.T41.«s6705», "c", some 4⟩, rules := [{ kind := .power, who := "Federal agency", what := "may cancel contract on written notice and make completion arrangements", cond := ["violation of contract stipulation is found"], quote := "may cancel the contract on written" }] },
@@ -1356,7 +1360,7 @@ noncomputable def c_s7103 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s7103», "b/1/D", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s7103», "b/2", some 14⟩, rules := [{ kind := .permission, who := "authorized individual", what := "may execute claim certification", refs := [⟨UsLaw.Usc.T41.«s7103», "b/1", some 9⟩], quote := "may be executed by an individual" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7103», "b/3", some 15⟩, rules := [{ kind := .duty, who := "court or agency board", what := "must require defective certification to be corrected before final judgment", refs := [⟨UsLaw.Usc.T41.«s7103», "b/1", some 9⟩], quote := "shall require a defective certification to" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s7103», "c", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s7103», "c", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s7103», "c/1", some 17⟩, rules := [{ kind := .prohibition, who := "agency head", what := "must not settle, compromise, pay, or adjust claim involving fraud", quote := "does not authorize an agency head" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7103», "c/2", some 18⟩, rules := [{ kind := .penalty, who := "contractor", what := "is liable for unsupported claim part and review costs for fraud", when := "determined within 6 years of commission", refs := [⟨UsLaw.Usc.T41.«s7101», "9", some 18⟩], quote := "contractor is liable to the Federal" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7103», "d", some 19⟩, rules := [{ kind := .duty, who := "contracting officer", what := "must issue decision in writing and furnish copy to contractor", quote := "contracting officer shall issue a decision" }] },
@@ -1398,7 +1402,7 @@ noncomputable def c_s7105 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s7105», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "appoint board members having 5 years public contract experience", quote := "Members of the Armed Services Board shall be selected" },
         { kind := .duty, who := "Secretary of Defense", what := "designate chairman and vice chairman from appointed members", quote := "shall designate the chairman and vice chairman" },
         { kind := .effect, who := "members of Armed Services Board", what := "receive compensation determined under reference", quote := "Compensation for the chairman, vice chairman, and other" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s7105», "b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s7105», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s7105», "b/1", some 4⟩, rules := [{ kind := .establishment, who := "Civilian Board of Contract Appeals", what := "established in General Services Administration", quote := "There is established in the General Services Administration" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7105», "b/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s7105», "b/2/A", some 6⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "appoint Civilian Board members from applicant register", quote := "consists of members appointed by the Administrator" },
@@ -1469,9 +1473,9 @@ noncomputable def c_s7107 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s7107», "b", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s7107», "b/1", some 9⟩, rules := [{ kind := .effect, who := "decision of agency board on question of law", what := "not final or conclusive on judicial appeal", refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩], quote := "on a question of law is not final" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2", some 10⟩, rules := [{ kind := .effect, who := "decision of agency board on question of fact", what := "final and conclusive on appeal unless arbitrary or unsupported", refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩, ⟨UsLaw.Usc.T41.«s7107», "b/2/A", some 11⟩, ⟨UsLaw.Usc.T41.«s7107», "b/2/B", some 12⟩, ⟨UsLaw.Usc.T41.«s7107», "b/2/C", some 13⟩], quote := "on a question of fact is final and" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/A", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/B", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/C", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/A", some 11⟩, rules := [{ kind := .effect, who := "agency board factual decision", what := "not final and may be set aside", cond := ["fraudulent, arbitrary, or capricious"], refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩], quote := "fraudulent, arbitrary, or capricious;" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/B", some 12⟩, rules := [{ kind := .effect, who := "agency board factual decision", what := "not final and may be set aside", cond := ["so grossly erroneous as to necessarily imply bad faith"], refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩], quote := "so grossly erroneous as to necessarily" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s7107», "b/2/C", some 13⟩, rules := [{ kind := .effect, who := "agency board factual decision", what := "not final and may be set aside", cond := ["not supported by substantial evidence"], refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩], quote := "not supported by substantial evidence." }] },
       { loc := ⟨UsLaw.Usc.T41.«s7107», "c", some 14⟩, rules := [{ kind := .power, who := "court", what := "render judgment and remand case to agency board or agency", refs := [⟨UsLaw.Usc.T41.«s7107», "a", some 0⟩], quote := "may render an opinion and judgment and remand" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7107», "d", some 15⟩, rules := [{ kind := .power, who := "United States Court of Federal Claims", what := "consolidate actions from one contract or transfer among boards", quote := "may order the consolidation of the actions in" }] },
       { loc := ⟨UsLaw.Usc.T41.«s7107», "e", some 16⟩, rules := [{ kind := .power, who := "court", what := "enter judgment as to fewer than all claims or parties", quote := "may enter a judgment as to one or" }] },
@@ -1511,8 +1515,8 @@ noncomputable def c_s8101 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/3", some 3⟩, rules := [{ kind := .definition, who := "conviction", what := "finding of guilt or sentence by judicial body for drug statute", quote := "finding of guilt (including a plea of" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/4", some 4⟩, rules := [{ kind := .definition, who := "criminal drug statute", what := "criminal statute involving manufacture, distribution, dispensation, use, or possession", quote := "criminal statute involving manufacture, distribution, dispensation" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/5", some 5⟩, rules := [{ kind := .definition, who := "drug-free workplace", what := "entity work site where unlawful drug conduct is prohibited", refs := [⟨UsLaw.Usc.T41.«s8101», "a/5/A", some 6⟩, ⟨UsLaw.Usc.T41.«s8101», "a/5/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s8101», "a/5/A", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8101», "a/5/B", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s8101», "a/5/A", some 6⟩, rules := [{ kind := .definition, who := "drug-free workplace", what := "site of entity for work on specified contract or grant", refs := [⟨UsLaw.Usc.T41.«s8102», "", none⟩, ⟨UsLaw.Usc.T41.«s8103», "", none⟩], quote := "for the performance of work done" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s8101», "a/5/B", some 7⟩, rules := [{ kind := .definition, who := "drug-free workplace", what := "site prohibiting unlawful controlled substance activities under Anti-Drug Abuse Act", quote := "at which employees of the entity are" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/6", some 8⟩, rules := [{ kind := .definition, who := "employee", what := "contractor or grantee employee directly engaged in contract or grant", refs := [⟨UsLaw.Usc.T41.«s8102», "", none⟩, ⟨UsLaw.Usc.T41.«s8103», "", none⟩], quote := "employee of a contractor or grantee directly" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/7", some 9⟩, rules := [{ kind := .definition, who := "Federal agency", what := "agency as defined in reference", quote := "agency as defined in" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8101», "a/8", some 10⟩, rules := [{ kind := .definition, who := "grantee", what := "unit of person responsible for performance under grant", quote := "department, division, or other unit of a" }] },
@@ -1527,21 +1531,21 @@ noncomputable def c_s8102 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "publish workplace statement prohibiting controlled substances and specifying penalties", quote := "publishing a statement notifying employees that the unlawful" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "establish drug-free awareness program informing employees of workplace drug policies", refs := [⟨UsLaw.Usc.T41.«s8102», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/B/ii", some 5⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iii", some 6⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iv", some 7⟩], quote := "establishing a drug-free awareness program to inform" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/i", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/ii", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iii", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iv", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/ii", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "inform employees about policy of maintaining a drug-free workplace", quote := "the person’s policy of maintaining a" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iii", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "inform employees about drug counseling, rehabilitation, and assistance programs", quote := "available drug counseling, rehabilitation, and employee" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/B/iv", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "inform employees about penalties for drug abuse violations", quote := "the penalties that may be imposed" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/C", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "provide contract employees copy of drug-free workplace statement", refs := [⟨UsLaw.Usc.T41.«s8102», "a/1/A", some 2⟩], quote := "making it a requirement that each employee" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/D", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "notify employee in statement of contract employment drug conditions", refs := [⟨UsLaw.Usc.T41.«s8102», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/D/i", some 10⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/D/ii", some 11⟩], quote := "notifying the employee in the statement required" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/D/i", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/D/ii", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/D/ii", some 11⟩, rules := [{ kind := .duty, who := "employee", what := "notify employer of workplace criminal drug conviction within 5 days", when := "no later than 5 days after conviction", quote := "notify the employer of any criminal drug" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/E", some 12⟩, rules := [{ kind := .duty, who := "contractor", what := "notify contracting agency within 10 days of conviction notice", when := "within 10 days of notice", refs := [⟨UsLaw.Usc.T41.«s8102», "a/1/D/ii", some 11⟩], quote := "notifying the contracting agency within 10 days" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/F", some 13⟩, rules := [{ kind := .duty, who := "contractor", what := "impose sanction on or require rehabilitation of convicted employee", quote := "imposing a sanction on, or requiring the" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/1/G", some 14⟩, rules := [{ kind := .duty, who := "contractor", what := "make good faith effort to maintain drug-free workplace", refs := [⟨UsLaw.Usc.T41.«s8102», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/C", some 8⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/D", some 9⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/E", some 12⟩, ⟨UsLaw.Usc.T41.«s8102», "a/1/F", some 13⟩], quote := "making a good faith effort to continue" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "a/2", some 15⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "contract with individual unless individual agrees not to engage in drugs", quote := "shall not make a contract with an individual" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "b", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "b/1", some 17⟩, rules := [{ kind := .power, who := "head of Federal agency", what := "suspend payments, terminate contract, or suspend/debar contractor", cond := ["requirements violated or workplace drug convictions show bad faith"], refs := [⟨UsLaw.Usc.T41.«s8102», "b/1/A", some 18⟩, ⟨UsLaw.Usc.T41.«s8102», "b/1/B", some 19⟩], quote := "Payment under a contract awarded by a Federal" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "b/1/A", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T41.«s8102», "b/1/B", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "b/1/A", some 18⟩, rules := [{ kind := .penalty, who := "Federal agency head", what := "suspend payments, terminate contract, or suspend or debar contractor", cond := ["contractor violates subsection (a)(1)(A), (B), (C), (D), (E), or (F)"], refs := [⟨UsLaw.Usc.T41.«s8102», "a/1", some 1⟩], quote := "the contractor is violating, or has violated," }] },
+      { loc := ⟨UsLaw.Usc.T41.«s8102», "b/1/B", some 19⟩, rules := [{ kind := .penalty, who := "Federal agency head", what := "suspend payments, terminate contract, or suspend or debar contractor", cond := ["employee drug convictions indicate failure to make good faith effort"], refs := [⟨UsLaw.Usc.T41.«s8102», "a", some 0⟩], quote := "the number of employees of the contractor" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "b/2", some 20⟩, rules := [{ kind := .duty, who := "contracting officer", what := "initiate action upon determining cause for suspension, termination, or debarment", quote := "shall initiate an appropriate action, to be" },
         { kind := .duty, who := "Federal Acquisition Regulation", what := "include rules providing notice and opportunity to respond in proceedings", quote := "Federal Acquisition Regulation shall be revised to include" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8102», "b/3", some 21⟩, rules := [{ kind := .effect, who := "debarred contractor or individual", what := "ineligible for federal contract award or procurement participation", amt := "<= 5 years", quote := "ineligible for award of a contract by a" }] }],
@@ -1626,7 +1630,7 @@ noncomputable def c_s8302 : Coverage :=
 noncomputable def c_s8303 : Coverage :=
   { sec := UsLaw.Usc.T41.«s8303»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s8303», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T41.«s8303», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s8303», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "require contract provision to use only unmanufactured domestic articles and materials", scope := "public building or work contracts", quote := "contractor, subcontractors, material men, or suppliers" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8303», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "require contract provision to use only manufactured domestic articles and supplies", scope := "public building or work contracts", quote := "manufactured articles, materials, and supplies that" }] },
       { loc := ⟨UsLaw.Usc.T41.«s8303», "b", some 3⟩, rules := [] },

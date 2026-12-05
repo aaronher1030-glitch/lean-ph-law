@@ -11,6 +11,23 @@ import UsLaw.Usc.T50.S3
 namespace UsLaw.Rules.Usc.T50.N5
 open UsLaw
 
+noncomputable def c_s3369b : Coverage :=
+  { sec := UsLaw.Usc.T50.«s3369b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "a/1", some 1⟩, rules := [{ kind := .definition, who := "covered institution of higher education", what := "institution receiving Federal funds for any purpose", scope := "this section", quote := "institution described in [ref] that receives" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "a/2", some 2⟩, rules := [{ kind := .definition, who := "sensitive research subject", what := "research subject funded by NIP or deemed agency", scope := "this section", refs := [⟨UsLaw.Usc.T50.«s3369b», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T50.«s3369b», "a/2/B", some 4⟩], quote := "subject of research that is carried" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "b", some 5⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "provide annual briefing on risks to research", when := "not later than 180 days after December 20, 2019; annually thereafter", refs := [⟨UsLaw.Usc.T50.«s3369b», "c", some 6⟩], quote := "provide to congressional intelligence committees a" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "c/1", some 7⟩, rules := [{ kind := .other, who := "Director of National Intelligence", what := "include list of sensitive research subjects", quote := "list of sensitive research subjects that" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "c/2", some 8⟩, rules := [{ kind := .other, who := "Director of National Intelligence", what := "include list of threatening foreign entities", quote := "list of foreign entities, including governments" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "c/3", some 9⟩, rules := [{ kind := .other, who := "Director of National Intelligence", what := "include list of foreign pressure attempts on institutions", quote := "list of any known or suspected" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "c/4", some 10⟩, rules := [{ kind := .other, who := "Director of National Intelligence", what := "include recommendations for academic and IC collaboration", quote := "Recommendations for collaboration between covered institutions" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3369b», "d", some 11⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "notify intelligence committees of list changes", when := "not later than 30 days after identifying change", refs := [⟨UsLaw.Usc.T50.«s3369b», "c/1", some 7⟩, ⟨UsLaw.Usc.T50.«s3369b», "c/2", some 8⟩], quote := "notify the congressional intelligence committees of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
 noncomputable def c_s3369c : Coverage :=
   { sec := UsLaw.Usc.T50.«s3369c»,
     items := [
@@ -96,7 +113,7 @@ noncomputable def c_s3370b : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/1/C", some 4⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "House Energy and Commerce, Armed Services, Foreign Affairs, and Appropriations Committees", refs := [⟨UsLaw.Usc.T50.«s3370b», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/1/B", some 3⟩], quote := "the Committee on Energy and Commerce," }] },
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/A", some 6⟩, rules := [{ kind := .definition, who := "foreign commercial threat", what := "rare item or service controlled by competitor providing leverage over recipient", refs := [⟨UsLaw.Usc.T50.«s3370b», "a/2/B", some 7⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/3", some 11⟩], quote := "The term “foreign commercial threat” means" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/B", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/B", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/i", some 8⟩, rules := [{ kind := .duty, who := "Working Group", what := "consider whether competitor could withhold rare commercial item or service", refs := [⟨UsLaw.Usc.T50.«s3370b», "a/2/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/ii", some 9⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/iii", some 10⟩, ⟨UsLaw.Usc.T50.«s3370b», "b/1", some 13⟩], quote := "withhold, or threaten to withhold, the" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/ii", some 9⟩, rules := [{ kind := .duty, who := "Working Group", what := "consider whether competitor could create reliance on rare item or service", refs := [⟨UsLaw.Usc.T50.«s3370b», "a/2/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/i", some 8⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/iii", some 10⟩, ⟨UsLaw.Usc.T50.«s3370b», "b/1", some 13⟩], quote := "create reliance on the rare commercial" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/iii", some 10⟩, rules := [{ kind := .duty, who := "Working Group", what := "consider whether rare commercial item or service easily replaced", refs := [⟨UsLaw.Usc.T50.«s3370b», "a/2/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/i", some 8⟩, ⟨UsLaw.Usc.T50.«s3370b», "a/2/B/ii", some 9⟩, ⟨UsLaw.Usc.T50.«s3370b», "b/1", some 13⟩], quote := "have its rare commercial item or" }] },
@@ -534,7 +551,7 @@ noncomputable def c_s3383 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3383», "f/1", some 27⟩, rules := [{ kind := .effect, who := "National Threat Identification and Prioritization Assessment", what := "not effective until approved by President", refs := [⟨UsLaw.Usc.T50.«s3383», "e/1", some 5⟩], quote := "shall not go into effect until" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3383», "f/2", some 28⟩, rules := [{ kind := .effect, who := "National Counterintelligence Strategy", what := "not effective until approved by President", refs := [⟨UsLaw.Usc.T50.«s3383», "e/2", some 6⟩], quote := "shall not go into effect until" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3383», "f/3", some 29⟩, rules := [{ kind := .duty, who := "Director of the National Counterintelligence and Security Center", what := "submit approved assessments and strategies to congressional intelligence committees", refs := [⟨UsLaw.Usc.T50.«s3383», "f/4", some 30⟩], quote := "shall submit to the congressional intelligence" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3383», "f/4", some 30⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3383», "f/4", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3383», "f/4/A", some 31⟩, rules := [{ kind := .definition, who := "congressional intelligence committees", what := "Select Committee on Intelligence of the Senate", scope := "f", quote := "the Select Committee on Intelligence of" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3383», "f/4/B", some 32⟩, rules := [{ kind := .definition, who := "congressional intelligence committees", what := "Permanent Select Committee on Intelligence of the House", scope := "f", quote := "the Permanent Select Committee on Intelligence" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3383», "g", some 33⟩, rules := [] },
@@ -550,7 +567,7 @@ noncomputable def c_s3383 : Coverage :=
 noncomputable def c_s3384 : Coverage :=
   { sec := UsLaw.Usc.T50.«s3384»,
     items := [
-      { loc := ⟨UsLaw.Usc.T50.«s3384», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3384», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3384», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Agriculture", scope := "§", quote := "“Department” means the Department of Agriculture" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3384», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", scope := "§", quote := "“Secretary” means the Secretary of Agriculture" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3384», "b", some 3⟩, rules := [] },
@@ -1331,8 +1348,8 @@ noncomputable def c_s3521 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3521», "f/2", some 29⟩, rules := [{ kind := .power, who := "Director", what := "obligate and expend collected fees for equipment and system improvements", refs := [⟨UsLaw.Usc.T50.«s3521», "f/1", some 28⟩], quote := "The Director may obligate and expend" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3521», "g", some 30⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3521», "g/1", some 31⟩, rules := [{ kind := .power, who := "Director of CIA and Director of OMB", what := "jointly terminate program and Fund and dispose of assets", refs := [⟨UsLaw.Usc.T50.«s3521», "g/2", some 34⟩], quote := "may terminate the program under this section" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3521», "g/1/A", some 32⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s3521», "g/1/B", some 33⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3521», "g/1/A", some 32⟩, rules := [{ kind := .power, who := "Director of the CIA and Director of the OMB", what := "terminate program and Fund jointly at any time", refs := [⟨UsLaw.Usc.T50.«s3521», "g/2", some 34⟩], quote := "may terminate the program under this" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3521», "g/1/B", some 33⟩, rules := [{ kind := .duty, who := "Director of the CIA and Director of the OMB", what := "provide for disposition of personnel assets liabilities and funds", when := "upon termination", refs := [⟨UsLaw.Usc.T50.«s3521», "g/2", some 34⟩], quote := "shall provide for the disposition of" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3521», "g/2", some 34⟩, rules := [{ kind := .prohibition, who := "Director of CIA and Director of OMB", what := "undertake termination action until 60 days after joint notice to committees", refs := [⟨UsLaw.Usc.T50.«s3521», "g/1", some 31⟩], quote := "may not undertake any action under paragraph" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
@@ -1613,8 +1630,8 @@ noncomputable def c_s3530 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/A/ii", some 8⟩, rules := [{ kind := .duty, who := "Office", what := "provide advice and assistance regarding mental health and care access", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1", some 5⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3530», "d", some 22⟩], quote := "mental health and access to mental" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/A/iii", some 9⟩, rules := [{ kind := .duty, who := "Office", what := "provide advice and assistance regarding other related programs and benefits", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1", some 5⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3530», "d", some 22⟩], quote := "other related programs and benefits for" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/B", some 10⟩, rules := [{ kind := .duty, who := "Office", what := "assist individuals applying for and navigating US Government benefits", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1", some 5⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/B/i", some 11⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/B/ii", some 12⟩], quote := "assisting such individuals who are applying" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/B/i", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/B/ii", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/B/i", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "assist individuals applying for health care and benefits described", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1/A", some 6⟩], quote := "health care and benefits described in" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/B/ii", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "assist individuals applying for statutory benefits furnished", quote := "benefits furnished pursuant to" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/C", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/C/i", some 14⟩, rules := [{ kind := .duty, who := "Office", what := "maintain and make available list of experienced physicians and providers", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1", some 5⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/C", some 13⟩, ⟨UsLaw.Usc.T50.«s3530», "d", some 22⟩], quote := "list of physicians and mental health" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/1/C/ii", some 15⟩, rules := [{ kind := .duty, who := "Office", what := "maintain and make available list of experienced chaplains and religious counselors", refs := [⟨UsLaw.Usc.T50.«s3530», "c/1", some 5⟩, ⟨UsLaw.Usc.T50.«s3530», "c/1/C", some 13⟩, ⟨UsLaw.Usc.T50.«s3530», "d", some 22⟩], quote := "list of chaplains and religious counselors" }] },
@@ -1626,7 +1643,7 @@ noncomputable def c_s3530 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3530», "c/3/B", some 21⟩, rules := [{ kind := .power, who := "Director", what := "prescribe confidentiality regulations and submit to specified committees", when := "not later than 30 days after prescribing", quote := "Director may prescribe regulations regarding the" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "d", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "d/1", some 23⟩, rules := [{ kind := .right, who := "individual described in paragraph (2)", what := "receive Office service at the election of the individual", refs := [⟨UsLaw.Usc.T50.«s3530», "d/2", some 24⟩], quote := "individual described in paragraph (2) may" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3530», "d/2", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3530», "d/2", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "d/2/A", some 25⟩, rules := [{ kind := .definition, who := "eligible individual", what := "current or former officer or employee of the Agency", refs := [⟨UsLaw.Usc.T50.«s3530», "d/1", some 23⟩, ⟨UsLaw.Usc.T50.«s3530», "d/2", some 24⟩], quote := "current or former officer or employee" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3530», "d/2/B", some 26⟩, rules := [{ kind := .definition, who := "eligible individual", what := "individual affiliated with the Agency, as determined by the Director", refs := [⟨UsLaw.Usc.T50.«s3530», "d/1", some 23⟩, ⟨UsLaw.Usc.T50.«s3530», "d/2", some 24⟩], quote := "individual affiliated with the Agency, as" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
@@ -2080,7 +2097,7 @@ noncomputable def c_s3713 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/1/A", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/1/B", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3713», "b/2", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3713», "b/2", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "obligate or expend funds for covered activities", cond := ["Secretary of State and Secretary of Energy concur"], refs := [⟨UsLaw.Usc.T50.«s3713», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3713», "c", some 12⟩], quote := "the Secretary of State and the" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/3", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/3/A", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3713», "b/3/B", some 9⟩, rules := [] },
@@ -2328,7 +2345,7 @@ noncomputable def c_s3803 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3803», "g", some 14⟩, rules := [{ kind := .duty, who := "National Security Council", what := "periodically advise Selective Service Director and coordinate volunteer advisory committees", quote := "The National Security Council shall periodically advise" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3803», "h", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3803», "i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3803», "k", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T50.«s3803», "k", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T50.«s3803», "k/1", some 18⟩, rules := [{ kind := .power, who := "President", what := "decrease or eliminate required periods of service by Executive order", refs := [⟨UsLaw.Usc.T50.«s3803», "k/1", some 18⟩], quote := "authorized, by Executive order, which shall be" }] },
       { loc := ⟨UsLaw.Usc.T50.«s3803», "k/2", some 19⟩, rules := [{ kind := .effect, who := "age group in concurrent resolution", what := "period of active service decreased or eliminated per resolution", refs := [⟨UsLaw.Usc.T50.«s3803», "k/2/A", some 20⟩, ⟨UsLaw.Usc.T50.«s3803», "k/2/B", some 21⟩], quote := "period of active service in the Armed" },
         { kind := .effect, who := "individuals liable for registration under 19", what := "liable for Corps induction for 6 months upon service reduction", amt := "6 months", refs := [⟨UsLaw.Usc.T50.«s3803», "k/2", some 19⟩], quote := "liable, effective on such date, for induction" }] },
@@ -2816,43 +2833,14 @@ noncomputable def c_s3920 : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s3920», "b", some 3⟩, rules := [{ kind := .effect, who := "servicemember", what := "includes a legal representative of the servicemember", scope := "/us/usc/t50/s3901/et-seq", refs := [⟨UsLaw.Usc.T50.«s3920», "a", some 0⟩], quote := "shall be treated as including a reference" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s3931 : Coverage :=
-  { sec := UsLaw.Usc.T50.«s3931»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to civil actions where defendant does not appear", quote := "applies to any civil action or proceeding" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file affidavit stating whether defendant is in military service", when := "before court enters judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "stating whether or not the defendant" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file affidavit stating unable to determine military status", cond := ["unable to determine defendant's military status"], when := "before court enters judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "stating that the plaintiff is unable" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "court", what := "not enter judgment until attorney appointed to represent defendant", cond := ["defendant appears to be in military service"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "may not enter a judgment until" },
-        { kind := .effect, who := "servicemember", what := "actions by appointed attorney do not waive defense", cond := ["appointed attorney cannot locate servicemember"], quote := "actions by the attorney in the case" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩, rules := [{ kind := .power, who := "court", what := "require plaintiff to file bond before entering judgment", cond := ["unable to determine military status from affidavits"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩], quote := "may require the plaintiff to file" },
-        { kind := .right, who := "defendant", what := "indemnification from bond for loss or damage", cond := ["defendant later found in military service"], refs := [⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩], quote := "bond shall be available to indemnify" },
-        { kind := .effect, who := "bond", what := "remains in effect until appeal or set-aside time expires", refs := [⟨UsLaw.Usc.T50.«s3931», "b/3", some 6⟩], quote := "The bond shall remain in effect until" },
-        { kind := .power, who := "court", what := "issue orders or judgments necessary to protect defendant", quote := "may issue such orders or enter such" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "b/4", some 7⟩, rules := [{ kind := .effect, who := "affidavit under paragraph (1)", what := "satisfied by signed declaration under penalty of perjury", refs := [⟨UsLaw.Usc.T50.«s3931», "b/1", some 2⟩], quote := "satisfied by a statement, declaration, verification" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "c", some 8⟩, rules := [{ kind := .penalty, who := "person who makes or uses false affidavit", what := "fine under title 18, imprisonment up to one year, or both", refs := [⟨UsLaw.Usc.T50.«s3931», "b", some 1⟩, ⟨UsLaw.Usc.T50.«s3931», "b/4", some 7⟩], quote := "fined as provided in title 18" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "d", some 9⟩, rules := [{ kind := .duty, who := "court", what := "grant stay of proceedings for minimum of 90 days", cond := ["defendant in service", "condition (1) or (2) met"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3931», "d/1", some 10⟩, ⟨UsLaw.Usc.T50.«s3931», "d/2", some 11⟩], quote := "the court shall grant a stay" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "e", some 12⟩, rules := [{ kind := .exemption, who := "stay of proceedings under subsection (d)", what := "not controlled by section 3932 procedures", refs := [⟨UsLaw.Usc.T50.«s3931», "d", some 9⟩, ⟨UsLaw.Usc.T50.«s3932», "", none⟩], quote := "shall not be controlled by procedures" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "f", some 13⟩, rules := [{ kind := .permission, who := "servicemember", what := "request stay of proceeding under section 3932", cond := ["receives actual notice of covered action"], refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3932», "", none⟩], quote := "may request a stay of proceeding" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "g", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩, rules := [{ kind := .duty, who := "court", what := "reopen judgment upon application to allow defense", cond := ["default entered during service or 60 days after", "conditions met"], when := "upon application by or for servicemember", refs := [⟨UsLaw.Usc.T50.«s3931», "a", some 0⟩, ⟨UsLaw.Usc.T50.«s3931», "g/1/A", some 16⟩, ⟨UsLaw.Usc.T50.«s3931», "g/1/B", some 17⟩, ⟨UsLaw.Usc.T50.«s3931», "g/2", some 18⟩], quote := "shall, upon application by or on behalf" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/1/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "g/2", some 18⟩, rules := [{ kind := .procedure, who := "servicemember", what := "file application to reopen default judgment within 90 days", when := "within 90 days after service ends", refs := [⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩], quote := "must be filed not later than 90" }] },
-      { loc := ⟨UsLaw.Usc.T50.«s3931», "h", some 19⟩, rules := [{ kind := .effect, who := "bona fide purchaser for value", what := "right or title not impaired by vacating default judgment", refs := [⟨UsLaw.Usc.T50.«s3931», "g/1", some 15⟩], quote := "shall not impair a right or title" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def all : List Coverage := [c_s3369c, c_s3369d, c_s3370, c_s3370b, c_s3371, c_s3371a, c_s3371b, c_s3371c, c_s3371d, c_s3372, c_s3373, c_s3373b, c_s3374, c_s3381, c_s3382, c_s3383, c_s3384, c_s3385, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3506a, c_s3507, c_s3508, c_s3510, c_s3510a, c_s3510b, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3515a, c_s3516, c_s3517, c_s3518, c_s3518a, c_s3519, c_s3519a, c_s3519b, c_s3520, c_s3521, c_s3522, c_s3523, c_s3524, c_s3525, c_s3526, c_s3527, c_s3528, c_s3529, c_s3530, c_s3531, c_s3532, c_s3533, c_s3601, c_s3602, c_s3604, c_s3605, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3616, c_s3617, c_s3618, c_s3619, c_s3620, c_s3701, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3743, c_s3744, c_s3751, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3810, c_s3811, c_s3812, c_s3813, c_s3814, c_s3815, c_s3816, c_s3817, c_s3818, c_s3819, c_s3820, c_s3901, c_s3902, c_s3911, c_s3912, c_s3913, c_s3914, c_s3915, c_s3916, c_s3917, c_s3918, c_s3919, c_s3920, c_s3931]
+noncomputable def all : List Coverage := [c_s3369b, c_s3369c, c_s3369d, c_s3370, c_s3370b, c_s3371, c_s3371a, c_s3371b, c_s3371c, c_s3371d, c_s3372, c_s3373, c_s3373b, c_s3374, c_s3381, c_s3382, c_s3383, c_s3384, c_s3385, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3506a, c_s3507, c_s3508, c_s3510, c_s3510a, c_s3510b, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3515a, c_s3516, c_s3517, c_s3518, c_s3518a, c_s3519, c_s3519a, c_s3519b, c_s3520, c_s3521, c_s3522, c_s3523, c_s3524, c_s3525, c_s3526, c_s3527, c_s3528, c_s3529, c_s3530, c_s3531, c_s3532, c_s3533, c_s3601, c_s3602, c_s3604, c_s3605, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3616, c_s3617, c_s3618, c_s3619, c_s3620, c_s3701, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3743, c_s3744, c_s3751, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3810, c_s3811, c_s3812, c_s3813, c_s3814, c_s3815, c_s3816, c_s3817, c_s3818, c_s3819, c_s3820, c_s3901, c_s3902, c_s3911, c_s3912, c_s3913, c_s3914, c_s3915, c_s3916, c_s3917, c_s3918, c_s3919, c_s3920]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3369c, c_s3369d, c_s3370, c_s3370b, c_s3371, c_s3371a, c_s3371b, c_s3371c, c_s3371d, c_s3372, c_s3373].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3369b, c_s3369c, c_s3369d, c_s3370, c_s3370b, c_s3371, c_s3371a, c_s3371b, c_s3371c, c_s3371d, c_s3372, c_s3373].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s3373b, c_s3374, c_s3381, c_s3382, c_s3383, c_s3384, c_s3385, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3506a, c_s3507, c_s3508, c_s3510, c_s3510a, c_s3510b, c_s3511, c_s3512].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s3513, c_s3514, c_s3515, c_s3515a, c_s3516, c_s3517].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s3518, c_s3518a, c_s3519, c_s3519a, c_s3519b, c_s3520, c_s3521, c_s3522, c_s3523, c_s3524, c_s3525, c_s3526, c_s3527, c_s3528, c_s3529].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s3530, c_s3531, c_s3532, c_s3533, c_s3601, c_s3602, c_s3604, c_s3605, c_s3607, c_s3608, c_s3609, c_s3610, c_s3611, c_s3612, c_s3613, c_s3614, c_s3616, c_s3617, c_s3618, c_s3619, c_s3620].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s3701, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3731, c_s3732, c_s3733, c_s3734, c_s3735, c_s3743, c_s3744, c_s3751, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s3810, c_s3811, c_s3812, c_s3813, c_s3814, c_s3815, c_s3816, c_s3817, c_s3818, c_s3819, c_s3820, c_s3901, c_s3902, c_s3911, c_s3912, c_s3913, c_s3914, c_s3915, c_s3916, c_s3917, c_s3918, c_s3919, c_s3920, c_s3931].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s3810, c_s3811, c_s3812, c_s3813, c_s3814, c_s3815, c_s3816, c_s3817, c_s3818, c_s3819, c_s3820, c_s3901, c_s3902, c_s3911, c_s3912, c_s3913, c_s3914, c_s3915, c_s3916, c_s3917, c_s3918, c_s3919, c_s3920].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T50.N5

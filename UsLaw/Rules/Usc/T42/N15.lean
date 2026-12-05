@@ -7,7 +7,6 @@ import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T42.S16
-import UsLaw.Usc.T42.S17
 import UsLaw.Usc.T42.S7
 import UsLaw.Usc.T42.S9
 import UsLaw.Usc.T43.S3
@@ -17,6 +16,37 @@ import UsLaw.Usc.T5.S0
 
 namespace UsLaw.Rules.Usc.T42.N15
 open UsLaw
+
+noncomputable def c_s6372d : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6372d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6372d», "a", some 0⟩, rules := [{ kind := .prohibition, who := "local governments and public care institutions", what := "apply more than once per fiscal year", refs := [⟨UsLaw.Usc.T42.«s6372d», "a", some 0⟩], quote := "made not more than once for" },
+        { kind := .duty, who := "State energy agency", what := "make single submittal of complying applications", refs := [⟨UsLaw.Usc.T42.«s6372d», "a", some 0⟩], quote := "shall make a single submittal to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372d», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "include required information and energy audit results", refs := [⟨UsLaw.Usc.T42.«s6372d», "b", some 1⟩], quote := "shall contain or be accompanied by" },
+        { kind := .procedure, who := "State energy agency", what := "include listing, description, and expenditure info annually", refs := [⟨UsLaw.Usc.T42.«s6372d», "a", some 0⟩], quote := "annual submittal to the Secretary by" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372d», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve compliant applications and state disapproval reasons", refs := [⟨UsLaw.Usc.T42.«s6372c», "", none⟩], quote := "shall approve such applications submitted by" },
+        { kind := .permission, who := "applicant", what := "resubmit non-approved application at any time", refs := [⟨UsLaw.Usc.T42.«s6372d», "c", some 2⟩], quote := "may be resubmitted by the applicant" },
+        { kind := .power, who := "Secretary", what := "disapprove application portions if funds unavailable", refs := [⟨UsLaw.Usc.T42.«s6372d», "c", some 2⟩], quote := "may be disapproved to the extent" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372d», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify recipient of assistance suspension upon noncompliance", refs := [⟨UsLaw.Usc.T42.«s6372d», "d", some 3⟩], quote := "shall notify the unit of local" },
+        { kind := .prohibition, who := "Secretary", what := "provide further assistance until satisfied of compliance", refs := [⟨UsLaw.Usc.T42.«s6372d», "d", some 3⟩], quote := "no further assistance shall be made" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s6372e : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6372e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6372e», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants for technical assistance program costs", refs := [⟨UsLaw.Usc.T42.«s6372d», "", none⟩], quote := "may make grants to States and" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372e», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "pay over 50 percent of program costs", amt := "<= 50%", refs := [⟨UsLaw.Usc.T42.«s6372e», "b", some 1⟩], quote := "may not be used to pay" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372e», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "make grants in accordance with allocation requirements", refs := [⟨UsLaw.Usc.T42.«s6372g», "", none⟩], quote := "shall be made in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372e», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe rules limiting State administrative expense allocations", refs := [⟨UsLaw.Usc.T42.«s6372e», "d", some 3⟩], quote := "shall prescribe rules limiting the amount" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s6372f : Coverage :=
+  { sec := UsLaw.Usc.T42.«s6372f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T42.«s6372f», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "grants for preliminary and energy audits", amt := "<= $15,000,000", refs := [⟨UsLaw.Usc.T42.«s6372f», "a", some 0⟩], quote := "authorized to be appropriated not to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372f», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "technical assistance grants to States and institutions", amt := "<= $50,000,000", refs := [⟨UsLaw.Usc.T42.«s6372f», "b", some 1⟩], quote := "authorized to be appropriated not to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s6372f», "c", some 2⟩, rules := [{ kind := .appropriation, who := "Congress", what := "administrative expenses of the Secretary", refs := [⟨UsLaw.Usc.T42.«s6372f», "c", some 2⟩], quote := "authorized to be appropriated such sums" }] }],
+    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s6372g : Coverage :=
   { sec := UsLaw.Usc.T42.«s6372g»,
@@ -2039,46 +2069,12 @@ noncomputable def c_s6867 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s6867», "d", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "make payments in installments, in advance, or by reimbursement", quote := "Payments under this part may be" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s6868 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6868»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6868», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "finally disapprove application without reasonable notice and public hearing", quote := "The Secretary shall not finally disapprove" },
-        { kind := .permission, who := "Secretary", what := "consolidate applications within a State into single hearing", quote := "The Secretary may consolidate into a" },
-        { kind := .duty, who := "Secretary", what := "notify of ineligibility upon finding failure to comply substantially", cond := ["finding of failure to comply substantially after notice and hearing"], quote := "he shall notify the agency or" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6868», "b", some 1⟩, rules := [{ kind := .definition, who := "Reasonable notice under this section", what := "written notice of intent with reasons and time to correct", quote := "Reasonable notice under this section shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6869 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6869»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6869», "a", some 0⟩, rules := [{ kind := .right, who := "dissatisfied applicant", what := "file petition for review in court of appeals", when := "within 60 days after notice", quote := "such applicant may, within 60 days" },
-        { kind := .duty, who := "clerk of the court", what := "forthwith transmit copy of petition to Secretary", quote := "A copy of the petition shall" },
-        { kind := .duty, who := "Secretary", what := "file administrative record in court of appeals", quote := "The Secretary thereupon shall file in" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6869», "b", some 1⟩, rules := [{ kind := .effect, who := "findings of fact by Secretary", what := "conclusive if supported by substantial evidence", quote := "The findings of fact by the" },
-        { kind := .power, who := "court of appeals", what := "remand case to Secretary for further evidence", quote := "The court may, for good cause" },
-        { kind := .power, who := "Secretary", what := "make modified findings of fact upon remand", quote := "the Secretary may thereupon make new" },
-        { kind := .duty, who := "Secretary", what := "certify record of further proceedings to court", quote := "The Secretary shall certify to the" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6869», "c", some 2⟩, rules := [{ kind := .power, who := "court of appeals", what := "affirm or set aside Secretary's action in whole or part", quote := "The court shall have jurisdiction to" },
-        { kind := .effect, who := "judgment of court of appeals", what := "subject to Supreme Court review by certiorari or certification", quote := "The judgment of the court shall" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6870 : Coverage :=
-  { sec := UsLaw.Usc.T42.«s6870»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T42.«s6870», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "exclude, deny benefits, or discriminate under federally assisted program", scope := "United States", quote := "No person in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6870», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify recipient of noncompliance with nondiscrimination provisions", quote := "he shall notify the recipient thereof" },
-        { kind := .duty, who := "Secretary", what := "refer to Attorney General, exercise Title VI powers, or take lawful action", cond := ["recipient fails to comply within reasonable period"], refs := [⟨UsLaw.Usc.T42.«s6870», "b/1", some 2⟩, ⟨UsLaw.Usc.T42.«s6870», "b/2", some 3⟩, ⟨UsLaw.Usc.T42.«s6870», "b/3", some 4⟩], quote := "the Secretary shall—" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s6870», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s6372g, c_s6372h, c_s6372i, c_s6373, c_s6374, c_s6374a, c_s6374b, c_s6374d, c_s6374e, c_s6381, c_s6382, c_s6383, c_s6384, c_s6385, c_s6391, c_s6393, c_s6394, c_s6395, c_s6396, c_s6398, c_s6399, c_s6400, c_s6421, c_s6422, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6506a, c_s6507, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6611, c_s6612, c_s6613, c_s6614, c_s6615, c_s6615b, c_s6616, c_s6617, c_s6618, c_s6619, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6651, c_s6671, c_s6686, c_s6687, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6721, c_s6722, c_s6723, c_s6724, c_s6725, c_s6727, c_s6728, c_s6729, c_s6730, c_s6731, c_s6732, c_s6734, c_s6735, c_s6736, c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6807a, c_s6808, c_s6831, c_s6832, c_s6833, c_s6834, c_s6835, c_s6836, c_s6838, c_s6851, c_s6861, c_s6862, c_s6863, c_s6864, c_s6864a, c_s6864b, c_s6864c, c_s6864d, c_s6864e, c_s6865, c_s6866, c_s6867, c_s6868, c_s6869, c_s6870]
+noncomputable def all : List Coverage := [c_s6372d, c_s6372e, c_s6372f, c_s6372g, c_s6372h, c_s6372i, c_s6373, c_s6374, c_s6374a, c_s6374b, c_s6374d, c_s6374e, c_s6381, c_s6382, c_s6383, c_s6384, c_s6385, c_s6391, c_s6393, c_s6394, c_s6395, c_s6396, c_s6398, c_s6399, c_s6400, c_s6421, c_s6422, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6506a, c_s6507, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6611, c_s6612, c_s6613, c_s6614, c_s6615, c_s6615b, c_s6616, c_s6617, c_s6618, c_s6619, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6651, c_s6671, c_s6686, c_s6687, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6721, c_s6722, c_s6723, c_s6724, c_s6725, c_s6727, c_s6728, c_s6729, c_s6730, c_s6731, c_s6732, c_s6734, c_s6735, c_s6736, c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6807a, c_s6808, c_s6831, c_s6832, c_s6833, c_s6834, c_s6835, c_s6836, c_s6838, c_s6851, c_s6861, c_s6862, c_s6863, c_s6864, c_s6864a, c_s6864b, c_s6864c, c_s6864d, c_s6864e, c_s6865, c_s6866, c_s6867]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6372g, c_s6372h, c_s6372i, c_s6373, c_s6374, c_s6374a, c_s6374b, c_s6374d, c_s6374e, c_s6381, c_s6382, c_s6383, c_s6384, c_s6385, c_s6391, c_s6393, c_s6394, c_s6395, c_s6396, c_s6398, c_s6399, c_s6400, c_s6421, c_s6422, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6506a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6372d, c_s6372e, c_s6372f, c_s6372g, c_s6372h, c_s6372i, c_s6373, c_s6374, c_s6374a, c_s6374b, c_s6374d, c_s6374e, c_s6381, c_s6382, c_s6383, c_s6384, c_s6385, c_s6391, c_s6393, c_s6394, c_s6395, c_s6396, c_s6398, c_s6399, c_s6400, c_s6421, c_s6422, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6506a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s6507, c_s6601, c_s6602, c_s6603, c_s6604, c_s6605, c_s6611, c_s6612, c_s6613, c_s6614, c_s6615, c_s6615b, c_s6616, c_s6617, c_s6618, c_s6619, c_s6620, c_s6621, c_s6622].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6651, c_s6671, c_s6686, c_s6687, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6721, c_s6722, c_s6723, c_s6724, c_s6725, c_s6727, c_s6728, c_s6729, c_s6730, c_s6731, c_s6732, c_s6734, c_s6735, c_s6736].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s6801, c_s6802, c_s6803, c_s6804, c_s6805, c_s6806, c_s6807, c_s6807a, c_s6808, c_s6831, c_s6832, c_s6833, c_s6834, c_s6835, c_s6836, c_s6838, c_s6851, c_s6861, c_s6862, c_s6863, c_s6864, c_s6864a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s6864b, c_s6864c, c_s6864d, c_s6864e, c_s6865, c_s6866, c_s6867, c_s6868, c_s6869, c_s6870].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s6864b, c_s6864c, c_s6864d, c_s6864e, c_s6865, c_s6866, c_s6867].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T42.N15
