@@ -3,6 +3,14 @@ import UsLaw.Usc.T12.S4
 import UsLaw.Usc.T14.S1
 import UsLaw.Usc.T16.S12
 import UsLaw.Usc.T16.S16
+import UsLaw.Usc.T22.S8
+import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T38.S3
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T47.S1
+import UsLaw.Usc.T7.S5
+import UsLaw.Usc.T7.S7
 
 namespace UsLaw.Faults.Usc.NumericInconsistency.F0
 open UsLaw
@@ -15,9 +23,26 @@ noncomputable def f_315b0e3ec789 : Fault := { id := "315b0e3ec789", kind := .num
 noncomputable def f_a848d2c01bdc : Fault := { id := "a848d2c01bdc", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T16.«s6578», "a", some 0⟩, words := "Fiscal years 2009 through 2013.", evidence := .reading "Fiscal years 2009 through 2013." "The heading of subsection (a) says 'Fiscal years 2009 through 2013' while the text specifies '2009 through 2012'.", note := "The heading of subsection (a) says 'Fiscal years 2009 through 2013' while the text specifies '2009 through 2012'." }
 /-- /us/usc/t16/s971h/b/2: Subsection (b) allocates $7,660,000 from subsection (a), which authorizes at most $6,361,000 in any fiscal year. -/
 noncomputable def f_4abae3d43451 : Fault := { id := "4abae3d43451", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T16.«s971h», "b/2", some 6⟩, words := "Of the amounts made available under subsection (a) for each fiscal year", evidence := .reading "Of the amounts made available under subsection (a) for each fiscal year" "Subsection (b) allocates $7,660,000 from subsection (a), which authorizes at most $6,361,000 in any fiscal year.", note := "Subsection (b) allocates $7,660,000 from subsection (a), which authorizes at most $6,361,000 in any fiscal year." }
+/-- /us/usc/t22/s4605/e/3: Subsection (b)(4) provides for twelve appointed members, whereas subsection (e)(3) requires submitting eleven nominees for initial membership under (b)(4). -/
+noncomputable def f_918220bd8b2a : Fault := { id := "918220bd8b2a", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T22.«s4605», "e/3", some 16⟩, words := "submit the names of eleven nominees for initial Board membership under subsection (b)(4)", evidence := .reading "submit the names of eleven nominees for initial Board membership under subsection (b)(4)" "Subsection (b)(4) provides for twelve appointed members, whereas subsection (e)(3) requires submitting eleven nominees for initial membership under (b)(4).", note := "Subsection (b)(4) provides for twelve appointed members, whereas subsection (e)(3) requires submitting eleven nominees for initial membership under (b)(4)." }
+/-- /us/usc/t26/s6654/j/3/B: Paragraphs (1) and (2) establish 3 required installments for nonresident aliens, but the table in (j)(3)(B) lists percentages for 4 installments. -/
+noncomputable def f_e87a5ce47fb5 : Fault := { id := "e87a5ce47fb5", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T26.«s6654», "j/3/B", some 81⟩, words := "1st22.5 2nd45 3rd67.5 4th90", evidence := .reading "1st22.5 2nd45 3rd67.5 4th90" "Paragraphs (1) and (2) establish 3 required installments for nonresident aliens, but the table in (j)(3)(B) lists percentages for 4 installments.", note := "Paragraphs (1) and (2) establish 3 required installments for nonresident aliens, but the table in (j)(3)(B) lists percentages for 4 installments." }
+/-- /us/usc/t38/s8213/a/2: The lead-in authorizes grants for seven 12-month periods (initial plus next six), conflicting with subparagraph (G)'s eighth period. -/
+noncomputable def f_e48a7ae2f560 : Fault := { id := "e48a7ae2f560", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T38.«s8213», "a/2", some 2⟩, words := "the next six such 12-month periods", evidence := .reading "the next six such 12-month periods" "The lead-in authorizes grants for seven 12-month periods (initial plus next six), conflicting with subparagraph (G)'s eighth period.", note := "The lead-in authorizes grants for seven 12-month periods (initial plus next six), conflicting with subparagraph (G)'s eighth period." }
+/-- /us/usc/t42/s11411/c/4/C: Subsection (c)(4)(C) refers to a 60-day holding period under subsection (d), whereas subsection (d)(1) establishes a 30-day holding period. -/
+noncomputable def f_72a12413b843 : Fault := { id := "72a12413b843", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T42.«s11411», "c/4/C", some 35⟩, words := "after the 60-day holding period provided", evidence := .reading "after the 60-day holding period provided" "Subsection (c)(4)(C) refers to a 60-day holding period under subsection (d), whereas subsection (d)(1) establishes a 30-day holding period.", note := "Subsection (c)(4)(C) refers to a 60-day holding period under subsection (d), whereas subsection (d)(1) establishes a 30-day holding period." }
+/-- /us/usc/t42/s8803/a/2: Requires at least $500,000,000 to be made available out of a $460,000,000 allocation. -/
+noncomputable def f_7e7b42e7c122 : Fault := { id := "7e7b42e7c122", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T42.«s8803», "a/2", some 2⟩, words := "$460,000,000 to the Secretary of Energy for carrying out biomass energy activities under subchapter I, of which at least $500,000,000 shall be available to the Office of Alcohol Fuels", evidence := .reading "$460,000,000 to the Secretary of Energy for carrying out biomass energy activities under subchapter I, of which at least $500,000,000 shall be available to the Office of Alcohol Fuels" "Requires at least $500,000,000 to be made available out of a $460,000,000 allocation.", note := "Requires at least $500,000,000 to be made available out of a $460,000,000 allocation." }
+/-- /us/usc/t47/s763/5/A/ii: The Commission is authorized to 'extend' a June 30, 2005 deadline to not later than December 31, 2004, an earlier date. -/
+noncomputable def f_42d1d71bc7cb : Fault := { id := "42d1d71bc7cb", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T47.«s763», "5/A/ii", some 14⟩, words := "extend this deadline to not later than December 31, 2004", evidence := .reading "extend this deadline to not later than December 31, 2004" "The Commission is authorized to 'extend' a June 30, 2005 deadline to not later than December 31, 2004, an earlier date.", note := "The Commission is authorized to 'extend' a June 30, 2005 deadline to not later than December 31, 2004, an earlier date." }
+/-- /us/usc/t7/s2036/a/1: Paragraph (1) ends commodity purchases in FY 2023, while paragraph (2)(E) sets amounts to carry out paragraph (1) for FY 2024 and beyond. -/
+noncomputable def f_1188182bc386 : Fault := { id := "1188182bc386", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T7.«s2036», "a/1", some 1⟩, words := "for each of the fiscal years 2014 through 2023, the Secretary shall purchase", evidence := .reading "for each of the fiscal years 2014 through 2023, the Secretary shall purchase" "Paragraph (1) ends commodity purchases in FY 2023, while paragraph (2)(E) sets amounts to carry out paragraph (1) for FY 2024 and beyond.", note := "Paragraph (1) ends commodity purchases in FY 2023, while paragraph (2)(E) sets amounts to carry out paragraph (1) for FY 2024 and beyond." }
+/-- /us/usc/t7/s5843/a/2: Subsection (a)(2) caps appointed members at 13, contradicting subsection (c)'s mandate to appoint 17 members. -/
+noncomputable def f_199406d36bda : Fault := { id := "199406d36bda", kind := .numericInconsistency, site := ⟨UsLaw.Usc.T7.«s5843», "a/2", some 2⟩, words := "not more than 13 members appointed by the Secretary", evidence := .reading "not more than 13 members appointed by the Secretary" "Subsection (a)(2) caps appointed members at 13, contradicting subsection (c)'s mandate to appoint 17 members.", note := "Subsection (a)(2) caps appointed members at 13, contradicting subsection (c)'s mandate to appoint 17 members." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_46025130b462, f_315b0e3ec789, f_a848d2c01bdc, f_4abae3d43451].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_46025130b462, f_315b0e3ec789, f_a848d2c01bdc, f_4abae3d43451]
+theorem ok0 : [f_46025130b462, f_315b0e3ec789, f_a848d2c01bdc, f_4abae3d43451, f_918220bd8b2a, f_e87a5ce47fb5, f_e48a7ae2f560, f_72a12413b843, f_7e7b42e7c122, f_42d1d71bc7cb].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_1188182bc386, f_199406d36bda].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_46025130b462, f_315b0e3ec789, f_a848d2c01bdc, f_4abae3d43451, f_918220bd8b2a, f_e87a5ce47fb5, f_e48a7ae2f560, f_72a12413b843, f_7e7b42e7c122, f_42d1d71bc7cb, f_1188182bc386, f_199406d36bda]
 
 end UsLaw.Faults.Usc.NumericInconsistency.F0

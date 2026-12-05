@@ -12,34 +12,34 @@ Figures for the build in this commit. Sources: US Code release point 119-149 (Pu
 
 **References.** 1,020,358 cross-references are proved, each by the kernel, to name a provision that exists and is in force; 71,572 more, whose subdivision the parser could not place, are proved at their section. The rest are faults (below) or were judged misreadings in triage.
 
-**Rules.** 482,282 rules from 50,957 sections, each attached to the subdivision that states it, 467,185 with an exact quote of its words. Of 714,170 subdivisions with words, 698,672 are accounted for (a rule's place, or stated to hold none); the remaining 15,498 are listed by name in each section's `todo`.
+**Rules.** 2,172,157 rules from 273,064 sections, each attached to the subdivision that states it, 1,958,690 with an exact quote of its words. Of 2,387,063 subdivisions with words, 2,385,998 are accounted for (a rule's place, or stated to hold none); the remaining 1,065 are listed by name in each section's `todo`.
 
 | Kind | Rules |
 |---|---:|
-| duty | 161,157 |
-| effect | 80,068 |
-| definition | 57,834 |
-| power | 50,792 |
-| prohibition | 29,298 |
-| permission | 25,271 |
-| exemption | 15,522 |
-| purpose | 12,845 |
-| procedure | 11,967 |
-| right | 11,360 |
-| other | 8,468 |
-| appropriation | 7,197 |
-| penalty | 5,458 |
-| establishment | 5,045 |
+| duty | 858,763 |
+| effect | 344,229 |
+| definition | 258,349 |
+| permission | 148,688 |
+| power | 138,845 |
+| prohibition | 125,381 |
+| procedure | 94,386 |
+| exemption | 70,438 |
+| other | 38,941 |
+| right | 37,740 |
+| purpose | 30,688 |
+| penalty | 10,829 |
+| establishment | 7,573 |
+| appropriation | 7,307 |
 
 ## Faults
 
-33,676 faults, 23,085 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+58,773 faults, 23,085 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
 | reference | danglingRef | cites a provision that does not exist | 14,169 | 14,169 |
+| reference | wrongReference | a reference that exists but cannot be the one meant | 6,633 | 0 |
 | reference | refToInactive | cites a provision that is repealed, omitted or transferred | 3,728 | 3,728 |
-| reference | wrongReference | a reference that exists but cannot be the one meant | 1,885 | 0 |
 | reference | authorityMissing | a regulation's statutory authority cites no existing section | 1,722 | 1,722 |
 | reference | refToReserved | cites a reserved CFR part or section | 849 | 437 |
 | reference | authorityInactive | a regulation's statutory authority cites a repealed or transferred section | 838 | 838 |
@@ -48,27 +48,27 @@ Figures for the build in this commit. Sources: US Code release point 119-149 (Pu
 | structure | unbalancedParens | parentheses that do not balance | 2,262 | 1,499 |
 | structure | designationGap | a designation skipped in a sequence | 260 | 260 |
 | structure | duplicateDesignation | two subdivisions under one parent with one designation | 195 | 163 |
-| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 4,704 | 0 |
+| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 19,143 | 0 |
 | text | compilerFlagged | other words the official compiler marks "So in original" | 1,003 | 0 |
 | text | missingWord | a word missing | 343 | 0 |
 | text | punctuation | wrong or missing punctuation | 249 | 0 |
-| logic | conflictingDefinition | one term given two meanings in overlapping scopes, with no rule of priority | 47 | 0 |
-| logic | circular | a definition or condition that depends on itself | 4 | 0 |
-| logic | numericInconsistency | figures that disagree | 4 | 0 |
-| logic | undefinedTerm | a term used as defined but never defined | 3 | 0 |
-| logic | contradiction | two rules that cannot both be followed | 2 | 0 |
-| logic | impossibleCondition | a condition that can never hold | 1 | 0 |
-| currency | expired | a deadline or period long passed, still worded as live | 941 | 0 |
-| currency | staleName | an office, agency or Act named as current that no longer exists under that name | 197 | 0 |
-| **all** | | | **33,676** | **23,085** |
+| logic | numericInconsistency | figures that disagree | 165 | 0 |
+| logic | conflictingDefinition | one term given two meanings in overlapping scopes, with no rule of priority | 90 | 0 |
+| logic | contradiction | two rules that cannot both be followed | 81 | 0 |
+| logic | circular | a definition or condition that depends on itself | 40 | 0 |
+| logic | impossibleCondition | a condition that can never hold | 9 | 0 |
+| logic | undefinedTerm | a term used as defined but never defined | 8 | 0 |
+| currency | expired | a deadline or period long passed, still worded as live | 5,338 | 0 |
+| currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,378 | 0 |
+| **all** | | | **58,773** | **23,085** |
 
 | Family | US Code | CFR |
 |---|---:|---:|
-| reference | 3,787 | 19,674 |
+| reference | 4,495 | 23,714 |
 | structure | 542 | 2,175 |
-| text | 6,299 | 0 |
-| logic | 61 | 0 |
-| currency | 1,138 | 0 |
+| text | 8,478 | 12,260 |
+| logic | 91 | 302 |
+| currency | 3,682 | 3,034 |
 
 Sources of faults: the mechanical checks (references, designations, parentheses), judged by a second reader where the structure alone could mislead; the official compiler's own "So in original" notes; a reading of every section, each reported fault confirmed by a second reviewer; and a comparison of every definition with every other of the same term.
 
@@ -79,9 +79,9 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 | Kernel | 3 | 6 |
 | Constitution | 1 | 2 |
 | Structure and references | 2,263 | 9,177 |
-| Rules | 508 | 2,345 |
-| Faults | 389 | 3,646 |
-| **all** | **3,165** | **15,176** |
+| Rules | 2,433 | 8,649 |
+| Faults | 643 | 6,157 |
+| **all** | **5,344** | **23,991** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 
